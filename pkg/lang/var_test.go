@@ -128,6 +128,39 @@ func TestDynamicBindingCountTracksActiveFrames(t *testing.T) {
 	}
 }
 
+func TestVarBasisMeta(t *testing.T) {
+	ns := FindOrCreateNamespace(NewSymbol("test.basis-meta"))
+	sym := NewSymbol("value")
+	v := NewVar(ns, sym)
+	check := func(meta IPersistentMap) {
+		t.Helper()
+		if meta.ValAt(KWNS) != ns {
+			t.Fatalf("metadata namespace = %v, want %v", meta.ValAt(KWNS), ns)
+		}
+		if !Equals(meta.ValAt(KWName), sym) {
+			t.Fatalf("metadata name = %v, want %v", meta.ValAt(KWName), sym)
+		}
+	}
+	check(v.Meta())
+	if v.Meta().Count() != 2 {
+		t.Fatalf("fresh var metadata = %v, want :ns and :name only", v.Meta())
+	}
+
+	v.SetMeta(NewMap(KWDoc, "doc"))
+	check(v.Meta())
+	if v.Meta().ValAt(KWDoc) != "doc" {
+		t.Fatalf("metadata doc = %v", v.Meta().ValAt(KWDoc))
+	}
+
+	v.AlterMeta(NewFnFunc1(func(meta any) any {
+		return Assoc(meta, KWDynamic, true)
+	}), nil)
+	check(v.Meta())
+	if v.Meta().ValAt(KWDynamic) != true {
+		t.Fatalf("metadata dynamic = %v", v.Meta().ValAt(KWDynamic))
+	}
+}
+
 func TestVarLazyMeta(t *testing.T) {
 	ns := FindOrCreateNamespace(NewSymbol("test.lazy-meta"))
 	v := InternVarReplaceRoot(ns, NewSymbol("value"), nil)
@@ -147,6 +180,9 @@ func TestVarLazyMeta(t *testing.T) {
 		}
 		if meta.ValAt(KWNS) != ns {
 			t.Fatalf("metadata namespace = %v, want %v", meta.ValAt(KWNS), ns)
+		}
+		if !Equals(meta.ValAt(KWName), NewSymbol("value")) {
+			t.Fatalf("metadata name = %v, want value", meta.ValAt(KWName))
 		}
 	}
 	if calls.Load() != 1 {

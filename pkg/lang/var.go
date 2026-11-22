@@ -142,6 +142,7 @@ type varBlock struct {
 	root    varRoot
 	unbound UnboundVar
 	meta    Box
+	lazy    lazyVarMeta
 }
 
 func NewVar(ns *Namespace, sym *Symbol) *Var {
@@ -154,7 +155,9 @@ func NewVar(ns *Namespace, sym *Symbol) *Var {
 	b.root.val = &b.unbound
 	b.root.version = &b.root.cell
 	v.root.Store(&b.root)
-	b.meta.val = emptyMap
+	// The basis metadata (:ns and :name) is built on first use, so an
+	// intern costs no map allocation.
+	b.meta.val = &b.lazy
 	v.meta.Store(&b.meta)
 	return v
 }
@@ -240,13 +243,23 @@ func (v *Var) Set(val interface{}) interface{} {
 	return val
 }
 
+// basisMeta adds the :ns and :name entries every Var carries, as
+// Clojure's Var.setMeta does.
+func (v *Var) basisMeta(meta IPersistentMap) IPersistentMap {
+	meta = Assoc(meta, KWNS, v.ns).(IPersistentMap)
+	return Assoc(meta, KWName, v.sym).(IPersistentMap)
+}
+
 func (v *Var) Meta() IPersistentMap {
 	value := v.meta.Load().(*Box).val
 	if lazy, ok := value.(*lazyVarMeta); ok {
 		lazy.once.Do(func() {
-			lazy.meta = lazy.fn()
-			lazy.meta = lazy.meta.Assoc(KWNS, v.ns).(IPersistentMap)
-			lazy.fn = nil
+			var meta IPersistentMap = emptyMap
+			if lazy.fn != nil {
+				meta = lazy.fn()
+				lazy.fn = nil
+			}
+			lazy.meta = v.basisMeta(meta)
 		})
 		return lazy.meta
 	}
@@ -256,8 +269,7 @@ func (v *Var) Meta() IPersistentMap {
 func (v *Var) SetMeta(meta IPersistentMap) {
 	// TODO: ResetMeta
 	v.isMacroCached.Store(0) // invalidate IsMacro cache
-	meta = Assoc(meta, KWNS, v.ns).(IPersistentMap)
-	v.meta.Store(NewBox(meta))
+	v.meta.Store(NewBox(v.basisMeta(meta)))
 }
 
 // SetMetaLazy defers construction of immutable metadata until it is observed.
