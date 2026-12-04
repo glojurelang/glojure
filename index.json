@@ -1,0 +1,140 @@
+[
+  {
+    "id": "ingy~linux-amd64-13th-gen-intel-core-i7-1365u~20261207T0749-d2f12e2",
+    "group": "ingy",
+    "user": "ingy",
+    "own": true,
+    "commit": "d2f12e2",
+    "version": "",
+    "dirty": false,
+    "subject": "Speed up arrays, strings and protocol calls",
+    "committed": "2026-12-07T07:49:33",
+    "date": "2026-12-07T18:11:09Z",
+    "machine": "linux-amd64-13th-gen-intel-core-i7-1365u",
+    "cpu": "13th Gen Intel(R) Core(TM) i7-1365U",
+    "cores": 12,
+    "runs": 10,
+    "quick": false,
+    "partial": false,
+    "levels": [
+      "graal-O3"
+    ],
+    "workloads": 38,
+    "file": "20261207T0749-d2f12e2.yaml"
+  },
+  {
+    "id": "ingy~linux-amd64-13th-gen-intel-core-i7-1365u~20261205T1442-8b43658",
+    "group": "ingy",
+    "user": "ingy",
+    "own": true,
+    "commit": "8b43658",
+    "version": "",
+    "dirty": false,
+    "subject": "Record failing benchmark workloads, skip none",
+    "committed": "2026-12-05T14:42:28",
+    "date": "2026-12-06T18:28:43Z",
+    "machine": "linux-amd64-13th-gen-intel-core-i7-1365u",
+    "cpu": "13th Gen Intel(R) Core(TM) i7-1365U",
+    "cores": 12,
+    "runs": 10,
+    "quick": false,
+    "partial": false,
+    "levels": [
+      "graal-O3"
+    ],
+    "workloads": 38,
+    "file": "20261205T1442-8b43658.yaml"
+  },
+  {
+    "id": "ingy~linux-amd64-13th-gen-intel-core-i7-1365u~20261120T1129-v0.7.25",
+    "group": "ingy",
+    "user": "ingy",
+    "own": true,
+    "commit": "8ab940f",
+    "version": "v0.7.25",
+    "dirty": false,
+    "subject": "Preserve Unicode writer characters",
+    "committed": "2026-11-20T11:29:46",
+    "date": "2026-12-06T17:28:05Z",
+    "machine": "linux-amd64-13th-gen-intel-core-i7-1365u",
+    "cpu": "13th Gen Intel(R) Core(TM) i7-1365U",
+    "cores": 12,
+    "runs": 10,
+    "quick": false,
+    "partial": false,
+    "levels": [
+      "graal-O3"
+    ],
+    "workloads": 38,
+    "file": "20261120T1129-v0.7.25.yaml"
+  },
+  {
+    "id": "ingy~linux-amd64-13th-gen-intel-core-i7-1365u~20260921T1908-v0.7.21",
+    "group": "ingy",
+    "user": "ingy",
+    "own": true,
+    "commit": "fc83f31",
+    "version": "v0.7.21",
+    "dirty": false,
+    "subject": "Builds for v0.7.21",
+    "committed": "2026-09-21T19:08:08",
+    "date": "2026-12-06T17:07:07Z",
+    "machine": "linux-amd64-13th-gen-intel-core-i7-1365u",
+    "cpu": "13th Gen Intel(R) Core(TM) i7-1365U",
+    "cores": 12,
+    "runs": 10,
+    "quick": false,
+    "partial": false,
+    "levels": [
+      "graal-O3"
+    ],
+    "workloads": 38,
+    "file": "20260921T1908-v0.7.21.yaml"
+  },
+  {
+    "id": "ingy~linux-amd64-13th-gen-intel-core-i7-1365u~20260807T1536-v0.7.11",
+    "group": "ingy",
+    "user": "ingy",
+    "own": true,
+    "commit": "55f69f2",
+    "version": "v0.7.11",
+    "dirty": false,
+    "subject": "Update embedded Grenadine resolver",
+    "committed": "2026-08-07T15:36:31",
+    "date": "2026-12-07T13:40:43Z",
+    "machine": "linux-amd64-13th-gen-intel-core-i7-1365u",
+    "cpu": "13th Gen Intel(R) Core(TM) i7-1365U",
+    "cores": 12,
+    "runs": 10,
+    "quick": false,
+    "partial": false,
+    "levels": [
+      "graal-O3"
+    ],
+    "workloads": 38,
+    "file": "20260807T1536-v0.7.11.yaml"
+  },
+  {
+    "id": "ingy~linux-amd64-13th-gen-intel-core-i7-1365u~20260726T1255-v0.7.1",
+    "group": "ingy",
+    "user": "ingy",
+    "own": true,
+    "commit": "d6aaa83",
+    "version": "v0.7.1",
+    "dirty": false,
+    "subject": "Builds for v0.7.1",
+    "committed": "2026-07-26T12:55:53",
+    "date": "2026-12-07T13:06:33Z",
+    "machine": "linux-amd64-13th-gen-intel-core-i7-1365u",
+    "cpu": "13th Gen Intel(R) Core(TM) i7-1365U",
+    "cores": 12,
+    "runs": 10,
+    "quick": false,
+    "partial": false,
+    "levels": [
+      "graal-O3"
+    ],
+    "workloads": 38,
+    "file": "20260726T1255-v0.7.1.yaml"
+  }
+]
