@@ -8,13 +8,13 @@ import (
 	"testing"
 	"time"
 
+	_ "github.com/glojurelang/glojure/pkg/glj"
 	"github.com/glojurelang/glojure/pkg/lang"
 	"github.com/glojurelang/glojure/pkg/runtime"
-	_ "github.com/glojurelang/glojure/pkg/stdlib/clojure/core"
 )
 
 // A regression in AgentSubmit must kill only the child, not the test runner.
-// These expressions use the original core macros and AOT pmap, without Var overrides.
+// These expressions use the original core macros and pmap, without Var overrides.
 func TestFuturePanicSubprocess(t *testing.T) {
 	cases := map[string]string{
 		"future":        `(= :caught (try @(future (throw (ex-info "probe" {:value :caught}))) (catch Exception e (:value (ex-data e)))))`,
