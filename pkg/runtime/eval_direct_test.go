@@ -3,6 +3,7 @@ package runtime
 import (
 	"errors"
 	"reflect"
+	"strings"
 	"testing"
 
 	"github.com/glojurelang/glojure/pkg/lang"
@@ -103,4 +104,35 @@ func TestEvalDirectInvokeBuildsRuntimeErrorFrame(t *testing.T) {
 	if len(evalErr.GLJStack) != 1 {
 		t.Fatalf("GLJ stack has %d frames, want 1", len(evalErr.GLJStack))
 	}
+}
+
+func TestEvalDirectInvokeCopiesSharedErrorStack(t *testing.T) {
+	ns := lang.FindOrCreateNamespace(lang.NewSymbol("runtime.shared-eval-error-test"))
+	stack := []string{"worker frame", ""}
+	shared := &RTEvalError{Err: errors.New("boom"), GLJStack: stack[:1]}
+	for _, name := range []string{"first", "second"} {
+		sym := lang.NewSymbol(name)
+		lang.InternVar(ns, sym, lang.FnFunc0(func() any { panic(shared) }), true)
+		env := newEnvironment(t.Context(), nil, nil)
+		t.Run(name, func(t *testing.T) {
+			t.Parallel()
+			_, ok, err := env.evalDirectInvoke(lang.NewList(sym), ns)
+			var evalErr *RTEvalError
+			if !ok || !errors.As(err, &evalErr) {
+				t.Fatalf("direct invoke = ok %v, error %v, want RTEvalError", ok, err)
+			}
+			if !errors.Is(evalErr, shared.Err) || evalErr.GoStack == "" {
+				t.Fatalf("want original cause and a Go stack, got %#v", evalErr)
+			}
+			frames := evalErr.GLJStack
+			if len(frames) != 2 || frames[0] != "worker frame" || !strings.HasSuffix(frames[1], "\t("+name+")") {
+				t.Errorf("GLJ stack = %q, want worker frame followed by (%s)", frames, name)
+			}
+		})
+	}
+	t.Cleanup(func() {
+		if len(shared.GLJStack) != 1 || stack[1] != "" || shared.GoStack != "" {
+			t.Errorf("shared error changed: GLJ stack %q, backing array %q, Go stack set %t", shared.GLJStack, stack, shared.GoStack != "")
+		}
+	})
 }
