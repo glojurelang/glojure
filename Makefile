@@ -8,6 +8,7 @@ GO-VERSION ?= 1.24.0
 CLOJURE-STDLIB-SOURCE-VERSION ?= 1.12.4
 
 include $M/go.mk
+include $M/gloat.mk
 include $M/perl.mk
 include $M/babashka.mk
 include $M/gh.mk
@@ -313,7 +314,9 @@ format: $(GO)
 # Native binary benchmarks: Glojure vs GraalVM native-image.
 # See benchmark/native/README.md.
 BENCH-DIR := benchmark/native
-BENCH-GLOAT ?= $(or $(wildcard repos/gloat/bin/gloat),gloat)
+# The Gloat that gloat.mk installs under .cache/ (GLOAT-VERSION).
+BENCH-GLOAT ?= $(GLOAT)
+BENCH-GLOAT-DEP := $(filter $(GLOAT),$(BENCH-GLOAT))
 BENCH-RUNS ?= 10
 BENCH-JOBS ?= 1
 BENCH-PORT ?= 8642
@@ -340,20 +343,20 @@ BENCH-ARGS = \
   $(if $(c),-commit $(c))
 
 # Build the four binaries (Glojure, GraalVM -O1, -O2 and -O3).
-bench-build: $(GO) $(GLJ-CMD) | $(BENCH-STORE)
+bench-build: $(GO) $(GLJ-CMD) $(BENCH-GLOAT-DEP) | $(BENCH-STORE)
 	$(BENCH-CMD) build $(BENCH-ARGS)
 
 # Measure what c names and store the data set: c=current (the worktree),
 # c=HEAD, c=<tag> or c=<commit>.
-bench-data: bench-commit $(GLJ-CMD) | $(BENCH-STORE)
+bench-data: bench-commit $(GLJ-CMD) $(BENCH-GLOAT-DEP) | $(BENCH-STORE)
 	$(BENCH-CMD) data $(BENCH-ARGS)
 
 # Stop before anything is built when c is missing or not a commit.
-bench-commit: $(GO)
+bench-commit: $(GO) $(BENCH-GLOAT-DEP)
 	@$(BENCH-CMD) check $(BENCH-ARGS)
 
 # Serve the page that compares two stored data sets.
-bench-serve: $(GO) | $(BENCH-STORE)
+bench-serve: $(GO) $(BENCH-GLOAT-DEP) | $(BENCH-STORE)
 	$(BENCH-CMD) serve $(BENCH-ARGS)
 
 # Write the list of data sets that the published page reads.
