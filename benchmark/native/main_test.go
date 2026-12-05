@@ -69,18 +69,14 @@ func TestManifest(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	measured := 0
 	for _, w := range m.Workloads {
 		if _, err := os.Stat(filepath.Join("workloads",
 			w.Name+".clj")); err != nil {
 			t.Errorf("%s: %v", w.Name, err)
 		}
-		if w.Skip == "" {
-			measured++
-		}
 	}
-	if measured < 20 {
-		t.Errorf("only %d measured workloads", measured)
+	if len(m.Workloads) < 20 {
+		t.Errorf("only %d workloads", len(m.Workloads))
 	}
 	files, _ := filepath.Glob("workloads/*.clj")
 	if len(files) != len(m.Workloads) {
@@ -95,6 +91,16 @@ func TestManifest(t *testing.T) {
 	}
 	if _, err := loadManifest(bad); err == nil {
 		t.Error("a workload without expected output should be rejected")
+	}
+}
+
+func TestMainSourceEmpty(t *testing.T) {
+	// (:require) without a namespace does not compile.
+	if none := mainSource(nil); strings.Contains(none, ":require") {
+		t.Errorf("entry point without workloads:\n%s", none)
+	}
+	if got := clip("abcdef", 3); got != "abc..." {
+		t.Errorf("clip = %q", got)
 	}
 }
 
@@ -150,7 +156,9 @@ func TestResultsRoundTrip(t *testing.T) {
 		Binaries: map[string]*BinaryInfo{
 			"glj": {Status: "ok", BinaryBytes: 1 << 20, BuildSeconds: 2.5}},
 		Workloads: []WorkloadResult{w,
-			{Name: "gap", Category: "c", Skip: "not supported"}},
+			{Name: "gap", Category: "c",
+				Variants: map[string]*VariantResult{"glj": {
+					Status: "run failed: boom", Failure: "run"}}}},
 	}
 	path := filepath.Join(t.TempDir(), "sub", "results.yaml")
 	if err := writeResults(path, res); err != nil {
@@ -175,7 +183,7 @@ func TestResultsRoundTrip(t *testing.T) {
 	table := buf.String()
 	for _, want := range []string{
 		"fib                           200.0     3000.0     0.07",
-		"gap                         skipped",
+		"gap                            run!          -        -",
 		"geomean (no startup)                               0.07",
 	} {
 		if !strings.Contains(table, want) {

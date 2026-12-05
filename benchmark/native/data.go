@@ -192,8 +192,8 @@ func (w *WorkloadResult) wallMedian(variant string) (float64, bool) {
 }
 
 // writeTable prints one line per workload: the Glojure and GraalVM -O3
-// median wall times and their ratio. The page of bench-serve shows the
-// rest.
+// median wall times and their ratio, or how a variant failed. The page
+// of bench-serve shows the rest.
 func writeTable(out io.Writer, res *Results) {
 	cell := func(x float64, ok bool, format string) string {
 		if !ok {
@@ -201,24 +201,28 @@ func writeTable(out io.Writer, res *Results) {
 		}
 		return fmt.Sprintf(format, x)
 	}
+	// A variant that failed shows the kind of failure in place of a time.
+	timed := func(w *WorkloadResult, variant string) (float64, bool,
+		string) {
+		x, ok := w.wallMedian(variant)
+		if r := w.Variants[variant]; !ok && r != nil && r.Failure != "" {
+			return x, ok, r.Failure + "!"
+		}
+		return x, ok, cell(x, ok, "%.1f")
+	}
 	fmt.Fprintf(out, "%-24s %10s %10s %8s\n", "workload", "glj ms",
 		"O3 ms", "glj/O3")
 	var ratios []float64
 	for i := range res.Workloads {
 		w := &res.Workloads[i]
-		if w.Skip != "" {
-			fmt.Fprintf(out, "%-24s %10s\n", w.Name, "skipped")
-			continue
-		}
-		glj, ok1 := w.wallMedian("glj")
-		o3, ok2 := w.wallMedian("graal-O3")
+		glj, ok1, gljCell := timed(w, "glj")
+		o3, ok2, o3Cell := timed(w, "graal-O3")
 		both := ok1 && ok2 && o3 > 0
 		if both && w.Category != "startup" {
 			ratios = append(ratios, glj/o3)
 		}
 		fmt.Fprintf(out, "%-24s %10s %10s %8s\n", w.Name,
-			cell(glj, ok1, "%.1f"), cell(o3, ok2, "%.1f"),
-			cell(glj/o3, both, "%.2f"))
+			gljCell, o3Cell, cell(glj/o3, both, "%.2f"))
 	}
 	if len(ratios) > 0 {
 		fmt.Fprintf(out, "%-24s %10s %10s %8.2f\n",

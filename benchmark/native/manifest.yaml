@@ -8,7 +8,9 @@
 #                 sha256:<hex> of the whole output when it is large
 # quick_arg       small input for smoke tests (-quick)
 # quick_expected  exact stdout for quick_arg
-# skip            why the workload is not built or measured
+#
+# Every workload is built and run. One that does not compile, fails or
+# prints something else is recorded as failed for that engine.
 
 workloads:
 - name: hello
@@ -88,6 +90,13 @@ workloads:
   quick_arg: 7
   quick_expected: '[16 18508]'
 
+- name: array-ops
+  category: arrays
+  arg: 100
+  expected: 390996379
+  quick_arg: 2
+  quick_expected: 8140401
+
 - name: map-ops
   category: maps and sets
   arg: 300000
@@ -157,6 +166,20 @@ workloads:
   expected: '[100000 12857 8571 64 [[aaa 1429] [fff 1429] [bgb 952]] 270]'
   quick_arg: 10000
   quick_expected: '[10000 1285 857 64 [[aaa 143] [fff 143] [bgb 96]] 270]'
+
+- name: str-scan
+  category: strings
+  arg: 30000
+  expected: '[156000 120000 30000 216000 975255 692975193]'
+  quick_arg: 200
+  quick_expected: '[1040 800 200 1440 6488 337971531]'
+
+- name: str-chars
+  category: strings
+  arg: 20000
+  expected: '[246140824 125768096 246140824 248117016 1050000]'
+  quick_arg: 200
+  quick_expected: '[2461548 1256123 2461548 2481320 10500]'
 
 - name: regex-scan
   category: regex
@@ -230,19 +253,28 @@ workloads:
 
 - name: protocol-dispatch
   category: dispatch
-  skip: Glojure cannot AOT compile protocol implementations
-    (defrecord methods, extend-type, extend-protocol)
+  arg: 1000000
+  expected: 78761864
+  quick_arg: 1000
+  quick_expected: 78672
 
 - name: multimethod-hierarchy
   category: dispatch
-  skip: Glojure cannot AOT compile a defmulti dispatching on a core
-    fn value (identity, class); derive is lost in compiled binaries
+  arg: 1000000
+  expected: 5800000
+  quick_arg: 1000
+  quick_expected: 5800
 
 - name: reduce-kv
   category: lazy seqs
-  skip: reduce-kv panics in Gloat binaries (unbound var
-    clojure.core.protocols/kv-reduce)
+  arg: 100000
+  expected: '[19999800000 333328333350000 50000]'
+  quick_arg: 1000
+  quick_expected: '[1998000 332833500 500]'
 
 - name: set-algebra
   category: maps and sets
-  skip: Glojure has no clojure.set namespace
+  arg: 300000
+  expected: '[200000 50000 100000 40000 true false]'
+  quick_arg: 1000
+  quick_expected: '[667 167 333 133 true false]'

@@ -62,14 +62,17 @@ type WorkloadResult struct {
 	Name     string                    `yaml:"name"`
 	Category string                    `yaml:"category"`
 	Arg      string                    `yaml:"arg,omitempty"`
-	Skip     string                    `yaml:"skip,omitempty"`
 	Variants map[string]*VariantResult `yaml:"variants,omitempty"`
 }
 
 // VariantResult holds one binary's measurements of one workload. Times are
 // milliseconds.
 type VariantResult struct {
-	Status     string  `yaml:"status"` // ok, or what went wrong
+	Status string `yaml:"status"` // ok, or what went wrong
+	// Failure is the kind of failure: build (the workload or the binary
+	// does not compile), run (it exits with an error, a panic mostly),
+	// output (it prints the wrong result) or timeout.
+	Failure    string  `yaml:"failure,omitempty"`
 	Wall       *Stats  `yaml:"wall_ms,omitempty"`
 	UserMedian float64 `yaml:"user_ms_median,omitempty"`
 	SysMedian  float64 `yaml:"sys_ms_median,omitempty"`
@@ -184,6 +187,28 @@ func tvMillis(tv syscall.Timeval) float64 {
 	return float64(tv.Sec)*1e3 + float64(tv.Usec)/1e3
 }
 
+// timeoutError is a run that was stopped after the time it was allowed.
+type timeoutError time.Duration
+
+func (e timeoutError) Error() string {
+	return fmt.Sprintf("timed out after %s", time.Duration(e))
+}
+
+// fail records why a variant has no measurements.
+func (r *VariantResult) fail(kind, status string) {
+	r.Failure, r.Status = kind, status
+}
+
+// failRun records a run that did not finish properly.
+func (r *VariantResult) failRun(err error) {
+	var timeout timeoutError
+	if errors.As(err, &timeout) {
+		r.fail("timeout", err.Error())
+		return
+	}
+	r.fail("run", "run failed: "+err.Error())
+}
+
 // runOnce runs one workload of a binary. With capture it returns stdout, otherwise stdout
 // goes to the null device so every variant pays the same output cost.
 func runOnce(path, name, arg string, timeout time.Duration, capture bool) (
@@ -207,7 +232,7 @@ func runOnce(path, name, arg string, timeout time.Duration, capture bool) (
 	err := cmd.Run()
 	wall := time.Since(start)
 	if ctx.Err() != nil {
-		return sample{}, nil, fmt.Errorf("timed out after %s", timeout)
+		return sample{}, nil, timeoutError(timeout)
 	}
 	if err != nil {
 		return sample{}, nil, fmt.Errorf("%v: %s", err,
@@ -284,16 +309,20 @@ func measure(cfg *Config, w Workload, vs []Variant,
 		r := &VariantResult{Status: "ok"}
 		res.Variants[v.Name] = r
 		if b.Err != "" {
-			r.Status = b.Err
+			r.fail("build", b.Err)
+			continue
+		}
+		if why, bad := b.Meta.Failed[w.Name]; bad {
+			r.fail("build", why)
 			continue
 		}
 		_, out, err := runOnce(b.Path, w.Name, arg, timeout, true)
 		switch {
 		case err != nil:
-			r.Status = "run failed: " + err.Error()
+			r.failRun(err)
 		case !matches(out, expected):
-			r.Status = fmt.Sprintf("wrong output: got %s, want %s",
-				describe(out), expected)
+			r.fail("output", fmt.Sprintf("wrong output: got %s, want %s",
+				describe(out), expected))
 		default:
 			ready = append(ready, v)
 		}
@@ -311,7 +340,7 @@ func measure(cfg *Config, w Workload, vs []Variant,
 			}
 			s, _, err := runOnce(bins[v.Name].Path, w.Name, arg, timeout, false)
 			if err != nil {
-				r.Status = "run failed: " + err.Error()
+				r.failRun(err)
 				continue
 			}
 			samples[v.Name] = append(samples[v.Name], s)
@@ -416,11 +445,6 @@ func runSuite(cfg *Config) (*Results, int, error) {
 
 	failures := 0
 	for i, w := range ws {
-		if w.Skip != "" {
-			res.Workloads = append(res.Workloads, WorkloadResult{
-				Name: w.Name, Category: w.Category, Skip: w.Skip})
-			continue
-		}
 		wr := measure(cfg, w, vs, bins)
 		res.Workloads = append(res.Workloads, *wr)
 		line := fmt.Sprintf("run   [%d/%d] %-22s", i+1, len(ws), w.Name)

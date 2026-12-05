@@ -36,9 +36,15 @@ kind-text =::
   fixed: '&#10003; fixed'
   added: '+ added'
   removed: '&#8722; removed'
-  skipped: '&#8856; skipped'
   failed: '&#10007; failing'
   changed: '&#8800; changed'
+
+# How a variant failed, by the failure field of the data set.
+fail-text =::
+  build: does not build
+  run: fails when run
+  output: wrong output
+  timeout: timed out
 
 meta-fields =::
 - [Version, version]
@@ -272,7 +278,6 @@ defn stat(w variant key):
 defn status(w variant):
   cond:
     w:nil?: 'absent'
-    w.skip: 'skipped'
     ran(w variant): 'ok'
     else: 'failed'
 
@@ -280,7 +285,6 @@ defn long-status(w variant):
   v =: get(w.variants variant)
   cond:
     w:nil?: 'not in this data set'
-    w.skip: "skipped ($(w.skip))"
     else: v.status || 'not measured'
 
 defn kind-of(so sn om nm omin nmin limit):
@@ -748,8 +752,21 @@ defn status-list(all):
 defn status-item(r):
   o n =: mode('old' base-name()) mode('new' 'Glojure')
   =>: "<li><a href='#' data-view='w:$(r.name)'>$(r.name)</a>
-    $chip(r.kind)<span class='was'>$o&ensp;$status-old(r)</span>
-    <span class='now'>$n&ensp;$status-new(r)</span></li>"
+    $chip(r.kind)<span class='was'>$o&ensp;$fail-old(r)$status-old(r)</span>
+    <span class='now'>$n&ensp;$fail-new(r)$status-new(r)</span></li>"
+
+# A chip naming the kind of failure, empty for a variant that ran.
+defn fail-chip(v):
+  label =: get(fail-text v.failure)
+  if label:
+    then: "<span class='chip k-failed'>$label</span> "
+    else: ''
+
+defn fail-old(r):
+  fail-chip: get(r.o.variants base())
+
+defn fail-new(r):
+  fail-chip: get(r.n.variants 'glj')
 
 defn status-old(r):
   esc: long-status(r.o base())
@@ -1006,4 +1023,5 @@ defn nline(variant which v):
     <td class='num'>$ms(v.user_ms_median)</td>
     <td class='num'>$ms(v.sys_ms_median)</td>
     <td class='num'>$fx('%.2f' v.cpu_ratio)</td>
-    <td class='num'>$mb(v.rss_kb_median)</td><td>$esc(state)</td></tr>"
+    <td class='num'>$mb(v.rss_kb_median)</td>
+    <td>$fail-chip(v)$esc(state)</td></tr>"

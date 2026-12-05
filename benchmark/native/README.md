@@ -48,7 +48,7 @@ Settings are `make` variables:
 | `BENCH-JOBS` | parallel builds | 1 |
 | `BENCH-QUICK` | set to use tiny inputs (smoke test) | unset |
 | `BENCH-FORCE` | set to measure a stored commit again | unset |
-| `BENCH-GLOAT` | the `gloat` command | `repos/gloat/bin/gloat`, else `gloat` |
+| `BENCH-GLOAT` | the `gloat` command | the one `make` installs under `.cache/` |
 | `BENCH-MACHINE` | machine part of the data branch name | from OS, arch and CPU |
 | `BENCH-USER` | user part of the data branch name | `$USER` |
 | `BENCH-PORT` | port of `bench-serve` | 8642 |
@@ -203,6 +203,7 @@ The manifest is loaded strictly, so a mistyped key is an error.
 
 At the end `make bench-data` prints the Glojure and GraalVM `-O3` medians of
 every workload, so a run is useful without the page.
+A variant that failed shows the kind of failure there, as in `build!`.
 
 Before the Glojure binary is built, the `glj` of that same checkout is
 built with `gloat --glj-build`.
@@ -308,17 +309,39 @@ push in `./benchmarks`.
    The new source changes all four binaries, so the GraalVM ones are
    rebuilt.
 
-When Glojure cannot build or run something, keep the workload and give it a
-`skip:` reason in the manifest instead of deleting it.
-The page lists skipped workloads, so the gap stays visible.
-A skipped workload is left out of the binaries, because one that does not
-compile would break the build of all of them.
+## Failing workloads
+
+Nothing is skipped: every workload is built and run for every engine, and
+a failure is recorded in the data set instead of a time.
+Each variant of a workload has a `status`, which is `ok` or the error
+text, and for a failure a `failure` kind:
+
+| `failure` | Meaning |
+|---|---|
+| `build` | the workload, or the whole binary, does not compile |
+| `run` | the run exits with an error, mostly a panic |
+| `output` | the run prints something else than `expected` |
+| `timeout` | the run takes longer than the `-timeout` flag allows |
+
+One workload that does not compile would break the combined binary.
+When a build fails, the suite builds halves of the workload list until it
+has found the workloads that do not compile, builds the binary without
+them, and records them as `build` failures.
+This costs a dozen extra builds per failing workload, once per binary.
+When not even an empty binary builds, the binary itself has failed and the
+data set is not stored.
+
+The page marks a workload that fails for Glojure as failing, or as broken
+or fixed when the other side differs, and its Status section shows the
+kind of failure and the error text.
+So when Glojure cannot build or run something, keep the workload: the gap
+stays visible, and the page shows the commit that closes it.
 
 ## Glojure gaps found by this suite
 
 These surfaced while writing the workloads (Glojure v0.7.21, Gloat v0.1.94).
-The first four are kept as skipped workloads; the others were worked around
-in the workload source.
+The first two are recorded as failing workloads, the next two fail only in
+some binaries, and the others were worked around in the workload source.
 
 - `protocol-dispatch`: a protocol with implementations does not AOT compile,
   whether through `defrecord` methods, `extend-type` or `extend-protocol`.
@@ -330,8 +353,14 @@ in the workload source.
 - `reduce-kv`: panics in Gloat binaries with
   `unbound var clojure.core.protocols/kv-reduce`.
   It works in the `glj` interpreter.
-  `reduce` over a string fails the same way (`coll-reduce`).
-- `set-algebra`: there is no `clojure.set` namespace.
+  `reduce` and `into` over a string fail the same way (`coll-reduce`), so
+  `str-chars` leaves them out.
+  Both work when the binary also holds certain other workloads, which is
+  the case in the suite's binary, so `reduce-kv` passes there.
+- `set-algebra`: there is no `clojure.set` namespace before v0.7.23, so it
+  is a `build` failure in the data sets of older commits.
+- `aget` takes time proportional to the length of the array, so
+  `array-ops` runs many rounds over small arrays.
 - The `partition-all` transducer fails with
   `Unable to convert: int64 to Object[]`.
 - `sequence` with a transducer fails with

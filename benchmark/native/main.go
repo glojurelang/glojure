@@ -42,7 +42,6 @@ type Workload struct {
 	Expected      string `yaml:"expected,omitempty"`
 	QuickArg      string `yaml:"quick_arg,omitempty"`
 	QuickExpected string `yaml:"quick_expected,omitempty"`
-	Skip          string `yaml:"skip,omitempty"`
 }
 
 // Manifest is the content of manifest.yaml.
@@ -68,8 +67,8 @@ func loadManifest(path string) (*Manifest, error) {
 			return nil, fmt.Errorf("%s: duplicate workload %s", path, w.Name)
 		case w.Category == "":
 			return nil, fmt.Errorf("%s: %s has no category", path, w.Name)
-		case w.Skip == "" && (w.Arg == "" || w.Expected == "" ||
-			w.QuickArg == "" || w.QuickExpected == ""):
+		case w.Arg == "" || w.Expected == "" || w.QuickArg == "" ||
+			w.QuickExpected == "":
 			return nil, fmt.Errorf(
 				"%s: %s needs arg, expected, quick_arg and quick_expected",
 				path, w.Name)
@@ -149,7 +148,6 @@ func (c *Config) machine() string {
 }
 
 // selection returns the workloads and variants picked by the filters.
-// Skipped workloads are returned too; callers decide what to do with them.
 func (c *Config) selection(m *Manifest) ([]Workload, []Variant, error) {
 	var re *regexp.Regexp
 	if c.Workloads != "" {
