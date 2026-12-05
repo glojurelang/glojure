@@ -81,21 +81,24 @@ func loadManifest(path string) (*Manifest, error) {
 
 // Config holds the command line settings shared by the subcommands.
 type Config struct {
-	Dir       string // benchmark/native
-	Cache     string // build products
-	Store     string // data sets: worktree of the data branch
-	Gloat     string // gloat command
-	Glojure   string // Glojure checkout to benchmark
-	Workloads string // regexp
-	Variants  string // comma separated list
-	Runs      int
-	Quick     bool
-	Jobs      int
-	Timeout   int // seconds per run
-	Machine   string
-	Commit    string // data: commit to measure, empty for the worktree
-	Force     bool   // data: measure even when the data set is stored
-	Port      int    // serve: port to listen on
+	Dir        string // benchmark/native
+	Cache      string // build products
+	Store      string // data sets: worktree of the data branch
+	Gloat      string // gloat command
+	Glojure    string // Glojure checkout to benchmark
+	Workloads  string // regexp
+	Variants   string // comma separated list
+	Runs       int
+	Quick      bool
+	Jobs       int
+	Timeout    int // seconds per run
+	Machine    string
+	Commit     string // data: commit to measure, empty for the worktree
+	Force      bool   // data: measure even when the data set is stored
+	Port       int    // serve: port to listen on
+	Out        string // site: directory to write the page to
+	SiteRepo   string // site: GitHub repository of the data branch
+	SiteBranch string // site: data branch the page reads
 
 	// commit names the Glojure commit when Glojure is an extracted tree
 	// without git metadata.
@@ -131,6 +134,11 @@ func (c *Config) flags(fs *flag.FlagSet) {
 	fs.BoolVar(&c.Force, "force", false,
 		"data: measure a commit even when its data set is stored")
 	fs.IntVar(&c.Port, "port", 8642, "serve: port to listen on")
+	fs.StringVar(&c.Out, "out", "", "site: directory to write the page to")
+	fs.StringVar(&c.SiteRepo, "site-repo", "",
+		"site: GitHub repository (owner/name) holding the data branch")
+	fs.StringVar(&c.SiteBranch, "site-branch", "",
+		"site: data branch the published page reads")
 }
 
 func (c *Config) machine() string {
@@ -195,6 +203,8 @@ commands:
   data     measure a commit or the worktree (-commit) and store its data set
   check    check that -commit names something to measure
   serve    serve the page that compares stored data sets
+  index    write the list of data sets that the published page reads
+  site     write the page as static files (-out)
   machine  print the machine name used for the data branch
 
 Run a command with -h to see its flags.
@@ -221,6 +231,10 @@ func main() {
 		err = checkCommit(cfg, cfg.Commit)
 	case "serve":
 		err = cmdServe(cfg)
+	case "index":
+		err = cmdIndex(cfg)
+	case "site":
+		err = cmdSite(cfg)
 	case "machine":
 		fmt.Println(cfg.machine())
 	default:

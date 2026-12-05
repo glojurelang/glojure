@@ -319,6 +319,11 @@ BENCH-USER ?= $(USER)
 # The data sets: a worktree of the branch benchmarks/<user>/<machine>.
 BENCH-STORE := benchmarks
 BENCH-CMD := go run ./$(BENCH-DIR)
+PUBLISH-REMOTE ?= origin
+BENCH-SITE-DIR := doc/benchmark
+BENCH-SITE-REPO ?= glojurelang/glojure
+BENCH-SITE-BRANCH ?= \
+  benchmarks/ingy/linux-amd64-13th-gen-intel-core-i7-1365u
 BENCH-ARGS = \
   -gloat $(BENCH-GLOAT) \
   -runs $(BENCH-RUNS) \
@@ -348,6 +353,25 @@ bench-commit: $(GO)
 # Serve the page that compares two stored data sets.
 bench-serve: $(GO) | $(BENCH-STORE)
 	$(BENCH-CMD) serve $(BENCH-ARGS)
+
+# Write the list of data sets that the published page reads.
+bench-index: $(GO) | $(BENCH-STORE)
+	@$(BENCH-CMD) index $(BENCH-ARGS)
+
+# Write the page as static files for the web site. It reads its data
+# from the branch BENCH-SITE-BRANCH of BENCH-SITE-REPO when viewed.
+bench-site: $(GO)
+	$(BENCH-CMD) site $(BENCH-ARGS) -out $(BENCH-SITE-DIR) \
+	  -site-repo $(BENCH-SITE-REPO) -site-branch $(BENCH-SITE-BRANCH)
+
+# Build the web site in ./doc/: the REPL and the benchmark page.
+site: bin/js_wasm/glj.wasm bench-site
+	cp $< doc/repl/
+
+# Publish ./doc/ on the gh-pages branch of PUBLISH-REMOTE, which GitHub
+# Pages serves.
+publish: site
+	scripts/publish-site $(PUBLISH-REMOTE)
 
 # Check out the data branch of this user and machine as a worktree.
 $(BENCH-STORE): | $(GO)

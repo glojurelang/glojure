@@ -40,8 +40,15 @@ function call(name, ...args) {
   return result.value;
 }
 
-async function fetchText(url) {
-  const response = await fetch(url);
+// Where the data sets are: next to the page for the local server, on the
+// data branch for the published site (site.json names it).
+let site = {};
+const dataURL = name => (site.data || "data/") + name;
+
+async function fetchText(url, fresh) {
+  // The list of data sets changes, so the browser must not reuse an old
+  // copy of it (or of a "not found" answer).
+  const response = await fetch(url, fresh ? {cache: "no-cache"} : {});
   if (!response.ok) throw new Error(`${url}: ${response.status}`);
   return response.text();
 }
@@ -240,8 +247,18 @@ function syncControls() {
   $('#thr-out').textContent = `${state.threshold}%`;
   $('#swap').disabled = isLevel(state.old);
   const set = state.sets.find(s => s.id === state.new);
-  $('#machine').textContent = set
-    ? `${set.cpu}, ${set.cores} cores (${set.machine})` : '';
+  const text = set
+    ? `${set.cpu}, ${set.cores} cores (${set.machine})` : "";
+  const where = $("#machine");
+  where.textContent = "";
+  const url = set && (set.url || site.url);
+  if (url) {
+    const link = document.createElement("a");
+    link.href = url;
+    link.title = "Data branch on GitHub";
+    link.textContent = text;
+    where.append(link);
+  } else where.textContent = text;
 }
 
 function applyTheme(theme) {
@@ -274,6 +291,12 @@ function toggleTheme() {
 
 // Against a GraalVM level both sides are the new data set, and the
 // engine reads the old side from that level's binary.
+function dataFile(id) {
+  const set = state.sets.find(s => s.id === id);
+  return dataURL(set && set.file
+    ? encodeURIComponent(set.file) : `${encodeURIComponent(id)}.yaml`);
+}
+
 async function loadSides() {
   const level = isLevel(state.old);
   call('set-base', level ? state.old : 'glj');
@@ -281,7 +304,7 @@ async function loadSides() {
     const id = level ? state.new : state[side];
     if (loaded[side] === id) continue;
     if (!texts.has(id)) {
-      texts.set(id, await fetchText(`data/${encodeURIComponent(id)}.yaml`));
+      texts.set(id, await fetchText(dataFile(id)));
     }
     call('load-side', side, texts.get(id));
     loaded[side] = id;
@@ -518,7 +541,12 @@ function wire() {
 async function start() {
   applyTheme(storedTheme());
   try {
-    state.sets = JSON.parse(await fetchText('data/index.json'));
+    try {
+      site = JSON.parse(await fetchText("site.json"));
+    } catch (error) {
+      site = {};
+    }
+    state.sets = JSON.parse(await fetchText(dataURL("index.json"), true));
     if (!state.sets.length) {
       $('#view').innerHTML = "<div class='boot'><p>No data sets yet. " +
         'Run <code>make bench-data c=current</code> for the worktree, ' +

@@ -1,0 +1,46 @@
+#!/usr/bin/env bash
+
+# Publish ./doc/ as the web site: one commit without history on the
+# gh-pages branch of a remote, which GitHub Pages serves.
+#
+#   scripts/publish-site <remote>      push the site
+#   scripts/publish-site               only build the commit and print it
+#
+# The working tree, the index and the current branch are left alone.
+# Files of ./doc/ that git ignores (the compiled Wasm) are included.
+
+set -euo pipefail
+
+remote=${1-}
+branch=gh-pages
+
+root=$(git rev-parse --show-toplevel)
+git_dir=$(git rev-parse --absolute-git-dir)
+head=$(git rev-parse --short HEAD)
+dirty=
+[[ -z $(git status --porcelain --untracked-files=no) ]] || dirty=-dirty
+
+index=$(mktemp)
+trap 'rm -f "$index"' EXIT
+rm -f "$index"
+
+git() (
+  cd "$root/doc"
+  GIT_INDEX_FILE=$index command git --git-dir="$git_dir" --work-tree=. "$@"
+)
+
+git add -A -f .
+tree=$(git write-tree)
+commit=$(git commit-tree "$tree" -m "Publish site from $head$dirty")
+
+echo "Site commit $commit:"
+git ls-tree -r -l "$commit" |
+  perl -ane 'printf "  %10d  %s\n", $F[3], $F[4]'
+
+if [[ -z $remote ]]; then
+  echo "Not pushed (no remote given)."
+  exit 0
+fi
+
+# The branch only ever holds the latest site, so it is replaced.
+git push --force "$remote" "$commit:refs/heads/$branch"

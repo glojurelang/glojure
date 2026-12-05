@@ -15,6 +15,9 @@
     <span id="machine"></span>
   </div>
   <div class="pick">
+    <label class="thr">Threshold <output id="thr-out">10%</output>
+      <input id="thr" type="range" min="1" max="50" step="1" value="10">
+    </label>
     <label>Baseline
       <select id="old" aria-label="Baseline: a GraalVM binary or an older
         data set"></select>
@@ -23,9 +26,6 @@
       aria-label="Swap baseline and new">&#8646;</button>
     <label>New
       <select id="new" aria-label="New data set"></select>
-    </label>
-    <label class="thr">Threshold <output id="thr-out">10%</output>
-      <input id="thr" type="range" min="1" max="50" step="1" value="10">
     </label>
     <button id="theme" type="button" title="Switch between light and dark"
       aria-label="Switch between light and dark">&#9680;</button>

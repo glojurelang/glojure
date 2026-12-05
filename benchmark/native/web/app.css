@@ -117,6 +117,7 @@ button:hover { border-color: var(--axis); }
 button:disabled { opacity: .4; cursor: default; }
 button:disabled:hover { border-color: var(--border); }
 #machine { font-family: var(--mono); font-size: 11px; }
+#machine a { color: inherit; }
 .strip h3 small { color: var(--muted); font-weight: 400; }
 input[type="range"] { width: 120px; accent-color: var(--ink-2); margin: 6px 0; }
 

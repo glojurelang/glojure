@@ -32,6 +32,8 @@ type DataSet struct {
 	Quick     bool   `json:"quick"`
 	Partial   bool   `json:"partial"`
 	Workloads int    `json:"workloads"`
+	URL       string `json:"url,omitempty"`
+	File      string `json:"file,omitempty"`
 
 	data []byte
 }
@@ -73,6 +75,26 @@ func branchFiles(repo, ref string) map[string][]byte {
 	return files
 }
 
+// branchURL returns the web address of a data branch on the remote that
+// holds it, or nothing when it was not pushed to a GitHub remote.
+func branchURL(cfg *Config, user, machine string) string {
+	branch := "benchmarks/" + user + "/" + machine
+	refs := output(cfg.Glojure, "git", "for-each-ref", "--format=%(refname)",
+		"refs/remotes/*/"+branch)
+	for _, ref := range strings.Fields(refs) {
+		remote := strings.Split(strings.TrimPrefix(ref, "refs/remotes/"), "/")[0]
+		if m := githubRepo.FindStringSubmatch(output(cfg.Glojure, "git",
+			"remote", "get-url", remote)); m != nil {
+			return "https://github.com/" + m[1] + "/tree/" + branch
+		}
+	}
+	return ""
+}
+
+// githubRepo picks owner/name out of a GitHub remote address.
+var githubRepo = regexp.MustCompile(
+	`github\.com[:/]([^/]+/[^/]+?)(?:\.git)?\s*$`)
+
 // dataSets finds every data set of this machine. They are ordered by the
 // date of their commit, newest first, then by when they were measured.
 // There are three places to look:
@@ -85,9 +107,11 @@ func dataSets(cfg *Config) []DataSet {
 	var sets []DataSet
 	add := func(user, machine string, own bool, files map[string][]byte) {
 		id, group := "local", localGroup
+		url := ""
 		if user != "" {
 			// A ref name cannot hold a tilde, so the id is unambiguous.
 			id, group = user+"~"+machine, user
+			url = branchURL(cfg, user, machine)
 		}
 		for name, data := range files {
 			res, err := parseResults(name, data)
@@ -120,6 +144,7 @@ func dataSets(cfg *Config) []DataSet {
 				Quick:     m.Quick,
 				Partial:   m.Partial,
 				Workloads: len(res.Workloads),
+				URL:       url,
 				data:      data,
 			})
 		}
@@ -242,6 +267,11 @@ func handler(cfg *Config, built string) http.Handler {
 	file("/compare.wasm", filepath.Join(built, "compare.wasm"))
 	file("/wasm_exec.js", filepath.Join(built, "wasm_exec.js"))
 	file("/manifest.yaml", filepath.Join(cfg.Dir, "manifest.yaml"))
+	mux.HandleFunc("GET /site.json", func(w http.ResponseWriter,
+		r *http.Request) {
+		w.Header().Set("Content-Type", "application/json")
+		_, _ = w.Write([]byte("{}\n"))
+	})
 
 	mux.HandleFunc("GET /data/index.json", func(w http.ResponseWriter,
 		r *http.Request) {

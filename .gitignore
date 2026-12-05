@@ -3,6 +3,7 @@
 /dist/
 /test/clojure-test-suite/
 /doc/repl/glj.wasm
+/doc/benchmark/
 /report.html
 .direnv
 

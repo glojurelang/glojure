@@ -255,6 +255,27 @@ The component gets the YAML text of the two data sets and returns the HTML
 of a view; `web/app.js` only fetches text and handles the controls.
 The page uses no external assets.
 
+## Publishing the page
+
+`make bench-site` writes the page as static files to `doc/benchmark/`,
+and `make publish` (in the top `Makefile`) pushes all of `doc/` to the
+`gh-pages` branch that GitHub Pages serves.
+The data sets are not part of the site.
+The published page fetches them from one data branch on GitHub when it is
+viewed (`BENCH-SITE-REPO` and `BENCH-SITE-BRANCH` in the `Makefile`), so a
+new data set shows up as soon as its branch is pushed, without publishing
+the site again.
+GitHub may serve the old list for a few minutes.
+
+A static page cannot list the files of a branch, so the data branch keeps
+an `index.json` next to its data sets.
+`make bench-data` updates it, `make commit` in `./benchmarks` refreshes it
+before committing, and `make bench-index` writes it on demand (after
+removing a data set by hand, for example).
+
+For a release: tag it, run `make bench-data c=<tag>`, then commit and
+push in `./benchmarks`.
+
 ## Adding a workload
 
 1. Add `workloads/<name>.clj`:

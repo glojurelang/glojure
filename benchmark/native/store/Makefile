@@ -17,7 +17,12 @@ include $M/shell.mk
 BRANCH := $(shell git branch --show-current)
 REMOTE := $(or $(r),$(shell git config branch.$(BRANCH).remote))
 
+# The list of data sets that the published page reads is written by
+# the runner, which lives on the code branch around this worktree.
 commit:
+	@if [[ -f ../benchmark/native/main.go ]]; then \
+	  $(MAKE) --no-print-directory -C .. bench-index; \
+	fi
 	@git add -A .
 	@if git diff --cached --quiet; then \
 	  echo 'Nothing to commit'; \

@@ -2,6 +2,7 @@ package main
 
 import (
 	"bytes"
+	"encoding/json"
 	"errors"
 	"math"
 	"os"
@@ -376,6 +377,26 @@ func TestDataSets(t *testing.T) {
 	if strings.Join(got, "\n") != strings.Join(want, "\n") {
 		t.Errorf("dataSets =\n%s\nwant\n%s", strings.Join(got, "\n"),
 			strings.Join(want, "\n"))
+	}
+
+	// The index of the store lists its own files only, by file name.
+	if err := writeIndex(cfg); err != nil {
+		t.Fatal(err)
+	}
+	data, err := os.ReadFile(filepath.Join(store, indexName))
+	if err != nil {
+		t.Fatal(err)
+	}
+	var listed []DataSet
+	if err := json.Unmarshal(data, &listed); err != nil {
+		t.Fatal(err)
+	}
+	var files []string
+	for _, s := range listed {
+		files = append(files, s.File)
+	}
+	if strings.Join(files, " ") != "ccc3333.yaml bbb2222.yaml" {
+		t.Errorf("index lists %v", files)
 	}
 }
 

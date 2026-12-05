@@ -238,5 +238,5 @@ func cmdData(cfg *Config) error {
 	}
 	writeTable(os.Stdout, res)
 	fmt.Println("\ndata set:", path)
-	return nil
+	return writeIndex(cfg)
 }
