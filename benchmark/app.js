@@ -1,0 +1,573 @@
+// Page of `make bench-serve`.
+//
+// The comparison itself (parsing, statistics, verdicts, chart geometry)
+// is the WebAssembly component compiled from compare.ys. This file only
+// fetches text, hands it over, puts the returned HTML on the page and
+// handles the controls.
+
+'use strict';
+
+const $ = (selector, root = document) => root.querySelector(selector);
+const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
+
+// The GraalVM binaries a Glojure binary can be compared with. One of
+// these as the old side means: that binary of the new data set.
+const levels = {
+  'graal-O1': 'GraalVM -O1',
+  'graal-O2': 'GraalVM -O2',
+  'graal-O3': 'GraalVM -O3',
+};
+const isLevel = id => Object.hasOwn(levels, id);
+
+const state = {
+  sets: [],          // index.json
+  old: '',           // baseline: a data set id or a GraalVM level
+  new: '',           // data set id
+  threshold: 10,     // percent
+  view: 'overview',  // overview, w:<workload> or c:<category>
+  filter: '',
+  sort: null,        // {column, down}
+};
+const loaded = {old: null, new: null};
+const texts = new Map();
+let engine = null;
+
+// --- Engine -----------------------------------------------------------
+
+function call(name, ...args) {
+  const result = engine[name](...args);
+  if (!result.ok) throw new Error(`${name}: ${result.error}`);
+  return result.value;
+}
+
+// Where the data sets are: next to the page for the local server, on the
+// data branch for the published site (site.json names it).
+let site = {};
+const dataURL = name => (site.data || "data/") + name;
+
+async function fetchText(url, fresh) {
+  // The list of data sets changes, so the browser must not reuse an old
+  // copy of it (or of a "not found" answer).
+  const response = await fetch(url, fresh ? {cache: "no-cache"} : {});
+  if (!response.ok) throw new Error(`${url}: ${response.status}`);
+  return response.text();
+}
+
+// A browser has no file system, and the YAMLScript runtime asks for the
+// working directory while it starts. Go finds it by looking at ".", so
+// that and "/" exist as empty directories and nothing else does.
+function browserShims() {
+  const dir = {
+    dev: 0, ino: 1, mode: 0o40755, nlink: 1, uid: 0, gid: 0, rdev: 0,
+    size: 0, blksize: 4096, blocks: 0, atimeMs: 0, mtimeMs: 0, ctimeMs: 0,
+    isDirectory: () => true,
+  };
+  const stat = (path, callback) => {
+    if (path === '.' || path === '/') return callback(null, dir);
+    const error = new Error('no such file or directory');
+    error.code = 'ENOENT';
+    callback(error);
+  };
+  globalThis.fs.stat = stat;
+  globalThis.fs.lstat = stat;
+  globalThis.process.cwd = () => '/';
+}
+
+// Fetch the component with a progress bar; it is tens of megabytes.
+async function loadEngine() {
+  const response = await fetch('compare.wasm');
+  if (!response.ok) throw new Error(`compare.wasm: ${response.status}`);
+  const total = Number(response.headers.get('Content-Length')) || 0;
+  const reader = response.body.getReader();
+  const chunks = [];
+  let size = 0;
+  for (;;) {
+    const {done, value} = await reader.read();
+    if (done) break;
+    chunks.push(value);
+    size += value.length;
+    if (total) $('#boot-bar').style.width = `${(size / total) * 100}%`;
+  }
+  const bytes = new Uint8Array(size);
+  let at = 0;
+  for (const chunk of chunks) {
+    bytes.set(chunk, at);
+    at += chunk.length;
+  }
+  $('#boot-text').textContent = 'Starting the comparison engine';
+  browserShims();
+  const go = new Go();
+  const ready = new Promise(resolve => {
+    addEventListener('gloat-ready', resolve, {once: true});
+  });
+  const {instance} = await WebAssembly.instantiate(bytes, go.importObject);
+  go.run(instance);
+  if (!globalThis.gloat) await ready;
+  engine = globalThis.gloat.exports;
+}
+
+// --- State in the URL -------------------------------------------------
+
+function readHash() {
+  const params = new URLSearchParams(location.hash.slice(1));
+  pick(params.get('old'), params.get('new'), params.get('t'));
+  state.view = params.get('v') || 'overview';
+}
+
+// Take over the selections that are valid; a data set that is no longer
+// listed is ignored.
+function pick(old, set, threshold) {
+  const known = id => state.sets.some(s => s.id === id);
+  if (known(old) || isLevel(old)) state.old = old;
+  if (known(set)) state.new = set;
+  const t = Number(threshold);
+  if (t >= 1 && t <= 50) state.threshold = t;
+}
+
+function writeHash(push) {
+  const params = new URLSearchParams({
+    old: state.old, new: state.new, t: state.threshold, v: state.view,
+  });
+  save();
+  const url = `#${params}`;
+  if (url === location.hash) return;
+  if (push) history.pushState(null, '', url);
+  else history.replaceState(null, '', url);
+}
+
+// --- Remembered selections --------------------------------------------
+
+// The selections are kept in the browser, so a visit without them in the
+// URL starts where the last one ended. The view is not kept.
+function save() {
+  const {old, threshold, sort, filter} = state;
+  try {
+    localStorage.setItem('bench-state',
+      JSON.stringify({old, new: state.new, threshold, sort, filter}));
+  } catch {
+    // The selections then last until the page is closed.
+  }
+}
+
+function restore() {
+  let saved;
+  try {
+    saved = JSON.parse(localStorage.getItem('bench-state'));
+  } catch {
+    return;
+  }
+  if (!saved || typeof saved !== 'object') return;
+  pick(saved.old, saved.new, saved.threshold);
+  if (typeof saved.filter === 'string') state.filter = saved.filter;
+  const sort = saved.sort;
+  if (sort && Number.isInteger(sort.column) && sort.column >= 0) {
+    state.sort = {column: sort.column, down: Boolean(sort.down)};
+  }
+}
+
+// --- Controls ---------------------------------------------------------
+
+// A data set is named by its version when a tag was measured.
+function setName(set) {
+  return (set.version || set.commit) + (set.dirty ? '-dirty' : '');
+}
+
+function setLabel(set) {
+  const tags = [];
+  if (set.quick) tags.push('quick');
+  if (set.partial) tags.push('partial');
+  const when = (set.committed || set.date).slice(0, 10);
+  const name = setName(set);
+  const subject = set.subject.length > 44
+    ? `${set.subject.slice(0, 43)}...` : set.subject;
+  return `${name}  ${when}  ${subject}` +
+    (tags.length ? `  [${tags.join(', ')}]` : '');
+}
+
+// One group per user, in the order of the newest commit of each, and one
+// for the runs that are not stored. The baseline starts with the GraalVM
+// binaries.
+function fillSelects() {
+  for (const side of ['old', 'new']) {
+    const select = $(`#${side}`);
+    select.textContent = '';
+    const groups = new Map();
+    if (side === 'old') {
+      const group = document.createElement('optgroup');
+      group.label = 'GraalVM, same data set as New';
+      for (const [id, name] of Object.entries(levels)) {
+        const option = document.createElement('option');
+        option.value = id;
+        option.textContent = name;
+        group.append(option);
+      }
+      select.append(group);
+    }
+    for (const set of state.sets) {
+      if (!groups.has(set.group)) {
+        const group = document.createElement('optgroup');
+        group.label = set.group;
+        groups.set(set.group, group);
+        select.append(group);
+      }
+      const option = document.createElement('option');
+      option.value = set.id;
+      option.textContent = setLabel(set);
+      groups.get(set.group).append(option);
+    }
+  }
+}
+
+// The newest data set of this user against the one before it, full runs
+// first. With a single data set that is Glojure against GraalVM -O3.
+function defaults() {
+  const own = state.sets.filter(s => s.own);
+  const mine = own.length ? own : state.sets;
+  const full = mine.filter(s => !s.quick && !s.partial);
+  const pool = full.length ? full : mine;
+  const newest = pool[0];
+  const before = pool.find(s => s !== newest);
+  if (!before) {
+    state.new = newest.id;
+    state.old = 'graal-O3';
+    return;
+  }
+  // Uncommitted work is the newer side of its own commit, whenever the
+  // two were measured.
+  const flip = before.dirty && !newest.dirty &&
+    before.commit === newest.commit;
+  state.new = (flip ? before : newest).id;
+  state.old = (flip ? newest : before).id;
+}
+
+function syncControls() {
+  $('#old').value = state.old;
+  $('#new').value = state.new;
+  $('#thr').value = state.threshold;
+  $('#thr-out').textContent = `${state.threshold}%`;
+  $('#swap').disabled = isLevel(state.old);
+  const set = state.sets.find(s => s.id === state.new);
+  const text = set
+    ? `${set.cpu}, ${set.cores} cores (${set.machine})` : "";
+  const where = $("#machine");
+  where.textContent = "";
+  const url = set && (set.url || site.url);
+  if (url) {
+    const link = document.createElement("a");
+    link.href = url;
+    link.title = "Data branch on GitHub";
+    link.textContent = text;
+    where.append(link);
+  } else where.textContent = text;
+}
+
+function applyTheme(theme) {
+  if (theme) document.documentElement.dataset.theme = theme;
+  else delete document.documentElement.dataset.theme;
+}
+
+function storedTheme() {
+  try {
+    return localStorage.getItem('bench-theme') || '';
+  } catch {
+    return '';
+  }
+}
+
+function toggleTheme() {
+  const dark = document.documentElement.dataset.theme
+    ? document.documentElement.dataset.theme === 'dark'
+    : matchMedia('(prefers-color-scheme: dark)').matches;
+  const theme = dark ? 'light' : 'dark';
+  applyTheme(theme);
+  try {
+    localStorage.setItem('bench-theme', theme);
+  } catch {
+    // The choice then lasts until the page is closed.
+  }
+}
+
+// --- Rendering --------------------------------------------------------
+
+// Against a GraalVM level both sides are the new data set, and the
+// engine reads the old side from that level's binary.
+function dataFile(id) {
+  const set = state.sets.find(s => s.id === id);
+  return dataURL(set && set.file
+    ? encodeURIComponent(set.file) : `${encodeURIComponent(id)}.yaml`);
+}
+
+async function loadSides() {
+  const level = isLevel(state.old);
+  call('set-base', level ? state.old : 'glj');
+  for (const side of ['old', 'new']) {
+    const id = level ? state.new : state[side];
+    if (loaded[side] === id) continue;
+    if (!texts.has(id)) {
+      texts.set(id, await fetchText(dataFile(id)));
+    }
+    call('load-side', side, texts.get(id));
+    loaded[side] = id;
+  }
+}
+
+function viewHTML() {
+  const [kind, ...rest] = state.view.split(':');
+  const name = rest.join(':');
+  if (kind === 'w') return call('view-workload', name, state.threshold);
+  if (kind === 'c') return call('view-category', name, state.threshold);
+  return call('view-overview', state.threshold);
+}
+
+let shown = '';
+
+async function render() {
+  try {
+    await loadSides();
+    $('#settings').innerHTML = call('view-header', state.threshold);
+    $('#view').innerHTML = viewHTML();
+  } catch (error) {
+    showError(error);
+    return;
+  }
+  const name = id => isLevel(id)
+    ? levels[id] : setName(state.sets.find(s => s.id === id));
+  // Against GraalVM the Glojure commit is the subject, so it comes first.
+  const names = isLevel(state.old)
+    ? [name(state.new), name(state.old)]
+    : [name(state.old), name(state.new)];
+  const what = state.view === 'overview' ? '' : `${state.view.slice(2)}: `;
+  document.title = `${what}${names[0]} vs ${names[1]} - Glojure benchmarks`;
+  for (const pre of $$('pre[data-src]')) showSource(pre);
+  applySort();
+  const filter = $('.filter');
+  if (filter) {
+    filter.value = state.filter;
+    applyFilter();
+  }
+  if (shown !== state.view) scrollTo(0, 0);
+  shown = state.view;
+}
+
+function showError(error) {
+  const box = document.createElement('pre');
+  box.className = 'error';
+  box.textContent = String(error && error.message || error);
+  $('#view').replaceChildren(box);
+}
+
+async function showSource(pre) {
+  try {
+    pre.textContent =
+      await fetchText(`src/${encodeURIComponent(pre.dataset.src)}.clj`);
+  } catch (error) {
+    pre.textContent = `Source not available (${error.message}).`;
+  }
+}
+
+function go(view) {
+  state.view = view;
+  writeHash(true);
+  render();
+}
+
+// --- Table: sort and filter -------------------------------------------
+
+function applyFilter() {
+  const words = state.filter.toLowerCase().split(/\s+/).filter(Boolean);
+  const rows = $$('table.sortable tbody tr');
+  let visible = 0;
+  for (const row of rows) {
+    const text = row.textContent.toLowerCase();
+    const show = words.every(word => text.includes(word));
+    row.hidden = !show;
+    if (show) visible++;
+  }
+  const count = $('.count');
+  if (count) {
+    count.textContent = visible === rows.length
+      ? `${rows.length} workloads`
+      : `${visible} of ${rows.length} workloads`;
+  }
+}
+
+function applySort() {
+  const table = $('table.sortable');
+  if (!table || !state.sort) return;
+  const {column, down} = state.sort;
+  const head = $$('thead th', table);
+  // The two kinds of comparison have different columns.
+  if (!head[column] || !head[column].dataset.sort) return;
+  const numeric = head[column].dataset.sort === 'num';
+  const key = row => row.children[column].dataset.v;
+  const body = $('tbody', table);
+  const rows = $$('tr', body);
+  rows.sort((a, b) => {
+    const [x, y] = [key(a), key(b)];
+    // Rows without a value stay at the end in both directions.
+    if (x === '' || y === '') return (x === '') - (y === '');
+    const order = numeric ? Number(x) - Number(y) : x.localeCompare(y);
+    return down ? -order : order;
+  });
+  body.append(...rows);
+  head.forEach((th, i) => {
+    if (i === column) {
+      th.setAttribute('aria-sort', down ? 'descending' : 'ascending');
+    } else {
+      th.removeAttribute('aria-sort');
+    }
+  });
+}
+
+// --- Tooltip ----------------------------------------------------------
+
+function showTip(target, x, y) {
+  const tip = $('#tip');
+  const [title, ...lines] = target.dataset.tip.split('|');
+  tip.textContent = '';
+  const head = document.createElement('b');
+  head.textContent = title;
+  tip.append(head);
+  for (const line of lines) {
+    const span = document.createElement('span');
+    span.textContent = line;
+    tip.append(span);
+  }
+  tip.hidden = false;
+  const box = tip.getBoundingClientRect();
+  const left = Math.min(x + 14, innerWidth - box.width - 8);
+  const top = y + 18 + box.height > innerHeight ? y - box.height - 10 : y + 18;
+  tip.style.left = `${Math.max(8, left)}px`;
+  tip.style.top = `${Math.max(8, top)}px`;
+}
+
+function hideTip() {
+  $('#tip').hidden = true;
+}
+
+// --- Events -----------------------------------------------------------
+
+function wire() {
+  document.addEventListener('click', event => {
+    const sorter = event.target.closest('th[data-sort]');
+    if (sorter) {
+      const column = [...sorter.parentNode.children].indexOf(sorter);
+      const same = state.sort && state.sort.column === column;
+      // Numbers start with the largest, which is where the news is.
+      const down = same ? !state.sort.down : sorter.dataset.sort === 'num';
+      state.sort = {column, down};
+      applySort();
+      save();
+      return;
+    }
+    const link = event.target.closest('[data-view]');
+    if (link) {
+      event.preventDefault();
+      hideTip();
+      go(link.dataset.view);
+    }
+  });
+
+  document.addEventListener('input', event => {
+    if (event.target.matches('.filter')) {
+      state.filter = event.target.value;
+      applyFilter();
+      save();
+    }
+  });
+
+  for (const side of ['old', 'new']) {
+    $(`#${side}`).addEventListener('change', event => {
+      state[side] = event.target.value;
+      syncControls();
+      writeHash(true);
+      render();
+    });
+  }
+  $('#swap').addEventListener('click', () => {
+    if (isLevel(state.old)) return;
+    [state.old, state.new] = [state.new, state.old];
+    syncControls();
+    writeHash(true);
+    render();
+  });
+  let pending = 0;
+  $('#thr').addEventListener('input', event => {
+    state.threshold = Number(event.target.value);
+    $('#thr-out').textContent = `${state.threshold}%`;
+    clearTimeout(pending);
+    pending = setTimeout(() => {
+      writeHash(false);
+      render();
+    }, 60);
+  });
+  $('#theme').addEventListener('click', toggleTheme);
+
+  addEventListener('hashchange', () => {
+    readHash();
+    syncControls();
+    save();
+    render();
+  });
+
+  document.addEventListener('mousemove', event => {
+    const target = event.target.closest && event.target.closest('[data-tip]');
+    if (target) showTip(target, event.clientX, event.clientY);
+    else hideTip();
+  });
+  document.addEventListener('focusin', event => {
+    const target = event.target.closest('[data-tip]');
+    if (!target) return;
+    const box = target.getBoundingClientRect();
+    showTip(target, box.left, box.bottom - 12);
+  });
+  document.addEventListener('focusout', hideTip);
+  document.addEventListener('scroll', hideTip, {passive: true});
+
+  document.addEventListener('keydown', event => {
+    const typing = event.target.matches('input, select, textarea');
+    if (event.key === '/' && !typing && $('.filter')) {
+      event.preventDefault();
+      $('.filter').focus();
+    } else if (event.key === 'Escape') {
+      if (typing) event.target.blur();
+      else if (state.view !== 'overview') go('overview');
+    }
+  });
+}
+
+// --- Start ------------------------------------------------------------
+
+async function start() {
+  applyTheme(storedTheme());
+  try {
+    try {
+      site = JSON.parse(await fetchText("site.json"));
+    } catch (error) {
+      site = {};
+    }
+    state.sets = JSON.parse(await fetchText(dataURL("index.json"), true));
+    if (!state.sets.length) {
+      $('#view').innerHTML = "<div class='boot'><p>No data sets yet. " +
+        'Run <code>make bench-data c=current</code> for the worktree, ' +
+        'or <code>make bench-data c=&lt;commit&gt;</code> for a commit, ' +
+        'then reload.</p></div>';
+      return;
+    }
+    await loadEngine();
+    call('load-manifest', await fetchText('manifest.yaml'));
+  } catch (error) {
+    showError(error);
+    return;
+  }
+  fillSelects();
+  defaults();
+  restore();
+  readHash();
+  syncControls();
+  writeHash(false);
+  wire();
+  await render();
+}
+
+start();
