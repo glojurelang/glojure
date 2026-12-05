@@ -5,6 +5,7 @@ import (
 	"fmt"
 	"reflect"
 	"runtime/debug"
+	"slices"
 	"strings"
 
 	"github.com/glojurelang/glojure/pkg/ast"
@@ -960,11 +961,13 @@ func (env *environment) recoverInvokeForm(
 		if errors.Is(rErr, &RTEvalError{}) {
 			var evalErr *RTEvalError
 			errors.As(rErr, &evalErr)
-			evalErr.GLJStack = append(evalErr.GLJStack, gljFrame) // TODO: copy
-			if evalErr.GoStack == "" {
-				evalErr.GoStack = string(debug.Stack())
+			// A recovered error can be shared across callers.
+			withFrame := *evalErr
+			withFrame.GLJStack = slices.Concat(evalErr.GLJStack, []string{gljFrame})
+			if withFrame.GoStack == "" {
+				withFrame.GoStack = string(debug.Stack())
 			}
-			*err = evalErr
+			*err = &withFrame
 		} else {
 			*err = &RTEvalError{
 				Err:      rErr,
