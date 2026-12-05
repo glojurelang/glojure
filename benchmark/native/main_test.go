@@ -1,0 +1,440 @@
+package main
+
+import (
+	"bytes"
+	"errors"
+	"math"
+	"os"
+	"os/exec"
+	"path/filepath"
+	"strings"
+	"testing"
+)
+
+func near(a, b float64) bool { return math.Abs(a-b) < 1e-9 }
+
+func TestStats(t *testing.T) {
+	xs := []float64{5, 1, 4, 2, 3, 100}
+	if got := median(xs); !near(got, 3.5) {
+		t.Errorf("median = %v", got)
+	}
+	if got := median([]float64{3, 1, 2}); !near(got, 2) {
+		t.Errorf("odd median = %v", got)
+	}
+	if got := percentile(xs, 95); !near(got, 100) {
+		t.Errorf("p95 = %v", got)
+	}
+	if got := percentile(xs, 50); !near(got, 3) {
+		t.Errorf("p50 = %v", got)
+	}
+	if got := stddev([]float64{2, 4, 4, 4, 5, 5, 7, 9}); !near(got,
+		math.Sqrt(32.0/7)) {
+		t.Errorf("stddev = %v", got)
+	}
+	if got := geomean([]float64{0.5, 2, 4, 0.25}); !near(got, 1) {
+		t.Errorf("geomean = %v", got)
+	}
+	if got := stddev([]float64{1}); got != 0 {
+		t.Errorf("stddev of one sample = %v", got)
+	}
+}
+
+func TestMatches(t *testing.T) {
+	if !matches([]byte("[1 2]\n"), "[1 2]") {
+		t.Error("exact output should match")
+	}
+	if matches([]byte("[1 3]\n"), "[1 2]") {
+		t.Error("different output should not match")
+	}
+	const sum = "sha256:" +
+		"a948904f2f0f479b8f8197694b30184b0d2ed1c1cd2a1ec0fb85d299a192a447"
+	if !matches([]byte("hello world\n"), sum) {
+		t.Error("sha256 of the output should match")
+	}
+	if matches([]byte("hello world"), sum) {
+		t.Error("sha256 covers the final newline")
+	}
+}
+
+func TestSlug(t *testing.T) {
+	got := slug("linux-amd64-13th Gen Intel(R) Core(TM) i7-1365U")
+	if want := "linux-amd64-13th-gen-intel-core-i7-1365u"; got != want {
+		t.Errorf("slug = %q, want %q", got, want)
+	}
+}
+
+func TestManifest(t *testing.T) {
+	m, err := loadManifest("manifest.yaml")
+	if err != nil {
+		t.Fatal(err)
+	}
+	measured := 0
+	for _, w := range m.Workloads {
+		if _, err := os.Stat(filepath.Join("workloads",
+			w.Name+".clj")); err != nil {
+			t.Errorf("%s: %v", w.Name, err)
+		}
+		if w.Skip == "" {
+			measured++
+		}
+	}
+	if measured < 20 {
+		t.Errorf("only %d measured workloads", measured)
+	}
+	files, _ := filepath.Glob("workloads/*.clj")
+	if len(files) != len(m.Workloads) {
+		t.Errorf("%d workload files, %d manifest entries", len(files),
+			len(m.Workloads))
+	}
+
+	bad := filepath.Join(t.TempDir(), "manifest.yaml")
+	text := "workloads:\n- name: x\n  category: c\n  arg: 1\n"
+	if err := os.WriteFile(bad, []byte(text), 0o644); err != nil {
+		t.Fatal(err)
+	}
+	if _, err := loadManifest(bad); err == nil {
+		t.Error("a workload without expected output should be rejected")
+	}
+}
+
+func TestSelection(t *testing.T) {
+	m := &Manifest{Workloads: []Workload{{Name: "fib"}, {Name: "fib2"},
+		{Name: "hello"}}}
+	cfg := &Config{Workloads: "fib|hello", Variants: "glj,graal-O3"}
+	ws, vs, err := cfg.selection(m)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if len(ws) != 2 || ws[0].Name != "fib" || ws[1].Name != "hello" {
+		t.Errorf("workloads = %v", ws)
+	}
+	if len(vs) != 2 || vs[1].Level != "3" {
+		t.Errorf("variants = %v", vs)
+	}
+	if _, _, err := (&Config{Variants: "jvm"}).selection(m); err == nil {
+		t.Error("unknown variant should be rejected")
+	}
+	if _, _, err := (&Config{Workloads: "nope"}).selection(m); err == nil {
+		t.Error("a filter matching nothing should be rejected")
+	}
+}
+
+// result builds a workload result from median wall times per variant.
+// The fastest run is 5 percent below the median.
+func result(name string, times map[string]float64) WorkloadResult {
+	w := WorkloadResult{Name: name, Category: "c",
+		Variants: map[string]*VariantResult{}}
+	for variant, ms := range times {
+		r := &VariantResult{Status: "ok"}
+		if ms <= 0 {
+			r.Status = "run failed"
+		} else {
+			r.Wall = &Stats{Min: ms * 0.95, Median: ms, P95: ms * 1.1}
+		}
+		w.Variants[variant] = r
+	}
+	return w
+}
+
+func TestResultsRoundTrip(t *testing.T) {
+	w := result("fib", map[string]float64{"glj": 200, "graal-O1": 4000,
+		"graal-O2": 3900, "graal-O3": 3000})
+	w.Variants["glj"].fill([]sample{
+		{wall: 210, user: 200, sys: 5, rssKB: 11000},
+		{wall: 190, user: 185, sys: 4, rssKB: 12000},
+		{wall: 200, user: 190, sys: 6, rssKB: 11500},
+	})
+	res := &Results{
+		Meta: Meta{Machine: "test", Runs: 3, GlojureCommit: "abc1234"},
+		Binaries: map[string]*BinaryInfo{
+			"glj": {Status: "ok", BinaryBytes: 1 << 20, BuildSeconds: 2.5}},
+		Workloads: []WorkloadResult{w,
+			{Name: "gap", Category: "c", Skip: "not supported"}},
+	}
+	path := filepath.Join(t.TempDir(), "sub", "results.yaml")
+	if err := writeResults(path, res); err != nil {
+		t.Fatal(err)
+	}
+	back, err := loadResults(path)
+	if err != nil {
+		t.Fatal(err)
+	}
+	glj := back.Workloads[0].Variants["glj"]
+	if glj.Wall.Median != 200 || glj.Wall.Min != 190 || glj.RSSMax != 12000 ||
+		len(glj.Samples.Wall) != 3 || glj.CPURatio != 0.98 {
+		t.Errorf("glj after round trip = %+v %+v", glj, glj.Wall)
+	}
+
+	if b := back.Binaries["glj"]; b == nil || b.BinaryBytes != 1<<20 {
+		t.Errorf("binaries after round trip = %+v", back.Binaries)
+	}
+
+	var buf bytes.Buffer
+	writeTable(&buf, back)
+	table := buf.String()
+	for _, want := range []string{
+		"fib                           200.0     3000.0     0.07",
+		"gap                         skipped",
+		"geomean (no startup)                               0.07",
+	} {
+		if !strings.Contains(table, want) {
+			t.Errorf("table lacks %q:\n%s", want, table)
+		}
+	}
+}
+
+func TestResultsLayout(t *testing.T) {
+	w := result("fib", map[string]float64{"glj": 200})
+	w.Variants["glj"].fill([]sample{
+		{wall: 210, user: 200, sys: 5, rssKB: 11000},
+		{wall: 190, user: 185, sys: 4, rssKB: 12000},
+	})
+	path := filepath.Join(t.TempDir(), "results.yaml")
+	err := writeResults(path, &Results{Workloads: []WorkloadResult{w}})
+	if err != nil {
+		t.Fatal(err)
+	}
+	data, _ := os.ReadFile(path)
+	for _, want := range []string{
+		"\nworkloads:\n- name: fib\n", // sequences are not indented
+		"wall_ms: [210, 190]\n",       // raw samples are flow sequences
+	} {
+		if !strings.Contains(string(data), want) {
+			t.Errorf("results file lacks %q:\n%s", want, data)
+		}
+	}
+}
+
+func TestManifestUnknownKey(t *testing.T) {
+	path := filepath.Join(t.TempDir(), "manifest.yaml")
+	text := "workloads:\n- name: x\n  category: c\n  arg: 1\n" +
+		"  expected: 1\n  expcted: 2\n"
+	if err := os.WriteFile(path, []byte(text), 0o644); err != nil {
+		t.Fatal(err)
+	}
+	if _, err := loadManifest(path); err == nil {
+		t.Error("a manifest with an unknown key should be rejected")
+	}
+}
+
+func TestStorePath(t *testing.T) {
+	cfg := &Config{Dir: "d", Cache: "c", Store: "s", Machine: "m"}
+	name := dataName("2026-12-04T20:34:00", "abc1234")
+	if want := "20261204-abc1234"; name != want {
+		t.Errorf("dataName = %q, want %q", name, want)
+	}
+	if got, want := dataName("2026-11-20T08:00:00", "v0.7.21"),
+		"20261120-v0.7.21"; got != want {
+		t.Errorf("dataName = %q, want %q", got, want)
+	}
+	if got, want := cfg.storePath(name, false),
+		filepath.Join("s", "20261204-abc1234.yaml"); got != want {
+		t.Errorf("storePath = %q, want %q", got, want)
+	}
+	if got, want := cfg.storePath(name, true), filepath.Join("c", "compare",
+		"20261204-abc1234-dirty.yaml"); got != want {
+		t.Errorf("dirty storePath = %q, want %q", got, want)
+	}
+	// Filtered and quick runs stay out of the stored history.
+	cfg.Workloads = "fib"
+	if got, want := cfg.storePath(name, false), filepath.Join("c", "compare",
+		"20261204-abc1234.yaml"); got != want {
+		t.Errorf("partial storePath = %q, want %q", got, want)
+	}
+}
+
+// TestResolve checks what a commit argument selects, without measuring:
+// a missing or unknown one is a usage error, and a stored data set is
+// found under the short commit or, for a tag, the version.
+func TestResolve(t *testing.T) {
+	repo := t.TempDir()
+	git := func(args ...string) {
+		t.Helper()
+		cmd := exec.Command("git", append([]string{
+			"-c", "user.name=test", "-c", "user.email=test@example.com",
+			"-c", "commit.gpgsign=false", "-c", "tag.gpgsign=false"},
+			args...)...)
+		cmd.Dir = repo
+		cmd.Env = append(os.Environ(),
+			"GIT_COMMITTER_DATE=2026-03-04T05:06:07+00:00")
+		if out, err := cmd.CombinedOutput(); err != nil {
+			t.Fatalf("git %v: %v\n%s", args, err, out)
+		}
+	}
+	git("init", "-q", "-b", "main")
+	git("commit", "-q", "--allow-empty", "-m", "Code")
+	git("tag", "v1.2.3")
+	head := output(repo, "git", "rev-parse", "--short", "HEAD")
+
+	store := filepath.Join(repo, "store")
+	cfg := &Config{Glojure: repo, Store: store,
+		Cache: filepath.Join(repo, "cache")}
+	var bad usageError
+	for _, spec := range []string{"", "nonsense"} {
+		if _, err := resolve(cfg, spec); !errors.As(err, &bad) ||
+			!strings.Contains(err.Error(), "c=current") {
+			t.Errorf("resolve(%q) = %v, want the options", spec, err)
+		}
+	}
+
+	if err := os.MkdirAll(store, 0o755); err != nil {
+		t.Fatal(err)
+	}
+	for spec, name := range map[string]string{
+		"HEAD":    "20260304-" + head + ".yaml",
+		"current": "20260304-" + head + ".yaml",
+		head:      "20260304-" + head + ".yaml",
+		"v1.2.3":  "20260304-v1.2.3.yaml",
+	} {
+		want := filepath.Join(store, name)
+		if err := os.WriteFile(want, []byte("meta: {}\n"), 0o644); err != nil {
+			t.Fatal(err)
+		}
+		if got, err := resolve(cfg, spec); err != nil || got != want {
+			t.Errorf("resolve(%q) = %q, %v, want %q", spec, got, err, want)
+		}
+		if err := os.Remove(want); err != nil {
+			t.Fatal(err)
+		}
+	}
+}
+
+// TestDataSets lists the data sets of a repository with two data
+// branches of this machine (one checked out as the store, one that only
+// exists as a ref) and one of another machine.
+func TestDataSets(t *testing.T) {
+	repo := t.TempDir()
+	git := func(dir string, args ...string) {
+		t.Helper()
+		cmd := exec.Command("git", append([]string{
+			"-c", "user.name=test", "-c", "user.email=test@example.com",
+			"-c", "commit.gpgsign=false"}, args...)...)
+		cmd.Dir = dir
+		if out, err := cmd.CombinedOutput(); err != nil {
+			t.Fatalf("git %v: %v\n%s", args, err, out)
+		}
+	}
+	set := func(path, commit, date string) {
+		t.Helper()
+		res := &Results{
+			Meta: Meta{Machine: "cpu", Runs: 3, GlojureCommit: commit,
+				Date: date},
+			Binaries: map[string]*BinaryInfo{"glj": {Status: "ok"}},
+		}
+		if err := writeResults(path, res); err != nil {
+			t.Fatal(err)
+		}
+	}
+	git(repo, "init", "-q", "-b", "main")
+	git(repo, "commit", "-q", "--allow-empty", "-m", "Code")
+
+	// Data of two other branches: committed, then no longer checked out.
+	// Only the one of this machine is listed.
+	for branch, commit := range map[string]string{
+		"benchmarks/ann/x86-box": "aaa1111",
+		"benchmarks/ann/arm-box": "ddd4444",
+	} {
+		other := filepath.Join(repo, "other")
+		git(repo, "worktree", "add", "-q", "--orphan", "-b", branch, other)
+		set(filepath.Join(other, commit+".yaml"), commit, "2026-01-01")
+		git(other, "add", "-f", ".")
+		git(other, "commit", "-q", "-m", "Data")
+		git(repo, "worktree", "remove", other)
+	}
+
+	// This machine's data: one file committed, one not yet.
+	store := filepath.Join(repo, "benchmarks")
+	git(repo, "worktree", "add", "-q", "--orphan", "-b",
+		"benchmarks/bob/x86-box", store)
+	set(filepath.Join(store, "bbb2222.yaml"), "bbb2222", "2026-01-02")
+	git(store, "add", "-f", ".")
+	git(store, "commit", "-q", "-m", "Data")
+	set(filepath.Join(store, "ccc3333.yaml"), "ccc3333", "2026-01-03")
+
+	cache := filepath.Join(repo, "cache")
+	set(filepath.Join(cache, "compare", "ccc3333-dirty.yaml"), "ccc3333",
+		"2026-01-04")
+
+	cfg := &Config{Glojure: repo, Store: store, Cache: cache}
+	var got []string
+	for _, s := range dataSets(cfg) {
+		own := ""
+		if s.Own {
+			own = " own"
+		}
+		got = append(got, s.ID+" ["+s.Group+"]"+own)
+		if !bytes.Contains(s.data, []byte(s.Commit)) {
+			t.Errorf("%s: content lacks its commit", s.ID)
+		}
+	}
+	want := []string{
+		"local~ccc3333-dirty [" + localGroup + "] own",
+		"bob~x86-box~ccc3333 [bob] own",
+		"bob~x86-box~bbb2222 [bob] own",
+		"ann~x86-box~aaa1111 [ann]",
+	}
+	if strings.Join(got, "\n") != strings.Join(want, "\n") {
+		t.Errorf("dataSets =\n%s\nwant\n%s", strings.Join(got, "\n"),
+			strings.Join(want, "\n"))
+	}
+}
+
+// TestKeptBinary keeps a GraalVM binary on the data branch and gets it
+// back into an empty cache.
+func TestKeptBinary(t *testing.T) {
+	dir := t.TempDir()
+	cfg := &Config{Store: filepath.Join(dir, "store")}
+	graal := Variant{Name: "graal-O1", Engine: "graalvm", Level: "1"}
+	if keptPath(cfg, graal) != "" {
+		t.Error("nothing is kept without a store directory")
+	}
+	if err := os.Mkdir(cfg.Store, 0o755); err != nil {
+		t.Fatal(err)
+	}
+	if keptPath(cfg, Variant{Name: "glj", Engine: "glj"}) != "" {
+		t.Error("the Glojure binary is not kept")
+	}
+	content := bytes.Repeat([]byte("binary "), 1000)
+	built := filepath.Join(dir, "built")
+	if err := os.WriteFile(built, content, 0o755); err != nil {
+		t.Fatal(err)
+	}
+	keepBinary(cfg, Binary{Variant: graal, Path: built, Meta: BuildMeta{
+		Key: "k1", BinaryBytes: int64(len(content)), BuildSeconds: 9}})
+
+	back := filepath.Join(dir, "back")
+	if _, ok := keptBinary(cfg, graal, "k2", back); ok {
+		t.Error("a binary of another key should not be used")
+	}
+	meta, ok := keptBinary(cfg, graal, "k1", back)
+	if !ok || meta.BuildSeconds != 9 {
+		t.Fatalf("keptBinary = %+v, %v", meta, ok)
+	}
+	got, _ := os.ReadFile(back)
+	info, _ := os.Stat(back)
+	if !bytes.Equal(got, content) || info.Mode()&0o100 == 0 {
+		t.Error("the binary did not come back whole and executable")
+	}
+	if _, ok := loadBuildMeta(back + ".yaml"); !ok {
+		t.Error("the cache lacks the build metadata")
+	}
+}
+
+func TestResolveNoGit(t *testing.T) {
+	if _, err := resolve(&Config{Glojure: t.TempDir()},
+		"HEAD"); err == nil {
+		t.Error("a directory without git should be rejected")
+	}
+}
+
+func TestMainSource(t *testing.T) {
+	got := mainSource([]Workload{{Name: "fib"}, {Name: "map-ops"}})
+	for _, want := range []string{
+		"(ns bench.suite\n  (:require\n   [bench.fib]\n   [bench.map-ops]))",
+		`{"fib" bench.fib/-main` + "\n   " + `"map-ops" bench.map-ops/-main}`,
+	} {
+		if !strings.Contains(got, want) {
+			t.Errorf("main source lacks %q:\n%s", want, got)
+		}
+	}
+}

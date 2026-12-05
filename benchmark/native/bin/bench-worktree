@@ -1,0 +1,54 @@
+#!/usr/bin/env bash
+
+# Create the directory that holds the benchmark data sets: a git worktree
+# of the data branch benchmarks/<user>/<machine>.
+#
+#   bench-worktree <directory> <branch>
+
+set -euo pipefail
+
+dir=${1:?directory required}
+branch=${2:?branch required}
+
+if [[ ! $branch =~ ^benchmarks/[^/]+/[^/]+$ ]]; then
+  echo "bench-worktree: bad branch name '$branch'" >&2
+  exit 1
+fi
+
+if [[ -e $dir ]]; then
+  exit 0
+fi
+
+# Forget worktrees whose directory was removed by hand.
+git worktree prune
+
+# A branch can be checked out only once; share the worktree that has it.
+path=''
+while read -r key value; do
+  if [[ $key == worktree ]]; then
+    path=$value
+  elif [[ $key == branch && $value == "refs/heads/$branch" ]]; then
+    ln -s "$path" "$dir"
+    echo "$dir -> $path ($branch)"
+    exit 0
+  fi
+done < <(git worktree list --porcelain)
+
+if git show-ref --verify --quiet "refs/heads/$branch"; then
+  git worktree add "$dir" "$branch"
+  exit 0
+fi
+
+remote=$(
+  git for-each-ref --format='%(refname:short)' "refs/remotes/*/$branch" |
+    head -n1
+)
+if [[ $remote ]]; then
+  git worktree add --track -b "$branch" "$dir" "$remote"
+else
+  git worktree add --orphan -b "$branch" "$dir"
+  # Start it with a Makefile (make commit, make push) and an ignore file.
+  store=$(dirname "$0")/../store
+  cp "$store/Makefile" "$dir/Makefile"
+  cp "$store/gitignore" "$dir/.gitignore"
+fi

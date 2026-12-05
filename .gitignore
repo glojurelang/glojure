@@ -11,6 +11,7 @@
 
 # Ingy dev
 /.cache/
+/benchmarks
 /*.md
 /go.work
 /go.work.sum

@@ -1,0 +1,1009 @@
+!ys-0
+
+# The comparison engine of the native benchmark page (`make bench-serve`).
+#
+# Gloat compiles this file to WebAssembly (`gloat compare.ys -o
+# compare.wasm -t js`).
+# The page hands it the YAML text of two data sets and of the manifest,
+# and gets back HTML for the views.
+# All parsing, statistics, verdicts and chart geometry are done here;
+# app.js only moves text around and handles clicks.
+
+use: yaml
+
+EXPORT =::
+  load-side: [str, str, str]
+  load-manifest: [str, str]
+  set-base: [str, str]
+  view-header: [float, str]
+  view-overview: [float, str]
+  view-workload: [str, float, str]
+  view-category: [str, float, str]
+
+variants =:: [glj, graal-O1, graal-O2, graal-O3]
+levels =:: [graal-O1, graal-O2, graal-O3]
+
+level-names =::
+  graal-O1: GraalVM -O1
+  graal-O2: GraalVM -O2
+  graal-O3: GraalVM -O3
+
+kind-text =::
+  slower: '&#9650; slower'
+  faster: '&#9660; faster'
+  same: '&#8776; same'
+  broken: '&#10007; broken'
+  fixed: '&#10003; fixed'
+  added: '+ added'
+  removed: '&#8722; removed'
+  skipped: '&#8856; skipped'
+  failed: '&#10007; failing'
+  changed: '&#8800; changed'
+
+meta-fields =::
+- [Version, version]
+- [Glojure commit, glojure_commit]
+- [Commit date, glojure_commit_date]
+- [Uncommitted changes, glojure_dirty]
+- [Measured, date]
+- [Machine, machine]
+- [CPU, cpu]
+- [Cores, cores]
+- [Kernel, kernel]
+- [Runs per workload, runs]
+- [Gloat, gloat_version]
+- [Gloat commit, gloat_commit]
+- [Go, go]
+- [GraalVM, graalvm]
+- [Quick mode, quick]
+- [Partial run, partial]
+
+# Settings that make timings incomparable when they differ.
+watched =::
+- [Machine, machine]
+- [Gloat, gloat_version]
+- [Go, go]
+- [GraalVM, graalvm]
+- [Run count, runs]
+
+# The two data sets ('old' and 'new'), the manifest and the baseline
+# variant ('base'), by name.
+state =: atom({})
+
+
+#------------------------------------------------------------------------
+# Exports
+#------------------------------------------------------------------------
+
+# Parse a data set and keep it as one side. Returns its label.
+defn load-side(side text):
+  data =: yaml/load(text)
+  swap!: state assoc side data
+  label: data
+
+defn load-manifest(text):
+  data =: yaml/load(text)
+  items =: data.workloads
+  index =: zipmap(items.map(\(_.name)) items)
+  swap!: state assoc 'manifest' index
+  =>: 'ok'
+
+# Choose what the old side is measured by: 'glj' compares two data sets,
+# a GraalVM variant compares the Glojure binary of the new data set with
+# that GraalVM binary of the same data set.
+defn set-base(variant):
+  swap!: state assoc 'base' variant
+  =>: 'ok'
+
+# Warnings about settings that differ, and the settings of the runs.
+defn view-header(threshold):
+  if engine?():
+    then: header-one()
+    else: header-two()
+
+defn header-one():
+  new =: side('new')
+  nm =: new.meta
+  quick =: quick-chip(nm.quick)
+  partial =: partial-chip(nm.partial)
+  fields =: meta-fields.map(\(meta-one(nm _))).join('')
+  bins =: variants.map(\(binary-one(new _))).join('')
+  =>: "<div class='chips'>$quick$partial</div>
+    <details class='settings'><summary>Run settings</summary>
+    <div class='scroll'><table class='data'><tbody>$fields$bins</tbody>
+    </table></div></details>"
+
+defn header-two():
+  old new =: side('old') side('new')
+  om nm =: old.meta new.meta
+  differ =: watched.remove(\(get(om _.1) == get(nm _.1)))
+  chips =: differ.map(\(differ-chip(om nm _))).join('')
+  quick =: quick-chip(om.quick || nm.quick)
+  partial =: partial-chip(om.partial || nm.partial)
+  fields =: meta-fields.map(\(meta-row(om nm _))).join('')
+  bins =: variants.map(\(binary-row(old new _))).join('')
+  =>: "<div class='chips'>$chips$quick$partial</div>
+    <details class='settings'><summary>Run settings</summary>
+    <div class='scroll'><table class='data'><thead><tr><th></th>
+    <th>Old</th><th>New</th></tr></thead>
+    <tbody>$fields$bins</tbody></table></div></details>"
+
+defn view-overview(threshold):
+  all =: rows(threshold)
+  timed =: all.filter(\(_.change))
+  t =: fx('%.0f' threshold)
+  bars =: dbars(timed threshold)
+  cats =: heat(timed threshold)
+  what =: mode('Change' 'Ratio')
+  about =:
+    mode: +
+      'Glojure median wall time, new against old.
+      Bars to the right are slower.'
+      "Glojure median wall time over that of $base-name() in the same
+      run, on a log scale. Bars to the right mean Glojure is slower."
+  counts =: mode('a change only counts' 'a difference only counts')
+  mean =: mode('change' 'ratio')
+  per-run =:
+    mode: +
+      'Milliseconds per run of the Glojure binary.'
+      'Milliseconds per run of both binaries.'
+  =>: "$overview-tiles(all)
+    <section class='panel'><h2>$what per workload</h2>
+    <p class='sub'>$about The shaded band is the $t percent
+    threshold; $counts when the median and the fastest run
+    both leave it.</p>$bars</section>
+    <section class='panel'><h2>Categories</h2>
+    <p class='sub'>Geometric mean of the $mean per category.
+    Select one to see its workloads.</p>$cats</section>
+    <section class='panel'><h2>All workloads</h2>
+    <p class='sub'>$per-run
+    Select a column to sort, a row to drill down.</p>$table(all)</section>
+    <section class='panel'><h2>Status</h2>$status-list(all)</section>"
+
+defn view-workload(name threshold):
+  all =: rows(threshold)
+  r =: all.filter(\(_.name == name)):first
+  if r:
+    then: workload-page(r all threshold)
+    else: "<p class='quiet'>No workload named $esc(name) in these data
+      sets.</p>"
+
+defn view-category(name threshold):
+  all =: rows(threshold)
+  mine =: all.filter(\(_.category == name))
+  timed =: mine.filter(\(_.change))
+  g =: geomean(timed.map(\(_.change)))
+  tiles =:
+    str:
+      tile(mode('Change' 'Ratio') chg(g)
+        'geometric mean of this category' tone(g))
+      tile('Workloads' mine.# 'in this category' '')
+      tile('Slower' count-kind(mine 'slower') 'beyond the threshold' '')
+      tile('Faster' count-kind(mine 'faster') 'beyond the threshold' '')
+  =>: "<nav class='crumbs'><a href='#' data-view='overview'>Overview</a>
+    <span>/</span> <b>$esc(name)</b></nav>
+    <header class='whead'><h1>$esc(name)</h1></header>
+    <section class='tiles'>$tiles</section>
+    <section class='panel'><h2>$mode('Change' 'Ratio') per workload</h2>
+    $dbars(timed threshold)</section>
+    <section class='panel'><h2>Workloads</h2>$table(mine)</section>"
+
+
+#------------------------------------------------------------------------
+# Model: one row per workload
+#------------------------------------------------------------------------
+
+defn side(name):
+  get: deref(state) name
+
+# The variant that the old side is measured by.
+defn base():
+  get(deref(state) 'base') ||: 'glj'
+
+# True when Glojure is compared with a GraalVM binary of the same run.
+defn engine?():
+  base() !=: 'glj'
+
+# One of two texts: for two data sets, or for Glojure against GraalVM.
+defn mode(commits engines):
+  if engine?():
+    then: engines
+    else: commits
+
+defn base-name():
+  get: level-names base()
+
+defn old-title():
+  mode 'Old': base-name()
+
+defn new-title():
+  mode 'New': 'Glojure'
+
+# What precedes the value of the old side in a tile.
+defn was():
+  mode 'was': base-name()
+
+# The commit or version of a data set, as shown in titles.
+defn label(data):
+  meta =: data.meta
+  name =: meta.version || meta.glojure_commit
+  if meta.glojure_dirty:
+    then: "${name}-dirty"
+    else: name:S
+
+defn by-name(data):
+  zipmap: data.workloads.map(\(_.name)) data.workloads
+
+defn rows(threshold):
+  old new =: side('old') side('new')
+  limit =: 1 + (threshold / 100.0)
+  olds news =: by-name(old) by-name(new)
+  names =: concat(new.workloads old.workloads).map(\(_.name)):distinct
+  bv =: base()
+  names: .map(\(pair(_ get(olds _) get(news _) limit bv)))
+
+defn pair(name o n limit bv):
+  om nm =: stat(o bv 'median') stat(n 'glj' 'median')
+  omin nmin =: stat(o bv 'min') stat(n 'glj' 'min')
+  w =: n || o
+  M+:
+    :name name
+    :category w.category
+    :o o
+    :n n
+    :om om
+    :nm nm
+    :omin omin
+    :nmin nmin
+    :change ratio(nm om)
+    :kind kind-of(status(o bv) status(n 'glj') om nm omin nmin limit)
+
+# The measurements of one variant, nil unless it ran.
+defn ran(w variant):
+  v =: get(w.variants variant)
+  when v.status == 'ok': v
+
+# A wall time statistic of one variant, nil unless that variant ran.
+defn stat(w variant key):
+  v =: ran(w variant)
+  when v:
+    get: v.wall_ms key
+
+defn status(w variant):
+  cond:
+    w:nil?: 'absent'
+    w.skip: 'skipped'
+    ran(w variant): 'ok'
+    else: 'failed'
+
+defn long-status(w variant):
+  v =: get(w.variants variant)
+  cond:
+    w:nil?: 'not in this data set'
+    w.skip: "skipped ($(w.skip))"
+    else: v.status || 'not measured'
+
+defn kind-of(so sn om nm omin nmin limit):
+  cond:
+    (so == 'ok') && (sn == 'ok'): mark(om nm omin nmin limit)
+    so == sn: so
+    sn == 'ok': (so == 'absent').if('added' 'fixed')
+    so == 'ok': (sn == 'absent').if('removed' 'broken')
+    else: 'changed'
+
+# A change counts when the median and the fastest run both moved, so one
+# noisy session does not show up as a regression.
+defn mark(om nm omin nmin limit):
+  cond:
+    (nm > (om * limit)) && (nmin > (omin * limit)): 'slower'
+    ((nm * limit) < om) && ((nmin * limit) < omin): 'faster'
+    else: 'same'
+
+defn count-kind(all kind):
+  all.filter(\(_.kind == kind)): .#
+
+defn ratio(a b):
+  when a && b:
+    a / (b * 1.0)
+
+defn geomean(xs):
+  when xs.#.?:
+    Math/exp: sum(xs.map(\(Math/log(_)))) / xs.#
+
+defn mag(x):
+  max: x (0 - x)
+
+# Glojure over a GraalVM level, as a geometric mean over the rows.
+defn against-old(all level):
+  geomean: all.keep(\(ratio(_.om stat(_.o level 'median'))))
+
+defn against-new(all level):
+  geomean: all.keep(\(ratio(_.nm stat(_.n level 'median'))))
+
+
+#------------------------------------------------------------------------
+# Formatting
+#------------------------------------------------------------------------
+
+defn fx(pattern x):
+  if x:
+    format: pattern (x * 1.0)
+    else: '-'
+
+defn f2(x):
+  format: +'%.2f' (x * 1.0)
+
+defn ms(x):
+  cond:
+    x:nil?: '-'
+    x < 10: fx('%.2f' x)
+    x < 1000: fx('%.1f' x)
+    else: fx('%.0f' x)
+
+# log2 of a ratio: the position of a bar on the log scale.
+defn log2(x):
+  Math/log(x) /: Math/log(2.0)
+
+# A new/old ratio as shown: a percent change between two data sets, a
+# factor for Glojure against GraalVM.
+defn chg(r):
+  if engine?():
+    then: times(r)
+    else: pct(r)
+
+# A new/old ratio as a signed percent change.
+defn pct(r):
+  if r:
+    then: fx('%+.1f%%' ((r - 1) * 100.0))
+    else: '-'
+
+defn times(r):
+  if r:
+    then: "$fx('%.2f' r)&times;"
+    else: '-'
+
+defn mb(kb):
+  if kb:
+    then: fx('%.1f' (kb / 1024.0))
+    else: '-'
+
+defn show(x):
+  cond:
+    x:nil?: '-'
+    x:true?: 'yes'
+    x:false?: 'no'
+    else: x:S
+
+defn esc(x):
+  s =: str(x)
+  s: .replace('&' '&amp;').replace('<' '&lt;').replace('>' '&gt;')
+     .replace("'" '&#39;')
+
+# Class of a new/old ratio where lower is better.
+defn tone(r):
+  cond:
+    r:nil?: ''
+    r > 1.01: 'bad'
+    r < 0.99: 'good'
+    else: ''
+
+# One workload is only colored when its verdict says it changed.
+defn verdict-tone(r):
+  cond:
+    r:nil?: ''
+    r.kind == 'slower': 'bad'
+    r.kind == 'faster': 'good'
+    else: ''
+
+defn plural(n word):
+  if n == 1:
+    then: "1 $word"
+    else: "$n ${word}s"
+
+defn chip(kind):
+  =>: "<span class='chip k-$kind'>$get(kind-text kind)</span>"
+
+defn tile(title value sub cls):
+  =>: "<div class='tile $cls'><span class='tl'>$title</span>
+    <b class='tv'>$value</b><span class='ts'>$sub</span></div>"
+
+
+#------------------------------------------------------------------------
+# Header
+#------------------------------------------------------------------------
+
+defn differ-chip(om nm field):
+  key a b =: field.0 get(om field.1) get(nm field.1)
+  =>: "<span class='chip warn'
+    data-tip='old $esc(show(a))|new $esc(show(b))'>&#9888;
+    $esc(key) differs</span>"
+
+defn quick-chip(quick):
+  when quick:
+    "<span class='chip warn' data-tip='Quick mode uses tiny inputs, so
+    the timings mean nothing.'>&#9888; quick mode</span>"
+
+defn partial-chip(partial):
+  when partial:
+    "<span class='chip warn' data-tip='A filter left out part of the
+    suite.'>&#9888; partial run</span>"
+
+defn meta-row(om nm field):
+  title key =: field
+  a b =: get(om key) get(nm key)
+  cls =: (a == b).if('' 'differs')
+  =>: "<tr class='$cls'><th>$title</th><td>$esc(show(a))</td>
+    <td>$esc(show(b))</td></tr>"
+
+defn meta-one(nm field):
+  title key =: field
+  =>: "<tr><th>$title</th><td>$esc(show(get(nm key)))</td></tr>"
+
+defn binary-one(new variant):
+  b =: get(new.binaries variant)
+  =>: "<tr><th>$variant binary</th><td>$binary-text(b)</td></tr>"
+
+defn binary-row(old new variant):
+  a b =: get(old.binaries variant) get(new.binaries variant)
+  =>: "<tr><th>$variant binary</th><td>$binary-text(a)</td>
+    <td>$binary-text(b)</td></tr>"
+
+defn binary-text(b):
+  size =: b.binary_bytes
+  cond:
+    b:nil?: '-'
+    b.status != 'ok': esc(b.status)
+    else: "$fx('%.1f' (size / 1048576.0)) MB, built in
+      $fx('%.1f' b.build_seconds) s"
+
+
+#------------------------------------------------------------------------
+# Overview
+#------------------------------------------------------------------------
+
+defn overview-tiles(all):
+  if engine?():
+    then: engine-tiles(all)
+    else: commit-tiles(all)
+
+defn size-text(b):
+  size =: b.binary_bytes
+  if size:
+    then: fx('%.1f MB' (size / 1048576.0))
+    else: '-'
+
+# Glojure against one GraalVM level of the same run.
+defn engine-tiles(all):
+  new =: side('new')
+  bv name =: base() base-name()
+  timed =: all.filter(\(_.change))
+  work =: timed.remove(\(_.category == 'startup'))
+  g =: geomean(work.map(\(_.change)))
+  n =: work.#
+  others =: levels.remove(\(_ == bv))
+  a b =: others.0 others.1
+  hello =: all.filter(\(_.name == 'hello')):first
+  mem =: geomean(timed.keep(\(ratio(rss(_.n 'glj') rss(_.o bv)))))
+  tiles =:
+    str:
+      tile("Glojure / $name" times(g) "geometric mean, $n workloads"
+        tone(g))
+      tile('Slower' count-kind(all 'slower')
+        'than GraalVM, beyond the threshold' '')
+      tile('Faster' count-kind(all 'faster')
+        'than GraalVM, beyond the threshold' '')
+      tile("Glojure / $get(level-names a)" times(against-new(work a))
+        "and $times(against-new(work b)) of $get(level-names b)" '')
+      tile('Startup' "$ms(hello.nm) ms" "$name $ms(hello.om) ms"
+        verdict-tone(hello))
+      tile('Peak memory' times(mem) 'geometric mean of the ratio'
+        tone(mem))
+      tile('Glojure binary' size-text(new.binaries.glj)
+        "$name $size-text(get(new.binaries bv))" '')
+  =>: "<section class='tiles'>$tiles</section>"
+
+defn commit-tiles(all):
+  old new =: side('old') side('new')
+  timed =: all.filter(\(_.change))
+  work =: timed.remove(\(_.category == 'startup'))
+  g =: geomean(work.map(\(_.change)))
+  n =: work.#
+  o3-old o3-new =: against-old(work 'graal-O3') against-new(work 'graal-O3')
+  o1 =: "O1 $times(against-new(work 'graal-O1'))"
+  o2 =: "O2 $times(against-new(work 'graal-O2'))"
+  o3-tone =: tone(ratio(o3-new o3-old))
+  hello =: all.filter(\(_.name == 'hello')):first
+  mem =: geomean(timed.keep(\(ratio(rss(_.n 'glj') rss(_.o 'glj')))))
+  ob nb =: old.binaries.glj new.binaries.glj
+  size =: nb.binary_bytes
+  size-text =: size.if(fx('%.1f MB' (size / 1048576.0)) '-')
+  was =: ob.binary_bytes
+  was-text =: was.if(fx('%.1f MB' (was / 1048576.0)) '-')
+  tiles =:
+    str:
+      tile('Overall' pct(g) "geometric mean, $n workloads" tone(g))
+      tile('Slower' count-kind(all 'slower') 'beyond the threshold' '')
+      tile('Faster' count-kind(all 'faster') 'beyond the threshold' '')
+      tile('Glojure / GraalVM -O3' times(o3-new)
+        "was $times(o3-old) &middot; $o1 &middot; $o2" o3-tone)
+      tile('Startup' "$ms(hello.nm) ms" "was $ms(hello.om) ms"
+        verdict-tone(hello))
+      tile('Peak memory' pct(mem) 'geometric mean of the change' tone(mem))
+      tile('Glojure binary' size-text "was $was-text" '')
+  =>: "<section class='tiles'>$tiles</section>"
+
+defn rss(w variant):
+  v =: ran(w variant)
+  when v: v.rss_kb_median
+
+# Diverging bars of every timed row, slowest first: the percent change
+# between two data sets, or log2 of Glojure over GraalVM.
+defn dbars(timed threshold):
+  ranked =: timed.sort-by(\(_.change)):reverse
+  top =: ranked.map(\(mag(dpos(_.change))))
+  span =: dspan(top threshold)
+  edge =: mode(threshold log2((threshold / 100.0).++))
+  band =: (edge / span) * 50.0
+  body =: ranked.map(\(drow(_ span))).join('')
+  s =: fx('%.0f' span)
+  x =: fx('%.0f' Math/exp(span * Math/log(2.0)))
+  axis =:
+    mode: +
+      "<em>&minus;$s%</em><em>0</em><em>+$s%</em>"
+      "<em>1/$x&times;</em><em>1&times;</em><em>$x&times;</em>"
+  who =: mode('' 'Glojure ')
+  if ranked.#.?:
+    then: "<div class='legend'><span><i class='sw k-faster'></i>${who}faster
+      beyond the threshold</span><span><i class='sw k-same'></i>within
+      it</span><span><i class='sw k-slower'></i>${who}slower beyond it</span>
+      </div><div class='dbars' style='--band:$f2(band)%'>$body
+      <div class='daxis'><span></span><span class='dscale'>$axis</span>
+      </div></div>"
+    else: "<p class='quiet'>No workload was timed on both sides.</p>"
+
+# Where a ratio sits on the bar scale, zero being no difference.
+defn dpos(r):
+  if engine?():
+    then: log2(r)
+    else: r.-- * 100.0
+
+# Half the width of the bar scale: percent, or powers of two.
+defn dspan(top threshold):
+  need =: apply(max 1.0 top)
+  steps =: +[1.0 2.0 3.0 4.0 5.0]
+  if engine?():
+    then: steps.filter(\(_ >= need)).0 || 6.0
+    else: min(100.0 apply(max (threshold * 2.0) top))
+
+defn drow(r span):
+  p =: dpos(r.change)
+  w =: (min(mag(p) span) / span) * 50.0
+  left =: (p < 0).if((50.0 - w) 50.0)
+  clip =: (mag(p) > span).if(' clip' '')
+  tip =:
+    mode: +
+      "$ms(r.om) ms &rarr; $ms(r.nm) ms"
+      "$base-name() $ms(r.om) ms|Glojure $ms(r.nm) ms"
+  =>: "<a class='drow k-$(r.kind)$clip' href='#'
+    data-view='w:$(r.name)' data-tip='$(r.name)|$tip|$chg(r.change)'>
+    <span class='dname'>$(r.name)</span>
+    <span class='dtrack'><i class='bar'
+    style='left:$f2(left)%; width:$f2(w)%'></i></span>
+    <span class='dval'>$chg(r.change)</span>$chip(r.kind)</a>"
+
+defn heat(timed threshold):
+  groups =: group-by(\(_.category) timed)
+  names =: timed.map(\(_.category)):distinct
+  cells =: names.map(\(hcell(_ get(groups _) threshold))).join('')
+  =>: "<div class='legend'><span>faster</span><i class='sw h-n3'></i>
+    <i class='sw h-n2'></i><i class='sw h-n1'></i><i class='sw h-p0'></i>
+    <i class='sw h-p1'></i><i class='sw h-p2'></i><i class='sw h-p3'></i>
+    <span>slower</span></div><div class='heat'>$cells</div>"
+
+defn hcell(name group threshold):
+  changes =: group.map(\(_.change))
+  g =: geomean(changes)
+  lo hi =: apply(min changes) apply(max changes)
+  =>: "<a class='hcell $hclass(g threshold)' href='#'
+    data-view='c:$name' data-tip='$name|best $chg(lo)|worst $chg(hi)'>
+    <b>$name</b><span>$chg(g)</span>
+    <small>$plural(group.# 'workload')</small></a>"
+
+# The color step of a ratio. Between two data sets the steps are parts of
+# the threshold; against GraalVM they are the threshold, 2x and 4x.
+defn hclass(g threshold):
+  p =: dpos(g)
+  m =: mag(p)
+  edge =: log2((threshold / 100.0).++)
+  a b c =: mode([(threshold / 4.0) (threshold / 2.0) threshold] [edge 1 2])
+  step =:
+    cond:
+      m < a: 0
+      m < b: 1
+      m < c: 2
+      else: 3
+  sign =: (p < 0).if('n' 'p')
+  =>: "h-$sign$step"
+
+defn table(all):
+  if engine?():
+    then: engine-table(all)
+    else: commit-table(all)
+
+defn engine-table(all):
+  bv name =: base() base-name()
+  others =: levels.remove(\(_ == bv))
+  a b =: others.0 others.1
+  sa sb =: a.replace('graal-' '-') b.replace('graal-' '-')
+  body =: all.map(\(engine-row(_ bv a b))).join('')
+  =>: "<div class='tools'><input class='filter' type='search'
+    placeholder='Filter by name, category or verdict'
+    aria-label='Filter workloads'>
+    <span class='count'></span></div>
+    <div class='scroll'><table class='data sortable'><thead><tr>
+    <th data-sort='text'>Workload</th><th data-sort='text'>Category</th>
+    <th data-sort='num'>$name ms</th><th data-sort='num'>Glojure ms</th>
+    <th data-sort='num'>Ratio</th><th>Range, min to p95</th>
+    <th data-sort='num'>$name min</th>
+    <th data-sort='num'>Glojure min</th>
+    <th data-sort='num' data-tip='Standard deviation over the median,
+    Glojure'>Noise</th>
+    <th data-sort='num' data-tip='Glojure over $get(level-names a)'>
+    / $sa</th>
+    <th data-sort='num' data-tip='Glojure over $get(level-names b)'>
+    / $sb</th>
+    <th data-sort='num'>$name RSS MB</th>
+    <th data-sort='num'>Glojure RSS MB</th>
+    <th data-sort='text'>Verdict</th>
+    </tr></thead><tbody>$body</tbody></table></div>"
+
+defn engine-row(r bv a b):
+  ra =: ratio(r.nm stat(r.n a 'median'))
+  rb =: ratio(r.nm stat(r.n b 'median'))
+  noise =: ratio(stat(r.n 'glj' 'stddev') r.nm)
+  noise-text =: noise.if(fx('%.1f%%' (noise * 100.0)) '-')
+  bmem gmem =: rss(r.o bv) rss(r.n 'glj')
+  =>: "<tr data-view='w:$(r.name)' data-kind='$(r.kind)'>
+    <td data-v='$(r.name)'><a href='#'
+    data-view='w:$(r.name)'>$(r.name)</a></td>
+    <td data-v='$(r.category)'>$(r.category)</td>
+    $num(r.om ms(r.om))$num(r.nm ms(r.nm))
+    $num(r.change times(r.change))<td>$rng(r)</td>
+    $num(r.omin ms(r.omin))$num(r.nmin ms(r.nmin))
+    $num(noise noise-text)
+    $num(ra times(ra))$num(rb times(rb))
+    $num(bmem mb(bmem))$num(gmem mb(gmem))
+    <td data-v='$(r.kind)'>$chip(r.kind)</td></tr>"
+
+defn commit-table(all):
+  body =: all.map(trow).join('')
+  =>: "<div class='tools'><input class='filter' type='search'
+    placeholder='Filter by name, category or verdict'
+    aria-label='Filter workloads'>
+    <span class='count'></span></div>
+    <div class='scroll'><table class='data sortable'><thead><tr>
+    <th data-sort='text'>Workload</th><th data-sort='text'>Category</th>
+    <th data-sort='num'>Old ms</th><th data-sort='num'>New ms</th>
+    <th data-sort='num'>Change</th><th>Range, min to p95</th>
+    <th data-sort='num'>Old min</th><th data-sort='num'>New min</th>
+    <th data-sort='num' data-tip='Standard deviation over the median,
+    new side'>Noise</th>
+    <th data-sort='num' data-tip='Glojure over GraalVM -O3, old side'>
+    / O3 old</th>
+    <th data-sort='num' data-tip='Glojure over GraalVM -O3, new side'>
+    / O3 new</th>
+    <th data-sort='num'>RSS MB</th><th data-sort='text'>Verdict</th>
+    </tr></thead><tbody>$body</tbody></table></div>"
+
+defn trow(r):
+  o3-old =: ratio(r.om stat(r.o 'graal-O3' 'median'))
+  o3-new =: ratio(r.nm stat(r.n 'graal-O3' 'median'))
+  noise =: ratio(stat(r.n 'glj' 'stddev') r.nm)
+  noise-text =: noise.if(fx('%.1f%%' (noise * 100.0)) '-')
+  mem =: rss(r.n 'glj')
+  =>: "<tr data-view='w:$(r.name)' data-kind='$(r.kind)'>
+    <td data-v='$(r.name)'><a href='#'
+    data-view='w:$(r.name)'>$(r.name)</a></td>
+    <td data-v='$(r.category)'>$(r.category)</td>
+    $num(r.om ms(r.om))$num(r.nm ms(r.nm))
+    $num(r.change pct(r.change))<td>$rng(r)</td>
+    $num(r.omin ms(r.omin))$num(r.nmin ms(r.nmin))
+    $num(noise noise-text)
+    $num(o3-old times(o3-old))$num(o3-new times(o3-new))
+    $num(mem mb(mem))
+    <td data-v='$(r.kind)'>$chip(r.kind)</td></tr>"
+
+# A numeric cell: x is what sorting uses, text is what is shown.
+defn num(x text):
+  v =: x || ''
+  =>: "<td class='num' data-v='$v'>$text</td>"
+
+# The min to p95 range of both sides on one scale that starts at zero.
+defn rng(r):
+  o n =: stat-map(r.o base()) stat-map(r.n 'glj')
+  top =: max((o.p95 || 0) (n.p95 || 0)) * 1.0
+  if top > 0:
+    then: "<span class='rng'>$seg('o' o top)$seg('n' n top)</span>"
+    else: ''
+
+defn stat-map(w variant):
+  v =: ran(w variant)
+  when v: v.wall_ms
+
+defn seg(cls s top):
+  when s:
+    left =: (s.min / top) * 100.0
+    width =: ((s.p95 - s.min) / top) * 100.0
+    =>: "<i class='$cls' style='left:$f2(left)%;
+      width:$f2(width)%'></i>"
+
+defn status-list(all):
+  odd =: all.remove(\(in?(_.kind qw(slower faster same))))
+  items =: odd.map(status-item).join('')
+  if odd.#.?:
+    then: "<ul class='status'>$items</ul>"
+    else: "<p class='quiet'>Every workload was measured on both
+      sides.</p>"
+
+defn status-item(r):
+  o n =: mode('old' base-name()) mode('new' 'Glojure')
+  =>: "<li><a href='#' data-view='w:$(r.name)'>$(r.name)</a>
+    $chip(r.kind)<span class='was'>$o&ensp;$status-old(r)</span>
+    <span class='now'>$n&ensp;$status-new(r)</span></li>"
+
+defn status-old(r):
+  esc: long-status(r.o base())
+
+defn status-new(r):
+  esc: long-status(r.n 'glj')
+
+
+#------------------------------------------------------------------------
+# One workload
+#------------------------------------------------------------------------
+
+defn workload-page(r all threshold):
+  names =: all.map(\(_.name))
+  name =: r.name
+  before =: last(take-while(\(_ != name) names))
+  after =: second(drop-while(\(_ != name) names))
+  man =: get(side('manifest') name)
+  w =: r.n || r.o
+  =>: "<nav class='crumbs'><a href='#' data-view='overview'>Overview</a>
+    <span>/</span> <a href='#'
+    data-view='c:$(r.category)'>$(r.category)</a> <span>/</span>
+    <b>$name</b><span class='pn'>$step-link(before '&larr;')
+    $step-link(after '&rarr;')</span></nav>
+    <header class='whead'><h1>$name</h1>$chip(r.kind)
+    <p class='about'>$esc(man.about)</p>
+    <p class='reason'>$reason(r threshold)</p></header>
+    $workload-tiles(r)
+    <section class='panel'><h2>Every run</h2>
+    <p class='sub'>One dot per timed run, in milliseconds. The tall mark
+    is the median, the short one the 95th percentile. Each engine has
+    its own scale, which does not start at zero.</p>
+    $sides-legend()$strips(r)</section>
+    <section class='panel'><h2>Engines</h2>
+    <p class='sub'>Median wall time of the four binaries, on one scale
+    that starts at zero.</p>$sides-legend()
+    $engines(r)</section>
+    <section class='panel'><h2>Numbers</h2>$numbers(r)</section>
+    <section class='panel'><h2>Source</h2>
+    <p class='kv'>argument <code>$esc(w.arg)</code> expected output
+    <code>$esc(show(man.expected))</code></p>
+    <pre class='src' data-src='$name'></pre></section>"
+
+defn sides-legend():
+  o n =: mode('old' 'GraalVM') mode('new' 'Glojure')
+  =>: "<div class='legend'><span><i class='sw o'></i>$o</span>
+    <span><i class='sw n'></i>$n</span></div>"
+
+defn step-link(name arrow):
+  if name:
+    then: "<a href='#' data-view='w:$name' data-tip='$name'>$arrow</a>"
+    else: "<span class='off'>$arrow</span>"
+
+defn reason(r threshold):
+  t =: fx('%.0f' threshold)
+  fastest =: ratio(r.nmin r.omin)
+  cond:
+    r.change.!: "$old-title(): $status-old(r). $new-title(): $status-new(r)."
+    engine?(): "Median $ms(r.nm) ms against $ms(r.om) ms of $base-name()
+      ($times(r.change)), fastest run $ms(r.nmin) ms against $ms(r.omin) ms
+      ($times(fastest)). A difference counts when both are more than $t
+      percent apart."
+    else: "Median $ms(r.om) &rarr; $ms(r.nm) ms ($pct(r.change)),
+      fastest run $ms(r.omin) &rarr; $ms(r.nmin) ms ($pct(fastest)).
+      A change counts when both move by more than $t percent."
+
+defn workload-tiles(r):
+  if engine?():
+    then: engine-wtiles(r)
+    else: commit-wtiles(r)
+
+defn engine-wtiles(r):
+  bv name =: base() base-name()
+  o n =: ran(r.o bv) ran(r.n 'glj')
+  others =: levels.remove(\(_ == bv))
+  a b =: others.0 others.1
+  ra =: ratio(r.nm stat(r.n a 'median'))
+  rb =: ratio(r.nm stat(r.n b 'median'))
+  fastest =: ratio(r.nmin r.omin)
+  mem =: ratio(n.rss_kb_median o.rss_kb_median)
+  tiles =:
+    str:
+      tile('Median' "$ms(r.nm) ms" "$name $ms(r.om) ms, $times(r.change)"
+        verdict-tone(r))
+      tile('Fastest run' "$ms(r.nmin) ms"
+        "$name $ms(r.omin) ms, $times(fastest)" verdict-tone(r))
+      tile("Glojure / $get(level-names a)" times(ra)
+        "and $times(rb) of $get(level-names b)" '')
+      tile('Peak memory' "$mb(n.rss_kb_median) MB"
+        "$name $mb(o.rss_kb_median) MB, $times(mem)" tone(mem))
+      tile('CPU over wall' fx('%.2f' n.cpu_ratio)
+        "$name $fx('%.2f' o.cpu_ratio)" '')
+  =>: "<section class='tiles'>$tiles</section>"
+
+defn commit-wtiles(r):
+  o n =: ran(r.o 'glj') ran(r.n 'glj')
+  o3-old =: ratio(r.om stat(r.o 'graal-O3' 'median'))
+  o3-new =: ratio(r.nm stat(r.n 'graal-O3' 'median'))
+  fastest =: ratio(r.nmin r.omin)
+  mem =: ratio(n.rss_kb_median o.rss_kb_median)
+  tiles =:
+    str:
+      tile('Median' "$ms(r.nm) ms" "was $ms(r.om) ms, $pct(r.change)"
+        verdict-tone(r))
+      tile('Fastest run' "$ms(r.nmin) ms"
+        "was $ms(r.omin) ms, $pct(fastest)" verdict-tone(r))
+      tile('Glojure / GraalVM -O3' times(o3-new) "was $times(o3-old)"
+        tone(ratio(o3-new o3-old)))
+      tile('Peak memory' "$mb(n.rss_kb_median) MB"
+        "was $mb(o.rss_kb_median) MB, $pct(mem)" tone(mem))
+      tile('CPU over wall' fx('%.2f' n.cpu_ratio)
+        "was $fx('%.2f' o.cpu_ratio)" '')
+  =>: "<section class='tiles'>$tiles</section>"
+
+# Strip plots: every raw sample of each engine, old above new.
+defn strips(r):
+  variants.map(\(strip(_ r))): .join('')
+
+defn strip(variant r):
+  if engine?():
+    then: strip-one(variant r)
+    else: strip-two(variant r)
+
+# The class of an engine's marks when there is one data set: Glojure has
+# the color of the new side, GraalVM that of the old side.
+defn side-class(variant):
+  (variant == 'glj'): .if('n' 'o')
+
+defn strip-one(variant r):
+  v =: ran(r.n variant)
+  xs =: v.samples.wall_ms
+  mark =: (variant == base()).if(' <small>baseline</small>' '')
+  when xs.#.?:
+    low high =: apply(min xs) apply(max xs)
+    pad =: max(((high - low) * 0.06) (low * 0.002) 0.01)
+    lo =: low - pad
+    hi =: high + pad
+    =>: "<div class='strip'><h3>$variant$mark</h3>
+      $srow('runs' side-class(variant) v lo hi)$saxis(lo hi)</div>"
+
+defn strip-two(variant r):
+  o n =: ran(r.o variant) ran(r.n variant)
+  xs =: concat(o.samples.wall_ms n.samples.wall_ms)
+  when xs.#.?:
+    low high =: apply(min xs) apply(max xs)
+    pad =: max(((high - low) * 0.06) (low * 0.002) 0.01)
+    lo =: low - pad
+    hi =: high + pad
+    =>: "<div class='strip'><h3>$variant</h3>
+      $srow('old' 'o' o lo hi)$srow('new' 'n' n lo hi)
+      $saxis(lo hi)</div>"
+
+defn srow(title cls v lo hi):
+  dots =: map-indexed(\(dot(cls _1 _2 lo hi)) v.samples.wall_ms).join('')
+  =>: "<div class='srow'><span class='slabel'>$title</span>
+    <div class='splot'>$dots$smarks(v lo hi)</div></div>"
+
+defn pos(x lo hi):
+  ((x - lo) / (hi - lo)) *: 100.0
+
+defn dot(cls i x lo hi):
+  left =: pos(x lo hi)
+  top =: 3 + ((i % 4) * 5)
+  =>: "<i class='dot $cls' style='left:$f2(left)%; top:${top}px'
+    data-tip='run $(i.++)|$ms(x) ms'></i>"
+
+defn smarks(v lo hi):
+  when v:
+    w =: v.wall_ms
+    m p =: pos(w.median lo hi) pos(w.p95 lo hi)
+    =>: "<i class='med' style='left:$f2(m)%'
+      data-tip='median|$ms(w.median) ms'></i><i class='p95'
+      style='left:$f2(p)%' data-tip='95th percentile|$ms(w.p95) ms'></i>"
+
+defn saxis(lo hi):
+  ticks =: range(5).map(\(tick((lo + (((hi - lo) * _) / 4.0)) (_ * 25))))
+  =>: "<div class='srow'><span class='slabel'></span>
+    <div class='saxis'>$(ticks.join(''))</div></div>"
+
+defn tick(x left):
+  =>: "<span style='left:${left}%'>$ms(x)</span>"
+
+# Bars: the median of every engine, old and new.
+defn engines(r):
+  if engine?():
+    then: engines-one(r)
+    else: engines-two(r)
+
+defn engines-one(r):
+  all =: variants.map(\(stat(r.n _ 'median')))
+  top =: apply(max 0.001 all.remove(nil?))
+  body =: variants.map(\(erow-one(_ r top))).join('')
+  =>: "<div class='ebars'>$body</div>"
+
+defn erow-one(variant r top):
+  m =: stat(r.n variant 'median')
+  note =:
+    cond:
+      variant == 'glj': "$times(r.change) of $base-name()"
+      variant == base(): "baseline, Glojure takes $times(ratio(r.nm m)) of
+        this"
+      else: "Glojure takes $times(ratio(r.nm m)) of this"
+  =>: "<div class='erow'><span class='ename'>$variant</span>
+    <div class='epair'>$ebar(side-class(variant) m top)</div>
+    <span class='enote'>$note</span></div>"
+
+defn engines-two(r):
+  all =: variants.mapcat(\([stat(r.o _ 'median') stat(r.n _ 'median')]))
+  top =: apply(max 0.001 all.remove(nil?))
+  body =: variants.map(\(erow(_ r top))).join('')
+  =>: "<div class='ebars'>$body</div>"
+
+defn erow(variant r top):
+  om nm =: stat(r.o variant 'median') stat(r.n variant 'median')
+  note =: (variant == 'glj').if(pct(ratio(nm om)) engine-note(r om nm))
+  =>: "<div class='erow'><span class='ename'>$variant</span>
+    <div class='epair'>$ebar('o' om top)$ebar('n' nm top)</div>
+    <span class='enote'>$note</span></div>"
+
+defn engine-note(r om nm):
+  =>: "Glojure takes $times(ratio(r.nm nm)) of this, was
+    $times(ratio(r.om om))"
+
+defn ebar(cls x top):
+  w =: ((x || 0) / top) * 100.0
+  text =: x.if("$ms(x) ms" 'not measured')
+  =>: "<div class='eline'><i class='ebar $cls'
+    style='width:$f2(w)%'></i><span>$text</span></div>"
+
+defn numbers(r):
+  body =: variants.map(\(nrow(_ r))).join('')
+  =>: "<div class='scroll'><table class='data'><thead><tr>
+    <th>Engine</th><th>$mode('Side' '')</th><th>Median</th><th>Fastest</th>
+    <th>p95</th><th>Std dev</th><th>User ms</th><th>Sys ms</th>
+    <th>CPU / wall</th><th>RSS MB</th><th>Status</th></tr></thead>
+    <tbody>$body</tbody></table></div>"
+
+defn nrow(variant r):
+  if engine?():
+    then: nline(variant 'old' get(r.n.variants variant))
+    else: nrow-two(variant r)
+
+defn nrow-two(variant r):
+  =>: "$nline(variant 'old' get(r.o.variants variant))
+    $nline(variant 'new' get(r.n.variants variant))"
+
+defn nline(variant which v):
+  w =: v.wall_ms
+  state =: v.status || 'not measured'
+  what =: mode(which (variant == base()).if('baseline' ''))
+  =>: "<tr class='side-$which'><th>$variant</th><td>$what</td>
+    <td class='num'>$ms(w.median)</td><td class='num'>$ms(w.min)</td>
+    <td class='num'>$ms(w.p95)</td><td class='num'>$ms(w.stddev)</td>
+    <td class='num'>$ms(v.user_ms_median)</td>
+    <td class='num'>$ms(v.sys_ms_median)</td>
+    <td class='num'>$fx('%.2f' v.cpu_ratio)</td>
+    <td class='num'>$mb(v.rss_kb_median)</td><td>$esc(state)</td></tr>"

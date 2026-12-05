@@ -308,6 +308,61 @@ format: $(GO)
 	  exit 1; \
 	fi
 
+# Native binary benchmarks: Glojure vs GraalVM native-image.
+# See benchmark/native/README.md.
+BENCH-DIR := benchmark/native
+BENCH-GLOAT ?= $(or $(wildcard repos/gloat/bin/gloat),gloat)
+BENCH-RUNS ?= 10
+BENCH-JOBS ?= 1
+BENCH-PORT ?= 8642
+BENCH-USER ?= $(USER)
+# The data sets: a worktree of the branch benchmarks/<user>/<machine>.
+BENCH-STORE := benchmarks
+BENCH-CMD := go run ./$(BENCH-DIR)
+BENCH-ARGS = \
+  -gloat $(BENCH-GLOAT) \
+  -runs $(BENCH-RUNS) \
+  -jobs $(BENCH-JOBS) \
+  -port $(BENCH-PORT) \
+  -store $(BENCH-STORE) \
+  $(if $(BENCH-WORKLOADS),-workload '$(BENCH-WORKLOADS)') \
+  $(if $(BENCH-VARIANTS),-variant $(BENCH-VARIANTS)) \
+  $(if $(BENCH-MACHINE),-machine $(BENCH-MACHINE)) \
+  $(if $(BENCH-QUICK),-quick) \
+  $(if $(BENCH-FORCE),-force) \
+  $(if $(c),-commit $(c))
+
+# Build the four binaries (Glojure, GraalVM -O1, -O2 and -O3).
+bench-build: $(GO) $(GLJ-CMD) | $(BENCH-STORE)
+	$(BENCH-CMD) build $(BENCH-ARGS)
+
+# Measure what c names and store the data set: c=current (the worktree),
+# c=HEAD, c=<tag> or c=<commit>.
+bench-data: bench-commit $(GLJ-CMD) | $(BENCH-STORE)
+	$(BENCH-CMD) data $(BENCH-ARGS)
+
+# Stop before anything is built when c is missing or not a commit.
+bench-commit: $(GO)
+	@$(BENCH-CMD) check $(BENCH-ARGS)
+
+# Serve the page that compares two stored data sets.
+bench-serve: $(GO) | $(BENCH-STORE)
+	$(BENCH-CMD) serve $(BENCH-ARGS)
+
+# Check out the data branch of this user and machine as a worktree.
+$(BENCH-STORE): | $(GO)
+	$(BENCH-DIR)/bin/bench-worktree $@ \
+	  benchmarks/$(BENCH-USER)/$$($(BENCH-CMD) machine $(BENCH-ARGS))
+
+# Remove the data worktree (or the link to it). The data branch and its
+# commits stay; files that were not committed there are lost.
+realclean::
+	@if [[ -e $(BENCH-STORE) || -L $(BENCH-STORE) ]]; then \
+	  set -x; \
+	  $(RM) -r $(BENCH-STORE); \
+	fi
+	git worktree prune
+
 update-clojure-sources:
 	scripts/rewrite-core/update-clojure-sources.sh \
 	  $(CLOJURE-STDLIB-VERSION)
