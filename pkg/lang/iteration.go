@@ -49,6 +49,9 @@ func Nth(x interface{}, n int) (interface{}, bool) {
 		if n < 0 {
 			return nil, false
 		}
+		if n < len(x) && asciiPrefix(x, n+1) {
+			return NewChar(rune(x[n])), true
+		}
 		bytePos := 0
 		for i := 0; i < n; i++ {
 			if bytePos >= len(x) {
@@ -62,6 +65,19 @@ func Nth(x interface{}, n int) (interface{}, bool) {
 		}
 		r, _ := utf8.DecodeRuneInString(x[bytePos:])
 		return NewChar(r), true
+	}
+
+	// A slice is indexed, not walked as a seq.
+	if val, found, isSlice := sliceNth(x, n); isSlice {
+		return val, found
+	}
+	if kind := reflect.TypeOf(x); kind != nil && (kind.Kind() == reflect.Slice ||
+		kind.Kind() == reflect.Array) {
+		v := reflect.ValueOf(x)
+		if n < 0 || n >= v.Len() {
+			return nil, false
+		}
+		return v.Index(n).Interface(), true
 	}
 
 	if seq := Seq(x); seq != nil {
@@ -81,4 +97,15 @@ func Nth(x interface{}, n int) (interface{}, bool) {
 	}
 
 	return nil, false
+}
+
+// asciiPrefix reports whether the first n bytes of s are ASCII, so
+// that the byte at an index below n is the character at that index.
+func asciiPrefix(s string, n int) bool {
+	for i := 0; i < n; i++ {
+		if s[i] >= utf8.RuneSelf {
+			return false
+		}
+	}
+	return true
 }

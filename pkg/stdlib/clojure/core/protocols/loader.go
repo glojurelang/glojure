@@ -209,7 +209,6 @@ func LoadNS() {
 	sym_InternalReduce := lang.NewSymbolUnchecked("InternalReduce")
 	sym_Navigable := lang.NewSymbolUnchecked("Navigable")
 	sym_amap := lang.NewSymbolUnchecked("amap")
-	sym_apply := lang.NewSymbolUnchecked("apply")
 	sym_chunk_DASH_first := lang.NewSymbolUnchecked("chunk-first")
 	sym_chunk_DASH_next := lang.NewSymbolUnchecked("chunk-next")
 	sym_chunked_DASH_seq_QMARK_ := lang.NewSymbolUnchecked("chunked-seq?")
@@ -274,8 +273,6 @@ func LoadNS() {
 	var_clojure_DOT_core_DOT_protocols_nav := lang.InternVarName(sym_clojure_DOT_core_DOT_protocols, sym_nav)
 	// var clojure.core.protocols/seq-reduce
 	var_clojure_DOT_core_DOT_protocols_seq_DASH_reduce := lang.InternVarName(sym_clojure_DOT_core_DOT_protocols, sym_seq_DASH_reduce)
-	// var clojure.core/apply
-	var_clojure_DOT_core_apply := lang.InternVarName(sym_clojure_DOT_core, sym_apply)
 	// var clojure.core/chunk-first
 	var_clojure_DOT_core_chunk_DASH_first := lang.InternVarName(sym_clojure_DOT_core, sym_chunk_DASH_first)
 	// var clojure.core/chunk-next
@@ -285,10 +282,9 @@ func LoadNS() {
 	// var clojure.core/class
 	var_clojure_DOT_core_class := lang.InternVarName(sym_clojure_DOT_core, sym_class)
 	aotExternalFn0 := aotLinkFn1(var_clojure_DOT_core_class)
-	aotExternalFn1 := aotLinkFn2(var_clojure_DOT_core_apply)
-	aotExternalFn10 := aotLinkFn1(var_clojure_DOT_core_chunk_DASH_next)
-	aotExternalFn8 := aotLinkFn1(var_clojure_DOT_core_chunked_DASH_seq_QMARK_)
-	aotExternalFn9 := aotLinkFn1(var_clojure_DOT_core_chunk_DASH_first)
+	aotExternalFn4 := aotLinkFn1(var_clojure_DOT_core_chunked_DASH_seq_QMARK_)
+	aotExternalFn5 := aotLinkFn1(var_clojure_DOT_core_chunk_DASH_first)
+	aotExternalFn7 := aotLinkFn1(var_clojure_DOT_core_chunk_DASH_next)
 	// reference fmt to avoid unused import error
 	_ = fmt.Printf
 	// reference reflect to avoid unused import error
@@ -371,360 +367,50 @@ func LoadNS() {
 			"throw-if",
 		})
 	}
-	var closed0 any
-	var closed1 any
-	var closed2 any
-	var closed3 any
-	var closed4 any
-	var closed5 any
-	var closed6 any
-	var closed7 any
-	var closed8 any
-	{
-		var tmp0 lang.ArityFn
-		tmp0 = lang.NewArityFn(
-			nil,
-			nil,
-			lang.FnFunc2(func(p0, p1 any) any {
-				v1 := p0
-				_ = v1
-				v2 := p1
-				_ = v2
-				tmp3 := lang.Apply0(v2)
-				return tmp3
-			}),
-			lang.FnFunc3(func(p0, p1, p2 any) any {
-				v1 := p0
-				_ = v1
-				v2 := p1
-				_ = v2
-				v3 := p2
-				_ = v3
-				return v3
-			}),
-			nil,
-			nil,
-			0,
-		)
-		closed0 = tmp0
-	}
-	{
-		var tmp0 lang.ArityFn
-		tmp0 = lang.NewArityFn(
-			nil,
-			nil,
-			lang.FnFunc2(func(p0, p1 any) any {
-				v1 := p0
-				_ = v1
-				v2 := p1
-				_ = v2
-				tmp3 := v1.(interface{ Reduce(lang.IFn) any }).Reduce(lang.MustHostCast[lang.IFn](v2))
-				return tmp3
-			}),
-			lang.FnFunc3(func(p0, p1, p2 any) any {
-				v1 := p0
-				_ = v1
-				v2 := p1
-				_ = v2
-				v3 := p2
-				_ = v3
-				tmp4 := v1.(interface{ ReduceInit(lang.IFn, any) any }).ReduceInit(lang.MustHostCast[lang.IFn](v2), v3)
-				return tmp4
-			}),
-			nil,
-			nil,
-			0,
-		)
-		closed1 = tmp0
-	}
-	{
-		var tmp0 lang.ArityFn
-		tmp0 = lang.NewArityFn(
-			nil,
-			nil,
-			lang.FnFunc2(func(p0, p1 any) any {
-				v1 := p0
-				_ = v1
-				v2 := p1
-				_ = v2
-				tmp3 := aotDirectFn3Arity2(v1, v2)
-				return tmp3
-			}),
-			lang.FnFunc3(func(p0, p1, p2 any) any {
-				v1 := p0
-				_ = v1
-				v2 := p1
-				_ = v2
-				v3 := p2
-				_ = v3
-				tmp4 := aotDirectFn3Arity3(v1, v2, v3)
-				return tmp4
-			}),
-			nil,
-			nil,
-			0,
-		)
-		closed2 = tmp0
-	}
-	{
-		var tmp0 lang.ArityFn
-		tmp0 = lang.NewArityFn(
-			nil,
-			nil,
-			lang.FnFunc2(func(p0, p1 any) any {
-				v1 := p0
-				_ = v1
-				v2 := p1
-				_ = v2
-				tmp3 := aotDirectFn3Arity2(v1, v2)
-				return tmp3
-			}),
-			lang.FnFunc3(func(p0, p1, p2 any) any {
-				v1 := p0
-				_ = v1
-				v2 := p1
-				_ = v2
-				v3 := p2
-				_ = v3
-				tmp4 := aotDirectFn3Arity3(v1, v2, v3)
-				return tmp4
-			}),
-			nil,
-			nil,
-			0,
-		)
-		closed3 = tmp0
-	}
-	{
-		var tmp0 lang.ArityFn
-		tmp0 = lang.NewArityFn(
-			nil,
-			nil,
-			lang.FnFunc2(func(p0, p1 any) any {
-				v1 := p0
-				_ = v1
-				v2 := p1
-				_ = v2
-				tmp3 := aotDirectFn3Arity2(v1, v2)
-				return tmp3
-			}),
-			lang.FnFunc3(func(p0, p1, p2 any) any {
-				v1 := p0
-				_ = v1
-				v2 := p1
-				_ = v2
-				v3 := p2
-				_ = v3
-				tmp4 := aotDirectFn3Arity3(v1, v2, v3)
-				return tmp4
-			}),
-			nil,
-			nil,
-			0,
-		)
-		closed4 = tmp0
-	}
-	{
-		var tmp0 lang.FnFunc1
-		tmp0 = lang.FnFunc1(func(p0 any) any {
-			v1 := p0
-			_ = v1
-			return nil
-		})
-		closed5 = tmp0
-	}
-	{
-		var tmp0 lang.FnFunc3
-		tmp0 = lang.FnFunc3(func(p0, p1, p2 any) any {
-			v1 := p0
-			_ = v1
-			v2 := p1
-			_ = v2
-			v3 := p2
-			_ = v3
-			return v3
-		})
-		closed6 = tmp0
-	}
-	{
-		var tmp0 lang.FnFunc3
-		tmp0 = lang.FnFunc3(func(p0, p1, p2 any) any {
-			v1 := p0
-			_ = v1
-			v2 := p1
-			_ = v2
-			v3 := p2
-			_ = v3
-		recur_loop_2836:
-			var tmp4 any
-			{ // let
-				// let binding "temp__0__auto__"
-				tmp5 := lang.Seq(v1)
-				var v6 any = tmp5
-				_ = v6
-				var tmp7 any
-				if lang.IsTruthy(v6) {
-					var tmp8 any
-					{ // let
-						// let binding "s"
-						var v9 any = v6
-						_ = v9
-						var tmp10 any
-						tmp11 := aotExternalFn8(v9)
-						if lang.IsTruthy(tmp11) {
-							var tmp12 any
-							{ // let
-								// let binding "ret"
-								tmp13 := aotExternalFn9(v9)
-								tmp14, _ := lang.FieldOrMethod(tmp13, "ReduceInit")
-								if reflect.TypeOf(tmp14).Kind() != reflect.Func {
-									panic(lang.NewIllegalArgumentError(fmt.Sprintf("ReduceInit is not a function")))
-								}
-								tmp15 := lang.Apply2(tmp14, v2, v3)
-								var v16 any = tmp15
-								_ = v16
-								var tmp17 any
-								tmp18 := lang.IsReduced(v16)
-								if lang.IsTruthy(tmp18) {
-									tmp19 := lang.DerefValue(v16)
-									tmp17 = tmp19
-								} else {
-									tmp21 := aotExternalFn10(v9)
-									var tmp20 any = tmp21
-									var tmp22 any = v2
-									var tmp23 any = v16
-									v1 = tmp20
-									v2 = tmp22
-									v3 = tmp23
-									goto recur_loop_2836
-								}
-								tmp12 = tmp17
-							} // end let
-							tmp10 = tmp12
-						} else {
-							tmp13 := aotDirectFn0(v9, v2, v3)
-							tmp10 = tmp13
-						}
-						tmp8 = tmp10
-					} // end let
-					tmp7 = tmp8
-				} else {
-					tmp7 = v3
-				}
-				tmp4 = tmp7
-			} // end let
-			return tmp4
-		})
-		closed7 = tmp0
-	}
-	{
-		var tmp0 lang.FnFunc3
-		tmp0 = lang.FnFunc3(func(p0, p1, p2 any) any {
-			v1 := p0
-			_ = v1
-			v2 := p1
-			_ = v2
-			v3 := p2
-			_ = v3
-			var tmp4 any
-			{ // let
-				// let binding "cls"
-				tmp5 := aotExternalFn0(v1)
-				var v6 any = tmp5
-				_ = v6
-				// let binding "s"
-				var v7 any = v1
-				_ = v7
-				// let binding "f"
-				var v8 any = v2
-				_ = v8
-				// let binding "val"
-				var v9 any = v3
-				_ = v9
-				for {
-					var tmp10 any
-					{ // let
-						// let binding "temp__0__auto__"
-						tmp11 := lang.Seq(v7)
-						var v12 any = tmp11
-						_ = v12
-						var tmp13 any
-						if lang.IsTruthy(v12) {
-							var tmp14 any
-							{ // let
-								// let binding "s"
-								var v15 any = v12
-								_ = v15
-								var tmp16 any
-								tmp17 := aotExternalFn0(v15)
-								tmp18 := lang.Identical(tmp17, v6)
-								if tmp18 {
-									var tmp19 any
-									{ // let
-										// let binding "ret"
-										tmp20 := lang.First(v15)
-										tmp21 := lang.Apply2(v8, v9, tmp20)
-										var v22 any = tmp21
-										_ = v22
-										var tmp23 any
-										tmp24 := lang.IsReduced(v22)
-										if lang.IsTruthy(tmp24) {
-											tmp25 := lang.DerefValue(v22)
-											tmp23 = tmp25
-										} else {
-											var tmp26 any = v6
-											tmp28 := lang.Next(v15)
-											var tmp27 any = tmp28
-											var tmp29 any = v8
-											var tmp30 any = v22
-											v6 = tmp26
-											v7 = tmp27
-											v8 = tmp29
-											v9 = tmp30
-											continue
-										}
-										tmp19 = tmp23
-									} // end let
-									tmp16 = tmp19
-								} else {
-									tmp20 := aotDirectFn0(v15, v8, v9)
-									tmp16 = tmp20
-								}
-								tmp14 = tmp16
-							} // end let
-							tmp13 = tmp14
-						} else {
-							tmp13 = v9
-						}
-						tmp10 = tmp13
-					} // end let
-					tmp4 = tmp10
-					break
-				}
-			} // end let
-			return tmp4
-		})
-		closed8 = tmp0
-	}
 	// CollReduce
 	{
 		tmp0 := sym_CollReduce
 		var tmp3 lang.ArityFn
 		tmp3 = lang.NewArityFn(
 			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v4 := args[0]
+			lang.FnFunc1(func(p0 any) any {
+				v4 := p0
 				_ = v4
-				var v5 any = rest
+				tmp5 := aotExternalFn0(v4)
+				return tmp5
+			}),
+			lang.FnFunc2(func(p0, p1 any) any {
+				v4 := p0
+				_ = v4
+				v5 := p1
 				_ = v5
 				tmp6 := aotExternalFn0(v4)
 				return tmp6
 			}),
-			1,
+			lang.FnFunc3(func(p0, p1, p2 any) any {
+				v4 := p0
+				_ = v4
+				v5 := p1
+				_ = v5
+				v6 := p2
+				_ = v6
+				tmp7 := aotExternalFn0(v4)
+				return tmp7
+			}),
+			nil,
+			lang.NewVariadicFn(3, func(args []any, rest lang.ISeq) any {
+				v4 := args[0]
+				_ = v4
+				v5 := args[1]
+				_ = v5
+				v6 := args[2]
+				_ = v6
+				var v7 any = rest
+				_ = v7
+				tmp8 := aotExternalFn0(v4)
+				return tmp8
+			}),
+			3,
 		)
 		// MultiFn coll-reduce
 		tmp2 := lang.NewMultiFn("coll-reduce", tmp3, kw_default, lang.FindOrCreateNamespace(sym_clojure_DOT_core).FindInternedVar(sym_global_DASH_hierarchy))
@@ -732,19 +418,26 @@ func LoadNS() {
 		tmp4 = lang.NewArityFn(
 			nil,
 			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v5 := args[0]
+			lang.FnFunc2(func(p0, p1 any) any {
+				v5 := p0
 				_ = v5
-				var v6 any = rest
+				v6 := p1
 				_ = v6
-				tmp7 := lang.NewCons(v5, v6)
-				tmp8 := aotExternalFn1(closed0, tmp7)
-				return tmp8
+				tmp7 := lang.Apply0(v6)
+				return tmp7
 			}),
-			1,
+			lang.FnFunc3(func(p0, p1, p2 any) any {
+				v5 := p0
+				_ = v5
+				v6 := p1
+				_ = v6
+				v7 := p2
+				_ = v7
+				return v7
+			}),
+			nil,
+			nil,
+			0,
 		)
 		tmp2.AddMethod(nil, tmp4)
 		tmp5 := reflect.TypeOf((*lang.IReduceInit)(nil)).Elem()
@@ -752,19 +445,27 @@ func LoadNS() {
 		tmp6 = lang.NewArityFn(
 			nil,
 			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v7 := args[0]
+			lang.FnFunc2(func(p0, p1 any) any {
+				v7 := p0
 				_ = v7
-				var v8 any = rest
+				v8 := p1
 				_ = v8
-				tmp9 := lang.NewCons(v7, v8)
-				tmp10 := aotExternalFn1(closed1, tmp9)
+				tmp9 := v7.(interface{ Reduce(lang.IFn) any }).Reduce(lang.MustHostCast[lang.IFn](v8))
+				return tmp9
+			}),
+			lang.FnFunc3(func(p0, p1, p2 any) any {
+				v7 := p0
+				_ = v7
+				v8 := p1
+				_ = v8
+				v9 := p2
+				_ = v9
+				tmp10 := v7.(interface{ ReduceInit(lang.IFn, any) any }).ReduceInit(lang.MustHostCast[lang.IFn](v8), v9)
 				return tmp10
 			}),
-			1,
+			nil,
+			nil,
+			0,
 		)
 		tmp2.AddMethod(tmp5, tmp6)
 		tmp7 := reflect.TypeOf((*lang.LazySeq)(nil))
@@ -772,19 +473,27 @@ func LoadNS() {
 		tmp8 = lang.NewArityFn(
 			nil,
 			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v9 := args[0]
+			lang.FnFunc2(func(p0, p1 any) any {
+				v9 := p0
 				_ = v9
-				var v10 any = rest
+				v10 := p1
 				_ = v10
-				tmp11 := lang.NewCons(v9, v10)
-				tmp12 := aotExternalFn1(closed2, tmp11)
+				tmp11 := aotDirectFn3Arity2(v9, v10)
+				return tmp11
+			}),
+			lang.FnFunc3(func(p0, p1, p2 any) any {
+				v9 := p0
+				_ = v9
+				v10 := p1
+				_ = v10
+				v11 := p2
+				_ = v11
+				tmp12 := aotDirectFn3Arity3(v9, v10, v11)
 				return tmp12
 			}),
-			1,
+			nil,
+			nil,
+			0,
 		)
 		tmp2.AddMethod(tmp7, tmp8)
 		tmp9 := reflect.TypeOf((*lang.Vector)(nil))
@@ -792,19 +501,27 @@ func LoadNS() {
 		tmp10 = lang.NewArityFn(
 			nil,
 			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v11 := args[0]
+			lang.FnFunc2(func(p0, p1 any) any {
+				v11 := p0
 				_ = v11
-				var v12 any = rest
+				v12 := p1
 				_ = v12
-				tmp13 := lang.NewCons(v11, v12)
-				tmp14 := aotExternalFn1(closed3, tmp13)
+				tmp13 := aotDirectFn3Arity2(v11, v12)
+				return tmp13
+			}),
+			lang.FnFunc3(func(p0, p1, p2 any) any {
+				v11 := p0
+				_ = v11
+				v12 := p1
+				_ = v12
+				v13 := p2
+				_ = v13
+				tmp14 := aotDirectFn3Arity3(v11, v12, v13)
 				return tmp14
 			}),
-			1,
+			nil,
+			nil,
+			0,
 		)
 		tmp2.AddMethod(tmp9, tmp10)
 		tmp11 := reflect.TypeOf("")
@@ -812,19 +529,93 @@ func LoadNS() {
 		tmp12 = lang.NewArityFn(
 			nil,
 			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v13 := args[0]
+			lang.FnFunc2(func(p0, p1 any) any {
+				v13 := p0
 				_ = v13
-				var v14 any = rest
+				v14 := p1
 				_ = v14
-				tmp15 := lang.NewCons(v13, v14)
-				tmp16 := aotExternalFn1(closed4, tmp15)
+				var tmp15 any
+				{ // let
+					// let binding "temp__0__auto__"
+					tmp16 := lang.Seq(v13)
+					var v17 any = tmp16
+					_ = v17
+					var tmp18 any
+					if lang.IsTruthy(v17) {
+						var tmp19 any
+						{ // let
+							// let binding "s"
+							var v20 any = v17
+							_ = v20
+							var tmp21 any
+							{ // let
+								// let binding "temp__0__auto__"
+								tmp22 := lang.Next(v20)
+								var v23 any = tmp22
+								_ = v23
+								var tmp24 any
+								if lang.IsTruthy(v23) {
+									var tmp25 any
+									{ // let
+										// let binding "more"
+										var v26 any = v23
+										_ = v26
+										tmp27 := lang.First(v20)
+										tmp28 := v26.(interface{ ReduceInit(lang.IFn, any) any }).ReduceInit(lang.MustHostCast[lang.IFn](v14), tmp27)
+										tmp25 = tmp28
+									} // end let
+									tmp24 = tmp25
+								} else {
+									tmp26 := lang.First(v20)
+									tmp24 = tmp26
+								}
+								tmp21 = tmp24
+							} // end let
+							tmp19 = tmp21
+						} // end let
+						tmp18 = tmp19
+					} else {
+						tmp20 := lang.Apply0(v14)
+						tmp18 = tmp20
+					}
+					tmp15 = tmp18
+				} // end let
+				return tmp15
+			}),
+			lang.FnFunc3(func(p0, p1, p2 any) any {
+				v13 := p0
+				_ = v13
+				v14 := p1
+				_ = v14
+				v15 := p2
+				_ = v15
+				var tmp16 any
+				{ // let
+					// let binding "temp__0__auto__"
+					tmp17 := lang.Seq(v13)
+					var v18 any = tmp17
+					_ = v18
+					var tmp19 any
+					if lang.IsTruthy(v18) {
+						var tmp20 any
+						{ // let
+							// let binding "s"
+							var v21 any = v18
+							_ = v21
+							tmp22 := v21.(interface{ ReduceInit(lang.IFn, any) any }).ReduceInit(lang.MustHostCast[lang.IFn](v14), v15)
+							tmp20 = tmp22
+						} // end let
+						tmp19 = tmp20
+					} else {
+						tmp19 = v15
+					}
+					tmp16 = tmp19
+				} // end let
 				return tmp16
 			}),
-			1,
+			nil,
+			nil,
+			0,
 		)
 		tmp2.AddMethod(tmp11, tmp12)
 		tmp1 := lang.NewAtom(aotKeywordMapNew1(aotKeywordMapNew0(tmp2), true, lang.NewList(lang.NewList(sym_coll_DASH_reduce, lang.NewVector(sym_coll, sym_f), lang.NewVector(sym_coll, sym_f, sym_val)))))
@@ -839,45 +630,58 @@ func LoadNS() {
 		var tmp3 lang.ArityFn
 		tmp3 = lang.NewArityFn(
 			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v4 := args[0]
+			lang.FnFunc1(func(p0 any) any {
+				v4 := p0
 				_ = v4
-				var v5 any = rest
+				tmp5 := aotExternalFn0(v4)
+				return tmp5
+			}),
+			lang.FnFunc2(func(p0, p1 any) any {
+				v4 := p0
+				_ = v4
+				v5 := p1
 				_ = v5
 				tmp6 := aotExternalFn0(v4)
 				return tmp6
 			}),
-			1,
+			lang.FnFunc3(func(p0, p1, p2 any) any {
+				v4 := p0
+				_ = v4
+				v5 := p1
+				_ = v5
+				v6 := p2
+				_ = v6
+				tmp7 := aotExternalFn0(v4)
+				return tmp7
+			}),
+			nil,
+			lang.NewVariadicFn(3, func(args []any, rest lang.ISeq) any {
+				v4 := args[0]
+				_ = v4
+				v5 := args[1]
+				_ = v5
+				v6 := args[2]
+				_ = v6
+				var v7 any = rest
+				_ = v7
+				tmp8 := aotExternalFn0(v4)
+				return tmp8
+			}),
+			3,
 		)
 		// MultiFn datafy
 		tmp2 := lang.NewMultiFn("datafy", tmp3, kw_default, lang.FindOrCreateNamespace(sym_clojure_DOT_core).FindInternedVar(sym_global_DASH_hierarchy))
-		var tmp4 lang.ArityFn
-		tmp4 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v5 := args[0]
-				_ = v5
-				var v6 any = rest
-				_ = v6
-				tmp7 := lang.NewCons(v5, v6)
-				tmp8 := aotExternalFn1(closed5, tmp7)
-				return tmp8
-			}),
-			1,
-		)
+		var tmp4 lang.FnFunc1
+		tmp4 = lang.FnFunc1(func(p0 any) any {
+			v5 := p0
+			_ = v5
+			return nil
+		})
 		tmp2.AddMethod(nil, tmp4)
 		tmp1 := lang.NewAtom(aotKeywordMapNew1(aotKeywordMapNew2(tmp2), true, lang.NewList(lang.NewList(sym_datafy, lang.NewVector(sym_o), "return a representation of o as data (default identity)"))))
 		var_clojure_DOT_core_DOT_protocols_Datafiable = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_DOT_protocols_Datafiable.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "clojure/core/protocols.glj", kw_line, int(188), kw_column, int(14), kw_end_DASH_line, int(188), kw_end_DASH_column, int(23), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core_DOT_protocols))
+			return lang.NewMap(kw_file, "clojure/core/protocols.glj", kw_line, int(198), kw_column, int(14), kw_end_DASH_line, int(198), kw_end_DASH_column, int(23), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core_DOT_protocols))
 		}, false)
 	}
 	// IKVReduce
@@ -886,26 +690,51 @@ func LoadNS() {
 		var tmp3 lang.ArityFn
 		tmp3 = lang.NewArityFn(
 			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v4 := args[0]
+			lang.FnFunc1(func(p0 any) any {
+				v4 := p0
 				_ = v4
-				var v5 any = rest
+				tmp5 := aotExternalFn0(v4)
+				return tmp5
+			}),
+			lang.FnFunc2(func(p0, p1 any) any {
+				v4 := p0
+				_ = v4
+				v5 := p1
 				_ = v5
 				tmp6 := aotExternalFn0(v4)
 				return tmp6
 			}),
-			1,
+			lang.FnFunc3(func(p0, p1, p2 any) any {
+				v4 := p0
+				_ = v4
+				v5 := p1
+				_ = v5
+				v6 := p2
+				_ = v6
+				tmp7 := aotExternalFn0(v4)
+				return tmp7
+			}),
+			nil,
+			lang.NewVariadicFn(3, func(args []any, rest lang.ISeq) any {
+				v4 := args[0]
+				_ = v4
+				v5 := args[1]
+				_ = v5
+				v6 := args[2]
+				_ = v6
+				var v7 any = rest
+				_ = v7
+				tmp8 := aotExternalFn0(v4)
+				return tmp8
+			}),
+			3,
 		)
 		// MultiFn kv-reduce
 		tmp2 := lang.NewMultiFn("kv-reduce", tmp3, kw_default, lang.FindOrCreateNamespace(sym_clojure_DOT_core).FindInternedVar(sym_global_DASH_hierarchy))
 		tmp1 := lang.NewAtom(aotKeywordMapNew1(aotKeywordMapNew3(tmp2), true, lang.NewList(lang.NewList(sym_kv_DASH_reduce, lang.NewVector(sym_amap, sym_f, sym_init)))))
 		var_clojure_DOT_core_DOT_protocols_IKVReduce = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_DOT_protocols_IKVReduce.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "clojure/core/protocols.glj", kw_line, int(181), kw_column, int(14), kw_end_DASH_line, int(181), kw_end_DASH_column, int(22), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core_DOT_protocols))
+			return lang.NewMap(kw_file, "clojure/core/protocols.glj", kw_line, int(191), kw_column, int(14), kw_end_DASH_line, int(191), kw_end_DASH_column, int(22), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core_DOT_protocols))
 		}, false)
 	}
 	// InternalReduce
@@ -914,80 +743,215 @@ func LoadNS() {
 		var tmp3 lang.ArityFn
 		tmp3 = lang.NewArityFn(
 			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v4 := args[0]
+			lang.FnFunc1(func(p0 any) any {
+				v4 := p0
 				_ = v4
-				var v5 any = rest
+				tmp5 := aotExternalFn0(v4)
+				return tmp5
+			}),
+			lang.FnFunc2(func(p0, p1 any) any {
+				v4 := p0
+				_ = v4
+				v5 := p1
 				_ = v5
 				tmp6 := aotExternalFn0(v4)
 				return tmp6
 			}),
-			1,
+			lang.FnFunc3(func(p0, p1, p2 any) any {
+				v4 := p0
+				_ = v4
+				v5 := p1
+				_ = v5
+				v6 := p2
+				_ = v6
+				tmp7 := aotExternalFn0(v4)
+				return tmp7
+			}),
+			nil,
+			lang.NewVariadicFn(3, func(args []any, rest lang.ISeq) any {
+				v4 := args[0]
+				_ = v4
+				v5 := args[1]
+				_ = v5
+				v6 := args[2]
+				_ = v6
+				var v7 any = rest
+				_ = v7
+				tmp8 := aotExternalFn0(v4)
+				return tmp8
+			}),
+			3,
 		)
 		// MultiFn internal-reduce
 		tmp2 := lang.NewMultiFn("internal-reduce", tmp3, kw_default, lang.FindOrCreateNamespace(sym_clojure_DOT_core).FindInternedVar(sym_global_DASH_hierarchy))
-		var tmp4 lang.ArityFn
-		tmp4 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v5 := args[0]
-				_ = v5
-				var v6 any = rest
-				_ = v6
-				tmp7 := lang.NewCons(v5, v6)
-				tmp8 := aotExternalFn1(closed6, tmp7)
-				return tmp8
-			}),
-			1,
-		)
+		var tmp4 lang.FnFunc3
+		tmp4 = lang.FnFunc3(func(p0, p1, p2 any) any {
+			v5 := p0
+			_ = v5
+			v6 := p1
+			_ = v6
+			v7 := p2
+			_ = v7
+			return v7
+		})
 		tmp2.AddMethod(nil, tmp4)
 		tmp5 := reflect.TypeOf((*lang.IChunkedSeq)(nil)).Elem()
-		var tmp6 lang.ArityFn
-		tmp6 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v7 := args[0]
-				_ = v7
-				var v8 any = rest
-				_ = v8
-				tmp9 := lang.NewCons(v7, v8)
-				tmp10 := aotExternalFn1(closed7, tmp9)
-				return tmp10
-			}),
-			1,
-		)
+		var tmp6 lang.FnFunc3
+		tmp6 = lang.FnFunc3(func(p0, p1, p2 any) any {
+			v7 := p0
+			_ = v7
+			v8 := p1
+			_ = v8
+			v9 := p2
+			_ = v9
+		recur_loop_2865:
+			var tmp10 any
+			{ // let
+				// let binding "temp__0__auto__"
+				tmp11 := lang.Seq(v7)
+				var v12 any = tmp11
+				_ = v12
+				var tmp13 any
+				if lang.IsTruthy(v12) {
+					var tmp14 any
+					{ // let
+						// let binding "s"
+						var v15 any = v12
+						_ = v15
+						var tmp16 any
+						tmp17 := aotExternalFn4(v15)
+						if lang.IsTruthy(tmp17) {
+							var tmp18 any
+							{ // let
+								// let binding "ret"
+								tmp19 := aotExternalFn5(v15)
+								tmp20, _ := lang.FieldOrMethod(tmp19, "ReduceInit")
+								if reflect.TypeOf(tmp20).Kind() != reflect.Func {
+									panic(lang.NewIllegalArgumentError(fmt.Sprintf("ReduceInit is not a function")))
+								}
+								tmp21 := lang.Apply2(tmp20, v8, v9)
+								var v22 any = tmp21
+								_ = v22
+								var tmp23 any
+								tmp24 := lang.IsReduced(v22)
+								if lang.IsTruthy(tmp24) {
+									tmp25 := lang.DerefValue(v22)
+									tmp23 = tmp25
+								} else {
+									tmp27 := aotExternalFn7(v15)
+									var tmp26 any = tmp27
+									var tmp28 any = v8
+									var tmp29 any = v22
+									v7 = tmp26
+									v8 = tmp28
+									v9 = tmp29
+									goto recur_loop_2865
+								}
+								tmp18 = tmp23
+							} // end let
+							tmp16 = tmp18
+						} else {
+							tmp19 := aotDirectFn0(v15, v8, v9)
+							tmp16 = tmp19
+						}
+						tmp14 = tmp16
+					} // end let
+					tmp13 = tmp14
+				} else {
+					tmp13 = v9
+				}
+				tmp10 = tmp13
+			} // end let
+			return tmp10
+		})
 		tmp2.AddMethod(tmp5, tmp6)
 		tmp7 := reflect.TypeOf((*lang.Object)(nil)).Elem()
-		var tmp8 lang.ArityFn
-		tmp8 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v9 := args[0]
-				_ = v9
-				var v10 any = rest
-				_ = v10
-				tmp11 := lang.NewCons(v9, v10)
-				tmp12 := aotExternalFn1(closed8, tmp11)
-				return tmp12
-			}),
-			1,
-		)
+		var tmp8 lang.FnFunc3
+		tmp8 = lang.FnFunc3(func(p0, p1, p2 any) any {
+			v9 := p0
+			_ = v9
+			v10 := p1
+			_ = v10
+			v11 := p2
+			_ = v11
+			var tmp12 any
+			{ // let
+				// let binding "cls"
+				tmp13 := aotExternalFn0(v9)
+				var v14 any = tmp13
+				_ = v14
+				// let binding "s"
+				var v15 any = v9
+				_ = v15
+				// let binding "f"
+				var v16 any = v10
+				_ = v16
+				// let binding "val"
+				var v17 any = v11
+				_ = v17
+				for {
+					var tmp18 any
+					{ // let
+						// let binding "temp__0__auto__"
+						tmp19 := lang.Seq(v15)
+						var v20 any = tmp19
+						_ = v20
+						var tmp21 any
+						if lang.IsTruthy(v20) {
+							var tmp22 any
+							{ // let
+								// let binding "s"
+								var v23 any = v20
+								_ = v23
+								var tmp24 any
+								tmp25 := aotExternalFn0(v23)
+								tmp26 := lang.Identical(tmp25, v14)
+								if tmp26 {
+									var tmp27 any
+									{ // let
+										// let binding "ret"
+										tmp28 := lang.First(v23)
+										tmp29 := lang.Apply2(v16, v17, tmp28)
+										var v30 any = tmp29
+										_ = v30
+										var tmp31 any
+										tmp32 := lang.IsReduced(v30)
+										if lang.IsTruthy(tmp32) {
+											tmp33 := lang.DerefValue(v30)
+											tmp31 = tmp33
+										} else {
+											var tmp34 any = v14
+											tmp36 := lang.Next(v23)
+											var tmp35 any = tmp36
+											var tmp37 any = v16
+											var tmp38 any = v30
+											v14 = tmp34
+											v15 = tmp35
+											v16 = tmp37
+											v17 = tmp38
+											continue
+										}
+										tmp27 = tmp31
+									} // end let
+									tmp24 = tmp27
+								} else {
+									tmp28 := aotDirectFn0(v23, v16, v17)
+									tmp24 = tmp28
+								}
+								tmp22 = tmp24
+							} // end let
+							tmp21 = tmp22
+						} else {
+							tmp21 = v17
+						}
+						tmp18 = tmp21
+					} // end let
+					tmp12 = tmp18
+					break
+				}
+			} // end let
+			return tmp12
+		})
 		tmp2.AddMethod(tmp7, tmp8)
 		tmp1 := lang.NewAtom(aotKeywordMapNew1(aotKeywordMapNew4(tmp2), true, lang.NewList(lang.NewList(sym_internal_DASH_reduce, lang.NewVector(sym_seq, sym_f, sym_start)))))
 		var_clojure_DOT_core_DOT_protocols_InternalReduce = ns.InternWithValue(tmp0, tmp1, true)
@@ -1001,26 +965,51 @@ func LoadNS() {
 		var tmp3 lang.ArityFn
 		tmp3 = lang.NewArityFn(
 			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v4 := args[0]
+			lang.FnFunc1(func(p0 any) any {
+				v4 := p0
 				_ = v4
-				var v5 any = rest
+				tmp5 := aotExternalFn0(v4)
+				return tmp5
+			}),
+			lang.FnFunc2(func(p0, p1 any) any {
+				v4 := p0
+				_ = v4
+				v5 := p1
 				_ = v5
 				tmp6 := aotExternalFn0(v4)
 				return tmp6
 			}),
-			1,
+			lang.FnFunc3(func(p0, p1, p2 any) any {
+				v4 := p0
+				_ = v4
+				v5 := p1
+				_ = v5
+				v6 := p2
+				_ = v6
+				tmp7 := aotExternalFn0(v4)
+				return tmp7
+			}),
+			nil,
+			lang.NewVariadicFn(3, func(args []any, rest lang.ISeq) any {
+				v4 := args[0]
+				_ = v4
+				v5 := args[1]
+				_ = v5
+				v6 := args[2]
+				_ = v6
+				var v7 any = rest
+				_ = v7
+				tmp8 := aotExternalFn0(v4)
+				return tmp8
+			}),
+			3,
 		)
 		// MultiFn nav
 		tmp2 := lang.NewMultiFn("nav", tmp3, kw_default, lang.FindOrCreateNamespace(sym_clojure_DOT_core).FindInternedVar(sym_global_DASH_hierarchy))
 		tmp1 := lang.NewAtom(aotKeywordMapNew1(aotKeywordMapNew5(tmp2), true, lang.NewList(lang.NewList(sym_nav, lang.NewVector(sym_coll, sym_k, sym_v), "return (possibly transformed) v in the context of coll and k (a key/index or nil),\ndefaults to returning v."))))
 		var_clojure_DOT_core_DOT_protocols_Navigable = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_DOT_protocols_Navigable.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "clojure/core/protocols.glj", kw_line, int(200), kw_column, int(14), kw_end_DASH_line, int(200), kw_end_DASH_column, int(22), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core_DOT_protocols))
+			return lang.NewMap(kw_file, "clojure/core/protocols.glj", kw_line, int(210), kw_column, int(14), kw_end_DASH_line, int(210), kw_end_DASH_column, int(22), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core_DOT_protocols))
 		}, false)
 	}
 	// coll-reduce
@@ -1029,19 +1018,44 @@ func LoadNS() {
 		var tmp2 lang.ArityFn
 		tmp2 = lang.NewArityFn(
 			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v3 := args[0]
+			lang.FnFunc1(func(p0 any) any {
+				v3 := p0
 				_ = v3
-				var v4 any = rest
+				tmp4 := aotExternalFn0(v3)
+				return tmp4
+			}),
+			lang.FnFunc2(func(p0, p1 any) any {
+				v3 := p0
+				_ = v3
+				v4 := p1
 				_ = v4
 				tmp5 := aotExternalFn0(v3)
 				return tmp5
 			}),
-			1,
+			lang.FnFunc3(func(p0, p1, p2 any) any {
+				v3 := p0
+				_ = v3
+				v4 := p1
+				_ = v4
+				v5 := p2
+				_ = v5
+				tmp6 := aotExternalFn0(v3)
+				return tmp6
+			}),
+			nil,
+			lang.NewVariadicFn(3, func(args []any, rest lang.ISeq) any {
+				v3 := args[0]
+				_ = v3
+				v4 := args[1]
+				_ = v4
+				v5 := args[2]
+				_ = v5
+				var v6 any = rest
+				_ = v6
+				tmp7 := aotExternalFn0(v3)
+				return tmp7
+			}),
+			3,
 		)
 		// MultiFn coll-reduce
 		tmp1 := lang.NewMultiFn("coll-reduce", tmp2, kw_default, lang.FindOrCreateNamespace(sym_clojure_DOT_core).FindInternedVar(sym_global_DASH_hierarchy))
@@ -1049,19 +1063,26 @@ func LoadNS() {
 		tmp3 = lang.NewArityFn(
 			nil,
 			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v4 := args[0]
+			lang.FnFunc2(func(p0, p1 any) any {
+				v4 := p0
 				_ = v4
-				var v5 any = rest
+				v5 := p1
 				_ = v5
-				tmp6 := lang.NewCons(v4, v5)
-				tmp7 := aotExternalFn1(closed0, tmp6)
-				return tmp7
+				tmp6 := lang.Apply0(v5)
+				return tmp6
 			}),
-			1,
+			lang.FnFunc3(func(p0, p1, p2 any) any {
+				v4 := p0
+				_ = v4
+				v5 := p1
+				_ = v5
+				v6 := p2
+				_ = v6
+				return v6
+			}),
+			nil,
+			nil,
+			0,
 		)
 		tmp1.AddMethod(nil, tmp3)
 		tmp4 := reflect.TypeOf((*lang.IReduceInit)(nil)).Elem()
@@ -1069,19 +1090,27 @@ func LoadNS() {
 		tmp5 = lang.NewArityFn(
 			nil,
 			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v6 := args[0]
+			lang.FnFunc2(func(p0, p1 any) any {
+				v6 := p0
 				_ = v6
-				var v7 any = rest
+				v7 := p1
 				_ = v7
-				tmp8 := lang.NewCons(v6, v7)
-				tmp9 := aotExternalFn1(closed1, tmp8)
+				tmp8 := v6.(interface{ Reduce(lang.IFn) any }).Reduce(lang.MustHostCast[lang.IFn](v7))
+				return tmp8
+			}),
+			lang.FnFunc3(func(p0, p1, p2 any) any {
+				v6 := p0
+				_ = v6
+				v7 := p1
+				_ = v7
+				v8 := p2
+				_ = v8
+				tmp9 := v6.(interface{ ReduceInit(lang.IFn, any) any }).ReduceInit(lang.MustHostCast[lang.IFn](v7), v8)
 				return tmp9
 			}),
-			1,
+			nil,
+			nil,
+			0,
 		)
 		tmp1.AddMethod(tmp4, tmp5)
 		tmp6 := reflect.TypeOf((*lang.LazySeq)(nil))
@@ -1089,19 +1118,27 @@ func LoadNS() {
 		tmp7 = lang.NewArityFn(
 			nil,
 			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v8 := args[0]
+			lang.FnFunc2(func(p0, p1 any) any {
+				v8 := p0
 				_ = v8
-				var v9 any = rest
+				v9 := p1
 				_ = v9
-				tmp10 := lang.NewCons(v8, v9)
-				tmp11 := aotExternalFn1(closed2, tmp10)
+				tmp10 := aotDirectFn3Arity2(v8, v9)
+				return tmp10
+			}),
+			lang.FnFunc3(func(p0, p1, p2 any) any {
+				v8 := p0
+				_ = v8
+				v9 := p1
+				_ = v9
+				v10 := p2
+				_ = v10
+				tmp11 := aotDirectFn3Arity3(v8, v9, v10)
 				return tmp11
 			}),
-			1,
+			nil,
+			nil,
+			0,
 		)
 		tmp1.AddMethod(tmp6, tmp7)
 		tmp8 := reflect.TypeOf((*lang.Vector)(nil))
@@ -1109,19 +1146,27 @@ func LoadNS() {
 		tmp9 = lang.NewArityFn(
 			nil,
 			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v10 := args[0]
+			lang.FnFunc2(func(p0, p1 any) any {
+				v10 := p0
 				_ = v10
-				var v11 any = rest
+				v11 := p1
 				_ = v11
-				tmp12 := lang.NewCons(v10, v11)
-				tmp13 := aotExternalFn1(closed3, tmp12)
+				tmp12 := aotDirectFn3Arity2(v10, v11)
+				return tmp12
+			}),
+			lang.FnFunc3(func(p0, p1, p2 any) any {
+				v10 := p0
+				_ = v10
+				v11 := p1
+				_ = v11
+				v12 := p2
+				_ = v12
+				tmp13 := aotDirectFn3Arity3(v10, v11, v12)
 				return tmp13
 			}),
-			1,
+			nil,
+			nil,
+			0,
 		)
 		tmp1.AddMethod(tmp8, tmp9)
 		tmp10 := reflect.TypeOf("")
@@ -1129,19 +1174,93 @@ func LoadNS() {
 		tmp11 = lang.NewArityFn(
 			nil,
 			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v12 := args[0]
+			lang.FnFunc2(func(p0, p1 any) any {
+				v12 := p0
 				_ = v12
-				var v13 any = rest
+				v13 := p1
 				_ = v13
-				tmp14 := lang.NewCons(v12, v13)
-				tmp15 := aotExternalFn1(closed4, tmp14)
+				var tmp14 any
+				{ // let
+					// let binding "temp__0__auto__"
+					tmp15 := lang.Seq(v12)
+					var v16 any = tmp15
+					_ = v16
+					var tmp17 any
+					if lang.IsTruthy(v16) {
+						var tmp18 any
+						{ // let
+							// let binding "s"
+							var v19 any = v16
+							_ = v19
+							var tmp20 any
+							{ // let
+								// let binding "temp__0__auto__"
+								tmp21 := lang.Next(v19)
+								var v22 any = tmp21
+								_ = v22
+								var tmp23 any
+								if lang.IsTruthy(v22) {
+									var tmp24 any
+									{ // let
+										// let binding "more"
+										var v25 any = v22
+										_ = v25
+										tmp26 := lang.First(v19)
+										tmp27 := v25.(interface{ ReduceInit(lang.IFn, any) any }).ReduceInit(lang.MustHostCast[lang.IFn](v13), tmp26)
+										tmp24 = tmp27
+									} // end let
+									tmp23 = tmp24
+								} else {
+									tmp25 := lang.First(v19)
+									tmp23 = tmp25
+								}
+								tmp20 = tmp23
+							} // end let
+							tmp18 = tmp20
+						} // end let
+						tmp17 = tmp18
+					} else {
+						tmp19 := lang.Apply0(v13)
+						tmp17 = tmp19
+					}
+					tmp14 = tmp17
+				} // end let
+				return tmp14
+			}),
+			lang.FnFunc3(func(p0, p1, p2 any) any {
+				v12 := p0
+				_ = v12
+				v13 := p1
+				_ = v13
+				v14 := p2
+				_ = v14
+				var tmp15 any
+				{ // let
+					// let binding "temp__0__auto__"
+					tmp16 := lang.Seq(v12)
+					var v17 any = tmp16
+					_ = v17
+					var tmp18 any
+					if lang.IsTruthy(v17) {
+						var tmp19 any
+						{ // let
+							// let binding "s"
+							var v20 any = v17
+							_ = v20
+							tmp21 := v20.(interface{ ReduceInit(lang.IFn, any) any }).ReduceInit(lang.MustHostCast[lang.IFn](v13), v14)
+							tmp19 = tmp21
+						} // end let
+						tmp18 = tmp19
+					} else {
+						tmp18 = v14
+					}
+					tmp15 = tmp18
+				} // end let
 				return tmp15
 			}),
-			1,
+			nil,
+			nil,
+			0,
 		)
 		tmp1.AddMethod(tmp10, tmp11)
 		var_clojure_DOT_core_DOT_protocols_coll_DASH_reduce = ns.InternWithValue(tmp0, tmp1, true)
@@ -1155,44 +1274,57 @@ func LoadNS() {
 		var tmp2 lang.ArityFn
 		tmp2 = lang.NewArityFn(
 			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v3 := args[0]
+			lang.FnFunc1(func(p0 any) any {
+				v3 := p0
 				_ = v3
-				var v4 any = rest
+				tmp4 := aotExternalFn0(v3)
+				return tmp4
+			}),
+			lang.FnFunc2(func(p0, p1 any) any {
+				v3 := p0
+				_ = v3
+				v4 := p1
 				_ = v4
 				tmp5 := aotExternalFn0(v3)
 				return tmp5
 			}),
-			1,
+			lang.FnFunc3(func(p0, p1, p2 any) any {
+				v3 := p0
+				_ = v3
+				v4 := p1
+				_ = v4
+				v5 := p2
+				_ = v5
+				tmp6 := aotExternalFn0(v3)
+				return tmp6
+			}),
+			nil,
+			lang.NewVariadicFn(3, func(args []any, rest lang.ISeq) any {
+				v3 := args[0]
+				_ = v3
+				v4 := args[1]
+				_ = v4
+				v5 := args[2]
+				_ = v5
+				var v6 any = rest
+				_ = v6
+				tmp7 := aotExternalFn0(v3)
+				return tmp7
+			}),
+			3,
 		)
 		// MultiFn datafy
 		tmp1 := lang.NewMultiFn("datafy", tmp2, kw_default, lang.FindOrCreateNamespace(sym_clojure_DOT_core).FindInternedVar(sym_global_DASH_hierarchy))
-		var tmp3 lang.ArityFn
-		tmp3 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v4 := args[0]
-				_ = v4
-				var v5 any = rest
-				_ = v5
-				tmp6 := lang.NewCons(v4, v5)
-				tmp7 := aotExternalFn1(closed5, tmp6)
-				return tmp7
-			}),
-			1,
-		)
+		var tmp3 lang.FnFunc1
+		tmp3 = lang.FnFunc1(func(p0 any) any {
+			v4 := p0
+			_ = v4
+			return nil
+		})
 		tmp1.AddMethod(nil, tmp3)
 		var_clojure_DOT_core_DOT_protocols_datafy = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_DOT_protocols_datafy.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "clojure/core/protocols.glj", kw_line, int(191), kw_column, int(4), kw_end_DASH_line, int(191), kw_end_DASH_column, int(9), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core_DOT_protocols))
+			return lang.NewMap(kw_file, "clojure/core/protocols.glj", kw_line, int(201), kw_column, int(4), kw_end_DASH_line, int(201), kw_end_DASH_column, int(9), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core_DOT_protocols))
 		}, false)
 	}
 	// interface-or-naive-reduce
@@ -1229,80 +1361,215 @@ func LoadNS() {
 		var tmp2 lang.ArityFn
 		tmp2 = lang.NewArityFn(
 			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v3 := args[0]
+			lang.FnFunc1(func(p0 any) any {
+				v3 := p0
 				_ = v3
-				var v4 any = rest
+				tmp4 := aotExternalFn0(v3)
+				return tmp4
+			}),
+			lang.FnFunc2(func(p0, p1 any) any {
+				v3 := p0
+				_ = v3
+				v4 := p1
 				_ = v4
 				tmp5 := aotExternalFn0(v3)
 				return tmp5
 			}),
-			1,
+			lang.FnFunc3(func(p0, p1, p2 any) any {
+				v3 := p0
+				_ = v3
+				v4 := p1
+				_ = v4
+				v5 := p2
+				_ = v5
+				tmp6 := aotExternalFn0(v3)
+				return tmp6
+			}),
+			nil,
+			lang.NewVariadicFn(3, func(args []any, rest lang.ISeq) any {
+				v3 := args[0]
+				_ = v3
+				v4 := args[1]
+				_ = v4
+				v5 := args[2]
+				_ = v5
+				var v6 any = rest
+				_ = v6
+				tmp7 := aotExternalFn0(v3)
+				return tmp7
+			}),
+			3,
 		)
 		// MultiFn internal-reduce
 		tmp1 := lang.NewMultiFn("internal-reduce", tmp2, kw_default, lang.FindOrCreateNamespace(sym_clojure_DOT_core).FindInternedVar(sym_global_DASH_hierarchy))
-		var tmp3 lang.ArityFn
-		tmp3 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v4 := args[0]
-				_ = v4
-				var v5 any = rest
-				_ = v5
-				tmp6 := lang.NewCons(v4, v5)
-				tmp7 := aotExternalFn1(closed6, tmp6)
-				return tmp7
-			}),
-			1,
-		)
+		var tmp3 lang.FnFunc3
+		tmp3 = lang.FnFunc3(func(p0, p1, p2 any) any {
+			v4 := p0
+			_ = v4
+			v5 := p1
+			_ = v5
+			v6 := p2
+			_ = v6
+			return v6
+		})
 		tmp1.AddMethod(nil, tmp3)
 		tmp4 := reflect.TypeOf((*lang.IChunkedSeq)(nil)).Elem()
-		var tmp5 lang.ArityFn
-		tmp5 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v6 := args[0]
-				_ = v6
-				var v7 any = rest
-				_ = v7
-				tmp8 := lang.NewCons(v6, v7)
-				tmp9 := aotExternalFn1(closed7, tmp8)
-				return tmp9
-			}),
-			1,
-		)
+		var tmp5 lang.FnFunc3
+		tmp5 = lang.FnFunc3(func(p0, p1, p2 any) any {
+			v6 := p0
+			_ = v6
+			v7 := p1
+			_ = v7
+			v8 := p2
+			_ = v8
+		recur_loop_2865:
+			var tmp9 any
+			{ // let
+				// let binding "temp__0__auto__"
+				tmp10 := lang.Seq(v6)
+				var v11 any = tmp10
+				_ = v11
+				var tmp12 any
+				if lang.IsTruthy(v11) {
+					var tmp13 any
+					{ // let
+						// let binding "s"
+						var v14 any = v11
+						_ = v14
+						var tmp15 any
+						tmp16 := aotExternalFn4(v14)
+						if lang.IsTruthy(tmp16) {
+							var tmp17 any
+							{ // let
+								// let binding "ret"
+								tmp18 := aotExternalFn5(v14)
+								tmp19, _ := lang.FieldOrMethod(tmp18, "ReduceInit")
+								if reflect.TypeOf(tmp19).Kind() != reflect.Func {
+									panic(lang.NewIllegalArgumentError(fmt.Sprintf("ReduceInit is not a function")))
+								}
+								tmp20 := lang.Apply2(tmp19, v7, v8)
+								var v21 any = tmp20
+								_ = v21
+								var tmp22 any
+								tmp23 := lang.IsReduced(v21)
+								if lang.IsTruthy(tmp23) {
+									tmp24 := lang.DerefValue(v21)
+									tmp22 = tmp24
+								} else {
+									tmp26 := aotExternalFn7(v14)
+									var tmp25 any = tmp26
+									var tmp27 any = v7
+									var tmp28 any = v21
+									v6 = tmp25
+									v7 = tmp27
+									v8 = tmp28
+									goto recur_loop_2865
+								}
+								tmp17 = tmp22
+							} // end let
+							tmp15 = tmp17
+						} else {
+							tmp18 := aotDirectFn0(v14, v7, v8)
+							tmp15 = tmp18
+						}
+						tmp13 = tmp15
+					} // end let
+					tmp12 = tmp13
+				} else {
+					tmp12 = v8
+				}
+				tmp9 = tmp12
+			} // end let
+			return tmp9
+		})
 		tmp1.AddMethod(tmp4, tmp5)
 		tmp6 := reflect.TypeOf((*lang.Object)(nil)).Elem()
-		var tmp7 lang.ArityFn
-		tmp7 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v8 := args[0]
-				_ = v8
-				var v9 any = rest
-				_ = v9
-				tmp10 := lang.NewCons(v8, v9)
-				tmp11 := aotExternalFn1(closed8, tmp10)
-				return tmp11
-			}),
-			1,
-		)
+		var tmp7 lang.FnFunc3
+		tmp7 = lang.FnFunc3(func(p0, p1, p2 any) any {
+			v8 := p0
+			_ = v8
+			v9 := p1
+			_ = v9
+			v10 := p2
+			_ = v10
+			var tmp11 any
+			{ // let
+				// let binding "cls"
+				tmp12 := aotExternalFn0(v8)
+				var v13 any = tmp12
+				_ = v13
+				// let binding "s"
+				var v14 any = v8
+				_ = v14
+				// let binding "f"
+				var v15 any = v9
+				_ = v15
+				// let binding "val"
+				var v16 any = v10
+				_ = v16
+				for {
+					var tmp17 any
+					{ // let
+						// let binding "temp__0__auto__"
+						tmp18 := lang.Seq(v14)
+						var v19 any = tmp18
+						_ = v19
+						var tmp20 any
+						if lang.IsTruthy(v19) {
+							var tmp21 any
+							{ // let
+								// let binding "s"
+								var v22 any = v19
+								_ = v22
+								var tmp23 any
+								tmp24 := aotExternalFn0(v22)
+								tmp25 := lang.Identical(tmp24, v13)
+								if tmp25 {
+									var tmp26 any
+									{ // let
+										// let binding "ret"
+										tmp27 := lang.First(v22)
+										tmp28 := lang.Apply2(v15, v16, tmp27)
+										var v29 any = tmp28
+										_ = v29
+										var tmp30 any
+										tmp31 := lang.IsReduced(v29)
+										if lang.IsTruthy(tmp31) {
+											tmp32 := lang.DerefValue(v29)
+											tmp30 = tmp32
+										} else {
+											var tmp33 any = v13
+											tmp35 := lang.Next(v22)
+											var tmp34 any = tmp35
+											var tmp36 any = v15
+											var tmp37 any = v29
+											v13 = tmp33
+											v14 = tmp34
+											v15 = tmp36
+											v16 = tmp37
+											continue
+										}
+										tmp26 = tmp30
+									} // end let
+									tmp23 = tmp26
+								} else {
+									tmp27 := aotDirectFn0(v22, v15, v16)
+									tmp23 = tmp27
+								}
+								tmp21 = tmp23
+							} // end let
+							tmp20 = tmp21
+						} else {
+							tmp20 = v16
+						}
+						tmp17 = tmp20
+					} // end let
+					tmp11 = tmp17
+					break
+				}
+			} // end let
+			return tmp11
+		})
 		tmp1.AddMethod(tmp6, tmp7)
 		var_clojure_DOT_core_DOT_protocols_internal_DASH_reduce = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_DOT_protocols_internal_DASH_reduce.SetMetaLazyMacro(func() lang.IPersistentMap {
@@ -1527,25 +1794,50 @@ func LoadNS() {
 		var tmp2 lang.ArityFn
 		tmp2 = lang.NewArityFn(
 			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v3 := args[0]
+			lang.FnFunc1(func(p0 any) any {
+				v3 := p0
 				_ = v3
-				var v4 any = rest
+				tmp4 := aotExternalFn0(v3)
+				return tmp4
+			}),
+			lang.FnFunc2(func(p0, p1 any) any {
+				v3 := p0
+				_ = v3
+				v4 := p1
 				_ = v4
 				tmp5 := aotExternalFn0(v3)
 				return tmp5
 			}),
-			1,
+			lang.FnFunc3(func(p0, p1, p2 any) any {
+				v3 := p0
+				_ = v3
+				v4 := p1
+				_ = v4
+				v5 := p2
+				_ = v5
+				tmp6 := aotExternalFn0(v3)
+				return tmp6
+			}),
+			nil,
+			lang.NewVariadicFn(3, func(args []any, rest lang.ISeq) any {
+				v3 := args[0]
+				_ = v3
+				v4 := args[1]
+				_ = v4
+				v5 := args[2]
+				_ = v5
+				var v6 any = rest
+				_ = v6
+				tmp7 := aotExternalFn0(v3)
+				return tmp7
+			}),
+			3,
 		)
 		// MultiFn kv-reduce
 		tmp1 := lang.NewMultiFn("kv-reduce", tmp2, kw_default, lang.FindOrCreateNamespace(sym_clojure_DOT_core).FindInternedVar(sym_global_DASH_hierarchy))
 		var_clojure_DOT_core_DOT_protocols_kv_DASH_reduce = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_DOT_protocols_kv_DASH_reduce.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "clojure/core/protocols.glj", kw_line, int(186), kw_column, int(4), kw_end_DASH_line, int(186), kw_end_DASH_column, int(12), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core_DOT_protocols))
+			return lang.NewMap(kw_file, "clojure/core/protocols.glj", kw_line, int(196), kw_column, int(4), kw_end_DASH_line, int(196), kw_end_DASH_column, int(12), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core_DOT_protocols))
 		}, false)
 	}
 	// naive-seq-reduce
@@ -1615,25 +1907,50 @@ func LoadNS() {
 		var tmp2 lang.ArityFn
 		tmp2 = lang.NewArityFn(
 			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v3 := args[0]
+			lang.FnFunc1(func(p0 any) any {
+				v3 := p0
 				_ = v3
-				var v4 any = rest
+				tmp4 := aotExternalFn0(v3)
+				return tmp4
+			}),
+			lang.FnFunc2(func(p0, p1 any) any {
+				v3 := p0
+				_ = v3
+				v4 := p1
 				_ = v4
 				tmp5 := aotExternalFn0(v3)
 				return tmp5
 			}),
-			1,
+			lang.FnFunc3(func(p0, p1, p2 any) any {
+				v3 := p0
+				_ = v3
+				v4 := p1
+				_ = v4
+				v5 := p2
+				_ = v5
+				tmp6 := aotExternalFn0(v3)
+				return tmp6
+			}),
+			nil,
+			lang.NewVariadicFn(3, func(args []any, rest lang.ISeq) any {
+				v3 := args[0]
+				_ = v3
+				v4 := args[1]
+				_ = v4
+				v5 := args[2]
+				_ = v5
+				var v6 any = rest
+				_ = v6
+				tmp7 := aotExternalFn0(v3)
+				return tmp7
+			}),
+			3,
 		)
 		// MultiFn nav
 		tmp1 := lang.NewMultiFn("nav", tmp2, kw_default, lang.FindOrCreateNamespace(sym_clojure_DOT_core).FindInternedVar(sym_global_DASH_hierarchy))
 		var_clojure_DOT_core_DOT_protocols_nav = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_DOT_protocols_nav.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "clojure/core/protocols.glj", kw_line, int(203), kw_column, int(4), kw_end_DASH_line, int(203), kw_end_DASH_column, int(6), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core_DOT_protocols))
+			return lang.NewMap(kw_file, "clojure/core/protocols.glj", kw_line, int(213), kw_column, int(4), kw_end_DASH_line, int(213), kw_end_DASH_column, int(6), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core_DOT_protocols))
 		}, false)
 	}
 	// seq-reduce

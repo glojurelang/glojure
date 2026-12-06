@@ -7,9 +7,9 @@ import (
 	lang "github.com/glojurelang/glojure/pkg/lang"
 	runtime "github.com/glojurelang/glojure/pkg/runtime"
 	ast4 "go/ast"
-	parser5 "go/parser"
+	parser6 "go/parser"
 	reflect "reflect"
-	strconv6 "strconv"
+	strconv5 "strconv"
 	atomic "sync/atomic"
 )
 
@@ -224,12 +224,12 @@ func LoadNS() {
 	// var glojure.go.types/struct-field
 	var_glojure_DOT_go_DOT_types_struct_DASH_field := lang.InternVarName(sym_glojure_DOT_go_DOT_types, sym_struct_DASH_field)
 	aotExternalFn0 := aotLinkFn1(var_clojure_DOT_core_class)
-	aotExternalFn1 := aotLinkFn2(var_clojure_DOT_core_apply)
-	aotExternalFn10 := aotLinkFn1(var_clojure_DOT_core_last)
-	aotExternalFn12 := aotLinkFn2(var_clojure_DOT_core_concat)
-	aotExternalFn13 := aotLinkFn1(var_clojure_DOT_core_butlast)
-	aotExternalFn8 := aotLinkFn2(var_clojure_DOT_core_map)
-	aotExternalFn9 := aotLinkFn2(var_clojure_DOT_core_repeat)
+	aotExternalFn10 := aotLinkFn1(var_clojure_DOT_core_butlast)
+	aotExternalFn3 := aotLinkFn2(var_clojure_DOT_core_apply)
+	aotExternalFn4 := aotLinkFn2(var_clojure_DOT_core_map)
+	aotExternalFn5 := aotLinkFn2(var_clojure_DOT_core_repeat)
+	aotExternalFn6 := aotLinkFn1(var_clojure_DOT_core_last)
+	aotExternalFn9 := aotLinkFn2(var_clojure_DOT_core_concat)
 	// reference fmt to avoid unused import error
 	_ = fmt.Printf
 	// reference reflect to avoid unused import error
@@ -312,49 +312,620 @@ func LoadNS() {
 			"throw-if",
 		})
 	}
-	var closed0 any
-	var closed1 any
-	var closed2 any
-	var closed3 any
-	var closed4 any
-	var closed5 any
+	// AstType
 	{
-		var tmp0 lang.FnFunc1
-		tmp0 = lang.FnFunc1(func(p0 any) any {
-			v1 := p0
-			_ = v1
-			var tmp2 any
+		tmp0 := sym_AstType
+		var tmp3 lang.ArityFn
+		tmp3 = lang.NewArityFn(
+			nil,
+			lang.FnFunc1(func(p0 any) any {
+				v4 := p0
+				_ = v4
+				tmp5 := aotExternalFn0(v4)
+				return tmp5
+			}),
+			lang.FnFunc2(func(p0, p1 any) any {
+				v4 := p0
+				_ = v4
+				v5 := p1
+				_ = v5
+				tmp6 := aotExternalFn0(v4)
+				return tmp6
+			}),
+			lang.FnFunc3(func(p0, p1, p2 any) any {
+				v4 := p0
+				_ = v4
+				v5 := p1
+				_ = v5
+				v6 := p2
+				_ = v6
+				tmp7 := aotExternalFn0(v4)
+				return tmp7
+			}),
+			nil,
+			lang.NewVariadicFn(3, func(args []any, rest lang.ISeq) any {
+				v4 := args[0]
+				_ = v4
+				v5 := args[1]
+				_ = v5
+				v6 := args[2]
+				_ = v6
+				var v7 any = rest
+				_ = v7
+				tmp8 := aotExternalFn0(v4)
+				return tmp8
+			}),
+			3,
+		)
+		// MultiFn ast->type
+		tmp2 := lang.NewMultiFn("ast->type", tmp3, kw_default, lang.FindOrCreateNamespace(sym_clojure_DOT_core).FindInternedVar(sym_global_DASH_hierarchy))
+		tmp4 := reflect.TypeOf((*ast4.Ident)(nil))
+		var tmp5 lang.FnFunc1
+		tmp5 = lang.FnFunc1(func(p0 any) any {
+			v6 := p0
+			_ = v6
+			var tmp7 any
 			{ // let
 				// let binding "name"
-				tmp3, ok := lang.FieldOrMethod(v1, "Name")
+				tmp8, ok := lang.FieldOrMethod(v6, "Name")
 				if !ok {
-					panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v1, "Name")))
+					panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v6, "Name")))
 				}
-				var tmp4 any
-				switch reflect.TypeOf(tmp3).Kind() {
+				var tmp9 any
+				switch reflect.TypeOf(tmp8).Kind() {
 				case reflect.Func:
-					tmp4 = lang.Apply(tmp3, nil)
+					tmp9 = lang.Apply(tmp8, nil)
 				default:
-					tmp4 = tmp3
+					tmp9 = tmp8
 				}
-				var v5 any = tmp4
-				_ = v5
+				var v10 any = tmp9
+				_ = v10
 				// let binding "typ"
-				tmp6 := runtime.RT.Get(lang.BuiltinTypes, v5)
-				var v7 any = tmp6
-				_ = v7
-				var tmp8 any
-				if lang.IsTruthy(v7) {
+				tmp11 := runtime.RT.Get(lang.BuiltinTypes, v10)
+				var v12 any = tmp11
+				_ = v12
+				var tmp13 any
+				if lang.IsTruthy(v12) {
 				} else {
-					tmp9 := lang.Apply2(fmt.Errorf, "unknown type %s", v5)
-					panic(tmp9)
+					tmp14 := lang.Apply2(fmt.Errorf, "unknown type %s", v10)
+					panic(tmp14)
 				}
-				_ = tmp8
-				tmp2 = v7
+				_ = tmp13
+				tmp7 = v12
 			} // end let
-			return tmp2
+			return tmp7
 		})
-		closed0 = tmp0
+		tmp2.AddMethod(tmp4, tmp5)
+		tmp6 := reflect.TypeOf((*ast4.ArrayType)(nil))
+		var tmp7 lang.FnFunc1
+		tmp7 = lang.FnFunc1(func(p0 any) any {
+			v8 := p0
+			_ = v8
+			var tmp9 any
+			{ // let
+				// let binding "len"
+				tmp10, ok := lang.FieldOrMethod(v8, "Len")
+				if !ok {
+					panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v8, "Len")))
+				}
+				var tmp11 any
+				switch reflect.TypeOf(tmp10).Kind() {
+				case reflect.Func:
+					tmp11 = lang.Apply(tmp10, nil)
+				default:
+					tmp11 = tmp10
+				}
+				var v12 any = tmp11
+				_ = v12
+				// let binding "elt"
+				tmp13 := checkDerefVar(var_glojure_DOT_go_DOT_types_ast_DASH__GT_type)
+				tmp14, ok := lang.FieldOrMethod(v8, "Elt")
+				if !ok {
+					panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v8, "Elt")))
+				}
+				var tmp15 any
+				switch reflect.TypeOf(tmp14).Kind() {
+				case reflect.Func:
+					tmp15 = lang.Apply(tmp14, nil)
+				default:
+					tmp15 = tmp14
+				}
+				tmp16 := lang.Apply1(tmp13, tmp15)
+				var v17 any = tmp16
+				_ = v17
+				var tmp18 any
+				if lang.IsTruthy(v12) {
+					tmp19, ok := lang.FieldOrMethod(v12, "Value")
+					if !ok {
+						panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v12, "Value")))
+					}
+					var tmp20 any
+					switch reflect.TypeOf(tmp19).Kind() {
+					case reflect.Func:
+						tmp20 = lang.Apply(tmp19, nil)
+					default:
+						tmp20 = tmp19
+					}
+					tmp21 := lang.Apply1(strconv5.Atoi, tmp20)
+					tmp22 := lang.First(tmp21)
+					tmp23 := lang.Apply2(builtin_array_DASH_of, tmp22, v17)
+					tmp18 = tmp23
+				} else {
+					tmp24 := lang.Apply1(builtin_slice_DASH_of, v17)
+					tmp18 = tmp24
+				}
+				tmp9 = tmp18
+			} // end let
+			return tmp9
+		})
+		tmp2.AddMethod(tmp6, tmp7)
+		tmp8 := reflect.TypeOf((*ast4.MapType)(nil))
+		var tmp9 lang.FnFunc1
+		tmp9 = lang.FnFunc1(func(p0 any) any {
+			v10 := p0
+			_ = v10
+			tmp11 := checkDerefVar(var_glojure_DOT_go_DOT_types_ast_DASH__GT_type)
+			tmp12, ok := lang.FieldOrMethod(v10, "Key")
+			if !ok {
+				panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v10, "Key")))
+			}
+			var tmp13 any
+			switch reflect.TypeOf(tmp12).Kind() {
+			case reflect.Func:
+				tmp13 = lang.Apply(tmp12, nil)
+			default:
+				tmp13 = tmp12
+			}
+			tmp14 := lang.Apply1(tmp11, tmp13)
+			tmp15 := checkDerefVar(var_glojure_DOT_go_DOT_types_ast_DASH__GT_type)
+			tmp16, ok := lang.FieldOrMethod(v10, "Value")
+			if !ok {
+				panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v10, "Value")))
+			}
+			var tmp17 any
+			switch reflect.TypeOf(tmp16).Kind() {
+			case reflect.Func:
+				tmp17 = lang.Apply(tmp16, nil)
+			default:
+				tmp17 = tmp16
+			}
+			tmp18 := lang.Apply1(tmp15, tmp17)
+			tmp19 := lang.Apply2(builtin_map_DASH_of, tmp14, tmp18)
+			return tmp19
+		})
+		tmp2.AddMethod(tmp8, tmp9)
+		tmp10 := reflect.TypeOf((*ast4.ChanType)(nil))
+		var tmp11 lang.FnFunc1
+		tmp11 = lang.FnFunc1(func(p0 any) any {
+			v12 := p0
+			_ = v12
+			var tmp13 any
+			{ // let
+				// let binding "dir"
+				tmp14, ok := lang.FieldOrMethod(v12, "Dir")
+				if !ok {
+					panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v12, "Dir")))
+				}
+				var tmp15 any
+				switch reflect.TypeOf(tmp14).Kind() {
+				case reflect.Func:
+					tmp15 = lang.Apply(tmp14, nil)
+				default:
+					tmp15 = tmp14
+				}
+				var v16 any = tmp15
+				_ = v16
+				// let binding "ctor"
+				var tmp17 any
+				tmp18 := lang.Equals(v16, ast4.SEND)
+				if tmp18 {
+					tmp17 = builtin_chan_LT__DASH__DASH_of
+				} else {
+					var tmp19 any
+					tmp20 := lang.Equals(v16, ast4.RECV)
+					if tmp20 {
+						tmp19 = builtin__LT__DASH_chan_DASH_of
+					} else {
+						tmp19 = builtin_chan_DASH_of
+					}
+					tmp17 = tmp19
+				}
+				var v21 any = tmp17
+				_ = v21
+				tmp22 := checkDerefVar(var_glojure_DOT_go_DOT_types_ast_DASH__GT_type)
+				tmp23, ok := lang.FieldOrMethod(v12, "Value")
+				if !ok {
+					panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v12, "Value")))
+				}
+				var tmp24 any
+				switch reflect.TypeOf(tmp23).Kind() {
+				case reflect.Func:
+					tmp24 = lang.Apply(tmp23, nil)
+				default:
+					tmp24 = tmp23
+				}
+				tmp25 := lang.Apply1(tmp22, tmp24)
+				tmp26 := lang.Apply1(v21, tmp25)
+				tmp13 = tmp26
+			} // end let
+			return tmp13
+		})
+		tmp2.AddMethod(tmp10, tmp11)
+		tmp12 := reflect.TypeOf((*ast4.FuncType)(nil))
+		var tmp13 lang.FnFunc1
+		tmp13 = lang.FnFunc1(func(p0 any) any {
+			v14 := p0
+			_ = v14
+			var tmp15 any
+			{ // let
+				// let binding "pl"
+				var tmp16 any
+				{ // let
+					// let binding "or__0__auto__"
+					tmp17, ok := lang.FieldOrMethod(v14, "Params")
+					if !ok {
+						panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v14, "Params")))
+					}
+					var tmp18 any
+					switch reflect.TypeOf(tmp17).Kind() {
+					case reflect.Func:
+						tmp18 = lang.Apply(tmp17, nil)
+					default:
+						tmp18 = tmp17
+					}
+					var v19 any = tmp18
+					_ = v19
+					var tmp20 any
+					if lang.IsTruthy(v19) {
+						tmp20 = v19
+					} else {
+					}
+					tmp16 = tmp20
+				} // end let
+				var v17 any = tmp16
+				_ = v17
+				// let binding "params"
+				var tmp18 any
+				{ // let
+					// let binding "and__0__auto__"
+					var v19 any = v17
+					_ = v19
+					var tmp20 any
+					if lang.IsTruthy(v19) {
+						tmp21 := checkDerefVar(var_clojure_DOT_core_concat)
+						var tmp22 lang.FnFunc1
+						tmp22 = lang.FnFunc1(func(p0 any) any {
+							v23 := p0
+							_ = v23
+							tmp24, ok := lang.FieldOrMethod(v23, "Names")
+							if !ok {
+								panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v23, "Names")))
+							}
+							var tmp25 any
+							switch reflect.TypeOf(tmp24).Kind() {
+							case reflect.Func:
+								tmp25 = lang.Apply(tmp24, nil)
+							default:
+								tmp25 = tmp24
+							}
+							tmp26 := lang.Apply1(builtin_len, tmp25)
+							tmp27 := lang.Numbers.Max(int64(1), tmp26)
+							tmp28, ok := lang.FieldOrMethod(v23, "Type")
+							if !ok {
+								panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v23, "Type")))
+							}
+							var tmp29 any
+							switch reflect.TypeOf(tmp28).Kind() {
+							case reflect.Func:
+								tmp29 = lang.Apply(tmp28, nil)
+							default:
+								tmp29 = tmp28
+							}
+							tmp30 := aotExternalFn5(tmp27, tmp29)
+							return tmp30
+						})
+						tmp23, ok := lang.FieldOrMethod(v17, "List")
+						if !ok {
+							panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v17, "List")))
+						}
+						var tmp24 any
+						switch reflect.TypeOf(tmp23).Kind() {
+						case reflect.Func:
+							tmp24 = lang.Apply(tmp23, nil)
+						default:
+							tmp24 = tmp23
+						}
+						tmp25 := aotExternalFn4(tmp22, tmp24)
+						tmp26 := aotExternalFn3(tmp21, tmp25)
+						tmp20 = tmp26
+					} else {
+						tmp20 = v19
+					}
+					tmp18 = tmp20
+				} // end let
+				var v19 any = tmp18
+				_ = v19
+				// let binding "last-param"
+				tmp20 := aotExternalFn6(v19)
+				var v21 any = tmp20
+				_ = v21
+				// let binding "variadic"
+				tmp22 := lang.IsInstance[*ast4.Ellipsis](v21)
+				var v23 any = tmp22
+				_ = v23
+				// let binding "params"
+				var tmp24 any
+				tmp25 := !lang.IsTruthy(v23)
+				if tmp25 {
+					tmp26 := checkDerefVar(var_glojure_DOT_go_DOT_types_ast_DASH__GT_type)
+					tmp27 := aotExternalFn4(tmp26, v19)
+					tmp24 = tmp27
+				} else {
+					tmp28 := checkDerefVar(var_glojure_DOT_go_DOT_types_ast_DASH__GT_type)
+					tmp29 := aotExternalFn10(v19)
+					tmp30 := aotExternalFn4(tmp28, tmp29)
+					tmp31 := checkDerefVar(var_glojure_DOT_go_DOT_types_ast_DASH__GT_type)
+					tmp32, ok := lang.FieldOrMethod(v21, "Elt")
+					if !ok {
+						panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v21, "Elt")))
+					}
+					var tmp33 any
+					switch reflect.TypeOf(tmp32).Kind() {
+					case reflect.Func:
+						tmp33 = lang.Apply(tmp32, nil)
+					default:
+						tmp33 = tmp32
+					}
+					tmp34 := lang.Apply1(tmp31, tmp33)
+					tmp35 := lang.Apply1(builtin_slice_DASH_of, tmp34)
+					tmp36 := lang.NewVector(tmp35)
+					tmp37 := aotExternalFn9(tmp30, tmp36)
+					tmp24 = tmp37
+				}
+				var v38 any = tmp24
+				_ = v38
+				// let binding "rl"
+				var tmp39 any
+				{ // let
+					// let binding "or__0__auto__"
+					tmp40, ok := lang.FieldOrMethod(v14, "Results")
+					if !ok {
+						panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v14, "Results")))
+					}
+					var tmp41 any
+					switch reflect.TypeOf(tmp40).Kind() {
+					case reflect.Func:
+						tmp41 = lang.Apply(tmp40, nil)
+					default:
+						tmp41 = tmp40
+					}
+					var v42 any = tmp41
+					_ = v42
+					var tmp43 any
+					if lang.IsTruthy(v42) {
+						tmp43 = v42
+					} else {
+					}
+					tmp39 = tmp43
+				} // end let
+				var v40 any = tmp39
+				_ = v40
+				// let binding "results"
+				var tmp41 any
+				{ // let
+					// let binding "and__0__auto__"
+					var v42 any = v40
+					_ = v42
+					var tmp43 any
+					if lang.IsTruthy(v42) {
+						tmp44 := checkDerefVar(var_glojure_DOT_go_DOT_types_ast_DASH__GT_type)
+						tmp45 := checkDerefVar(var_clojure_DOT_core_concat)
+						var tmp46 lang.FnFunc1
+						tmp46 = lang.FnFunc1(func(p0 any) any {
+							v47 := p0
+							_ = v47
+							tmp48, ok := lang.FieldOrMethod(v47, "Names")
+							if !ok {
+								panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v47, "Names")))
+							}
+							var tmp49 any
+							switch reflect.TypeOf(tmp48).Kind() {
+							case reflect.Func:
+								tmp49 = lang.Apply(tmp48, nil)
+							default:
+								tmp49 = tmp48
+							}
+							tmp50 := lang.Apply1(builtin_len, tmp49)
+							tmp51 := lang.Numbers.Max(int64(1), tmp50)
+							tmp52, ok := lang.FieldOrMethod(v47, "Type")
+							if !ok {
+								panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v47, "Type")))
+							}
+							var tmp53 any
+							switch reflect.TypeOf(tmp52).Kind() {
+							case reflect.Func:
+								tmp53 = lang.Apply(tmp52, nil)
+							default:
+								tmp53 = tmp52
+							}
+							tmp54 := aotExternalFn5(tmp51, tmp53)
+							return tmp54
+						})
+						tmp47, ok := lang.FieldOrMethod(v40, "List")
+						if !ok {
+							panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v40, "List")))
+						}
+						var tmp48 any
+						switch reflect.TypeOf(tmp47).Kind() {
+						case reflect.Func:
+							tmp48 = lang.Apply(tmp47, nil)
+						default:
+							tmp48 = tmp47
+						}
+						tmp49 := aotExternalFn4(tmp46, tmp48)
+						tmp50 := aotExternalFn3(tmp45, tmp49)
+						tmp51 := aotExternalFn4(tmp44, tmp50)
+						tmp43 = tmp51
+					} else {
+						tmp43 = v42
+					}
+					tmp41 = tmp43
+				} // end let
+				var v42 any = tmp41
+				_ = v42
+				tmp43 := lang.Apply3(builtin_func_DASH_of, v38, v42, v23)
+				tmp15 = tmp43
+			} // end let
+			return tmp15
+		})
+		tmp2.AddMethod(tmp12, tmp13)
+		tmp14 := reflect.TypeOf((*ast4.StructType)(nil))
+		var tmp15 lang.FnFunc1
+		tmp15 = lang.FnFunc1(func(p0 any) any {
+			v16 := p0
+			_ = v16
+			var tmp17 any
+			{ // let
+				// let binding "fields"
+				tmp18, ok := lang.FieldOrMethod(v16, "Fields")
+				if !ok {
+					panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v16, "Fields")))
+				}
+				var tmp19 any
+				switch reflect.TypeOf(tmp18).Kind() {
+				case reflect.Func:
+					tmp19 = lang.Apply(tmp18, nil)
+				default:
+					tmp19 = tmp18
+				}
+				tmp20, ok := lang.FieldOrMethod(tmp19, "List")
+				if !ok {
+					panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", tmp19, "List")))
+				}
+				var tmp21 any
+				switch reflect.TypeOf(tmp20).Kind() {
+				case reflect.Func:
+					tmp21 = lang.Apply(tmp20, nil)
+				default:
+					tmp21 = tmp20
+				}
+				var v22 any = tmp21
+				_ = v22
+				// let binding "struct-fields"
+				tmp23 := checkDerefVar(var_clojure_DOT_core_concat)
+				var tmp24 lang.FnFunc1
+				tmp24 = lang.FnFunc1(func(p0 any) any {
+					v25 := p0
+					_ = v25
+					var tmp26 any
+					{ // let
+						// let binding "names"
+						var tmp27 lang.FnFunc1
+						tmp27 = lang.FnFunc1(func(p0 any) any {
+							v28 := p0
+							_ = v28
+							tmp29, ok := lang.FieldOrMethod(v28, "Name")
+							if !ok {
+								panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v28, "Name")))
+							}
+							var tmp30 any
+							switch reflect.TypeOf(tmp29).Kind() {
+							case reflect.Func:
+								tmp30 = lang.Apply(tmp29, nil)
+							default:
+								tmp30 = tmp29
+							}
+							return tmp30
+						})
+						tmp28, ok := lang.FieldOrMethod(v25, "Names")
+						if !ok {
+							panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v25, "Names")))
+						}
+						var tmp29 any
+						switch reflect.TypeOf(tmp28).Kind() {
+						case reflect.Func:
+							tmp29 = lang.Apply(tmp28, nil)
+						default:
+							tmp29 = tmp28
+						}
+						tmp30 := aotExternalFn4(tmp27, tmp29)
+						var v31 any = tmp30
+						_ = v31
+						// let binding "type"
+						tmp32, ok := lang.FieldOrMethod(v25, "Type")
+						if !ok {
+							panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v25, "Type")))
+						}
+						var tmp33 any
+						switch reflect.TypeOf(tmp32).Kind() {
+						case reflect.Func:
+							tmp33 = lang.Apply(tmp32, nil)
+						default:
+							tmp33 = tmp32
+						}
+						var v34 any = tmp33
+						_ = v34
+						// let binding "tag"
+						tmp35, ok := lang.FieldOrMethod(v25, "Type")
+						if !ok {
+							panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v25, "Type")))
+						}
+						var tmp36 any
+						switch reflect.TypeOf(tmp35).Kind() {
+						case reflect.Func:
+							tmp36 = lang.Apply(tmp35, nil)
+						default:
+							tmp36 = tmp35
+						}
+						var v37 any = tmp36
+						_ = v37
+						var tmp38 any
+						tmp39 := lang.IsEmpty(v31)
+						if tmp39 {
+							tmp40 := aotDirectFn1Arity1(v34)
+							tmp41 := lang.NewVector(tmp40)
+							tmp38 = tmp41
+						} else {
+							var tmp42 any
+							tmp43 := lang.Count(v31)
+							tmp44 := lang.Equals(int64(1), tmp43)
+							if tmp44 {
+								tmp45 := lang.First(v31)
+								tmp46 := aotDirectFn1Arity2(v34, tmp45)
+								tmp47 := lang.NewVector(tmp46)
+								tmp42 = tmp47
+							} else {
+								var tmp48 lang.FnFunc1
+								tmp48 = lang.FnFunc1(func(p0 any) any {
+									v49 := p0
+									_ = v49
+									tmp50 := aotDirectFn1Arity2(v34, v49)
+									return tmp50
+								})
+								tmp49 := aotExternalFn4(tmp48, v31)
+								tmp42 = tmp49
+							}
+							tmp38 = tmp42
+						}
+						tmp26 = tmp38
+					} // end let
+					return tmp26
+				})
+				tmp25 := aotExternalFn4(tmp24, v22)
+				tmp26 := aotExternalFn3(tmp23, tmp25)
+				var v27 any = tmp26
+				_ = v27
+				tmp28 := lang.Apply1(reflect.StructOf, v27)
+				tmp17 = tmp28
+			} // end let
+			return tmp17
+		})
+		tmp2.AddMethod(tmp14, tmp15)
+		tmp1 := lang.NewAtom(aotKeywordMapNew1(aotKeywordMapNew0(tmp2), true, lang.NewList(lang.NewList(sym_ast_DASH__GT_type, lang.NewVector(sym_ast)))))
+		var_glojure_DOT_go_DOT_types_AstType = ns.InternWithValue(tmp0, tmp1, true)
+		var_glojure_DOT_go_DOT_types_AstType.SetMetaLazyMacro(func() lang.IPersistentMap {
+			return lang.NewMap(kw_file, "glojure/go/types.glj", kw_line, int(3), kw_column, int(14), kw_end_DASH_line, int(3), kw_end_DASH_column, int(20), kw_ns, lang.FindOrCreateNamespace(sym_glojure_DOT_go_DOT_types))
+		}, false)
 	}
 	// ast->type
 	{
@@ -362,141 +933,608 @@ func LoadNS() {
 		var tmp2 lang.ArityFn
 		tmp2 = lang.NewArityFn(
 			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v3 := args[0]
+			lang.FnFunc1(func(p0 any) any {
+				v3 := p0
 				_ = v3
-				var v4 any = rest
+				tmp4 := aotExternalFn0(v3)
+				return tmp4
+			}),
+			lang.FnFunc2(func(p0, p1 any) any {
+				v3 := p0
+				_ = v3
+				v4 := p1
 				_ = v4
 				tmp5 := aotExternalFn0(v3)
 				return tmp5
 			}),
-			1,
+			lang.FnFunc3(func(p0, p1, p2 any) any {
+				v3 := p0
+				_ = v3
+				v4 := p1
+				_ = v4
+				v5 := p2
+				_ = v5
+				tmp6 := aotExternalFn0(v3)
+				return tmp6
+			}),
+			nil,
+			lang.NewVariadicFn(3, func(args []any, rest lang.ISeq) any {
+				v3 := args[0]
+				_ = v3
+				v4 := args[1]
+				_ = v4
+				v5 := args[2]
+				_ = v5
+				var v6 any = rest
+				_ = v6
+				tmp7 := aotExternalFn0(v3)
+				return tmp7
+			}),
+			3,
 		)
 		// MultiFn ast->type
 		tmp1 := lang.NewMultiFn("ast->type", tmp2, kw_default, lang.FindOrCreateNamespace(sym_clojure_DOT_core).FindInternedVar(sym_global_DASH_hierarchy))
 		tmp3 := reflect.TypeOf((*ast4.Ident)(nil))
-		var tmp4 lang.ArityFn
-		tmp4 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v5 := args[0]
-				_ = v5
-				var v6 any = rest
-				_ = v6
-				tmp7 := lang.NewCons(v5, v6)
-				tmp8 := aotExternalFn1(closed0, tmp7)
-				return tmp8
-			}),
-			1,
-		)
+		var tmp4 lang.FnFunc1
+		tmp4 = lang.FnFunc1(func(p0 any) any {
+			v5 := p0
+			_ = v5
+			var tmp6 any
+			{ // let
+				// let binding "name"
+				tmp7, ok := lang.FieldOrMethod(v5, "Name")
+				if !ok {
+					panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v5, "Name")))
+				}
+				var tmp8 any
+				switch reflect.TypeOf(tmp7).Kind() {
+				case reflect.Func:
+					tmp8 = lang.Apply(tmp7, nil)
+				default:
+					tmp8 = tmp7
+				}
+				var v9 any = tmp8
+				_ = v9
+				// let binding "typ"
+				tmp10 := runtime.RT.Get(lang.BuiltinTypes, v9)
+				var v11 any = tmp10
+				_ = v11
+				var tmp12 any
+				if lang.IsTruthy(v11) {
+				} else {
+					tmp13 := lang.Apply2(fmt.Errorf, "unknown type %s", v9)
+					panic(tmp13)
+				}
+				_ = tmp12
+				tmp6 = v11
+			} // end let
+			return tmp6
+		})
 		tmp1.AddMethod(tmp3, tmp4)
 		tmp5 := reflect.TypeOf((*ast4.ArrayType)(nil))
-		var tmp6 lang.ArityFn
-		tmp6 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v7 := args[0]
-				_ = v7
-				var v8 any = rest
-				_ = v8
-				tmp9 := lang.NewCons(v7, v8)
-				tmp10 := aotExternalFn1(closed1, tmp9)
-				return tmp10
-			}),
-			1,
-		)
+		var tmp6 lang.FnFunc1
+		tmp6 = lang.FnFunc1(func(p0 any) any {
+			v7 := p0
+			_ = v7
+			var tmp8 any
+			{ // let
+				// let binding "len"
+				tmp9, ok := lang.FieldOrMethod(v7, "Len")
+				if !ok {
+					panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v7, "Len")))
+				}
+				var tmp10 any
+				switch reflect.TypeOf(tmp9).Kind() {
+				case reflect.Func:
+					tmp10 = lang.Apply(tmp9, nil)
+				default:
+					tmp10 = tmp9
+				}
+				var v11 any = tmp10
+				_ = v11
+				// let binding "elt"
+				tmp12 := checkDerefVar(var_glojure_DOT_go_DOT_types_ast_DASH__GT_type)
+				tmp13, ok := lang.FieldOrMethod(v7, "Elt")
+				if !ok {
+					panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v7, "Elt")))
+				}
+				var tmp14 any
+				switch reflect.TypeOf(tmp13).Kind() {
+				case reflect.Func:
+					tmp14 = lang.Apply(tmp13, nil)
+				default:
+					tmp14 = tmp13
+				}
+				tmp15 := lang.Apply1(tmp12, tmp14)
+				var v16 any = tmp15
+				_ = v16
+				var tmp17 any
+				if lang.IsTruthy(v11) {
+					tmp18, ok := lang.FieldOrMethod(v11, "Value")
+					if !ok {
+						panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v11, "Value")))
+					}
+					var tmp19 any
+					switch reflect.TypeOf(tmp18).Kind() {
+					case reflect.Func:
+						tmp19 = lang.Apply(tmp18, nil)
+					default:
+						tmp19 = tmp18
+					}
+					tmp20 := lang.Apply1(strconv5.Atoi, tmp19)
+					tmp21 := lang.First(tmp20)
+					tmp22 := lang.Apply2(builtin_array_DASH_of, tmp21, v16)
+					tmp17 = tmp22
+				} else {
+					tmp23 := lang.Apply1(builtin_slice_DASH_of, v16)
+					tmp17 = tmp23
+				}
+				tmp8 = tmp17
+			} // end let
+			return tmp8
+		})
 		tmp1.AddMethod(tmp5, tmp6)
 		tmp7 := reflect.TypeOf((*ast4.MapType)(nil))
-		var tmp8 lang.ArityFn
-		tmp8 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v9 := args[0]
-				_ = v9
-				var v10 any = rest
-				_ = v10
-				tmp11 := lang.NewCons(v9, v10)
-				tmp12 := aotExternalFn1(closed2, tmp11)
-				return tmp12
-			}),
-			1,
-		)
+		var tmp8 lang.FnFunc1
+		tmp8 = lang.FnFunc1(func(p0 any) any {
+			v9 := p0
+			_ = v9
+			tmp10 := checkDerefVar(var_glojure_DOT_go_DOT_types_ast_DASH__GT_type)
+			tmp11, ok := lang.FieldOrMethod(v9, "Key")
+			if !ok {
+				panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v9, "Key")))
+			}
+			var tmp12 any
+			switch reflect.TypeOf(tmp11).Kind() {
+			case reflect.Func:
+				tmp12 = lang.Apply(tmp11, nil)
+			default:
+				tmp12 = tmp11
+			}
+			tmp13 := lang.Apply1(tmp10, tmp12)
+			tmp14 := checkDerefVar(var_glojure_DOT_go_DOT_types_ast_DASH__GT_type)
+			tmp15, ok := lang.FieldOrMethod(v9, "Value")
+			if !ok {
+				panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v9, "Value")))
+			}
+			var tmp16 any
+			switch reflect.TypeOf(tmp15).Kind() {
+			case reflect.Func:
+				tmp16 = lang.Apply(tmp15, nil)
+			default:
+				tmp16 = tmp15
+			}
+			tmp17 := lang.Apply1(tmp14, tmp16)
+			tmp18 := lang.Apply2(builtin_map_DASH_of, tmp13, tmp17)
+			return tmp18
+		})
 		tmp1.AddMethod(tmp7, tmp8)
 		tmp9 := reflect.TypeOf((*ast4.ChanType)(nil))
-		var tmp10 lang.ArityFn
-		tmp10 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v11 := args[0]
-				_ = v11
-				var v12 any = rest
-				_ = v12
-				tmp13 := lang.NewCons(v11, v12)
-				tmp14 := aotExternalFn1(closed3, tmp13)
-				return tmp14
-			}),
-			1,
-		)
+		var tmp10 lang.FnFunc1
+		tmp10 = lang.FnFunc1(func(p0 any) any {
+			v11 := p0
+			_ = v11
+			var tmp12 any
+			{ // let
+				// let binding "dir"
+				tmp13, ok := lang.FieldOrMethod(v11, "Dir")
+				if !ok {
+					panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v11, "Dir")))
+				}
+				var tmp14 any
+				switch reflect.TypeOf(tmp13).Kind() {
+				case reflect.Func:
+					tmp14 = lang.Apply(tmp13, nil)
+				default:
+					tmp14 = tmp13
+				}
+				var v15 any = tmp14
+				_ = v15
+				// let binding "ctor"
+				var tmp16 any
+				tmp17 := lang.Equals(v15, ast4.SEND)
+				if tmp17 {
+					tmp16 = builtin_chan_LT__DASH__DASH_of
+				} else {
+					var tmp18 any
+					tmp19 := lang.Equals(v15, ast4.RECV)
+					if tmp19 {
+						tmp18 = builtin__LT__DASH_chan_DASH_of
+					} else {
+						tmp18 = builtin_chan_DASH_of
+					}
+					tmp16 = tmp18
+				}
+				var v20 any = tmp16
+				_ = v20
+				tmp21 := checkDerefVar(var_glojure_DOT_go_DOT_types_ast_DASH__GT_type)
+				tmp22, ok := lang.FieldOrMethod(v11, "Value")
+				if !ok {
+					panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v11, "Value")))
+				}
+				var tmp23 any
+				switch reflect.TypeOf(tmp22).Kind() {
+				case reflect.Func:
+					tmp23 = lang.Apply(tmp22, nil)
+				default:
+					tmp23 = tmp22
+				}
+				tmp24 := lang.Apply1(tmp21, tmp23)
+				tmp25 := lang.Apply1(v20, tmp24)
+				tmp12 = tmp25
+			} // end let
+			return tmp12
+		})
 		tmp1.AddMethod(tmp9, tmp10)
 		tmp11 := reflect.TypeOf((*ast4.FuncType)(nil))
-		var tmp12 lang.ArityFn
-		tmp12 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v13 := args[0]
-				_ = v13
-				var v14 any = rest
-				_ = v14
-				tmp15 := lang.NewCons(v13, v14)
-				tmp16 := aotExternalFn1(closed4, tmp15)
-				return tmp16
-			}),
-			1,
-		)
+		var tmp12 lang.FnFunc1
+		tmp12 = lang.FnFunc1(func(p0 any) any {
+			v13 := p0
+			_ = v13
+			var tmp14 any
+			{ // let
+				// let binding "pl"
+				var tmp15 any
+				{ // let
+					// let binding "or__0__auto__"
+					tmp16, ok := lang.FieldOrMethod(v13, "Params")
+					if !ok {
+						panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v13, "Params")))
+					}
+					var tmp17 any
+					switch reflect.TypeOf(tmp16).Kind() {
+					case reflect.Func:
+						tmp17 = lang.Apply(tmp16, nil)
+					default:
+						tmp17 = tmp16
+					}
+					var v18 any = tmp17
+					_ = v18
+					var tmp19 any
+					if lang.IsTruthy(v18) {
+						tmp19 = v18
+					} else {
+					}
+					tmp15 = tmp19
+				} // end let
+				var v16 any = tmp15
+				_ = v16
+				// let binding "params"
+				var tmp17 any
+				{ // let
+					// let binding "and__0__auto__"
+					var v18 any = v16
+					_ = v18
+					var tmp19 any
+					if lang.IsTruthy(v18) {
+						tmp20 := checkDerefVar(var_clojure_DOT_core_concat)
+						var tmp21 lang.FnFunc1
+						tmp21 = lang.FnFunc1(func(p0 any) any {
+							v22 := p0
+							_ = v22
+							tmp23, ok := lang.FieldOrMethod(v22, "Names")
+							if !ok {
+								panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v22, "Names")))
+							}
+							var tmp24 any
+							switch reflect.TypeOf(tmp23).Kind() {
+							case reflect.Func:
+								tmp24 = lang.Apply(tmp23, nil)
+							default:
+								tmp24 = tmp23
+							}
+							tmp25 := lang.Apply1(builtin_len, tmp24)
+							tmp26 := lang.Numbers.Max(int64(1), tmp25)
+							tmp27, ok := lang.FieldOrMethod(v22, "Type")
+							if !ok {
+								panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v22, "Type")))
+							}
+							var tmp28 any
+							switch reflect.TypeOf(tmp27).Kind() {
+							case reflect.Func:
+								tmp28 = lang.Apply(tmp27, nil)
+							default:
+								tmp28 = tmp27
+							}
+							tmp29 := aotExternalFn5(tmp26, tmp28)
+							return tmp29
+						})
+						tmp22, ok := lang.FieldOrMethod(v16, "List")
+						if !ok {
+							panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v16, "List")))
+						}
+						var tmp23 any
+						switch reflect.TypeOf(tmp22).Kind() {
+						case reflect.Func:
+							tmp23 = lang.Apply(tmp22, nil)
+						default:
+							tmp23 = tmp22
+						}
+						tmp24 := aotExternalFn4(tmp21, tmp23)
+						tmp25 := aotExternalFn3(tmp20, tmp24)
+						tmp19 = tmp25
+					} else {
+						tmp19 = v18
+					}
+					tmp17 = tmp19
+				} // end let
+				var v18 any = tmp17
+				_ = v18
+				// let binding "last-param"
+				tmp19 := aotExternalFn6(v18)
+				var v20 any = tmp19
+				_ = v20
+				// let binding "variadic"
+				tmp21 := lang.IsInstance[*ast4.Ellipsis](v20)
+				var v22 any = tmp21
+				_ = v22
+				// let binding "params"
+				var tmp23 any
+				tmp24 := !lang.IsTruthy(v22)
+				if tmp24 {
+					tmp25 := checkDerefVar(var_glojure_DOT_go_DOT_types_ast_DASH__GT_type)
+					tmp26 := aotExternalFn4(tmp25, v18)
+					tmp23 = tmp26
+				} else {
+					tmp27 := checkDerefVar(var_glojure_DOT_go_DOT_types_ast_DASH__GT_type)
+					tmp28 := aotExternalFn10(v18)
+					tmp29 := aotExternalFn4(tmp27, tmp28)
+					tmp30 := checkDerefVar(var_glojure_DOT_go_DOT_types_ast_DASH__GT_type)
+					tmp31, ok := lang.FieldOrMethod(v20, "Elt")
+					if !ok {
+						panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v20, "Elt")))
+					}
+					var tmp32 any
+					switch reflect.TypeOf(tmp31).Kind() {
+					case reflect.Func:
+						tmp32 = lang.Apply(tmp31, nil)
+					default:
+						tmp32 = tmp31
+					}
+					tmp33 := lang.Apply1(tmp30, tmp32)
+					tmp34 := lang.Apply1(builtin_slice_DASH_of, tmp33)
+					tmp35 := lang.NewVector(tmp34)
+					tmp36 := aotExternalFn9(tmp29, tmp35)
+					tmp23 = tmp36
+				}
+				var v37 any = tmp23
+				_ = v37
+				// let binding "rl"
+				var tmp38 any
+				{ // let
+					// let binding "or__0__auto__"
+					tmp39, ok := lang.FieldOrMethod(v13, "Results")
+					if !ok {
+						panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v13, "Results")))
+					}
+					var tmp40 any
+					switch reflect.TypeOf(tmp39).Kind() {
+					case reflect.Func:
+						tmp40 = lang.Apply(tmp39, nil)
+					default:
+						tmp40 = tmp39
+					}
+					var v41 any = tmp40
+					_ = v41
+					var tmp42 any
+					if lang.IsTruthy(v41) {
+						tmp42 = v41
+					} else {
+					}
+					tmp38 = tmp42
+				} // end let
+				var v39 any = tmp38
+				_ = v39
+				// let binding "results"
+				var tmp40 any
+				{ // let
+					// let binding "and__0__auto__"
+					var v41 any = v39
+					_ = v41
+					var tmp42 any
+					if lang.IsTruthy(v41) {
+						tmp43 := checkDerefVar(var_glojure_DOT_go_DOT_types_ast_DASH__GT_type)
+						tmp44 := checkDerefVar(var_clojure_DOT_core_concat)
+						var tmp45 lang.FnFunc1
+						tmp45 = lang.FnFunc1(func(p0 any) any {
+							v46 := p0
+							_ = v46
+							tmp47, ok := lang.FieldOrMethod(v46, "Names")
+							if !ok {
+								panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v46, "Names")))
+							}
+							var tmp48 any
+							switch reflect.TypeOf(tmp47).Kind() {
+							case reflect.Func:
+								tmp48 = lang.Apply(tmp47, nil)
+							default:
+								tmp48 = tmp47
+							}
+							tmp49 := lang.Apply1(builtin_len, tmp48)
+							tmp50 := lang.Numbers.Max(int64(1), tmp49)
+							tmp51, ok := lang.FieldOrMethod(v46, "Type")
+							if !ok {
+								panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v46, "Type")))
+							}
+							var tmp52 any
+							switch reflect.TypeOf(tmp51).Kind() {
+							case reflect.Func:
+								tmp52 = lang.Apply(tmp51, nil)
+							default:
+								tmp52 = tmp51
+							}
+							tmp53 := aotExternalFn5(tmp50, tmp52)
+							return tmp53
+						})
+						tmp46, ok := lang.FieldOrMethod(v39, "List")
+						if !ok {
+							panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v39, "List")))
+						}
+						var tmp47 any
+						switch reflect.TypeOf(tmp46).Kind() {
+						case reflect.Func:
+							tmp47 = lang.Apply(tmp46, nil)
+						default:
+							tmp47 = tmp46
+						}
+						tmp48 := aotExternalFn4(tmp45, tmp47)
+						tmp49 := aotExternalFn3(tmp44, tmp48)
+						tmp50 := aotExternalFn4(tmp43, tmp49)
+						tmp42 = tmp50
+					} else {
+						tmp42 = v41
+					}
+					tmp40 = tmp42
+				} // end let
+				var v41 any = tmp40
+				_ = v41
+				tmp42 := lang.Apply3(builtin_func_DASH_of, v37, v41, v22)
+				tmp14 = tmp42
+			} // end let
+			return tmp14
+		})
 		tmp1.AddMethod(tmp11, tmp12)
 		tmp13 := reflect.TypeOf((*ast4.StructType)(nil))
-		var tmp14 lang.ArityFn
-		tmp14 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v15 := args[0]
-				_ = v15
-				var v16 any = rest
-				_ = v16
-				tmp17 := lang.NewCons(v15, v16)
-				tmp18 := aotExternalFn1(closed5, tmp17)
-				return tmp18
-			}),
-			1,
-		)
+		var tmp14 lang.FnFunc1
+		tmp14 = lang.FnFunc1(func(p0 any) any {
+			v15 := p0
+			_ = v15
+			var tmp16 any
+			{ // let
+				// let binding "fields"
+				tmp17, ok := lang.FieldOrMethod(v15, "Fields")
+				if !ok {
+					panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v15, "Fields")))
+				}
+				var tmp18 any
+				switch reflect.TypeOf(tmp17).Kind() {
+				case reflect.Func:
+					tmp18 = lang.Apply(tmp17, nil)
+				default:
+					tmp18 = tmp17
+				}
+				tmp19, ok := lang.FieldOrMethod(tmp18, "List")
+				if !ok {
+					panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", tmp18, "List")))
+				}
+				var tmp20 any
+				switch reflect.TypeOf(tmp19).Kind() {
+				case reflect.Func:
+					tmp20 = lang.Apply(tmp19, nil)
+				default:
+					tmp20 = tmp19
+				}
+				var v21 any = tmp20
+				_ = v21
+				// let binding "struct-fields"
+				tmp22 := checkDerefVar(var_clojure_DOT_core_concat)
+				var tmp23 lang.FnFunc1
+				tmp23 = lang.FnFunc1(func(p0 any) any {
+					v24 := p0
+					_ = v24
+					var tmp25 any
+					{ // let
+						// let binding "names"
+						var tmp26 lang.FnFunc1
+						tmp26 = lang.FnFunc1(func(p0 any) any {
+							v27 := p0
+							_ = v27
+							tmp28, ok := lang.FieldOrMethod(v27, "Name")
+							if !ok {
+								panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v27, "Name")))
+							}
+							var tmp29 any
+							switch reflect.TypeOf(tmp28).Kind() {
+							case reflect.Func:
+								tmp29 = lang.Apply(tmp28, nil)
+							default:
+								tmp29 = tmp28
+							}
+							return tmp29
+						})
+						tmp27, ok := lang.FieldOrMethod(v24, "Names")
+						if !ok {
+							panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v24, "Names")))
+						}
+						var tmp28 any
+						switch reflect.TypeOf(tmp27).Kind() {
+						case reflect.Func:
+							tmp28 = lang.Apply(tmp27, nil)
+						default:
+							tmp28 = tmp27
+						}
+						tmp29 := aotExternalFn4(tmp26, tmp28)
+						var v30 any = tmp29
+						_ = v30
+						// let binding "type"
+						tmp31, ok := lang.FieldOrMethod(v24, "Type")
+						if !ok {
+							panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v24, "Type")))
+						}
+						var tmp32 any
+						switch reflect.TypeOf(tmp31).Kind() {
+						case reflect.Func:
+							tmp32 = lang.Apply(tmp31, nil)
+						default:
+							tmp32 = tmp31
+						}
+						var v33 any = tmp32
+						_ = v33
+						// let binding "tag"
+						tmp34, ok := lang.FieldOrMethod(v24, "Type")
+						if !ok {
+							panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v24, "Type")))
+						}
+						var tmp35 any
+						switch reflect.TypeOf(tmp34).Kind() {
+						case reflect.Func:
+							tmp35 = lang.Apply(tmp34, nil)
+						default:
+							tmp35 = tmp34
+						}
+						var v36 any = tmp35
+						_ = v36
+						var tmp37 any
+						tmp38 := lang.IsEmpty(v30)
+						if tmp38 {
+							tmp39 := aotDirectFn1Arity1(v33)
+							tmp40 := lang.NewVector(tmp39)
+							tmp37 = tmp40
+						} else {
+							var tmp41 any
+							tmp42 := lang.Count(v30)
+							tmp43 := lang.Equals(int64(1), tmp42)
+							if tmp43 {
+								tmp44 := lang.First(v30)
+								tmp45 := aotDirectFn1Arity2(v33, tmp44)
+								tmp46 := lang.NewVector(tmp45)
+								tmp41 = tmp46
+							} else {
+								var tmp47 lang.FnFunc1
+								tmp47 = lang.FnFunc1(func(p0 any) any {
+									v48 := p0
+									_ = v48
+									tmp49 := aotDirectFn1Arity2(v33, v48)
+									return tmp49
+								})
+								tmp48 := aotExternalFn4(tmp47, v30)
+								tmp41 = tmp48
+							}
+							tmp37 = tmp41
+						}
+						tmp25 = tmp37
+					} // end let
+					return tmp25
+				})
+				tmp24 := aotExternalFn4(tmp23, v21)
+				tmp25 := aotExternalFn3(tmp22, tmp24)
+				var v26 any = tmp25
+				_ = v26
+				tmp27 := lang.Apply1(reflect.StructOf, v26)
+				tmp16 = tmp27
+			} // end let
+			return tmp16
+		})
 		tmp1.AddMethod(tmp13, tmp14)
 		var_glojure_DOT_go_DOT_types_ast_DASH__GT_type = ns.InternWithValue(tmp0, tmp1, true)
 		var_glojure_DOT_go_DOT_types_ast_DASH__GT_type.SetMetaLazyMacro(func() lang.IPersistentMap {
@@ -522,7 +1560,7 @@ func LoadNS() {
 			var tmp7 any
 			{ // let
 				// let binding "vec__753"
-				tmp8 := lang.Apply1(parser5.ParseExpr, v2)
+				tmp8 := lang.Apply1(parser6.ParseExpr, v2)
 				var v9 any = tmp8
 				_ = v9
 				// let binding "ast"
@@ -726,684 +1764,6 @@ func LoadNS() {
 		var_glojure_DOT_go_DOT_types_struct_DASH_field = ns.InternWithValue(tmp0, tmp1, true)
 		var_glojure_DOT_go_DOT_types_struct_DASH_field.SetMetaLazyMacro(func() lang.IPersistentMap {
 			return lang.NewMapUniqueKeys(kw_file, "glojure/go/types.glj", kw_line, int(6), kw_column, int(8), kw_end_DASH_line, int(6), kw_end_DASH_column, int(19), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_type_DASH_ast), lang.NewVector(sym_type_DASH_ast, sym_name)), kw_ns, lang.FindOrCreateNamespace(sym_glojure_DOT_go_DOT_types))
-		}, false)
-	}
-	{
-		var tmp0 lang.FnFunc1
-		tmp0 = lang.FnFunc1(func(p0 any) any {
-			v1 := p0
-			_ = v1
-			var tmp2 any
-			{ // let
-				// let binding "len"
-				tmp3, ok := lang.FieldOrMethod(v1, "Len")
-				if !ok {
-					panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v1, "Len")))
-				}
-				var tmp4 any
-				switch reflect.TypeOf(tmp3).Kind() {
-				case reflect.Func:
-					tmp4 = lang.Apply(tmp3, nil)
-				default:
-					tmp4 = tmp3
-				}
-				var v5 any = tmp4
-				_ = v5
-				// let binding "elt"
-				tmp6 := checkDerefVar(var_glojure_DOT_go_DOT_types_ast_DASH__GT_type)
-				tmp7, ok := lang.FieldOrMethod(v1, "Elt")
-				if !ok {
-					panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v1, "Elt")))
-				}
-				var tmp8 any
-				switch reflect.TypeOf(tmp7).Kind() {
-				case reflect.Func:
-					tmp8 = lang.Apply(tmp7, nil)
-				default:
-					tmp8 = tmp7
-				}
-				tmp9 := lang.Apply1(tmp6, tmp8)
-				var v10 any = tmp9
-				_ = v10
-				var tmp11 any
-				if lang.IsTruthy(v5) {
-					tmp12, ok := lang.FieldOrMethod(v5, "Value")
-					if !ok {
-						panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v5, "Value")))
-					}
-					var tmp13 any
-					switch reflect.TypeOf(tmp12).Kind() {
-					case reflect.Func:
-						tmp13 = lang.Apply(tmp12, nil)
-					default:
-						tmp13 = tmp12
-					}
-					tmp14 := lang.Apply1(strconv6.Atoi, tmp13)
-					tmp15 := lang.First(tmp14)
-					tmp16 := lang.Apply2(builtin_array_DASH_of, tmp15, v10)
-					tmp11 = tmp16
-				} else {
-					tmp17 := lang.Apply1(builtin_slice_DASH_of, v10)
-					tmp11 = tmp17
-				}
-				tmp2 = tmp11
-			} // end let
-			return tmp2
-		})
-		closed1 = tmp0
-	}
-	{
-		var tmp0 lang.FnFunc1
-		tmp0 = lang.FnFunc1(func(p0 any) any {
-			v1 := p0
-			_ = v1
-			tmp2 := checkDerefVar(var_glojure_DOT_go_DOT_types_ast_DASH__GT_type)
-			tmp3, ok := lang.FieldOrMethod(v1, "Key")
-			if !ok {
-				panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v1, "Key")))
-			}
-			var tmp4 any
-			switch reflect.TypeOf(tmp3).Kind() {
-			case reflect.Func:
-				tmp4 = lang.Apply(tmp3, nil)
-			default:
-				tmp4 = tmp3
-			}
-			tmp5 := lang.Apply1(tmp2, tmp4)
-			tmp6 := checkDerefVar(var_glojure_DOT_go_DOT_types_ast_DASH__GT_type)
-			tmp7, ok := lang.FieldOrMethod(v1, "Value")
-			if !ok {
-				panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v1, "Value")))
-			}
-			var tmp8 any
-			switch reflect.TypeOf(tmp7).Kind() {
-			case reflect.Func:
-				tmp8 = lang.Apply(tmp7, nil)
-			default:
-				tmp8 = tmp7
-			}
-			tmp9 := lang.Apply1(tmp6, tmp8)
-			tmp10 := lang.Apply2(builtin_map_DASH_of, tmp5, tmp9)
-			return tmp10
-		})
-		closed2 = tmp0
-	}
-	{
-		var tmp0 lang.FnFunc1
-		tmp0 = lang.FnFunc1(func(p0 any) any {
-			v1 := p0
-			_ = v1
-			var tmp2 any
-			{ // let
-				// let binding "dir"
-				tmp3, ok := lang.FieldOrMethod(v1, "Dir")
-				if !ok {
-					panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v1, "Dir")))
-				}
-				var tmp4 any
-				switch reflect.TypeOf(tmp3).Kind() {
-				case reflect.Func:
-					tmp4 = lang.Apply(tmp3, nil)
-				default:
-					tmp4 = tmp3
-				}
-				var v5 any = tmp4
-				_ = v5
-				// let binding "ctor"
-				var tmp6 any
-				tmp7 := lang.Equals(v5, ast4.SEND)
-				if tmp7 {
-					tmp6 = builtin_chan_LT__DASH__DASH_of
-				} else {
-					var tmp8 any
-					tmp9 := lang.Equals(v5, ast4.RECV)
-					if tmp9 {
-						tmp8 = builtin__LT__DASH_chan_DASH_of
-					} else {
-						tmp8 = builtin_chan_DASH_of
-					}
-					tmp6 = tmp8
-				}
-				var v10 any = tmp6
-				_ = v10
-				tmp11 := checkDerefVar(var_glojure_DOT_go_DOT_types_ast_DASH__GT_type)
-				tmp12, ok := lang.FieldOrMethod(v1, "Value")
-				if !ok {
-					panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v1, "Value")))
-				}
-				var tmp13 any
-				switch reflect.TypeOf(tmp12).Kind() {
-				case reflect.Func:
-					tmp13 = lang.Apply(tmp12, nil)
-				default:
-					tmp13 = tmp12
-				}
-				tmp14 := lang.Apply1(tmp11, tmp13)
-				tmp15 := lang.Apply1(v10, tmp14)
-				tmp2 = tmp15
-			} // end let
-			return tmp2
-		})
-		closed3 = tmp0
-	}
-	{
-		var tmp0 lang.FnFunc1
-		tmp0 = lang.FnFunc1(func(p0 any) any {
-			v1 := p0
-			_ = v1
-			var tmp2 any
-			{ // let
-				// let binding "pl"
-				var tmp3 any
-				{ // let
-					// let binding "or__0__auto__"
-					tmp4, ok := lang.FieldOrMethod(v1, "Params")
-					if !ok {
-						panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v1, "Params")))
-					}
-					var tmp5 any
-					switch reflect.TypeOf(tmp4).Kind() {
-					case reflect.Func:
-						tmp5 = lang.Apply(tmp4, nil)
-					default:
-						tmp5 = tmp4
-					}
-					var v6 any = tmp5
-					_ = v6
-					var tmp7 any
-					if lang.IsTruthy(v6) {
-						tmp7 = v6
-					} else {
-					}
-					tmp3 = tmp7
-				} // end let
-				var v4 any = tmp3
-				_ = v4
-				// let binding "params"
-				var tmp5 any
-				{ // let
-					// let binding "and__0__auto__"
-					var v6 any = v4
-					_ = v6
-					var tmp7 any
-					if lang.IsTruthy(v6) {
-						tmp8 := checkDerefVar(var_clojure_DOT_core_concat)
-						var tmp9 lang.FnFunc1
-						tmp9 = lang.FnFunc1(func(p0 any) any {
-							v10 := p0
-							_ = v10
-							tmp11, ok := lang.FieldOrMethod(v10, "Names")
-							if !ok {
-								panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v10, "Names")))
-							}
-							var tmp12 any
-							switch reflect.TypeOf(tmp11).Kind() {
-							case reflect.Func:
-								tmp12 = lang.Apply(tmp11, nil)
-							default:
-								tmp12 = tmp11
-							}
-							tmp13 := lang.Apply1(builtin_len, tmp12)
-							tmp14 := lang.Numbers.Max(int64(1), tmp13)
-							tmp15, ok := lang.FieldOrMethod(v10, "Type")
-							if !ok {
-								panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v10, "Type")))
-							}
-							var tmp16 any
-							switch reflect.TypeOf(tmp15).Kind() {
-							case reflect.Func:
-								tmp16 = lang.Apply(tmp15, nil)
-							default:
-								tmp16 = tmp15
-							}
-							tmp17 := aotExternalFn9(tmp14, tmp16)
-							return tmp17
-						})
-						tmp10, ok := lang.FieldOrMethod(v4, "List")
-						if !ok {
-							panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v4, "List")))
-						}
-						var tmp11 any
-						switch reflect.TypeOf(tmp10).Kind() {
-						case reflect.Func:
-							tmp11 = lang.Apply(tmp10, nil)
-						default:
-							tmp11 = tmp10
-						}
-						tmp12 := aotExternalFn8(tmp9, tmp11)
-						tmp13 := aotExternalFn1(tmp8, tmp12)
-						tmp7 = tmp13
-					} else {
-						tmp7 = v6
-					}
-					tmp5 = tmp7
-				} // end let
-				var v6 any = tmp5
-				_ = v6
-				// let binding "last-param"
-				tmp7 := aotExternalFn10(v6)
-				var v8 any = tmp7
-				_ = v8
-				// let binding "variadic"
-				tmp9 := lang.IsInstance[*ast4.Ellipsis](v8)
-				var v10 any = tmp9
-				_ = v10
-				// let binding "params"
-				var tmp11 any
-				tmp12 := !lang.IsTruthy(v10)
-				if tmp12 {
-					tmp13 := checkDerefVar(var_glojure_DOT_go_DOT_types_ast_DASH__GT_type)
-					tmp14 := aotExternalFn8(tmp13, v6)
-					tmp11 = tmp14
-				} else {
-					tmp15 := checkDerefVar(var_glojure_DOT_go_DOT_types_ast_DASH__GT_type)
-					tmp16 := aotExternalFn13(v6)
-					tmp17 := aotExternalFn8(tmp15, tmp16)
-					tmp18 := checkDerefVar(var_glojure_DOT_go_DOT_types_ast_DASH__GT_type)
-					tmp19, ok := lang.FieldOrMethod(v8, "Elt")
-					if !ok {
-						panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v8, "Elt")))
-					}
-					var tmp20 any
-					switch reflect.TypeOf(tmp19).Kind() {
-					case reflect.Func:
-						tmp20 = lang.Apply(tmp19, nil)
-					default:
-						tmp20 = tmp19
-					}
-					tmp21 := lang.Apply1(tmp18, tmp20)
-					tmp22 := lang.Apply1(builtin_slice_DASH_of, tmp21)
-					tmp23 := lang.NewVector(tmp22)
-					tmp24 := aotExternalFn12(tmp17, tmp23)
-					tmp11 = tmp24
-				}
-				var v25 any = tmp11
-				_ = v25
-				// let binding "rl"
-				var tmp26 any
-				{ // let
-					// let binding "or__0__auto__"
-					tmp27, ok := lang.FieldOrMethod(v1, "Results")
-					if !ok {
-						panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v1, "Results")))
-					}
-					var tmp28 any
-					switch reflect.TypeOf(tmp27).Kind() {
-					case reflect.Func:
-						tmp28 = lang.Apply(tmp27, nil)
-					default:
-						tmp28 = tmp27
-					}
-					var v29 any = tmp28
-					_ = v29
-					var tmp30 any
-					if lang.IsTruthy(v29) {
-						tmp30 = v29
-					} else {
-					}
-					tmp26 = tmp30
-				} // end let
-				var v27 any = tmp26
-				_ = v27
-				// let binding "results"
-				var tmp28 any
-				{ // let
-					// let binding "and__0__auto__"
-					var v29 any = v27
-					_ = v29
-					var tmp30 any
-					if lang.IsTruthy(v29) {
-						tmp31 := checkDerefVar(var_glojure_DOT_go_DOT_types_ast_DASH__GT_type)
-						tmp32 := checkDerefVar(var_clojure_DOT_core_concat)
-						var tmp33 lang.FnFunc1
-						tmp33 = lang.FnFunc1(func(p0 any) any {
-							v34 := p0
-							_ = v34
-							tmp35, ok := lang.FieldOrMethod(v34, "Names")
-							if !ok {
-								panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v34, "Names")))
-							}
-							var tmp36 any
-							switch reflect.TypeOf(tmp35).Kind() {
-							case reflect.Func:
-								tmp36 = lang.Apply(tmp35, nil)
-							default:
-								tmp36 = tmp35
-							}
-							tmp37 := lang.Apply1(builtin_len, tmp36)
-							tmp38 := lang.Numbers.Max(int64(1), tmp37)
-							tmp39, ok := lang.FieldOrMethod(v34, "Type")
-							if !ok {
-								panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v34, "Type")))
-							}
-							var tmp40 any
-							switch reflect.TypeOf(tmp39).Kind() {
-							case reflect.Func:
-								tmp40 = lang.Apply(tmp39, nil)
-							default:
-								tmp40 = tmp39
-							}
-							tmp41 := aotExternalFn9(tmp38, tmp40)
-							return tmp41
-						})
-						tmp34, ok := lang.FieldOrMethod(v27, "List")
-						if !ok {
-							panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v27, "List")))
-						}
-						var tmp35 any
-						switch reflect.TypeOf(tmp34).Kind() {
-						case reflect.Func:
-							tmp35 = lang.Apply(tmp34, nil)
-						default:
-							tmp35 = tmp34
-						}
-						tmp36 := aotExternalFn8(tmp33, tmp35)
-						tmp37 := aotExternalFn1(tmp32, tmp36)
-						tmp38 := aotExternalFn8(tmp31, tmp37)
-						tmp30 = tmp38
-					} else {
-						tmp30 = v29
-					}
-					tmp28 = tmp30
-				} // end let
-				var v29 any = tmp28
-				_ = v29
-				tmp30 := lang.Apply3(builtin_func_DASH_of, v25, v29, v10)
-				tmp2 = tmp30
-			} // end let
-			return tmp2
-		})
-		closed4 = tmp0
-	}
-	{
-		var tmp0 lang.FnFunc1
-		tmp0 = lang.FnFunc1(func(p0 any) any {
-			v1 := p0
-			_ = v1
-			var tmp2 any
-			{ // let
-				// let binding "fields"
-				tmp3, ok := lang.FieldOrMethod(v1, "Fields")
-				if !ok {
-					panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v1, "Fields")))
-				}
-				var tmp4 any
-				switch reflect.TypeOf(tmp3).Kind() {
-				case reflect.Func:
-					tmp4 = lang.Apply(tmp3, nil)
-				default:
-					tmp4 = tmp3
-				}
-				tmp5, ok := lang.FieldOrMethod(tmp4, "List")
-				if !ok {
-					panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", tmp4, "List")))
-				}
-				var tmp6 any
-				switch reflect.TypeOf(tmp5).Kind() {
-				case reflect.Func:
-					tmp6 = lang.Apply(tmp5, nil)
-				default:
-					tmp6 = tmp5
-				}
-				var v7 any = tmp6
-				_ = v7
-				// let binding "struct-fields"
-				tmp8 := checkDerefVar(var_clojure_DOT_core_concat)
-				var tmp9 lang.FnFunc1
-				tmp9 = lang.FnFunc1(func(p0 any) any {
-					v10 := p0
-					_ = v10
-					var tmp11 any
-					{ // let
-						// let binding "names"
-						var tmp12 lang.FnFunc1
-						tmp12 = lang.FnFunc1(func(p0 any) any {
-							v13 := p0
-							_ = v13
-							tmp14, ok := lang.FieldOrMethod(v13, "Name")
-							if !ok {
-								panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v13, "Name")))
-							}
-							var tmp15 any
-							switch reflect.TypeOf(tmp14).Kind() {
-							case reflect.Func:
-								tmp15 = lang.Apply(tmp14, nil)
-							default:
-								tmp15 = tmp14
-							}
-							return tmp15
-						})
-						tmp13, ok := lang.FieldOrMethod(v10, "Names")
-						if !ok {
-							panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v10, "Names")))
-						}
-						var tmp14 any
-						switch reflect.TypeOf(tmp13).Kind() {
-						case reflect.Func:
-							tmp14 = lang.Apply(tmp13, nil)
-						default:
-							tmp14 = tmp13
-						}
-						tmp15 := aotExternalFn8(tmp12, tmp14)
-						var v16 any = tmp15
-						_ = v16
-						// let binding "type"
-						tmp17, ok := lang.FieldOrMethod(v10, "Type")
-						if !ok {
-							panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v10, "Type")))
-						}
-						var tmp18 any
-						switch reflect.TypeOf(tmp17).Kind() {
-						case reflect.Func:
-							tmp18 = lang.Apply(tmp17, nil)
-						default:
-							tmp18 = tmp17
-						}
-						var v19 any = tmp18
-						_ = v19
-						// let binding "tag"
-						tmp20, ok := lang.FieldOrMethod(v10, "Type")
-						if !ok {
-							panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v10, "Type")))
-						}
-						var tmp21 any
-						switch reflect.TypeOf(tmp20).Kind() {
-						case reflect.Func:
-							tmp21 = lang.Apply(tmp20, nil)
-						default:
-							tmp21 = tmp20
-						}
-						var v22 any = tmp21
-						_ = v22
-						var tmp23 any
-						tmp24 := lang.IsEmpty(v16)
-						if tmp24 {
-							tmp25 := aotDirectFn1Arity1(v19)
-							tmp26 := lang.NewVector(tmp25)
-							tmp23 = tmp26
-						} else {
-							var tmp27 any
-							tmp28 := lang.Count(v16)
-							tmp29 := lang.Equals(int64(1), tmp28)
-							if tmp29 {
-								tmp30 := lang.First(v16)
-								tmp31 := aotDirectFn1Arity2(v19, tmp30)
-								tmp32 := lang.NewVector(tmp31)
-								tmp27 = tmp32
-							} else {
-								var tmp33 lang.FnFunc1
-								tmp33 = lang.FnFunc1(func(p0 any) any {
-									v34 := p0
-									_ = v34
-									tmp35 := aotDirectFn1Arity2(v19, v34)
-									return tmp35
-								})
-								tmp34 := aotExternalFn8(tmp33, v16)
-								tmp27 = tmp34
-							}
-							tmp23 = tmp27
-						}
-						tmp11 = tmp23
-					} // end let
-					return tmp11
-				})
-				tmp10 := aotExternalFn8(tmp9, v7)
-				tmp11 := aotExternalFn1(tmp8, tmp10)
-				var v12 any = tmp11
-				_ = v12
-				tmp13 := lang.Apply1(reflect.StructOf, v12)
-				tmp2 = tmp13
-			} // end let
-			return tmp2
-		})
-		closed5 = tmp0
-	}
-	// AstType
-	{
-		tmp0 := sym_AstType
-		var tmp3 lang.ArityFn
-		tmp3 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v4 := args[0]
-				_ = v4
-				var v5 any = rest
-				_ = v5
-				tmp6 := aotExternalFn0(v4)
-				return tmp6
-			}),
-			1,
-		)
-		// MultiFn ast->type
-		tmp2 := lang.NewMultiFn("ast->type", tmp3, kw_default, lang.FindOrCreateNamespace(sym_clojure_DOT_core).FindInternedVar(sym_global_DASH_hierarchy))
-		tmp4 := reflect.TypeOf((*ast4.Ident)(nil))
-		var tmp5 lang.ArityFn
-		tmp5 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v6 := args[0]
-				_ = v6
-				var v7 any = rest
-				_ = v7
-				tmp8 := lang.NewCons(v6, v7)
-				tmp9 := aotExternalFn1(closed0, tmp8)
-				return tmp9
-			}),
-			1,
-		)
-		tmp2.AddMethod(tmp4, tmp5)
-		tmp6 := reflect.TypeOf((*ast4.ArrayType)(nil))
-		var tmp7 lang.ArityFn
-		tmp7 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v8 := args[0]
-				_ = v8
-				var v9 any = rest
-				_ = v9
-				tmp10 := lang.NewCons(v8, v9)
-				tmp11 := aotExternalFn1(closed1, tmp10)
-				return tmp11
-			}),
-			1,
-		)
-		tmp2.AddMethod(tmp6, tmp7)
-		tmp8 := reflect.TypeOf((*ast4.MapType)(nil))
-		var tmp9 lang.ArityFn
-		tmp9 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v10 := args[0]
-				_ = v10
-				var v11 any = rest
-				_ = v11
-				tmp12 := lang.NewCons(v10, v11)
-				tmp13 := aotExternalFn1(closed2, tmp12)
-				return tmp13
-			}),
-			1,
-		)
-		tmp2.AddMethod(tmp8, tmp9)
-		tmp10 := reflect.TypeOf((*ast4.ChanType)(nil))
-		var tmp11 lang.ArityFn
-		tmp11 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v12 := args[0]
-				_ = v12
-				var v13 any = rest
-				_ = v13
-				tmp14 := lang.NewCons(v12, v13)
-				tmp15 := aotExternalFn1(closed3, tmp14)
-				return tmp15
-			}),
-			1,
-		)
-		tmp2.AddMethod(tmp10, tmp11)
-		tmp12 := reflect.TypeOf((*ast4.FuncType)(nil))
-		var tmp13 lang.ArityFn
-		tmp13 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v14 := args[0]
-				_ = v14
-				var v15 any = rest
-				_ = v15
-				tmp16 := lang.NewCons(v14, v15)
-				tmp17 := aotExternalFn1(closed4, tmp16)
-				return tmp17
-			}),
-			1,
-		)
-		tmp2.AddMethod(tmp12, tmp13)
-		tmp14 := reflect.TypeOf((*ast4.StructType)(nil))
-		var tmp15 lang.ArityFn
-		tmp15 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v16 := args[0]
-				_ = v16
-				var v17 any = rest
-				_ = v17
-				tmp18 := lang.NewCons(v16, v17)
-				tmp19 := aotExternalFn1(closed5, tmp18)
-				return tmp19
-			}),
-			1,
-		)
-		tmp2.AddMethod(tmp14, tmp15)
-		tmp1 := lang.NewAtom(aotKeywordMapNew1(aotKeywordMapNew0(tmp2), true, lang.NewList(lang.NewList(sym_ast_DASH__GT_type, lang.NewVector(sym_ast)))))
-		var_glojure_DOT_go_DOT_types_AstType = ns.InternWithValue(tmp0, tmp1, true)
-		var_glojure_DOT_go_DOT_types_AstType.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "glojure/go/types.glj", kw_line, int(3), kw_column, int(14), kw_end_DASH_line, int(3), kw_end_DASH_column, int(20), kw_ns, lang.FindOrCreateNamespace(sym_glojure_DOT_go_DOT_types))
 		}, false)
 	}
 }

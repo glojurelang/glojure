@@ -108,8 +108,18 @@
 
   go/string
   (coll-reduce
-   ([coll f] (seq-reduce coll f))
-   ([coll f val] (seq-reduce coll f val)))
+   ([coll f]
+    (if-let [s (seq coll)]
+      (if-let [more (next s)]
+        (.ReduceInit ^github.com:glojurelang:glojure:pkg:lang.IReduceInit
+                     more f (first s))
+        (first s))
+      (f)))
+   ([coll f val]
+    (if-let [s (seq coll)]
+      (.ReduceInit ^github.com:glojurelang:glojure:pkg:lang.IReduceInit
+                   s f val)
+      val)))
   
   ;; Iterable
   ;; (coll-reduce

@@ -6,6 +6,23 @@ import (
 )
 
 func SliceSet(slc any, idx int, val any) {
+	// The arrays of Clojure code, without reflection. A value of another
+	// type takes the general path below, which converts it.
+	switch s := slc.(type) {
+	case []any:
+		s[idx] = val
+		return
+	case []int64:
+		if v, ok := val.(int64); ok {
+			s[idx] = v
+			return
+		}
+	case []float64:
+		if v, ok := val.(float64); ok {
+			s[idx] = v
+			return
+		}
+	}
 	slcVal := reflect.ValueOf(slc)
 	if val == nil {
 		slcVal.Index(idx).Set(reflect.Zero(slcVal.Type().Elem()))
@@ -143,4 +160,57 @@ func SeqToTypedArray(args ...any) any {
 		result.Index(i).Set(coerced)
 	}
 	return result.Interface()
+}
+
+// sliceNth indexes the slice types that Clojure code holds as arrays
+// without reflection. isSlice is false for anything else.
+func sliceNth(x any, n int) (val any, found, isSlice bool) {
+	switch x := x.(type) {
+	case []any:
+		if n < 0 || n >= len(x) {
+			return nil, false, true
+		}
+		return x[n], true, true
+	case []int64:
+		if n < 0 || n >= len(x) {
+			return nil, false, true
+		}
+		return x[n], true, true
+	case []float64:
+		if n < 0 || n >= len(x) {
+			return nil, false, true
+		}
+		return x[n], true, true
+	case []int:
+		if n < 0 || n >= len(x) {
+			return nil, false, true
+		}
+		return x[n], true, true
+	case []int32:
+		if n < 0 || n >= len(x) {
+			return nil, false, true
+		}
+		return x[n], true, true
+	case []float32:
+		if n < 0 || n >= len(x) {
+			return nil, false, true
+		}
+		return x[n], true, true
+	case []byte:
+		if n < 0 || n >= len(x) {
+			return nil, false, true
+		}
+		return x[n], true, true
+	case []bool:
+		if n < 0 || n >= len(x) {
+			return nil, false, true
+		}
+		return x[n], true, true
+	case []string:
+		if n < 0 || n >= len(x) {
+			return nil, false, true
+		}
+		return x[n], true, true
+	}
+	return nil, false, false
 }

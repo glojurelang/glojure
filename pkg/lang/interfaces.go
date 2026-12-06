@@ -480,6 +480,21 @@ func GetDefault(coll, key, def any) any {
 			}
 		}
 	}
+	if idx, ok := key.(int); ok {
+		if val, found, isSlice := sliceNth(coll, idx); isSlice {
+			if found {
+				return val
+			}
+			return def
+		}
+	} else if idx, ok := key.(int64); ok {
+		if val, found, isSlice := sliceNth(coll, int(idx)); isSlice {
+			if found {
+				return val
+			}
+			return def
+		}
+	}
 	collVal := reflect.ValueOf(coll)
 	if collVal.Kind() == reflect.Slice {
 		if idx, ok := AsInt(key); ok {

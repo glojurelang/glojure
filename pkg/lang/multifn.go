@@ -17,7 +17,10 @@ type MultiFn struct {
 	methodTable        IPersistentMap
 	preferTable        IPersistentMap
 	methodCache        IPersistentMap
-	cachedHierarchy    any
+	// typeCache is methodCache for dispatch values that are types, which
+	// is every protocol call. A type is costly to hash as a map key.
+	typeCache       map[reflect.Type]IFn
+	cachedHierarchy any
 
 	mtx sync.RWMutex
 }
@@ -128,6 +131,7 @@ func IsAutoRegisteredMethod(mfName string, dispatchVal any, method any) bool {
 
 func (m *MultiFn) resetCache() {
 	m.methodCache = emptyMap
+	m.typeCache = nil
 	m.cachedHierarchy = m.hierarchy.Deref()
 }
 
@@ -251,6 +255,14 @@ func (m *MultiFn) getMethod(dispatchVal any) IFn {
 	if m.cachedHierarchy != m.hierarchy.Deref() {
 		m.resetCache()
 	}
+	if t, ok := dispatchVal.(reflect.Type); ok {
+		fn := m.typeCache[t]
+		m.mtx.Unlock()
+		if fn != nil {
+			return fn
+		}
+		return m.findAndCacheBestMethod(dispatchVal)
+	}
 	targetFn := m.methodCache.ValAt(dispatchVal)
 	m.mtx.Unlock()
 	if targetFn != nil {
@@ -284,6 +296,15 @@ func (m *MultiFn) findAndCacheBestMethod(dispatchVal any) IFn {
 	}
 	defer m.mtx.Unlock()
 
+	if t, ok := dispatchVal.(reflect.Type); ok {
+		if bestMethod != nil {
+			if m.typeCache == nil {
+				m.typeCache = map[reflect.Type]IFn{}
+			}
+			m.typeCache[t] = bestMethod
+		}
+		return bestMethod
+	}
 	m.methodCache = m.methodCache.Assoc(dispatchVal, bestMethod).(IPersistentMap)
 	return bestMethod
 }

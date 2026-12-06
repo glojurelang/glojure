@@ -3288,6 +3288,8 @@ func convertDirectHostArg(paramType reflect.Type, arg string) (string, bool) {
 		return arg, true
 	case reflect.TypeFor[int]():
 		return "lang.IntCast(" + arg + ")", true
+	case reflect.TypeFor[string]():
+		return "lang.HostStringArg(" + arg + ")", true
 	default:
 		// Keep the reflective path when codegen cannot preserve Glojure's
 		// host-argument coercion semantics.

@@ -119,7 +119,7 @@ func (s *StringSeq) Drop(n int) Sequential {
 func (s *StringSeq) ReduceInit(f IFn, init any) any {
 	acc := init
 	for i := s.i; i < len(s.str); i++ {
-		acc = f.Invoke(acc, NewChar(s.str[i]))
+		acc = Apply2(f, acc, NewChar(s.str[i]))
 		if IsReduced(acc) {
 			return acc.(IDeref).Deref()
 		}

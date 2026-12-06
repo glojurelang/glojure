@@ -497,3 +497,16 @@ func reflectFuncFromIFn(targetType reflect.Type, applyer IFn) func(args []reflec
 		return ret
 	}
 }
+
+// HostStringArg is the coercion of a host call argument to a string
+// parameter, for compiled code that calls the method directly.
+func HostStringArg(x any) string {
+	if s, ok := x.(string); ok {
+		return s
+	}
+	v, err := coerceGoValue(reflect.TypeFor[string](), x)
+	if err != nil {
+		panic(fmt.Errorf("argument: %s", err))
+	}
+	return v.String()
+}

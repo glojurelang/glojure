@@ -100,7 +100,11 @@
          (swap! -protocols assoc '~name ~name)
          ~@(map
             (fn [sig]
-              `(do (defmulti ~(first sig) (fn [~'this & ~'args] (class ~'this)))
+              `(do (defmulti ~(first sig)
+                     (fn ([~'this] (class ~'this))
+                         ([~'this ~'a] (class ~'this))
+                         ([~'this ~'a ~'b] (class ~'this))
+                         ([~'this ~'a ~'b & ~'args] (class ~'this))))
                    (swap! ~name assoc-in [:multis (keyword '~(first sig))] ~(first sig))))
             ;; (throw (fmt.Errorf "No implementation of method: %v of protocol: %v found for type: %T"
             ;;                    ~'method-name (var ~name) ~'this))
@@ -154,10 +158,9 @@
     (when-not (protocol? proto)
       (throw (errors.New (str proto " is not a protocol"))))
     (reduce1 (fn [_ [k v]]
-               (defmethod
-                 (get-in @proto [:multis k])
-                 atype [this & args]
-                 (apply v (cons this args))))
+               (. ^github.com:glojurelang:glojure:pkg:lang.*MultiFn
+                  (get-in @proto [:multis k])
+                  AddMethod atype v))
              nil mmap)))
 
 (defn- emit-hinted-impl [c [p fs]]

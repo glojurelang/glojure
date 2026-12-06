@@ -16,6 +16,7 @@ import (
 var aotDirectFn0 lang.ArityFn
 var aotDirectFn1 lang.ArityFn
 
+var aotKeywordSite0 lang.KeywordSite
 var aotKeywordMapShape0 = lang.NewKeywordMapShape("make-reader", "make-writer", "make-input-stream", "make-output-stream")
 
 type aotKeywordMapStorage0 struct {
@@ -50,7 +51,7 @@ func aotKeywordMapNew1(v0 any, v1 any, v2 any) lang.IPersistentMap {
 	)
 }
 
-var aotKeywordSite0 lang.KeywordSite
+var aotKeywordSite1 lang.KeywordSite
 
 func aotLinkFn1(vr *lang.Var) lang.FnFunc1 {
 	if vr.IsBound() {
@@ -296,16 +297,16 @@ func LoadNS() {
 	// var glojure.go.io/reader
 	var_glojure_DOT_go_DOT_io_reader := lang.InternVarName(sym_glojure_DOT_go_DOT_io, sym_reader)
 	aotExternalFn0 := aotLinkFn1(var_clojure_DOT_core_class)
-	aotExternalFn1 := aotLinkFn2(var_clojure_DOT_core_apply)
-	aotExternalFn13 := aotLinkFn1(var_clojure_DOT_core_not_DASH_empty)
+	aotExternalFn10 := aotLinkFn3(var_clojure_DOT_core_str)
+	aotExternalFn11 := aotLinkFn1(var_clojure_DOT_core_pr_DASH_str)
+	aotExternalFn12 := aotLinkFn2(var_clojure_DOT_core_apply)
+	aotExternalFn13 := aotLinkFn1(var_clojure_DOT_core_type)
 	aotExternalFn14 := aotLinkFn4(var_clojure_DOT_core_concat)
 	aotExternalFn15 := aotLinkFn1(var_clojure_DOT_core_concat)
 	aotExternalFn16 := aotLinkFn2(var_clojure_DOT_core_concat)
 	aotExternalFn17 := aotLinkFn3(var_clojure_DOT_core_concat)
-	aotExternalFn3 := aotLinkFn3(var_clojure_DOT_core_str)
-	aotExternalFn4 := aotLinkFn1(var_clojure_DOT_core_pr_DASH_str)
-	aotExternalFn5 := aotLinkFn1(var_clojure_DOT_core_type)
-	aotExternalFn8 := aotLinkFn1(var_clojure_DOT_core_last)
+	aotExternalFn4 := aotLinkFn1(var_clojure_DOT_core_last)
+	aotExternalFn9 := aotLinkFn1(var_clojure_DOT_core_not_DASH_empty)
 	// reference fmt to avoid unused import error
 	_ = fmt.Printf
 	// reference reflect to avoid unused import error
@@ -388,99 +389,6 @@ func LoadNS() {
 			"throw-if",
 		})
 	}
-	var closed0 any
-	var closed1 any
-	var closed10 any
-	var closed11 any
-	var closed12 any
-	var closed2 any
-	var closed3 any
-	var closed4 any
-	var closed5 any
-	var closed6 any
-	var closed7 any
-	var closed8 any
-	var closed9 any
-	{
-		var tmp0 lang.FnFunc2
-		tmp0 = lang.FnFunc2(func(p0, p1 any) any {
-			v1 := p0
-			_ = v1
-			v2 := p1
-			_ = v2
-			return v1
-		})
-		closed0 = tmp0
-	}
-	{
-		var tmp0 lang.FnFunc2
-		tmp0 = lang.FnFunc2(func(p0, p1 any) any {
-			v1 := p0
-			_ = v1
-			v2 := p1
-			_ = v2
-			return v1
-		})
-		closed1 = tmp0
-	}
-	{
-		var tmp0 lang.FnFunc2
-		tmp0 = lang.FnFunc2(func(p0, p1 any) any {
-			v1 := p0
-			_ = v1
-			v2 := p1
-			_ = v2
-			return v1
-		})
-		closed10 = tmp0
-	}
-	{
-		var tmp0 lang.FnFunc2
-		tmp0 = lang.FnFunc2(func(p0, p1 any) any {
-			v1 := p0
-			_ = v1
-			v2 := p1
-			_ = v2
-			return v1
-		})
-		closed4 = tmp0
-	}
-	{
-		var tmp0 lang.FnFunc2
-		tmp0 = lang.FnFunc2(func(p0, p1 any) any {
-			v1 := p0
-			_ = v1
-			v2 := p1
-			_ = v2
-			return v1
-		})
-		closed5 = tmp0
-	}
-	{
-		var tmp0 lang.FnFunc2
-		tmp0 = lang.FnFunc2(func(p0, p1 any) any {
-			v1 := p0
-			_ = v1
-			v2 := p1
-			_ = v2
-			return v1
-		})
-		closed6 = tmp0
-	}
-	{
-		var tmp0 lang.FnFunc2
-		tmp0 = lang.FnFunc2(func(p0, p1 any) any {
-			v1 := p0
-			_ = v1
-			v2 := p1
-			_ = v2
-			tmp3 := aotExternalFn4(v1)
-			tmp4 := aotExternalFn3("Cannot open <", tmp3, "> as an OutputStream.")
-			tmp5 := lang.Apply1(lang.NewIllegalArgumentError, tmp4)
-			panic(tmp5)
-		})
-		closed9 = tmp0
-	}
 	// byte-array-type
 	{
 		tmp0 := sym_byte_DASH_array_DASH_type
@@ -501,8 +409,8 @@ func LoadNS() {
 			_ = v4
 			v5 := p2
 			_ = v5
-			tmp6 := aotExternalFn5(v3)
-			tmp7 := aotExternalFn5(v4)
+			tmp6 := aotExternalFn13(v3)
+			tmp7 := aotExternalFn13(v4)
 			tmp8 := lang.NewVector(tmp6, tmp7)
 			return tmp8
 		})
@@ -529,7 +437,7 @@ func LoadNS() {
 				tmp13 := lang.IsVector(v11)
 				if tmp13 {
 					tmp14 := runtime.RT.Pop(v11)
-					tmp15 := aotExternalFn8(v11)
+					tmp15 := aotExternalFn4(v11)
 					tmp16 := lang.NewVector(tmp14, tmp15)
 					tmp12 = tmp16
 				} else {
@@ -569,7 +477,7 @@ func LoadNS() {
 				_ = v31
 				// let binding "res__0__auto__"
 				var tmp32 any
-				tmp33 := aotExternalFn13(v28)
+				tmp33 := aotExternalFn9(v28)
 				if lang.IsTruthy(tmp33) {
 					tmp32 = v29
 				} else {
@@ -599,101 +507,302 @@ func LoadNS() {
 		var tmp2 lang.ArityFn
 		tmp2 = lang.NewArityFn(
 			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v3 := args[0]
+			lang.FnFunc1(func(p0 any) any {
+				v3 := p0
 				_ = v3
-				var v4 any = rest
+				tmp4 := aotExternalFn0(v3)
+				return tmp4
+			}),
+			lang.FnFunc2(func(p0, p1 any) any {
+				v3 := p0
+				_ = v3
+				v4 := p1
 				_ = v4
 				tmp5 := aotExternalFn0(v3)
 				return tmp5
 			}),
-			1,
+			lang.FnFunc3(func(p0, p1, p2 any) any {
+				v3 := p0
+				_ = v3
+				v4 := p1
+				_ = v4
+				v5 := p2
+				_ = v5
+				tmp6 := aotExternalFn0(v3)
+				return tmp6
+			}),
+			nil,
+			lang.NewVariadicFn(3, func(args []any, rest lang.ISeq) any {
+				v3 := args[0]
+				_ = v3
+				v4 := args[1]
+				_ = v4
+				v5 := args[2]
+				_ = v5
+				var v6 any = rest
+				_ = v6
+				tmp7 := aotExternalFn0(v3)
+				return tmp7
+			}),
+			3,
 		)
 		// MultiFn make-input-stream
 		tmp1 := lang.NewMultiFn("make-input-stream", tmp2, kw_default, lang.FindOrCreateNamespace(sym_clojure_DOT_core).FindInternedVar(sym_global_DASH_hierarchy))
 		tmp3 := reflect.TypeOf((*io4.Reader)(nil)).Elem()
-		var tmp4 lang.ArityFn
-		tmp4 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v5 := args[0]
-				_ = v5
-				var v6 any = rest
-				_ = v6
-				tmp7 := lang.NewCons(v5, v6)
-				tmp8 := aotExternalFn1(closed5, tmp7)
-				return tmp8
-			}),
-			1,
-		)
+		var tmp4 lang.FnFunc2
+		tmp4 = lang.FnFunc2(func(p0, p1 any) any {
+			v5 := p0
+			_ = v5
+			v6 := p1
+			_ = v6
+			return v5
+		})
 		tmp1.AddMethod(tmp3, tmp4)
 		tmp5 := reflect.TypeOf((*os5.File)(nil))
-		var tmp6 lang.ArityFn
-		tmp6 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v7 := args[0]
-				_ = v7
-				var v8 any = rest
-				_ = v8
-				tmp9 := lang.NewCons(v7, v8)
-				tmp10 := aotExternalFn1(closed6, tmp9)
-				return tmp10
-			}),
-			1,
-		)
+		var tmp6 lang.FnFunc2
+		tmp6 = lang.FnFunc2(func(p0, p1 any) any {
+			v7 := p0
+			_ = v7
+			v8 := p1
+			_ = v8
+			return v7
+		})
 		tmp1.AddMethod(tmp5, tmp6)
 		tmp7 := reflect.TypeOf((*url6.URL)(nil))
-		var tmp8 lang.ArityFn
-		tmp8 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v9 := args[0]
-				_ = v9
-				var v10 any = rest
-				_ = v10
-				tmp11 := lang.NewCons(v9, v10)
-				tmp12 := aotExternalFn1(closed7, tmp11)
-				return tmp12
-			}),
-			1,
-		)
+		var tmp8 lang.FnFunc2
+		tmp8 = lang.FnFunc2(func(p0, p1 any) any {
+			v9 := p0
+			_ = v9
+			v10 := p1
+			_ = v10
+			tmp11 := checkDerefVar(var_glojure_DOT_go_DOT_io_make_DASH_input_DASH_stream)
+			var tmp12 any
+			tmp13, ok := lang.FieldOrMethod(v9, "Scheme")
+			if !ok {
+				panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v9, "Scheme")))
+			}
+			var tmp14 any
+			switch reflect.TypeOf(tmp13).Kind() {
+			case reflect.Func:
+				tmp14 = lang.Apply(tmp13, nil)
+			default:
+				tmp14 = tmp13
+			}
+			tmp15 := lang.Equals("file", tmp14)
+			if tmp15 {
+				tmp16, ok := lang.FieldOrMethod(v9, "Path")
+				if !ok {
+					panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v9, "Path")))
+				}
+				var tmp17 any
+				switch reflect.TypeOf(tmp16).Kind() {
+				case reflect.Func:
+					tmp17 = lang.Apply(tmp16, nil)
+				default:
+					tmp17 = tmp16
+				}
+				tmp12 = tmp17
+			} else {
+				var tmp18 any
+				{ // let
+					// let binding "res__0__auto__"
+					tmp19 := lang.Apply1(runtime.OpenURL, v9)
+					var v20 any = tmp19
+					_ = v20
+					// let binding "vec__723"
+					var tmp21 any
+					tmp22 := lang.IsVector(v20)
+					if tmp22 {
+						tmp23 := runtime.RT.Pop(v20)
+						tmp24 := aotExternalFn4(v20)
+						tmp25 := lang.NewVector(tmp23, tmp24)
+						tmp21 = tmp25
+					} else {
+						tmp26 := lang.NewVector(nil, v20)
+						tmp21 = tmp26
+					}
+					var v27 any = tmp21
+					_ = v27
+					// let binding "vec__726"
+					tmp28 := runtime.RT.NthDefault(v27, lang.IntCast(int64(0)), nil)
+					var v29 any = tmp28
+					_ = v29
+					// let binding "seq__727"
+					tmp30 := lang.Seq(v29)
+					var v31 any = tmp30
+					_ = v31
+					// let binding "first__728"
+					tmp32 := lang.First(v31)
+					var v33 any = tmp32
+					_ = v33
+					// let binding "seq__727"
+					tmp34 := lang.Next(v31)
+					var v35 any = tmp34
+					_ = v35
+					// let binding "fst__1__auto__"
+					var v36 any = v33
+					_ = v36
+					// let binding "rst__2__auto__"
+					var v37 any = v35
+					_ = v37
+					// let binding "res__0__auto__"
+					var v38 any = v29
+					_ = v38
+					// let binding "err__3__auto__"
+					tmp39 := runtime.RT.NthDefault(v27, lang.IntCast(int64(1)), nil)
+					var v40 any = tmp39
+					_ = v40
+					// let binding "res__0__auto__"
+					var tmp41 any
+					tmp42 := aotExternalFn9(v37)
+					if lang.IsTruthy(tmp42) {
+						tmp41 = v38
+					} else {
+						tmp41 = v36
+					}
+					var v43 any = tmp41
+					_ = v43
+					var tmp44 any
+					if lang.IsTruthy(v40) {
+						panic(v40)
+					} else {
+					}
+					_ = tmp44
+					tmp18 = v43
+				} // end let
+				tmp12 = tmp18
+			}
+			tmp19 := lang.Apply2(tmp11, tmp12, v10)
+			return tmp19
+		})
 		tmp1.AddMethod(tmp7, tmp8)
 		tmp9 := reflect.TypeOf("")
-		var tmp10 lang.ArityFn
-		tmp10 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v11 := args[0]
-				_ = v11
-				var v12 any = rest
-				_ = v12
-				tmp13 := lang.NewCons(v11, v12)
-				tmp14 := aotExternalFn1(closed8, tmp13)
-				return tmp14
-			}),
-			1,
-		)
+		var tmp10 lang.FnFunc2
+		tmp10 = lang.FnFunc2(func(p0, p1 any) any {
+			v11 := p0
+			_ = v11
+			v12 := p1
+			_ = v12
+			var tmp13 any
+			{ // let
+				// let binding "vec__729"
+				tmp14 := lang.Apply1(url6.ParseRequestURI, v11)
+				var v15 any = tmp14
+				_ = v15
+				// let binding "url"
+				tmp16 := runtime.RT.NthDefault(v15, lang.IntCast(int64(0)), nil)
+				var v17 any = tmp16
+				_ = v17
+				// let binding "err"
+				tmp18 := runtime.RT.NthDefault(v15, lang.IntCast(int64(1)), nil)
+				var v19 any = tmp18
+				_ = v19
+				var tmp20 any
+				var tmp21 any
+				{ // let
+					// let binding "or__0__auto__"
+					var v22 any = v19
+					_ = v22
+					var tmp23 any
+					if lang.IsTruthy(v22) {
+						tmp23 = v22
+					} else {
+						tmp24, ok := lang.FieldOrMethod(v17, "Scheme")
+						if !ok {
+							panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v17, "Scheme")))
+						}
+						var tmp25 any
+						switch reflect.TypeOf(tmp24).Kind() {
+						case reflect.Func:
+							tmp25 = lang.Apply(tmp24, nil)
+						default:
+							tmp25 = tmp24
+						}
+						tmp26 := lang.Equals("", tmp25)
+						tmp23 = tmp26
+					}
+					tmp21 = tmp23
+				} // end let
+				if lang.IsTruthy(tmp21) {
+					tmp22 := checkDerefVar(var_glojure_DOT_go_DOT_io_make_DASH_input_DASH_stream)
+					var tmp23 any
+					{ // let
+						// let binding "res__0__auto__"
+						tmp24 := lang.Apply1(os5.Open, v11)
+						var v25 any = tmp24
+						_ = v25
+						// let binding "vec__732"
+						var tmp26 any
+						tmp27 := lang.IsVector(v25)
+						if tmp27 {
+							tmp28 := runtime.RT.Pop(v25)
+							tmp29 := aotExternalFn4(v25)
+							tmp30 := lang.NewVector(tmp28, tmp29)
+							tmp26 = tmp30
+						} else {
+							tmp31 := lang.NewVector(nil, v25)
+							tmp26 = tmp31
+						}
+						var v32 any = tmp26
+						_ = v32
+						// let binding "vec__735"
+						tmp33 := runtime.RT.NthDefault(v32, lang.IntCast(int64(0)), nil)
+						var v34 any = tmp33
+						_ = v34
+						// let binding "seq__736"
+						tmp35 := lang.Seq(v34)
+						var v36 any = tmp35
+						_ = v36
+						// let binding "first__737"
+						tmp37 := lang.First(v36)
+						var v38 any = tmp37
+						_ = v38
+						// let binding "seq__736"
+						tmp39 := lang.Next(v36)
+						var v40 any = tmp39
+						_ = v40
+						// let binding "fst__1__auto__"
+						var v41 any = v38
+						_ = v41
+						// let binding "rst__2__auto__"
+						var v42 any = v40
+						_ = v42
+						// let binding "res__0__auto__"
+						var v43 any = v34
+						_ = v43
+						// let binding "err__3__auto__"
+						tmp44 := runtime.RT.NthDefault(v32, lang.IntCast(int64(1)), nil)
+						var v45 any = tmp44
+						_ = v45
+						// let binding "res__0__auto__"
+						var tmp46 any
+						tmp47 := aotExternalFn9(v42)
+						if lang.IsTruthy(tmp47) {
+							tmp46 = v43
+						} else {
+							tmp46 = v41
+						}
+						var v48 any = tmp46
+						_ = v48
+						var tmp49 any
+						if lang.IsTruthy(v45) {
+							panic(v45)
+						} else {
+						}
+						_ = tmp49
+						tmp23 = v48
+					} // end let
+					tmp24 := lang.Apply2(tmp22, tmp23, v12)
+					tmp20 = tmp24
+				} else {
+					tmp25 := checkDerefVar(var_glojure_DOT_go_DOT_io_make_DASH_input_DASH_stream)
+					tmp26 := lang.Apply2(tmp25, v17, v12)
+					tmp20 = tmp26
+				}
+				tmp13 = tmp20
+			} // end let
+			return tmp13
+		})
 		tmp1.AddMethod(tmp9, tmp10)
 		var_glojure_DOT_go_DOT_io_make_DASH_input_DASH_stream = ns.InternWithValue(tmp0, tmp1, true)
 		var_glojure_DOT_go_DOT_io_make_DASH_input_DASH_stream.SetMetaLazyMacro(func() lang.IPersistentMap {
@@ -706,101 +815,246 @@ func LoadNS() {
 		var tmp2 lang.ArityFn
 		tmp2 = lang.NewArityFn(
 			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v3 := args[0]
+			lang.FnFunc1(func(p0 any) any {
+				v3 := p0
 				_ = v3
-				var v4 any = rest
+				tmp4 := aotExternalFn0(v3)
+				return tmp4
+			}),
+			lang.FnFunc2(func(p0, p1 any) any {
+				v3 := p0
+				_ = v3
+				v4 := p1
 				_ = v4
 				tmp5 := aotExternalFn0(v3)
 				return tmp5
 			}),
-			1,
+			lang.FnFunc3(func(p0, p1, p2 any) any {
+				v3 := p0
+				_ = v3
+				v4 := p1
+				_ = v4
+				v5 := p2
+				_ = v5
+				tmp6 := aotExternalFn0(v3)
+				return tmp6
+			}),
+			nil,
+			lang.NewVariadicFn(3, func(args []any, rest lang.ISeq) any {
+				v3 := args[0]
+				_ = v3
+				v4 := args[1]
+				_ = v4
+				v5 := args[2]
+				_ = v5
+				var v6 any = rest
+				_ = v6
+				tmp7 := aotExternalFn0(v3)
+				return tmp7
+			}),
+			3,
 		)
 		// MultiFn make-output-stream
 		tmp1 := lang.NewMultiFn("make-output-stream", tmp2, kw_default, lang.FindOrCreateNamespace(sym_clojure_DOT_core).FindInternedVar(sym_global_DASH_hierarchy))
 		tmp3 := reflect.TypeOf((*io4.Reader)(nil)).Elem()
-		var tmp4 lang.ArityFn
-		tmp4 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v5 := args[0]
-				_ = v5
-				var v6 any = rest
-				_ = v6
-				tmp7 := lang.NewCons(v5, v6)
-				tmp8 := aotExternalFn1(closed9, tmp7)
-				return tmp8
-			}),
-			1,
-		)
+		var tmp4 lang.FnFunc2
+		tmp4 = lang.FnFunc2(func(p0, p1 any) any {
+			v5 := p0
+			_ = v5
+			v6 := p1
+			_ = v6
+			tmp7 := aotExternalFn11(v5)
+			tmp8 := aotExternalFn10("Cannot open <", tmp7, "> as an OutputStream.")
+			tmp9 := lang.Apply1(lang.NewIllegalArgumentError, tmp8)
+			panic(tmp9)
+		})
 		tmp1.AddMethod(tmp3, tmp4)
 		tmp5 := reflect.TypeOf((*os5.File)(nil))
-		var tmp6 lang.ArityFn
-		tmp6 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v7 := args[0]
-				_ = v7
-				var v8 any = rest
-				_ = v8
-				tmp9 := lang.NewCons(v7, v8)
-				tmp10 := aotExternalFn1(closed10, tmp9)
-				return tmp10
-			}),
-			1,
-		)
+		var tmp6 lang.FnFunc2
+		tmp6 = lang.FnFunc2(func(p0, p1 any) any {
+			v7 := p0
+			_ = v7
+			v8 := p1
+			_ = v8
+			return v7
+		})
 		tmp1.AddMethod(tmp5, tmp6)
 		tmp7 := reflect.TypeOf((*url6.URL)(nil))
-		var tmp8 lang.ArityFn
-		tmp8 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v9 := args[0]
-				_ = v9
-				var v10 any = rest
-				_ = v10
-				tmp11 := lang.NewCons(v9, v10)
-				tmp12 := aotExternalFn1(closed11, tmp11)
-				return tmp12
-			}),
-			1,
-		)
+		var tmp8 lang.FnFunc2
+		tmp8 = lang.FnFunc2(func(p0, p1 any) any {
+			v9 := p0
+			_ = v9
+			v10 := p1
+			_ = v10
+			var tmp11 any
+			tmp12, ok := lang.FieldOrMethod(v9, "Scheme")
+			if !ok {
+				panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v9, "Scheme")))
+			}
+			var tmp13 any
+			switch reflect.TypeOf(tmp12).Kind() {
+			case reflect.Func:
+				tmp13 = lang.Apply(tmp12, nil)
+			default:
+				tmp13 = tmp12
+			}
+			tmp14 := lang.Equals("file", tmp13)
+			if tmp14 {
+				tmp15 := checkDerefVar(var_glojure_DOT_go_DOT_io_make_DASH_output_DASH_stream)
+				tmp16, ok := lang.FieldOrMethod(v9, "Path")
+				if !ok {
+					panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v9, "Path")))
+				}
+				var tmp17 any
+				switch reflect.TypeOf(tmp16).Kind() {
+				case reflect.Func:
+					tmp17 = lang.Apply(tmp16, nil)
+				default:
+					tmp17 = tmp16
+				}
+				tmp18 := lang.Apply2(tmp15, tmp17, v10)
+				tmp11 = tmp18
+			} else {
+				tmp19 := aotExternalFn10("Can not write to non-file URL <", v9, ">")
+				tmp20 := lang.Apply1(lang.NewIllegalArgumentError, tmp19)
+				panic(tmp20)
+			}
+			return tmp11
+		})
 		tmp1.AddMethod(tmp7, tmp8)
 		tmp9 := reflect.TypeOf("")
-		var tmp10 lang.ArityFn
-		tmp10 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v11 := args[0]
-				_ = v11
-				var v12 any = rest
-				_ = v12
-				tmp13 := lang.NewCons(v11, v12)
-				tmp14 := aotExternalFn1(closed12, tmp13)
-				return tmp14
-			}),
-			1,
-		)
+		var tmp10 lang.FnFunc2
+		tmp10 = lang.FnFunc2(func(p0, p1 any) any {
+			v11 := p0
+			_ = v11
+			v12 := p1
+			_ = v12
+			var tmp13 any
+			{ // let
+				// let binding "vec__738"
+				tmp14 := lang.Apply1(url6.ParseRequestURI, v11)
+				var v15 any = tmp14
+				_ = v15
+				// let binding "url"
+				tmp16 := runtime.RT.NthDefault(v15, lang.IntCast(int64(0)), nil)
+				var v17 any = tmp16
+				_ = v17
+				// let binding "err"
+				tmp18 := runtime.RT.NthDefault(v15, lang.IntCast(int64(1)), nil)
+				var v19 any = tmp18
+				_ = v19
+				var tmp20 any
+				var tmp21 any
+				{ // let
+					// let binding "or__0__auto__"
+					var v22 any = v19
+					_ = v22
+					var tmp23 any
+					if lang.IsTruthy(v22) {
+						tmp23 = v22
+					} else {
+						tmp24, ok := lang.FieldOrMethod(v17, "Scheme")
+						if !ok {
+							panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v17, "Scheme")))
+						}
+						var tmp25 any
+						switch reflect.TypeOf(tmp24).Kind() {
+						case reflect.Func:
+							tmp25 = lang.Apply(tmp24, nil)
+						default:
+							tmp25 = tmp24
+						}
+						tmp26 := lang.Equals("", tmp25)
+						tmp23 = tmp26
+					}
+					tmp21 = tmp23
+				} // end let
+				if lang.IsTruthy(tmp21) {
+					var tmp22 any
+					{ // let
+						// let binding "res__0__auto__"
+						var tmp23 any
+						tmp24 := aotKeywordSite1.Get(kw_append, v12, nil)
+						if lang.IsTruthy(tmp24) {
+							tmp23 = os5.O_APPEND
+						} else {
+							tmp23 = os5.O_TRUNC
+						}
+						tmp25 := lang.Numbers.Or(int64(65), tmp23)
+						tmp26 := lang.Apply3(os5.OpenFile, v11, tmp25, int64(438))
+						var v27 any = tmp26
+						_ = v27
+						// let binding "vec__741"
+						var tmp28 any
+						tmp29 := lang.IsVector(v27)
+						if tmp29 {
+							tmp30 := runtime.RT.Pop(v27)
+							tmp31 := aotExternalFn4(v27)
+							tmp32 := lang.NewVector(tmp30, tmp31)
+							tmp28 = tmp32
+						} else {
+							tmp33 := lang.NewVector(nil, v27)
+							tmp28 = tmp33
+						}
+						var v34 any = tmp28
+						_ = v34
+						// let binding "vec__744"
+						tmp35 := runtime.RT.NthDefault(v34, lang.IntCast(int64(0)), nil)
+						var v36 any = tmp35
+						_ = v36
+						// let binding "seq__745"
+						tmp37 := lang.Seq(v36)
+						var v38 any = tmp37
+						_ = v38
+						// let binding "first__746"
+						tmp39 := lang.First(v38)
+						var v40 any = tmp39
+						_ = v40
+						// let binding "seq__745"
+						tmp41 := lang.Next(v38)
+						var v42 any = tmp41
+						_ = v42
+						// let binding "fst__1__auto__"
+						var v43 any = v40
+						_ = v43
+						// let binding "rst__2__auto__"
+						var v44 any = v42
+						_ = v44
+						// let binding "res__0__auto__"
+						var v45 any = v36
+						_ = v45
+						// let binding "err__3__auto__"
+						tmp46 := runtime.RT.NthDefault(v34, lang.IntCast(int64(1)), nil)
+						var v47 any = tmp46
+						_ = v47
+						// let binding "res__0__auto__"
+						var tmp48 any
+						tmp49 := aotExternalFn9(v44)
+						if lang.IsTruthy(tmp49) {
+							tmp48 = v45
+						} else {
+							tmp48 = v43
+						}
+						var v50 any = tmp48
+						_ = v50
+						var tmp51 any
+						if lang.IsTruthy(v47) {
+							panic(v47)
+						} else {
+						}
+						_ = tmp51
+						tmp22 = v50
+					} // end let
+					tmp20 = tmp22
+				} else {
+					tmp23 := checkDerefVar(var_glojure_DOT_go_DOT_io_make_DASH_output_DASH_stream)
+					tmp24 := lang.Apply2(tmp23, v17, v12)
+					tmp20 = tmp24
+				}
+				tmp13 = tmp20
+			} // end let
+			return tmp13
+		})
 		tmp1.AddMethod(tmp9, tmp10)
 		var_glojure_DOT_go_DOT_io_make_DASH_output_DASH_stream = ns.InternWithValue(tmp0, tmp1, true)
 		var_glojure_DOT_go_DOT_io_make_DASH_output_DASH_stream.SetMetaLazyMacro(func() lang.IPersistentMap {
@@ -813,101 +1067,90 @@ func LoadNS() {
 		var tmp2 lang.ArityFn
 		tmp2 = lang.NewArityFn(
 			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v3 := args[0]
+			lang.FnFunc1(func(p0 any) any {
+				v3 := p0
 				_ = v3
-				var v4 any = rest
+				tmp4 := aotExternalFn0(v3)
+				return tmp4
+			}),
+			lang.FnFunc2(func(p0, p1 any) any {
+				v3 := p0
+				_ = v3
+				v4 := p1
 				_ = v4
 				tmp5 := aotExternalFn0(v3)
 				return tmp5
 			}),
-			1,
+			lang.FnFunc3(func(p0, p1, p2 any) any {
+				v3 := p0
+				_ = v3
+				v4 := p1
+				_ = v4
+				v5 := p2
+				_ = v5
+				tmp6 := aotExternalFn0(v3)
+				return tmp6
+			}),
+			nil,
+			lang.NewVariadicFn(3, func(args []any, rest lang.ISeq) any {
+				v3 := args[0]
+				_ = v3
+				v4 := args[1]
+				_ = v4
+				v5 := args[2]
+				_ = v5
+				var v6 any = rest
+				_ = v6
+				tmp7 := aotExternalFn0(v3)
+				return tmp7
+			}),
+			3,
 		)
 		// MultiFn make-reader
 		tmp1 := lang.NewMultiFn("make-reader", tmp2, kw_default, lang.FindOrCreateNamespace(sym_clojure_DOT_core).FindInternedVar(sym_global_DASH_hierarchy))
 		tmp3 := reflect.TypeOf((*io4.Reader)(nil)).Elem()
-		var tmp4 lang.ArityFn
-		tmp4 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v5 := args[0]
-				_ = v5
-				var v6 any = rest
-				_ = v6
-				tmp7 := lang.NewCons(v5, v6)
-				tmp8 := aotExternalFn1(closed0, tmp7)
-				return tmp8
-			}),
-			1,
-		)
+		var tmp4 lang.FnFunc2
+		tmp4 = lang.FnFunc2(func(p0, p1 any) any {
+			v5 := p0
+			_ = v5
+			v6 := p1
+			_ = v6
+			return v5
+		})
 		tmp1.AddMethod(tmp3, tmp4)
 		tmp5 := reflect.TypeOf((*os5.File)(nil))
-		var tmp6 lang.ArityFn
-		tmp6 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v7 := args[0]
-				_ = v7
-				var v8 any = rest
-				_ = v8
-				tmp9 := lang.NewCons(v7, v8)
-				tmp10 := aotExternalFn1(closed1, tmp9)
-				return tmp10
-			}),
-			1,
-		)
+		var tmp6 lang.FnFunc2
+		tmp6 = lang.FnFunc2(func(p0, p1 any) any {
+			v7 := p0
+			_ = v7
+			v8 := p1
+			_ = v8
+			return v7
+		})
 		tmp1.AddMethod(tmp5, tmp6)
 		tmp7 := reflect.TypeOf((*url6.URL)(nil))
-		var tmp8 lang.ArityFn
-		tmp8 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v9 := args[0]
-				_ = v9
-				var v10 any = rest
-				_ = v10
-				tmp11 := lang.NewCons(v9, v10)
-				tmp12 := aotExternalFn1(closed2, tmp11)
-				return tmp12
-			}),
-			1,
-		)
+		var tmp8 lang.FnFunc2
+		tmp8 = lang.FnFunc2(func(p0, p1 any) any {
+			v9 := p0
+			_ = v9
+			v10 := p1
+			_ = v10
+			tmp11 := checkDerefVar(var_glojure_DOT_go_DOT_io_make_DASH_input_DASH_stream)
+			tmp12 := lang.Apply2(tmp11, v9, v10)
+			return tmp12
+		})
 		tmp1.AddMethod(tmp7, tmp8)
 		tmp9 := reflect.TypeOf("")
-		var tmp10 lang.ArityFn
-		tmp10 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v11 := args[0]
-				_ = v11
-				var v12 any = rest
-				_ = v12
-				tmp13 := lang.NewCons(v11, v12)
-				tmp14 := aotExternalFn1(closed2, tmp13)
-				return tmp14
-			}),
-			1,
-		)
+		var tmp10 lang.FnFunc2
+		tmp10 = lang.FnFunc2(func(p0, p1 any) any {
+			v11 := p0
+			_ = v11
+			v12 := p1
+			_ = v12
+			tmp13 := checkDerefVar(var_glojure_DOT_go_DOT_io_make_DASH_input_DASH_stream)
+			tmp14 := lang.Apply2(tmp13, v11, v12)
+			return tmp14
+		})
 		tmp1.AddMethod(tmp9, tmp10)
 		var_glojure_DOT_go_DOT_io_make_DASH_reader = ns.InternWithValue(tmp0, tmp1, true)
 		var_glojure_DOT_go_DOT_io_make_DASH_reader.SetMetaLazyMacro(func() lang.IPersistentMap {
@@ -920,551 +1163,103 @@ func LoadNS() {
 		var tmp2 lang.ArityFn
 		tmp2 = lang.NewArityFn(
 			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v3 := args[0]
+			lang.FnFunc1(func(p0 any) any {
+				v3 := p0
 				_ = v3
-				var v4 any = rest
+				tmp4 := aotExternalFn0(v3)
+				return tmp4
+			}),
+			lang.FnFunc2(func(p0, p1 any) any {
+				v3 := p0
+				_ = v3
+				v4 := p1
 				_ = v4
 				tmp5 := aotExternalFn0(v3)
 				return tmp5
 			}),
-			1,
+			lang.FnFunc3(func(p0, p1, p2 any) any {
+				v3 := p0
+				_ = v3
+				v4 := p1
+				_ = v4
+				v5 := p2
+				_ = v5
+				tmp6 := aotExternalFn0(v3)
+				return tmp6
+			}),
+			nil,
+			lang.NewVariadicFn(3, func(args []any, rest lang.ISeq) any {
+				v3 := args[0]
+				_ = v3
+				v4 := args[1]
+				_ = v4
+				v5 := args[2]
+				_ = v5
+				var v6 any = rest
+				_ = v6
+				tmp7 := aotExternalFn0(v3)
+				return tmp7
+			}),
+			3,
 		)
 		// MultiFn make-writer
 		tmp1 := lang.NewMultiFn("make-writer", tmp2, kw_default, lang.FindOrCreateNamespace(sym_clojure_DOT_core).FindInternedVar(sym_global_DASH_hierarchy))
 		tmp3 := reflect.TypeOf((*io4.Reader)(nil)).Elem()
-		var tmp4 lang.ArityFn
-		tmp4 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v5 := args[0]
-				_ = v5
-				var v6 any = rest
-				_ = v6
-				tmp7 := lang.NewCons(v5, v6)
-				tmp8 := aotExternalFn1(closed3, tmp7)
-				return tmp8
-			}),
-			1,
-		)
+		var tmp4 lang.FnFunc2
+		tmp4 = lang.FnFunc2(func(p0, p1 any) any {
+			v5 := p0
+			_ = v5
+			v6 := p1
+			_ = v6
+			tmp7 := checkDerefVar(var_glojure_DOT_go_DOT_io_make_DASH_writer)
+			tmp8 := checkDerefVar(var_glojure_DOT_go_DOT_io_make_DASH_output_DASH_stream)
+			tmp9 := lang.Apply2(tmp8, v5, v6)
+			tmp10 := lang.Apply2(tmp7, tmp9, v6)
+			return tmp10
+		})
 		tmp1.AddMethod(tmp3, tmp4)
 		tmp5 := reflect.TypeOf((*os5.File)(nil))
-		var tmp6 lang.ArityFn
-		tmp6 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v7 := args[0]
-				_ = v7
-				var v8 any = rest
-				_ = v8
-				tmp9 := lang.NewCons(v7, v8)
-				tmp10 := aotExternalFn1(closed4, tmp9)
-				return tmp10
-			}),
-			1,
-		)
+		var tmp6 lang.FnFunc2
+		tmp6 = lang.FnFunc2(func(p0, p1 any) any {
+			v7 := p0
+			_ = v7
+			v8 := p1
+			_ = v8
+			return v7
+		})
 		tmp1.AddMethod(tmp5, tmp6)
 		tmp7 := reflect.TypeOf((*url6.URL)(nil))
-		var tmp8 lang.ArityFn
-		tmp8 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v9 := args[0]
-				_ = v9
-				var v10 any = rest
-				_ = v10
-				tmp11 := lang.NewCons(v9, v10)
-				tmp12 := aotExternalFn1(closed3, tmp11)
-				return tmp12
-			}),
-			1,
-		)
+		var tmp8 lang.FnFunc2
+		tmp8 = lang.FnFunc2(func(p0, p1 any) any {
+			v9 := p0
+			_ = v9
+			v10 := p1
+			_ = v10
+			tmp11 := checkDerefVar(var_glojure_DOT_go_DOT_io_make_DASH_writer)
+			tmp12 := checkDerefVar(var_glojure_DOT_go_DOT_io_make_DASH_output_DASH_stream)
+			tmp13 := lang.Apply2(tmp12, v9, v10)
+			tmp14 := lang.Apply2(tmp11, tmp13, v10)
+			return tmp14
+		})
 		tmp1.AddMethod(tmp7, tmp8)
 		tmp9 := reflect.TypeOf("")
-		var tmp10 lang.ArityFn
-		tmp10 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v11 := args[0]
-				_ = v11
-				var v12 any = rest
-				_ = v12
-				tmp13 := lang.NewCons(v11, v12)
-				tmp14 := aotExternalFn1(closed3, tmp13)
-				return tmp14
-			}),
-			1,
-		)
+		var tmp10 lang.FnFunc2
+		tmp10 = lang.FnFunc2(func(p0, p1 any) any {
+			v11 := p0
+			_ = v11
+			v12 := p1
+			_ = v12
+			tmp13 := checkDerefVar(var_glojure_DOT_go_DOT_io_make_DASH_writer)
+			tmp14 := checkDerefVar(var_glojure_DOT_go_DOT_io_make_DASH_output_DASH_stream)
+			tmp15 := lang.Apply2(tmp14, v11, v12)
+			tmp16 := lang.Apply2(tmp13, tmp15, v12)
+			return tmp16
+		})
 		tmp1.AddMethod(tmp9, tmp10)
 		var_glojure_DOT_go_DOT_io_make_DASH_writer = ns.InternWithValue(tmp0, tmp1, true)
 		var_glojure_DOT_go_DOT_io_make_DASH_writer.SetMetaLazyMacro(func() lang.IPersistentMap {
 			return lang.NewMap(kw_file, "glojure/go/io.glj", kw_line, int(85), kw_column, int(4), kw_end_DASH_line, int(85), kw_end_DASH_column, int(30), kw_added, "1.2", kw_ns, lang.FindOrCreateNamespace(sym_glojure_DOT_go_DOT_io))
 		}, false)
-	}
-	{
-		var tmp0 lang.FnFunc2
-		tmp0 = lang.FnFunc2(func(p0, p1 any) any {
-			v1 := p0
-			_ = v1
-			v2 := p1
-			_ = v2
-			var tmp3 any
-			tmp4, ok := lang.FieldOrMethod(v1, "Scheme")
-			if !ok {
-				panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v1, "Scheme")))
-			}
-			var tmp5 any
-			switch reflect.TypeOf(tmp4).Kind() {
-			case reflect.Func:
-				tmp5 = lang.Apply(tmp4, nil)
-			default:
-				tmp5 = tmp4
-			}
-			tmp6 := lang.Equals("file", tmp5)
-			if tmp6 {
-				tmp7 := checkDerefVar(var_glojure_DOT_go_DOT_io_make_DASH_output_DASH_stream)
-				tmp8, ok := lang.FieldOrMethod(v1, "Path")
-				if !ok {
-					panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v1, "Path")))
-				}
-				var tmp9 any
-				switch reflect.TypeOf(tmp8).Kind() {
-				case reflect.Func:
-					tmp9 = lang.Apply(tmp8, nil)
-				default:
-					tmp9 = tmp8
-				}
-				tmp10 := lang.Apply2(tmp7, tmp9, v2)
-				tmp3 = tmp10
-			} else {
-				tmp11 := aotExternalFn3("Can not write to non-file URL <", v1, ">")
-				tmp12 := lang.Apply1(lang.NewIllegalArgumentError, tmp11)
-				panic(tmp12)
-			}
-			return tmp3
-		})
-		closed11 = tmp0
-	}
-	{
-		var tmp0 lang.FnFunc2
-		tmp0 = lang.FnFunc2(func(p0, p1 any) any {
-			v1 := p0
-			_ = v1
-			v2 := p1
-			_ = v2
-			var tmp3 any
-			{ // let
-				// let binding "vec__738"
-				tmp4 := lang.Apply1(url6.ParseRequestURI, v1)
-				var v5 any = tmp4
-				_ = v5
-				// let binding "url"
-				tmp6 := runtime.RT.NthDefault(v5, lang.IntCast(int64(0)), nil)
-				var v7 any = tmp6
-				_ = v7
-				// let binding "err"
-				tmp8 := runtime.RT.NthDefault(v5, lang.IntCast(int64(1)), nil)
-				var v9 any = tmp8
-				_ = v9
-				var tmp10 any
-				var tmp11 any
-				{ // let
-					// let binding "or__0__auto__"
-					var v12 any = v9
-					_ = v12
-					var tmp13 any
-					if lang.IsTruthy(v12) {
-						tmp13 = v12
-					} else {
-						tmp14, ok := lang.FieldOrMethod(v7, "Scheme")
-						if !ok {
-							panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v7, "Scheme")))
-						}
-						var tmp15 any
-						switch reflect.TypeOf(tmp14).Kind() {
-						case reflect.Func:
-							tmp15 = lang.Apply(tmp14, nil)
-						default:
-							tmp15 = tmp14
-						}
-						tmp16 := lang.Equals("", tmp15)
-						tmp13 = tmp16
-					}
-					tmp11 = tmp13
-				} // end let
-				if lang.IsTruthy(tmp11) {
-					var tmp12 any
-					{ // let
-						// let binding "res__0__auto__"
-						var tmp13 any
-						tmp14 := aotKeywordSite0.Get(kw_append, v2, nil)
-						if lang.IsTruthy(tmp14) {
-							tmp13 = os5.O_APPEND
-						} else {
-							tmp13 = os5.O_TRUNC
-						}
-						tmp15 := lang.Numbers.Or(int64(65), tmp13)
-						tmp16 := lang.Apply3(os5.OpenFile, v1, tmp15, int64(438))
-						var v17 any = tmp16
-						_ = v17
-						// let binding "vec__741"
-						var tmp18 any
-						tmp19 := lang.IsVector(v17)
-						if tmp19 {
-							tmp20 := runtime.RT.Pop(v17)
-							tmp21 := aotExternalFn8(v17)
-							tmp22 := lang.NewVector(tmp20, tmp21)
-							tmp18 = tmp22
-						} else {
-							tmp23 := lang.NewVector(nil, v17)
-							tmp18 = tmp23
-						}
-						var v24 any = tmp18
-						_ = v24
-						// let binding "vec__744"
-						tmp25 := runtime.RT.NthDefault(v24, lang.IntCast(int64(0)), nil)
-						var v26 any = tmp25
-						_ = v26
-						// let binding "seq__745"
-						tmp27 := lang.Seq(v26)
-						var v28 any = tmp27
-						_ = v28
-						// let binding "first__746"
-						tmp29 := lang.First(v28)
-						var v30 any = tmp29
-						_ = v30
-						// let binding "seq__745"
-						tmp31 := lang.Next(v28)
-						var v32 any = tmp31
-						_ = v32
-						// let binding "fst__1__auto__"
-						var v33 any = v30
-						_ = v33
-						// let binding "rst__2__auto__"
-						var v34 any = v32
-						_ = v34
-						// let binding "res__0__auto__"
-						var v35 any = v26
-						_ = v35
-						// let binding "err__3__auto__"
-						tmp36 := runtime.RT.NthDefault(v24, lang.IntCast(int64(1)), nil)
-						var v37 any = tmp36
-						_ = v37
-						// let binding "res__0__auto__"
-						var tmp38 any
-						tmp39 := aotExternalFn13(v34)
-						if lang.IsTruthy(tmp39) {
-							tmp38 = v35
-						} else {
-							tmp38 = v33
-						}
-						var v40 any = tmp38
-						_ = v40
-						var tmp41 any
-						if lang.IsTruthy(v37) {
-							panic(v37)
-						} else {
-						}
-						_ = tmp41
-						tmp12 = v40
-					} // end let
-					tmp10 = tmp12
-				} else {
-					tmp13 := checkDerefVar(var_glojure_DOT_go_DOT_io_make_DASH_output_DASH_stream)
-					tmp14 := lang.Apply2(tmp13, v7, v2)
-					tmp10 = tmp14
-				}
-				tmp3 = tmp10
-			} // end let
-			return tmp3
-		})
-		closed12 = tmp0
-	}
-	{
-		var tmp0 lang.FnFunc2
-		tmp0 = lang.FnFunc2(func(p0, p1 any) any {
-			v1 := p0
-			_ = v1
-			v2 := p1
-			_ = v2
-			tmp3 := checkDerefVar(var_glojure_DOT_go_DOT_io_make_DASH_input_DASH_stream)
-			tmp4 := lang.Apply2(tmp3, v1, v2)
-			return tmp4
-		})
-		closed2 = tmp0
-	}
-	{
-		var tmp0 lang.FnFunc2
-		tmp0 = lang.FnFunc2(func(p0, p1 any) any {
-			v1 := p0
-			_ = v1
-			v2 := p1
-			_ = v2
-			tmp3 := checkDerefVar(var_glojure_DOT_go_DOT_io_make_DASH_writer)
-			tmp4 := checkDerefVar(var_glojure_DOT_go_DOT_io_make_DASH_output_DASH_stream)
-			tmp5 := lang.Apply2(tmp4, v1, v2)
-			tmp6 := lang.Apply2(tmp3, tmp5, v2)
-			return tmp6
-		})
-		closed3 = tmp0
-	}
-	{
-		var tmp0 lang.FnFunc2
-		tmp0 = lang.FnFunc2(func(p0, p1 any) any {
-			v1 := p0
-			_ = v1
-			v2 := p1
-			_ = v2
-			tmp3 := checkDerefVar(var_glojure_DOT_go_DOT_io_make_DASH_input_DASH_stream)
-			var tmp4 any
-			tmp5, ok := lang.FieldOrMethod(v1, "Scheme")
-			if !ok {
-				panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v1, "Scheme")))
-			}
-			var tmp6 any
-			switch reflect.TypeOf(tmp5).Kind() {
-			case reflect.Func:
-				tmp6 = lang.Apply(tmp5, nil)
-			default:
-				tmp6 = tmp5
-			}
-			tmp7 := lang.Equals("file", tmp6)
-			if tmp7 {
-				tmp8, ok := lang.FieldOrMethod(v1, "Path")
-				if !ok {
-					panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v1, "Path")))
-				}
-				var tmp9 any
-				switch reflect.TypeOf(tmp8).Kind() {
-				case reflect.Func:
-					tmp9 = lang.Apply(tmp8, nil)
-				default:
-					tmp9 = tmp8
-				}
-				tmp4 = tmp9
-			} else {
-				var tmp10 any
-				{ // let
-					// let binding "res__0__auto__"
-					tmp11 := lang.Apply1(runtime.OpenURL, v1)
-					var v12 any = tmp11
-					_ = v12
-					// let binding "vec__723"
-					var tmp13 any
-					tmp14 := lang.IsVector(v12)
-					if tmp14 {
-						tmp15 := runtime.RT.Pop(v12)
-						tmp16 := aotExternalFn8(v12)
-						tmp17 := lang.NewVector(tmp15, tmp16)
-						tmp13 = tmp17
-					} else {
-						tmp18 := lang.NewVector(nil, v12)
-						tmp13 = tmp18
-					}
-					var v19 any = tmp13
-					_ = v19
-					// let binding "vec__726"
-					tmp20 := runtime.RT.NthDefault(v19, lang.IntCast(int64(0)), nil)
-					var v21 any = tmp20
-					_ = v21
-					// let binding "seq__727"
-					tmp22 := lang.Seq(v21)
-					var v23 any = tmp22
-					_ = v23
-					// let binding "first__728"
-					tmp24 := lang.First(v23)
-					var v25 any = tmp24
-					_ = v25
-					// let binding "seq__727"
-					tmp26 := lang.Next(v23)
-					var v27 any = tmp26
-					_ = v27
-					// let binding "fst__1__auto__"
-					var v28 any = v25
-					_ = v28
-					// let binding "rst__2__auto__"
-					var v29 any = v27
-					_ = v29
-					// let binding "res__0__auto__"
-					var v30 any = v21
-					_ = v30
-					// let binding "err__3__auto__"
-					tmp31 := runtime.RT.NthDefault(v19, lang.IntCast(int64(1)), nil)
-					var v32 any = tmp31
-					_ = v32
-					// let binding "res__0__auto__"
-					var tmp33 any
-					tmp34 := aotExternalFn13(v29)
-					if lang.IsTruthy(tmp34) {
-						tmp33 = v30
-					} else {
-						tmp33 = v28
-					}
-					var v35 any = tmp33
-					_ = v35
-					var tmp36 any
-					if lang.IsTruthy(v32) {
-						panic(v32)
-					} else {
-					}
-					_ = tmp36
-					tmp10 = v35
-				} // end let
-				tmp4 = tmp10
-			}
-			tmp11 := lang.Apply2(tmp3, tmp4, v2)
-			return tmp11
-		})
-		closed7 = tmp0
-	}
-	{
-		var tmp0 lang.FnFunc2
-		tmp0 = lang.FnFunc2(func(p0, p1 any) any {
-			v1 := p0
-			_ = v1
-			v2 := p1
-			_ = v2
-			var tmp3 any
-			{ // let
-				// let binding "vec__729"
-				tmp4 := lang.Apply1(url6.ParseRequestURI, v1)
-				var v5 any = tmp4
-				_ = v5
-				// let binding "url"
-				tmp6 := runtime.RT.NthDefault(v5, lang.IntCast(int64(0)), nil)
-				var v7 any = tmp6
-				_ = v7
-				// let binding "err"
-				tmp8 := runtime.RT.NthDefault(v5, lang.IntCast(int64(1)), nil)
-				var v9 any = tmp8
-				_ = v9
-				var tmp10 any
-				var tmp11 any
-				{ // let
-					// let binding "or__0__auto__"
-					var v12 any = v9
-					_ = v12
-					var tmp13 any
-					if lang.IsTruthy(v12) {
-						tmp13 = v12
-					} else {
-						tmp14, ok := lang.FieldOrMethod(v7, "Scheme")
-						if !ok {
-							panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v7, "Scheme")))
-						}
-						var tmp15 any
-						switch reflect.TypeOf(tmp14).Kind() {
-						case reflect.Func:
-							tmp15 = lang.Apply(tmp14, nil)
-						default:
-							tmp15 = tmp14
-						}
-						tmp16 := lang.Equals("", tmp15)
-						tmp13 = tmp16
-					}
-					tmp11 = tmp13
-				} // end let
-				if lang.IsTruthy(tmp11) {
-					tmp12 := checkDerefVar(var_glojure_DOT_go_DOT_io_make_DASH_input_DASH_stream)
-					var tmp13 any
-					{ // let
-						// let binding "res__0__auto__"
-						tmp14 := lang.Apply1(os5.Open, v1)
-						var v15 any = tmp14
-						_ = v15
-						// let binding "vec__732"
-						var tmp16 any
-						tmp17 := lang.IsVector(v15)
-						if tmp17 {
-							tmp18 := runtime.RT.Pop(v15)
-							tmp19 := aotExternalFn8(v15)
-							tmp20 := lang.NewVector(tmp18, tmp19)
-							tmp16 = tmp20
-						} else {
-							tmp21 := lang.NewVector(nil, v15)
-							tmp16 = tmp21
-						}
-						var v22 any = tmp16
-						_ = v22
-						// let binding "vec__735"
-						tmp23 := runtime.RT.NthDefault(v22, lang.IntCast(int64(0)), nil)
-						var v24 any = tmp23
-						_ = v24
-						// let binding "seq__736"
-						tmp25 := lang.Seq(v24)
-						var v26 any = tmp25
-						_ = v26
-						// let binding "first__737"
-						tmp27 := lang.First(v26)
-						var v28 any = tmp27
-						_ = v28
-						// let binding "seq__736"
-						tmp29 := lang.Next(v26)
-						var v30 any = tmp29
-						_ = v30
-						// let binding "fst__1__auto__"
-						var v31 any = v28
-						_ = v31
-						// let binding "rst__2__auto__"
-						var v32 any = v30
-						_ = v32
-						// let binding "res__0__auto__"
-						var v33 any = v24
-						_ = v33
-						// let binding "err__3__auto__"
-						tmp34 := runtime.RT.NthDefault(v22, lang.IntCast(int64(1)), nil)
-						var v35 any = tmp34
-						_ = v35
-						// let binding "res__0__auto__"
-						var tmp36 any
-						tmp37 := aotExternalFn13(v32)
-						if lang.IsTruthy(tmp37) {
-							tmp36 = v33
-						} else {
-							tmp36 = v31
-						}
-						var v38 any = tmp36
-						_ = v38
-						var tmp39 any
-						if lang.IsTruthy(v35) {
-							panic(v35)
-						} else {
-						}
-						_ = tmp39
-						tmp13 = v38
-					} // end let
-					tmp14 := lang.Apply2(tmp12, tmp13, v2)
-					tmp10 = tmp14
-				} else {
-					tmp15 := checkDerefVar(var_glojure_DOT_go_DOT_io_make_DASH_input_DASH_stream)
-					tmp16 := lang.Apply2(tmp15, v7, v2)
-					tmp10 = tmp16
-				}
-				tmp3 = tmp10
-			} // end let
-			return tmp3
-		})
-		closed8 = tmp0
 	}
 	// IOFactory
 	{
@@ -1472,398 +1267,730 @@ func LoadNS() {
 		var tmp3 lang.ArityFn
 		tmp3 = lang.NewArityFn(
 			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v4 := args[0]
+			lang.FnFunc1(func(p0 any) any {
+				v4 := p0
 				_ = v4
-				var v5 any = rest
+				tmp5 := aotExternalFn0(v4)
+				return tmp5
+			}),
+			lang.FnFunc2(func(p0, p1 any) any {
+				v4 := p0
+				_ = v4
+				v5 := p1
 				_ = v5
 				tmp6 := aotExternalFn0(v4)
 				return tmp6
 			}),
-			1,
+			lang.FnFunc3(func(p0, p1, p2 any) any {
+				v4 := p0
+				_ = v4
+				v5 := p1
+				_ = v5
+				v6 := p2
+				_ = v6
+				tmp7 := aotExternalFn0(v4)
+				return tmp7
+			}),
+			nil,
+			lang.NewVariadicFn(3, func(args []any, rest lang.ISeq) any {
+				v4 := args[0]
+				_ = v4
+				v5 := args[1]
+				_ = v5
+				v6 := args[2]
+				_ = v6
+				var v7 any = rest
+				_ = v7
+				tmp8 := aotExternalFn0(v4)
+				return tmp8
+			}),
+			3,
 		)
 		// MultiFn make-reader
 		tmp2 := lang.NewMultiFn("make-reader", tmp3, kw_default, lang.FindOrCreateNamespace(sym_clojure_DOT_core).FindInternedVar(sym_global_DASH_hierarchy))
 		tmp4 := reflect.TypeOf((*io4.Reader)(nil)).Elem()
-		var tmp5 lang.ArityFn
-		tmp5 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v6 := args[0]
-				_ = v6
-				var v7 any = rest
-				_ = v7
-				tmp8 := lang.NewCons(v6, v7)
-				tmp9 := aotExternalFn1(closed0, tmp8)
-				return tmp9
-			}),
-			1,
-		)
+		var tmp5 lang.FnFunc2
+		tmp5 = lang.FnFunc2(func(p0, p1 any) any {
+			v6 := p0
+			_ = v6
+			v7 := p1
+			_ = v7
+			return v6
+		})
 		tmp2.AddMethod(tmp4, tmp5)
 		tmp6 := reflect.TypeOf((*os5.File)(nil))
-		var tmp7 lang.ArityFn
-		tmp7 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v8 := args[0]
-				_ = v8
-				var v9 any = rest
-				_ = v9
-				tmp10 := lang.NewCons(v8, v9)
-				tmp11 := aotExternalFn1(closed1, tmp10)
-				return tmp11
-			}),
-			1,
-		)
+		var tmp7 lang.FnFunc2
+		tmp7 = lang.FnFunc2(func(p0, p1 any) any {
+			v8 := p0
+			_ = v8
+			v9 := p1
+			_ = v9
+			return v8
+		})
 		tmp2.AddMethod(tmp6, tmp7)
 		tmp8 := reflect.TypeOf((*url6.URL)(nil))
-		var tmp9 lang.ArityFn
-		tmp9 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v10 := args[0]
-				_ = v10
-				var v11 any = rest
-				_ = v11
-				tmp12 := lang.NewCons(v10, v11)
-				tmp13 := aotExternalFn1(closed2, tmp12)
-				return tmp13
-			}),
-			1,
-		)
+		var tmp9 lang.FnFunc2
+		tmp9 = lang.FnFunc2(func(p0, p1 any) any {
+			v10 := p0
+			_ = v10
+			v11 := p1
+			_ = v11
+			tmp12 := checkDerefVar(var_glojure_DOT_go_DOT_io_make_DASH_input_DASH_stream)
+			tmp13 := lang.Apply2(tmp12, v10, v11)
+			return tmp13
+		})
 		tmp2.AddMethod(tmp8, tmp9)
 		tmp10 := reflect.TypeOf("")
-		var tmp11 lang.ArityFn
-		tmp11 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v12 := args[0]
-				_ = v12
-				var v13 any = rest
-				_ = v13
-				tmp14 := lang.NewCons(v12, v13)
-				tmp15 := aotExternalFn1(closed2, tmp14)
-				return tmp15
-			}),
-			1,
-		)
+		var tmp11 lang.FnFunc2
+		tmp11 = lang.FnFunc2(func(p0, p1 any) any {
+			v12 := p0
+			_ = v12
+			v13 := p1
+			_ = v13
+			tmp14 := checkDerefVar(var_glojure_DOT_go_DOT_io_make_DASH_input_DASH_stream)
+			tmp15 := lang.Apply2(tmp14, v12, v13)
+			return tmp15
+		})
 		tmp2.AddMethod(tmp10, tmp11)
 		var tmp13 lang.ArityFn
 		tmp13 = lang.NewArityFn(
 			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v14 := args[0]
+			lang.FnFunc1(func(p0 any) any {
+				v14 := p0
 				_ = v14
-				var v15 any = rest
+				tmp15 := aotExternalFn0(v14)
+				return tmp15
+			}),
+			lang.FnFunc2(func(p0, p1 any) any {
+				v14 := p0
+				_ = v14
+				v15 := p1
 				_ = v15
 				tmp16 := aotExternalFn0(v14)
 				return tmp16
 			}),
-			1,
+			lang.FnFunc3(func(p0, p1, p2 any) any {
+				v14 := p0
+				_ = v14
+				v15 := p1
+				_ = v15
+				v16 := p2
+				_ = v16
+				tmp17 := aotExternalFn0(v14)
+				return tmp17
+			}),
+			nil,
+			lang.NewVariadicFn(3, func(args []any, rest lang.ISeq) any {
+				v14 := args[0]
+				_ = v14
+				v15 := args[1]
+				_ = v15
+				v16 := args[2]
+				_ = v16
+				var v17 any = rest
+				_ = v17
+				tmp18 := aotExternalFn0(v14)
+				return tmp18
+			}),
+			3,
 		)
 		// MultiFn make-writer
 		tmp12 := lang.NewMultiFn("make-writer", tmp13, kw_default, lang.FindOrCreateNamespace(sym_clojure_DOT_core).FindInternedVar(sym_global_DASH_hierarchy))
 		tmp14 := reflect.TypeOf((*io4.Reader)(nil)).Elem()
-		var tmp15 lang.ArityFn
-		tmp15 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v16 := args[0]
-				_ = v16
-				var v17 any = rest
-				_ = v17
-				tmp18 := lang.NewCons(v16, v17)
-				tmp19 := aotExternalFn1(closed3, tmp18)
-				return tmp19
-			}),
-			1,
-		)
+		var tmp15 lang.FnFunc2
+		tmp15 = lang.FnFunc2(func(p0, p1 any) any {
+			v16 := p0
+			_ = v16
+			v17 := p1
+			_ = v17
+			tmp18 := checkDerefVar(var_glojure_DOT_go_DOT_io_make_DASH_writer)
+			tmp19 := checkDerefVar(var_glojure_DOT_go_DOT_io_make_DASH_output_DASH_stream)
+			tmp20 := lang.Apply2(tmp19, v16, v17)
+			tmp21 := lang.Apply2(tmp18, tmp20, v17)
+			return tmp21
+		})
 		tmp12.AddMethod(tmp14, tmp15)
 		tmp16 := reflect.TypeOf((*os5.File)(nil))
-		var tmp17 lang.ArityFn
-		tmp17 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v18 := args[0]
-				_ = v18
-				var v19 any = rest
-				_ = v19
-				tmp20 := lang.NewCons(v18, v19)
-				tmp21 := aotExternalFn1(closed4, tmp20)
-				return tmp21
-			}),
-			1,
-		)
+		var tmp17 lang.FnFunc2
+		tmp17 = lang.FnFunc2(func(p0, p1 any) any {
+			v18 := p0
+			_ = v18
+			v19 := p1
+			_ = v19
+			return v18
+		})
 		tmp12.AddMethod(tmp16, tmp17)
 		tmp18 := reflect.TypeOf((*url6.URL)(nil))
-		var tmp19 lang.ArityFn
-		tmp19 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v20 := args[0]
-				_ = v20
-				var v21 any = rest
-				_ = v21
-				tmp22 := lang.NewCons(v20, v21)
-				tmp23 := aotExternalFn1(closed3, tmp22)
-				return tmp23
-			}),
-			1,
-		)
+		var tmp19 lang.FnFunc2
+		tmp19 = lang.FnFunc2(func(p0, p1 any) any {
+			v20 := p0
+			_ = v20
+			v21 := p1
+			_ = v21
+			tmp22 := checkDerefVar(var_glojure_DOT_go_DOT_io_make_DASH_writer)
+			tmp23 := checkDerefVar(var_glojure_DOT_go_DOT_io_make_DASH_output_DASH_stream)
+			tmp24 := lang.Apply2(tmp23, v20, v21)
+			tmp25 := lang.Apply2(tmp22, tmp24, v21)
+			return tmp25
+		})
 		tmp12.AddMethod(tmp18, tmp19)
 		tmp20 := reflect.TypeOf("")
-		var tmp21 lang.ArityFn
-		tmp21 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v22 := args[0]
-				_ = v22
-				var v23 any = rest
-				_ = v23
-				tmp24 := lang.NewCons(v22, v23)
-				tmp25 := aotExternalFn1(closed3, tmp24)
-				return tmp25
-			}),
-			1,
-		)
+		var tmp21 lang.FnFunc2
+		tmp21 = lang.FnFunc2(func(p0, p1 any) any {
+			v22 := p0
+			_ = v22
+			v23 := p1
+			_ = v23
+			tmp24 := checkDerefVar(var_glojure_DOT_go_DOT_io_make_DASH_writer)
+			tmp25 := checkDerefVar(var_glojure_DOT_go_DOT_io_make_DASH_output_DASH_stream)
+			tmp26 := lang.Apply2(tmp25, v22, v23)
+			tmp27 := lang.Apply2(tmp24, tmp26, v23)
+			return tmp27
+		})
 		tmp12.AddMethod(tmp20, tmp21)
 		var tmp23 lang.ArityFn
 		tmp23 = lang.NewArityFn(
 			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v24 := args[0]
+			lang.FnFunc1(func(p0 any) any {
+				v24 := p0
 				_ = v24
-				var v25 any = rest
+				tmp25 := aotExternalFn0(v24)
+				return tmp25
+			}),
+			lang.FnFunc2(func(p0, p1 any) any {
+				v24 := p0
+				_ = v24
+				v25 := p1
 				_ = v25
 				tmp26 := aotExternalFn0(v24)
 				return tmp26
 			}),
-			1,
+			lang.FnFunc3(func(p0, p1, p2 any) any {
+				v24 := p0
+				_ = v24
+				v25 := p1
+				_ = v25
+				v26 := p2
+				_ = v26
+				tmp27 := aotExternalFn0(v24)
+				return tmp27
+			}),
+			nil,
+			lang.NewVariadicFn(3, func(args []any, rest lang.ISeq) any {
+				v24 := args[0]
+				_ = v24
+				v25 := args[1]
+				_ = v25
+				v26 := args[2]
+				_ = v26
+				var v27 any = rest
+				_ = v27
+				tmp28 := aotExternalFn0(v24)
+				return tmp28
+			}),
+			3,
 		)
 		// MultiFn make-input-stream
 		tmp22 := lang.NewMultiFn("make-input-stream", tmp23, kw_default, lang.FindOrCreateNamespace(sym_clojure_DOT_core).FindInternedVar(sym_global_DASH_hierarchy))
 		tmp24 := reflect.TypeOf((*io4.Reader)(nil)).Elem()
-		var tmp25 lang.ArityFn
-		tmp25 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v26 := args[0]
-				_ = v26
-				var v27 any = rest
-				_ = v27
-				tmp28 := lang.NewCons(v26, v27)
-				tmp29 := aotExternalFn1(closed5, tmp28)
-				return tmp29
-			}),
-			1,
-		)
+		var tmp25 lang.FnFunc2
+		tmp25 = lang.FnFunc2(func(p0, p1 any) any {
+			v26 := p0
+			_ = v26
+			v27 := p1
+			_ = v27
+			return v26
+		})
 		tmp22.AddMethod(tmp24, tmp25)
 		tmp26 := reflect.TypeOf((*os5.File)(nil))
-		var tmp27 lang.ArityFn
-		tmp27 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v28 := args[0]
-				_ = v28
-				var v29 any = rest
-				_ = v29
-				tmp30 := lang.NewCons(v28, v29)
-				tmp31 := aotExternalFn1(closed6, tmp30)
-				return tmp31
-			}),
-			1,
-		)
+		var tmp27 lang.FnFunc2
+		tmp27 = lang.FnFunc2(func(p0, p1 any) any {
+			v28 := p0
+			_ = v28
+			v29 := p1
+			_ = v29
+			return v28
+		})
 		tmp22.AddMethod(tmp26, tmp27)
 		tmp28 := reflect.TypeOf((*url6.URL)(nil))
-		var tmp29 lang.ArityFn
-		tmp29 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v30 := args[0]
-				_ = v30
-				var v31 any = rest
-				_ = v31
-				tmp32 := lang.NewCons(v30, v31)
-				tmp33 := aotExternalFn1(closed7, tmp32)
-				return tmp33
-			}),
-			1,
-		)
+		var tmp29 lang.FnFunc2
+		tmp29 = lang.FnFunc2(func(p0, p1 any) any {
+			v30 := p0
+			_ = v30
+			v31 := p1
+			_ = v31
+			tmp32 := checkDerefVar(var_glojure_DOT_go_DOT_io_make_DASH_input_DASH_stream)
+			var tmp33 any
+			tmp34, ok := lang.FieldOrMethod(v30, "Scheme")
+			if !ok {
+				panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v30, "Scheme")))
+			}
+			var tmp35 any
+			switch reflect.TypeOf(tmp34).Kind() {
+			case reflect.Func:
+				tmp35 = lang.Apply(tmp34, nil)
+			default:
+				tmp35 = tmp34
+			}
+			tmp36 := lang.Equals("file", tmp35)
+			if tmp36 {
+				tmp37, ok := lang.FieldOrMethod(v30, "Path")
+				if !ok {
+					panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v30, "Path")))
+				}
+				var tmp38 any
+				switch reflect.TypeOf(tmp37).Kind() {
+				case reflect.Func:
+					tmp38 = lang.Apply(tmp37, nil)
+				default:
+					tmp38 = tmp37
+				}
+				tmp33 = tmp38
+			} else {
+				var tmp39 any
+				{ // let
+					// let binding "res__0__auto__"
+					tmp40 := lang.Apply1(runtime.OpenURL, v30)
+					var v41 any = tmp40
+					_ = v41
+					// let binding "vec__723"
+					var tmp42 any
+					tmp43 := lang.IsVector(v41)
+					if tmp43 {
+						tmp44 := runtime.RT.Pop(v41)
+						tmp45 := aotExternalFn4(v41)
+						tmp46 := lang.NewVector(tmp44, tmp45)
+						tmp42 = tmp46
+					} else {
+						tmp47 := lang.NewVector(nil, v41)
+						tmp42 = tmp47
+					}
+					var v48 any = tmp42
+					_ = v48
+					// let binding "vec__726"
+					tmp49 := runtime.RT.NthDefault(v48, lang.IntCast(int64(0)), nil)
+					var v50 any = tmp49
+					_ = v50
+					// let binding "seq__727"
+					tmp51 := lang.Seq(v50)
+					var v52 any = tmp51
+					_ = v52
+					// let binding "first__728"
+					tmp53 := lang.First(v52)
+					var v54 any = tmp53
+					_ = v54
+					// let binding "seq__727"
+					tmp55 := lang.Next(v52)
+					var v56 any = tmp55
+					_ = v56
+					// let binding "fst__1__auto__"
+					var v57 any = v54
+					_ = v57
+					// let binding "rst__2__auto__"
+					var v58 any = v56
+					_ = v58
+					// let binding "res__0__auto__"
+					var v59 any = v50
+					_ = v59
+					// let binding "err__3__auto__"
+					tmp60 := runtime.RT.NthDefault(v48, lang.IntCast(int64(1)), nil)
+					var v61 any = tmp60
+					_ = v61
+					// let binding "res__0__auto__"
+					var tmp62 any
+					tmp63 := aotExternalFn9(v58)
+					if lang.IsTruthy(tmp63) {
+						tmp62 = v59
+					} else {
+						tmp62 = v57
+					}
+					var v64 any = tmp62
+					_ = v64
+					var tmp65 any
+					if lang.IsTruthy(v61) {
+						panic(v61)
+					} else {
+					}
+					_ = tmp65
+					tmp39 = v64
+				} // end let
+				tmp33 = tmp39
+			}
+			tmp40 := lang.Apply2(tmp32, tmp33, v31)
+			return tmp40
+		})
 		tmp22.AddMethod(tmp28, tmp29)
 		tmp30 := reflect.TypeOf("")
-		var tmp31 lang.ArityFn
-		tmp31 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v32 := args[0]
-				_ = v32
-				var v33 any = rest
-				_ = v33
-				tmp34 := lang.NewCons(v32, v33)
-				tmp35 := aotExternalFn1(closed8, tmp34)
-				return tmp35
-			}),
-			1,
-		)
+		var tmp31 lang.FnFunc2
+		tmp31 = lang.FnFunc2(func(p0, p1 any) any {
+			v32 := p0
+			_ = v32
+			v33 := p1
+			_ = v33
+			var tmp34 any
+			{ // let
+				// let binding "vec__729"
+				tmp35 := lang.Apply1(url6.ParseRequestURI, v32)
+				var v36 any = tmp35
+				_ = v36
+				// let binding "url"
+				tmp37 := runtime.RT.NthDefault(v36, lang.IntCast(int64(0)), nil)
+				var v38 any = tmp37
+				_ = v38
+				// let binding "err"
+				tmp39 := runtime.RT.NthDefault(v36, lang.IntCast(int64(1)), nil)
+				var v40 any = tmp39
+				_ = v40
+				var tmp41 any
+				var tmp42 any
+				{ // let
+					// let binding "or__0__auto__"
+					var v43 any = v40
+					_ = v43
+					var tmp44 any
+					if lang.IsTruthy(v43) {
+						tmp44 = v43
+					} else {
+						tmp45, ok := lang.FieldOrMethod(v38, "Scheme")
+						if !ok {
+							panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v38, "Scheme")))
+						}
+						var tmp46 any
+						switch reflect.TypeOf(tmp45).Kind() {
+						case reflect.Func:
+							tmp46 = lang.Apply(tmp45, nil)
+						default:
+							tmp46 = tmp45
+						}
+						tmp47 := lang.Equals("", tmp46)
+						tmp44 = tmp47
+					}
+					tmp42 = tmp44
+				} // end let
+				if lang.IsTruthy(tmp42) {
+					tmp43 := checkDerefVar(var_glojure_DOT_go_DOT_io_make_DASH_input_DASH_stream)
+					var tmp44 any
+					{ // let
+						// let binding "res__0__auto__"
+						tmp45 := lang.Apply1(os5.Open, v32)
+						var v46 any = tmp45
+						_ = v46
+						// let binding "vec__732"
+						var tmp47 any
+						tmp48 := lang.IsVector(v46)
+						if tmp48 {
+							tmp49 := runtime.RT.Pop(v46)
+							tmp50 := aotExternalFn4(v46)
+							tmp51 := lang.NewVector(tmp49, tmp50)
+							tmp47 = tmp51
+						} else {
+							tmp52 := lang.NewVector(nil, v46)
+							tmp47 = tmp52
+						}
+						var v53 any = tmp47
+						_ = v53
+						// let binding "vec__735"
+						tmp54 := runtime.RT.NthDefault(v53, lang.IntCast(int64(0)), nil)
+						var v55 any = tmp54
+						_ = v55
+						// let binding "seq__736"
+						tmp56 := lang.Seq(v55)
+						var v57 any = tmp56
+						_ = v57
+						// let binding "first__737"
+						tmp58 := lang.First(v57)
+						var v59 any = tmp58
+						_ = v59
+						// let binding "seq__736"
+						tmp60 := lang.Next(v57)
+						var v61 any = tmp60
+						_ = v61
+						// let binding "fst__1__auto__"
+						var v62 any = v59
+						_ = v62
+						// let binding "rst__2__auto__"
+						var v63 any = v61
+						_ = v63
+						// let binding "res__0__auto__"
+						var v64 any = v55
+						_ = v64
+						// let binding "err__3__auto__"
+						tmp65 := runtime.RT.NthDefault(v53, lang.IntCast(int64(1)), nil)
+						var v66 any = tmp65
+						_ = v66
+						// let binding "res__0__auto__"
+						var tmp67 any
+						tmp68 := aotExternalFn9(v63)
+						if lang.IsTruthy(tmp68) {
+							tmp67 = v64
+						} else {
+							tmp67 = v62
+						}
+						var v69 any = tmp67
+						_ = v69
+						var tmp70 any
+						if lang.IsTruthy(v66) {
+							panic(v66)
+						} else {
+						}
+						_ = tmp70
+						tmp44 = v69
+					} // end let
+					tmp45 := lang.Apply2(tmp43, tmp44, v33)
+					tmp41 = tmp45
+				} else {
+					tmp46 := checkDerefVar(var_glojure_DOT_go_DOT_io_make_DASH_input_DASH_stream)
+					tmp47 := lang.Apply2(tmp46, v38, v33)
+					tmp41 = tmp47
+				}
+				tmp34 = tmp41
+			} // end let
+			return tmp34
+		})
 		tmp22.AddMethod(tmp30, tmp31)
 		var tmp33 lang.ArityFn
 		tmp33 = lang.NewArityFn(
 			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v34 := args[0]
+			lang.FnFunc1(func(p0 any) any {
+				v34 := p0
 				_ = v34
-				var v35 any = rest
+				tmp35 := aotExternalFn0(v34)
+				return tmp35
+			}),
+			lang.FnFunc2(func(p0, p1 any) any {
+				v34 := p0
+				_ = v34
+				v35 := p1
 				_ = v35
 				tmp36 := aotExternalFn0(v34)
 				return tmp36
 			}),
-			1,
+			lang.FnFunc3(func(p0, p1, p2 any) any {
+				v34 := p0
+				_ = v34
+				v35 := p1
+				_ = v35
+				v36 := p2
+				_ = v36
+				tmp37 := aotExternalFn0(v34)
+				return tmp37
+			}),
+			nil,
+			lang.NewVariadicFn(3, func(args []any, rest lang.ISeq) any {
+				v34 := args[0]
+				_ = v34
+				v35 := args[1]
+				_ = v35
+				v36 := args[2]
+				_ = v36
+				var v37 any = rest
+				_ = v37
+				tmp38 := aotExternalFn0(v34)
+				return tmp38
+			}),
+			3,
 		)
 		// MultiFn make-output-stream
 		tmp32 := lang.NewMultiFn("make-output-stream", tmp33, kw_default, lang.FindOrCreateNamespace(sym_clojure_DOT_core).FindInternedVar(sym_global_DASH_hierarchy))
 		tmp34 := reflect.TypeOf((*io4.Reader)(nil)).Elem()
-		var tmp35 lang.ArityFn
-		tmp35 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v36 := args[0]
-				_ = v36
-				var v37 any = rest
-				_ = v37
-				tmp38 := lang.NewCons(v36, v37)
-				tmp39 := aotExternalFn1(closed9, tmp38)
-				return tmp39
-			}),
-			1,
-		)
+		var tmp35 lang.FnFunc2
+		tmp35 = lang.FnFunc2(func(p0, p1 any) any {
+			v36 := p0
+			_ = v36
+			v37 := p1
+			_ = v37
+			tmp38 := aotExternalFn11(v36)
+			tmp39 := aotExternalFn10("Cannot open <", tmp38, "> as an OutputStream.")
+			tmp40 := lang.Apply1(lang.NewIllegalArgumentError, tmp39)
+			panic(tmp40)
+		})
 		tmp32.AddMethod(tmp34, tmp35)
 		tmp36 := reflect.TypeOf((*os5.File)(nil))
-		var tmp37 lang.ArityFn
-		tmp37 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v38 := args[0]
-				_ = v38
-				var v39 any = rest
-				_ = v39
-				tmp40 := lang.NewCons(v38, v39)
-				tmp41 := aotExternalFn1(closed10, tmp40)
-				return tmp41
-			}),
-			1,
-		)
+		var tmp37 lang.FnFunc2
+		tmp37 = lang.FnFunc2(func(p0, p1 any) any {
+			v38 := p0
+			_ = v38
+			v39 := p1
+			_ = v39
+			return v38
+		})
 		tmp32.AddMethod(tmp36, tmp37)
 		tmp38 := reflect.TypeOf((*url6.URL)(nil))
-		var tmp39 lang.ArityFn
-		tmp39 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v40 := args[0]
-				_ = v40
-				var v41 any = rest
-				_ = v41
-				tmp42 := lang.NewCons(v40, v41)
-				tmp43 := aotExternalFn1(closed11, tmp42)
-				return tmp43
-			}),
-			1,
-		)
+		var tmp39 lang.FnFunc2
+		tmp39 = lang.FnFunc2(func(p0, p1 any) any {
+			v40 := p0
+			_ = v40
+			v41 := p1
+			_ = v41
+			var tmp42 any
+			tmp43, ok := lang.FieldOrMethod(v40, "Scheme")
+			if !ok {
+				panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v40, "Scheme")))
+			}
+			var tmp44 any
+			switch reflect.TypeOf(tmp43).Kind() {
+			case reflect.Func:
+				tmp44 = lang.Apply(tmp43, nil)
+			default:
+				tmp44 = tmp43
+			}
+			tmp45 := lang.Equals("file", tmp44)
+			if tmp45 {
+				tmp46 := checkDerefVar(var_glojure_DOT_go_DOT_io_make_DASH_output_DASH_stream)
+				tmp47, ok := lang.FieldOrMethod(v40, "Path")
+				if !ok {
+					panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v40, "Path")))
+				}
+				var tmp48 any
+				switch reflect.TypeOf(tmp47).Kind() {
+				case reflect.Func:
+					tmp48 = lang.Apply(tmp47, nil)
+				default:
+					tmp48 = tmp47
+				}
+				tmp49 := lang.Apply2(tmp46, tmp48, v41)
+				tmp42 = tmp49
+			} else {
+				tmp50 := aotExternalFn10("Can not write to non-file URL <", v40, ">")
+				tmp51 := lang.Apply1(lang.NewIllegalArgumentError, tmp50)
+				panic(tmp51)
+			}
+			return tmp42
+		})
 		tmp32.AddMethod(tmp38, tmp39)
 		tmp40 := reflect.TypeOf("")
-		var tmp41 lang.ArityFn
-		tmp41 = lang.NewArityFn(
-			nil,
-			nil,
-			nil,
-			nil,
-			nil,
-			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
-				v42 := args[0]
-				_ = v42
-				var v43 any = rest
-				_ = v43
-				tmp44 := lang.NewCons(v42, v43)
-				tmp45 := aotExternalFn1(closed12, tmp44)
-				return tmp45
-			}),
-			1,
-		)
+		var tmp41 lang.FnFunc2
+		tmp41 = lang.FnFunc2(func(p0, p1 any) any {
+			v42 := p0
+			_ = v42
+			v43 := p1
+			_ = v43
+			var tmp44 any
+			{ // let
+				// let binding "vec__738"
+				tmp45 := lang.Apply1(url6.ParseRequestURI, v42)
+				var v46 any = tmp45
+				_ = v46
+				// let binding "url"
+				tmp47 := runtime.RT.NthDefault(v46, lang.IntCast(int64(0)), nil)
+				var v48 any = tmp47
+				_ = v48
+				// let binding "err"
+				tmp49 := runtime.RT.NthDefault(v46, lang.IntCast(int64(1)), nil)
+				var v50 any = tmp49
+				_ = v50
+				var tmp51 any
+				var tmp52 any
+				{ // let
+					// let binding "or__0__auto__"
+					var v53 any = v50
+					_ = v53
+					var tmp54 any
+					if lang.IsTruthy(v53) {
+						tmp54 = v53
+					} else {
+						tmp55, ok := lang.FieldOrMethod(v48, "Scheme")
+						if !ok {
+							panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v48, "Scheme")))
+						}
+						var tmp56 any
+						switch reflect.TypeOf(tmp55).Kind() {
+						case reflect.Func:
+							tmp56 = lang.Apply(tmp55, nil)
+						default:
+							tmp56 = tmp55
+						}
+						tmp57 := lang.Equals("", tmp56)
+						tmp54 = tmp57
+					}
+					tmp52 = tmp54
+				} // end let
+				if lang.IsTruthy(tmp52) {
+					var tmp53 any
+					{ // let
+						// let binding "res__0__auto__"
+						var tmp54 any
+						tmp55 := aotKeywordSite0.Get(kw_append, v43, nil)
+						if lang.IsTruthy(tmp55) {
+							tmp54 = os5.O_APPEND
+						} else {
+							tmp54 = os5.O_TRUNC
+						}
+						tmp56 := lang.Numbers.Or(int64(65), tmp54)
+						tmp57 := lang.Apply3(os5.OpenFile, v42, tmp56, int64(438))
+						var v58 any = tmp57
+						_ = v58
+						// let binding "vec__741"
+						var tmp59 any
+						tmp60 := lang.IsVector(v58)
+						if tmp60 {
+							tmp61 := runtime.RT.Pop(v58)
+							tmp62 := aotExternalFn4(v58)
+							tmp63 := lang.NewVector(tmp61, tmp62)
+							tmp59 = tmp63
+						} else {
+							tmp64 := lang.NewVector(nil, v58)
+							tmp59 = tmp64
+						}
+						var v65 any = tmp59
+						_ = v65
+						// let binding "vec__744"
+						tmp66 := runtime.RT.NthDefault(v65, lang.IntCast(int64(0)), nil)
+						var v67 any = tmp66
+						_ = v67
+						// let binding "seq__745"
+						tmp68 := lang.Seq(v67)
+						var v69 any = tmp68
+						_ = v69
+						// let binding "first__746"
+						tmp70 := lang.First(v69)
+						var v71 any = tmp70
+						_ = v71
+						// let binding "seq__745"
+						tmp72 := lang.Next(v69)
+						var v73 any = tmp72
+						_ = v73
+						// let binding "fst__1__auto__"
+						var v74 any = v71
+						_ = v74
+						// let binding "rst__2__auto__"
+						var v75 any = v73
+						_ = v75
+						// let binding "res__0__auto__"
+						var v76 any = v67
+						_ = v76
+						// let binding "err__3__auto__"
+						tmp77 := runtime.RT.NthDefault(v65, lang.IntCast(int64(1)), nil)
+						var v78 any = tmp77
+						_ = v78
+						// let binding "res__0__auto__"
+						var tmp79 any
+						tmp80 := aotExternalFn9(v75)
+						if lang.IsTruthy(tmp80) {
+							tmp79 = v76
+						} else {
+							tmp79 = v74
+						}
+						var v81 any = tmp79
+						_ = v81
+						var tmp82 any
+						if lang.IsTruthy(v78) {
+							panic(v78)
+						} else {
+						}
+						_ = tmp82
+						tmp53 = v81
+					} // end let
+					tmp51 = tmp53
+				} else {
+					tmp54 := checkDerefVar(var_glojure_DOT_go_DOT_io_make_DASH_output_DASH_stream)
+					tmp55 := lang.Apply2(tmp54, v48, v43)
+					tmp51 = tmp55
+				}
+				tmp44 = tmp51
+			} // end let
+			return tmp44
+		})
 		tmp32.AddMethod(tmp40, tmp41)
 		tmp1 := lang.NewAtom(aotKeywordMapNew1(aotKeywordMapNew0(tmp2, tmp12, tmp22, tmp32), true, lang.NewList(lang.NewList(sym_make_DASH_reader, lang.NewVector(sym_x, sym_opts), "Creates an io.Reader. See also IOFactory docs."), lang.NewList(sym_make_DASH_writer, lang.NewVector(sym_x, sym_opts), "Creates an io.Reader. See also IOFactory docs."), lang.NewList(sym_make_DASH_input_DASH_stream, lang.NewVector(sym_x, sym_opts), "Creates a BufferedInputStream. See also IOFactory docs."), lang.NewList(sym_make_DASH_output_DASH_stream, lang.NewVector(sym_x, sym_opts), "Creates a BufferedOutputStream. See also IOFactory docs."))))
 		var_glojure_DOT_go_DOT_io_IOFactory = ns.InternWithValue(tmp0, tmp1, true)
@@ -1902,8 +2029,8 @@ func LoadNS() {
 			_ = v4
 			v5 := p1
 			_ = v5
-			tmp6 := aotExternalFn4(v4)
-			tmp7 := aotExternalFn3("Cannot open <", tmp6, "> as an InputStream.")
+			tmp6 := aotExternalFn11(v4)
+			tmp7 := aotExternalFn10("Cannot open <", tmp6, "> as an InputStream.")
 			tmp8 := lang.Apply1(lang.NewIllegalArgumentError, tmp7)
 			panic(tmp8)
 		})
@@ -1913,8 +2040,8 @@ func LoadNS() {
 			_ = v5
 			v6 := p1
 			_ = v6
-			tmp7 := aotExternalFn4(v5)
-			tmp8 := aotExternalFn3("Cannot open <", tmp7, "> as an OutputStream.")
+			tmp7 := aotExternalFn11(v5)
+			tmp8 := aotExternalFn10("Cannot open <", tmp7, "> as an OutputStream.")
 			tmp9 := lang.Apply1(lang.NewIllegalArgumentError, tmp8)
 			panic(tmp9)
 		})
@@ -1944,7 +2071,7 @@ func LoadNS() {
 				var tmp6 any
 				if lang.IsTruthy(v4) {
 					tmp7 := checkDerefVar(var_clojure_DOT_core_hash_DASH_map)
-					tmp8 := aotExternalFn1(tmp7, v4)
+					tmp8 := aotExternalFn12(tmp7, v4)
 					tmp6 = tmp8
 				} else {
 				}
@@ -2004,13 +2131,13 @@ func LoadNS() {
 				tmp30 := lang.Apply1(tmp29, sym_res__0__auto__)
 				tmp31 := lang.Apply5(tmp20, tmp22, tmp24, tmp26, tmp28, tmp30)
 				tmp32 := lang.Seq(tmp31)
-				tmp33 := aotExternalFn1(tmp19, tmp32)
+				tmp33 := aotExternalFn12(tmp19, tmp32)
 				tmp34 := lang.Apply1(tmp18, tmp33)
 				tmp35 := checkDerefVar(var_clojure_DOT_core_list)
 				tmp36 := lang.Apply1(tmp35, sym_err__3__auto__)
 				tmp37 := aotExternalFn16(tmp34, tmp36)
 				tmp38 := lang.Seq(tmp37)
-				tmp39 := aotExternalFn1(tmp17, tmp38)
+				tmp39 := aotExternalFn12(tmp17, tmp38)
 				tmp40 := lang.Apply1(tmp16, tmp39)
 				tmp41 := checkDerefVar(var_clojure_DOT_core_list)
 				tmp42 := checkDerefVar(var_clojure_DOT_core_list)
@@ -2043,7 +2170,7 @@ func LoadNS() {
 				tmp69 := lang.Apply1(tmp62, tmp68)
 				tmp70 := aotExternalFn16(tmp61, tmp69)
 				tmp71 := lang.Seq(tmp70)
-				tmp72 := aotExternalFn1(tmp53, tmp71)
+				tmp72 := aotExternalFn12(tmp53, tmp71)
 				tmp73 := lang.Apply1(tmp52, tmp72)
 				tmp74 := checkDerefVar(var_clojure_DOT_core_list)
 				tmp75 := checkDerefVar(var_clojure_DOT_core_vector)
@@ -2053,7 +2180,7 @@ func LoadNS() {
 				tmp79 := lang.Apply1(tmp78, sym_res__0__auto__)
 				tmp80 := aotExternalFn16(tmp77, tmp79)
 				tmp81 := lang.Seq(tmp80)
-				tmp82 := aotExternalFn1(tmp75, tmp81)
+				tmp82 := aotExternalFn12(tmp75, tmp81)
 				tmp83 := lang.Apply1(tmp74, tmp82)
 				tmp84 := aotExternalFn14(tmp43, tmp51, tmp73, tmp83)
 				tmp85 := lang.Seq(tmp84)
@@ -2080,7 +2207,7 @@ func LoadNS() {
 				tmp106 := lang.Apply1(tmp89, tmp105)
 				tmp107 := lang.Apply6(tmp9, tmp11, tmp15, tmp40, tmp86, tmp88, tmp106)
 				tmp108 := lang.Seq(tmp107)
-				tmp109 := aotExternalFn1(tmp8, tmp108)
+				tmp109 := aotExternalFn12(tmp8, tmp108)
 				tmp110 := lang.Apply1(tmp7, tmp109)
 				tmp111 := checkDerefVar(var_clojure_DOT_core_list)
 				tmp112 := checkDerefVar(var_clojure_DOT_core_list)
@@ -2130,7 +2257,7 @@ func LoadNS() {
 				var tmp5 any
 				if lang.IsTruthy(v3) {
 					tmp6 := checkDerefVar(var_clojure_DOT_core_hash_DASH_map)
-					tmp7 := aotExternalFn1(tmp6, v3)
+					tmp7 := aotExternalFn12(tmp6, v3)
 					tmp5 = tmp7
 				} else {
 				}

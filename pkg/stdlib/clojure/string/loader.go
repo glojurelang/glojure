@@ -1497,13 +1497,9 @@ func LoadNS() {
 			_ = v2
 			v3 := p1
 			_ = v3
-			tmp4, _ := lang.FieldOrMethod(v3, "split")
-			if reflect.TypeOf(tmp4).Kind() != reflect.Func {
-				panic(lang.NewIllegalArgumentError(fmt.Sprintf("split is not a function")))
-			}
-			tmp5 := lang.Apply2(tmp4, v2, int64(-1))
-			tmp6 := lang.CreateOwningLazilyPersistentVector(tmp5)
-			return tmp6
+			tmp4 := v3.(interface{ Split(string, int) []string }).Split(lang.HostStringArg(v2), lang.IntCast(int64(-1)))
+			tmp5 := lang.CreateOwningLazilyPersistentVector(tmp4)
+			return tmp5
 		})
 		aotDirectFn18Arity3 = lang.FnFunc3(func(p0, p1, p2 any) any {
 			v2 := p0
@@ -1512,13 +1508,9 @@ func LoadNS() {
 			_ = v3
 			v4 := p2
 			_ = v4
-			tmp5, _ := lang.FieldOrMethod(v3, "split")
-			if reflect.TypeOf(tmp5).Kind() != reflect.Func {
-				panic(lang.NewIllegalArgumentError(fmt.Sprintf("split is not a function")))
-			}
-			tmp6 := lang.Apply2(tmp5, v2, v4)
-			tmp7 := lang.CreateOwningLazilyPersistentVector(tmp6)
-			return tmp7
+			tmp5 := v3.(interface{ Split(string, int) []string }).Split(lang.HostStringArg(v2), lang.IntCast(v4))
+			tmp6 := lang.CreateOwningLazilyPersistentVector(tmp5)
+			return tmp6
 		})
 		tmp1 = lang.NewArityFn(
 			nil,

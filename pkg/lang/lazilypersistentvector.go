@@ -2,6 +2,7 @@ package lang
 
 import (
 	"reflect"
+	"unicode/utf8"
 
 	"github.com/glojurelang/glojure/internal/persistent/vector"
 )
@@ -44,13 +45,12 @@ func CreateLazilyPersistentVector(obj any) IPersistentVector {
 		// Build the vector straight from the runes; going through
 		// ToSlice would allocate a boxed copy of every character
 		// first.
-		runes := []rune(obj)
-		if len(runes) == 0 {
+		if len(obj) == 0 {
 			return emptyVector
 		}
-		flat := make([]any, len(runes))
-		for i, r := range runes {
-			flat[i] = NewChar(r)
+		flat := make([]any, 0, utf8.RuneCountInString(obj))
+		for _, r := range obj {
+			flat = append(flat, NewChar(r))
 		}
 		result := &Vector{vec: vector.Build(len(flat), func(i int) any { return flat[i] })}
 		result.attrs.Store(&vectorAttrs{flat: flat})
