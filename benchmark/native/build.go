@@ -323,7 +323,7 @@ func ensureBinary(cfg *Config, tc *Toolchain, v Variant, ws []Workload,
 	b := Binary{Variant: v}
 	key := tc.key(v, source)
 	dir := filepath.Join(cfg.Cache, "combined")
-	b.Path = filepath.Join(dir, v.Name)
+	b.Path = filepath.Join(dir, v.Name+cfg.binTag)
 	metaPath := b.Path + ".yaml"
 
 	if data, err := os.ReadFile(metaPath); err == nil {

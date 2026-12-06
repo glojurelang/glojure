@@ -87,7 +87,11 @@ type Config struct {
 	Glojure    string // Glojure checkout to benchmark
 	Workloads  string // regexp
 	Variants   string // comma separated list
-	Runs       int
+	Runs       int    // 0: from the config of the machine
+	CPUs       string // CPUs to pin to; empty: from the config
+	Noisy      bool   // measure even when a rule is broken
+	Old        string // compare: the commit to compare with
+	New        string // compare: the commit to compare
 	Quick      bool
 	Jobs       int
 	Timeout    int // seconds per run
@@ -99,6 +103,11 @@ type Config struct {
 	SiteRepo   string // site: GitHub repository of the data branch
 	SiteBranch string // site: data branch the page reads
 
+	// binTag is added to the name of the cached binaries, to keep those
+	// of two commits apart.
+	binTag string
+	// logTag names what is measured, as part of the name of the log.
+	logTag string
 	// commit names the Glojure commit when Glojure is an extracted tree
 	// without git metadata.
 	commit string
@@ -120,7 +129,15 @@ func (c *Config) flags(fs *flag.FlagSet) {
 		"regexp selecting workloads to measure (default: all)")
 	fs.StringVar(&c.Variants, "variant", "",
 		"comma separated variants (default: all)")
-	fs.IntVar(&c.Runs, "runs", 10, "timed runs per workload and binary")
+	fs.IntVar(&c.Runs, "runs", 0,
+		"timed runs per workload and binary (default: config.yaml)")
+	fs.StringVar(&c.CPUs, "cpus", "",
+		"CPUs to pin timed runs to: auto, all or a list like 0-3 "+
+			"(default: config.yaml)")
+	fs.BoolVar(&c.Noisy, "noisy", false,
+		"measure even when the machine breaks a rule of config.yaml")
+	fs.StringVar(&c.Old, "old", "", "compare: the commit to compare with")
+	fs.StringVar(&c.New, "new", "", "compare: the commit to compare")
 	fs.BoolVar(&c.Quick, "quick", false,
 		"use the small quick_arg inputs (smoke test, not for results)")
 	fs.IntVar(&c.Jobs, "jobs", 1,
@@ -199,6 +216,7 @@ const usage = `usage: go run ./benchmark/native <command> [flags]
 commands:
   build    build missing or stale binaries
   data     measure a commit or the worktree (-commit) and store its data set
+  compare  measure two commits (-old, -new) together, round by round
   check    check that -commit names something to measure
   serve    serve the page that compares stored data sets
   index    write the list of data sets that the published page reads
@@ -225,6 +243,8 @@ func main() {
 		err = cmdBuild(cfg)
 	case "data":
 		err = cmdData(cfg)
+	case "compare":
+		err = cmdCompare(cfg)
 	case "check":
 		err = checkCommit(cfg, cfg.Commit)
 	case "serve":
@@ -245,7 +265,9 @@ func main() {
 		os.Exit(2)
 	}
 	if err != nil {
+		logbook.add("error", "exit=1 %s %q", logbook.state(), err.Error())
 		fmt.Fprintln(os.Stderr, "error:", err)
 		os.Exit(1)
 	}
+	logbook.add("end", "exit=0 %s", logbook.state())
 }

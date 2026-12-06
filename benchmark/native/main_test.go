@@ -10,6 +10,7 @@ import (
 	"path/filepath"
 	"strings"
 	"testing"
+	"time"
 )
 
 func near(a, b float64) bool { return math.Abs(a-b) < 1e-9 }
@@ -276,7 +277,8 @@ func TestResolve(t *testing.T) {
 	head := output(repo, "git", "rev-parse", "--short", "HEAD")
 
 	store := filepath.Join(repo, "store")
-	cfg := &Config{Glojure: repo, Store: store,
+	// Dir has no manifest, so no stored set counts as stale.
+	cfg := &Config{Glojure: repo, Store: store, Dir: repo,
 		Cache: filepath.Join(repo, "cache")}
 	var bad usageError
 	for _, spec := range []string{"", "nonsense"} {
@@ -465,5 +467,280 @@ func TestMainSource(t *testing.T) {
 		if !strings.Contains(got, want) {
 			t.Errorf("main source lacks %q:\n%s", want, got)
 		}
+	}
+}
+
+func TestCPUList(t *testing.T) {
+	for list, want := range map[string]string{
+		"0-3":       "0-3",
+		"3,0,1,2":   "0-3",
+		"0-3,8":     "0-3,8",
+		" 4 , 6-7 ": "4,6-7",
+		"5":         "5",
+		"1,1,2":     "1-2",
+	} {
+		cpus, err := parseCPUs(list)
+		if got := formatCPUs(cpus); err != nil || got != want {
+			t.Errorf("parseCPUs(%q) = %q, %v, want %q", list, got, err, want)
+		}
+	}
+	for _, list := range []string{"", "a", "3-1", "-1", "0-", "0,,1", "4096"} {
+		if cpus, err := parseCPUs(list); err == nil {
+			t.Errorf("parseCPUs(%q) = %v, want an error", list, cpus)
+		}
+	}
+	for _, setting := range []string{"", "all"} {
+		if cpus, err := pinnedCPUs(setting); err != nil || cpus != nil {
+			t.Errorf("pinnedCPUs(%q) = %v, %v, want no pinning", setting,
+				cpus, err)
+		}
+	}
+}
+
+func TestMachineConfig(t *testing.T) {
+	mc, err := parseMachine("config.yaml", nil)
+	if err != nil || mc.CPUs != "auto" || mc.Runs != 10 || mc.Wait != 300 ||
+		!mc.Require.empty() {
+		t.Errorf("empty config = %+v, %v, want the defaults", mc, err)
+	}
+	if _, err := parseMachine("config.yaml", []byte("# none\n")); err != nil {
+		t.Errorf("a config of comments = %v", err)
+	}
+	mc, err = parseMachine("config.yaml", []byte(
+		"cpus: 0-3\nruns: 5\nrequire:\n  power: ac\n  max_load: 1.5\n"))
+	if err != nil || mc.CPUs != "0-3" || mc.Runs != 5 ||
+		mc.Require.Power != "ac" || mc.Require.MaxLoad != 1.5 ||
+		mc.Require.Governor != "" {
+		t.Errorf("config = %+v, %v", mc, err)
+	}
+	for _, bad := range []string{
+		"require:\n  max_laod: 1\n",
+		"require:\n  power: solar\n",
+		"runs: -1\n",
+	} {
+		if mc, err := parseMachine("config.yaml", []byte(bad)); err == nil {
+			t.Errorf("config %q = %+v, want an error", bad, mc)
+		}
+	}
+	// The default that a new store gets must be valid.
+	data, err := os.ReadFile(filepath.Join("store", machineConfig))
+	if err != nil {
+		t.Fatal(err)
+	}
+	if mc, err = parseMachine(machineConfig, data); err != nil ||
+		mc.Require.MaxLoad != 1 ||
+		mc.Require.EnergyPreference != "performance" {
+		t.Errorf("default config = %+v, %v", mc, err)
+	}
+}
+
+func TestLoadMachine(t *testing.T) {
+	store := t.TempDir()
+	cfg := &Config{Dir: ".", Store: store}
+	if _, err := loadMachine(cfg); err != nil {
+		t.Fatal(err)
+	}
+	path := filepath.Join(store, machineConfig)
+	if !isFile(path) {
+		t.Fatal("a store without a config should get the default")
+	}
+	if err := os.WriteFile(path, []byte("runs: 3\n"), 0o644); err != nil {
+		t.Fatal(err)
+	}
+	if mc, err := loadMachine(cfg); err != nil || mc.Runs != 3 ||
+		!mc.Require.empty() {
+		t.Errorf("the config of the store = %+v, %v", mc, err)
+	}
+	// The config is not a data set.
+	if sets := dataSets(cfg); len(sets) != 0 {
+		t.Errorf("dataSets = %v, want none", sets)
+	}
+}
+
+func TestParseTicks(t *testing.T) {
+	busy, total, ok := parseTicks(
+		"cpu  100 10 50 800 40 5 5 0 30 0\ncpu0 1 2 3 4 5 6 7 8 9 10\n")
+	if !ok || busy != 170 || total != 1010 {
+		t.Errorf("parseTicks = %v, %v, %v, want 170, 1010", busy, total, ok)
+	}
+	for _, bad := range []string{"", "cpu0 1 2 3 4 5", "cpu 1 2 x 4 5"} {
+		if _, _, ok := parseTicks(bad); ok {
+			t.Errorf("parseTicks(%q) should fail", bad)
+		}
+	}
+}
+
+func TestGate(t *testing.T) {
+	mc := &Machine{Require: Rules{MaxLoad: 1}}
+	reading := 3.0
+	read := func() (float64, bool) { return reading, true }
+
+	strict := newGate(&Config{}, mc, nil)
+	strict.wait = 0
+	if _, err := strict.hold("max_load", "the load", 1, read); err == nil ||
+		!strings.Contains(err.Error(), "BENCH-NOISY=1") {
+		t.Errorf("a broken rule = %v, want a refusal", err)
+	}
+	if x, err := strict.hold("max_load", "the load", 5, read); err != nil ||
+		x != 3 {
+		t.Errorf("a met rule = %v, %v", x, err)
+	}
+	if _, err := strict.hold("max_load", "the load", 0, read); err != nil {
+		t.Errorf("a rule that is not set = %v", err)
+	}
+
+	noisy := newGate(&Config{Noisy: true}, mc, nil)
+	for i := 0; i < 2; i++ {
+		if _, err := noisy.hold("max_load", "the load", 1, read); err != nil {
+			t.Fatal(err)
+		}
+	}
+	if !noisy.noisy || len(noisy.cond.Broken) != 1 ||
+		noisy.cond.Broken[0] != "max_load" {
+		t.Errorf("noisy gate = %v, %v", noisy.noisy, noisy.cond.Broken)
+	}
+	if noisy.cond.Require == nil || noisy.cond.Require.MaxLoad != 1 {
+		t.Errorf("the rules are not recorded: %+v", noisy.cond.Require)
+	}
+
+	s := &suite{gate: noisy}
+	res := &Results{}
+	s.stamp(res)
+	if !res.Meta.Noisy || res.Meta.Conditions == nil ||
+		len(res.Meta.Conditions.Broken) != 1 {
+		t.Errorf("stamp = %+v", res.Meta)
+	}
+}
+
+func TestSpread(t *testing.T) {
+	w := result("fib", map[string]float64{"glj": 200, "graal-O3": 20})
+	w.Variants["glj"].Wall.Stddev = 30
+	// A run below the floor is not judged.
+	w.Variants["graal-O3"].Wall.Stddev = 15
+	if got := spread(&w); !near(got, 15) {
+		t.Errorf("spread = %v, want 15", got)
+	}
+	if got := measured(&w); got != 2 {
+		t.Errorf("measured = %v, want 2", got)
+	}
+}
+
+func TestSplit(t *testing.T) {
+	both := []WorkloadResult{result("fib", map[string]float64{
+		oldKey: 300, "glj": 200, "graal-O3": 100})}
+	old, cur := split(both)
+	for _, c := range []struct {
+		side []WorkloadResult
+		glj  float64
+	}{{old, 300}, {cur, 200}} {
+		w := c.side[0]
+		glj, ok := w.wallMedian("glj")
+		o3, ok3 := w.wallMedian("graal-O3")
+		if !ok || !ok3 || glj != c.glj || o3 != 100 || len(w.Variants) != 2 {
+			t.Errorf("split = %v and %v in %d variants, want %v and 100",
+				glj, o3, len(w.Variants), c.glj)
+		}
+	}
+	var out bytes.Buffer
+	writeChanges(&out, &Results{Workloads: old}, &Results{Workloads: cur})
+	if !strings.Contains(out.String(), "-33.3%") {
+		t.Errorf("changes lack -33.3%%:\n%s", out.String())
+	}
+}
+
+func TestStale(t *testing.T) {
+	cfg := &Config{Dir: "."}
+	m, err := loadManifest("manifest.yaml")
+	if err != nil {
+		t.Fatal(err)
+	}
+	res := &Results{}
+	for _, w := range m.Workloads {
+		res.Workloads = append(res.Workloads,
+			result(w.Name, map[string]float64{"glj": 100}))
+	}
+	path := filepath.Join(t.TempDir(), "set.yaml")
+	if err := writeResults(path, res); err != nil {
+		t.Fatal(err)
+	}
+	if stale(cfg, path) {
+		t.Error("a set with every workload of the manifest is not stale")
+	}
+	res.Workloads = res.Workloads[1:]
+	if err := writeResults(path, res); err != nil {
+		t.Fatal(err)
+	}
+	if !stale(cfg, path) {
+		t.Error("a set that lacks a workload is stale")
+	}
+	if stale(&Config{Dir: t.TempDir()}, path) {
+		t.Error("without a manifest nothing is stale")
+	}
+}
+
+func TestLogName(t *testing.T) {
+	for tag, want := range map[string]string{
+		"":                "",
+		"v0.7.21":         "-v0.7.21",
+		"8b43658-dirty":   "-8b43658-dirty",
+		"v0.7.25-current": "-v0.7.25-current",
+		"origin/main":     "-origin-main",
+	} {
+		if got := logName(tag); got != session+want+".log" {
+			t.Errorf("logName(%q) = %q, want %s%s.log", tag, got, session,
+				want)
+		}
+	}
+}
+
+func TestGateWaits(t *testing.T) {
+	g := newGate(&Config{}, &Machine{Wait: 5, Require: Rules{MaxTemp: 80}},
+		nil)
+	g.poll = time.Millisecond
+	g.next = "'fib'"
+	readings := []float64{87, 84, 79}
+	read := func() (float64, bool) {
+		x := readings[0]
+		if len(readings) > 1 {
+			readings = readings[1:]
+		}
+		return x, true
+	}
+	// The first reading is what is recorded; the run goes on once the
+	// value is back within the limit.
+	if x, err := g.hold("max_temp", "the temperature", 80, read); err != nil ||
+		x != 87 || len(readings) != 1 {
+		t.Errorf("hold = %v, %v with %v left", x, err, readings)
+	}
+}
+
+func TestGateFloor(t *testing.T) {
+	g := newGate(&Config{}, &Machine{Wait: 5, Require: Rules{MinSpeed: 85}},
+		nil)
+	g.poll = time.Millisecond
+	readings := []float64{57, 60, 99}
+	read := func() (float64, bool) {
+		x := readings[0]
+		if len(readings) > 1 {
+			readings = readings[1:]
+		}
+		return x, true
+	}
+	x, err := g.keep("min_speed", "the speed", 85, true, read)
+	if err != nil || x != 57 || len(readings) != 1 {
+		t.Errorf("keep = %v, %v with %v left", x, err, readings)
+	}
+	g.wait = 3 * time.Millisecond
+	low := func() (float64, bool) { return 50, true }
+	if _, err := g.keep("min_speed", "the speed", 85, true, low); err == nil ||
+		!strings.Contains(err.Error(), "below the limit") {
+		t.Errorf("keep below the floor = %v", err)
+	}
+	// Without a reference there is nothing to compare with.
+	if err := g.recovered(); err != nil {
+		t.Error(err)
+	}
+	if mhz, ok := loadedMHz([]int{0}); ok && mhz <= 0 {
+		t.Errorf("loadedMHz = %v", mhz)
 	}
 }

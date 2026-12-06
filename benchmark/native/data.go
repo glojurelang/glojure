@@ -78,22 +78,34 @@ func checkCommit(cfg *Config, spec string) error {
 }
 
 // resolve returns the path of the data set that spec names: "current"
-// for the worktree with its uncommitted changes, else a tag or anything
-// git takes as a commit. A data set that is not stored yet is measured
-// first.
-func resolve(cfg *Config, spec string) (string, error) {
+// target is what a commit spec names: the settings to measure it with,
+// and where its data set goes.
+type target struct {
+	cfg    *Config
+	path   string
+	commit string
+	// extract is set when the commit is not the one checked out, so its
+	// source has to be unpacked before it can be built.
+	extract bool
+	// fresh is set for uncommitted code, which differs from one call to
+	// the next and is always measured again.
+	fresh bool
+}
+
+// locate works out what spec names: "current" for the worktree with its
+// uncommitted changes, else a tag or anything git takes as a commit.
+func locate(cfg *Config, spec string) (*target, error) {
 	if err := checkCommit(cfg, spec); err != nil {
-		return "", err
+		return nil, err
 	}
 	head, dirty, _ := glojureState(cfg.Glojure)
 	at := *cfg
 	if spec == "current" {
 		if dirty {
-			// Uncommitted changes differ from one call to the next, so
-			// the worktree is always measured again.
 			at.commitDate = commitDate(cfg.Glojure, head)
-			return measureInto(&at,
-				cfg.storePath(dataName(at.commitDate, head), true))
+			at.logTag = head + "-dirty"
+			return &target{cfg: &at, commit: head + "-dirty", fresh: true,
+				path: cfg.storePath(dataName(at.commitDate, head), true)}, nil
 		}
 		spec = head
 	}
@@ -105,22 +117,68 @@ func resolve(cfg *Config, spec string) (string, error) {
 		// A release is named by its version.
 		at.version, label = spec, spec
 	}
+	at.logTag = label
 	at.commitDate = commitDate(cfg.Glojure, commit)
-	path := cfg.storePath(dataName(at.commitDate, label), false)
-	if !cfg.Force && isFile(path) {
-		fmt.Fprintln(os.Stderr, "using", path, "(BENCH-FORCE=1 measures again)")
-		return path, nil
+	return &target{cfg: &at, commit: commit,
+		extract: commit != head || dirty,
+		path:    cfg.storePath(dataName(at.commitDate, label), false)}, nil
+}
+
+// source makes the code of the target available to build.
+func (t *target) source() error {
+	if !t.extract {
+		return nil
 	}
-	if commit == head && !dirty {
-		return measureInto(&at, path)
+	src, err := extractCommit(t.cfg, t.commit)
+	if err != nil {
+		return err
 	}
-	src, err := extractCommit(cfg, commit)
+	t.cfg.Glojure = src
+	t.cfg.commit = t.commit
+	return nil
+}
+
+// stale reports whether a stored data set was measured with another
+// list of workloads than the manifest has now. Such a set would compare
+// as full of gaps, so it is measured again.
+func stale(cfg *Config, path string) bool {
+	m, err := loadManifest(filepath.Join(cfg.Dir, "manifest.yaml"))
+	if err != nil {
+		return false
+	}
+	ws, _, err := cfg.selection(m)
+	res, err2 := loadResults(path)
+	if err != nil || err2 != nil || len(ws) != len(res.Workloads) {
+		return err == nil && err2 == nil
+	}
+	for i, w := range ws {
+		if res.Workloads[i].Name != w.Name {
+			return true
+		}
+	}
+	return false
+}
+
+// resolve returns the path of the data set that spec names. A data set
+// that is not stored yet is measured first.
+func resolve(cfg *Config, spec string) (string, error) {
+	t, err := locate(cfg, spec)
 	if err != nil {
 		return "", err
 	}
-	at.Glojure = src
-	at.commit = commit
-	return measureInto(&at, path)
+	if !t.fresh && !cfg.Force && isFile(t.path) {
+		if !stale(cfg, t.path) {
+			fmt.Fprintln(os.Stderr, "using", t.path,
+				"(BENCH-FORCE=1 measures again)")
+			return t.path, nil
+		}
+		fmt.Fprintln(os.Stderr, t.path,
+			"has other workloads than the manifest, measuring again")
+	}
+	if err := t.source(); err != nil {
+		return "", err
+	}
+	return measureInto(t.cfg, t.path)
 }
 
 // extractCommit unpacks the source of a commit below the cache directory

@@ -317,7 +317,7 @@ BENCH-DIR := benchmark/native
 # The Gloat that gloat.mk installs under .cache/ (GLOAT-VERSION).
 BENCH-GLOAT ?= $(GLOAT)
 BENCH-GLOAT-DEP := $(filter $(GLOAT),$(BENCH-GLOAT))
-BENCH-RUNS ?= 10
+# BENCH-RUNS and BENCH-CPUS override config.yaml of the data branch.
 BENCH-JOBS ?= 1
 BENCH-PORT ?= 8642
 BENCH-USER ?= $(USER)
@@ -331,7 +331,9 @@ BENCH-SITE-BRANCH ?= \
   benchmarks/ingy/linux-amd64-13th-gen-intel-core-i7-1365u
 BENCH-ARGS = \
   -gloat $(BENCH-GLOAT) \
-  -runs $(BENCH-RUNS) \
+  $(if $(BENCH-RUNS),-runs $(BENCH-RUNS)) \
+  $(if $(BENCH-CPUS),-cpus $(BENCH-CPUS)) \
+  $(if $(BENCH-NOISY),-noisy) \
   -jobs $(BENCH-JOBS) \
   -port $(BENCH-PORT) \
   -store $(BENCH-STORE) \
@@ -340,7 +342,9 @@ BENCH-ARGS = \
   $(if $(BENCH-MACHINE),-machine $(BENCH-MACHINE)) \
   $(if $(BENCH-QUICK),-quick) \
   $(if $(BENCH-FORCE),-force) \
-  $(if $(c),-commit $(c))
+  $(if $(c),-commit $(c)) \
+  $(if $(old),-old $(old)) \
+  $(if $(new),-new $(new))
 
 # Build the four binaries (Glojure, GraalVM -O1, -O2 and -O3).
 bench-build: $(GO) $(GLJ-CMD) $(BENCH-GLOAT-DEP) | $(BENCH-STORE)
@@ -350,6 +354,11 @@ bench-build: $(GO) $(GLJ-CMD) $(BENCH-GLOAT-DEP) | $(BENCH-STORE)
 # c=HEAD, c=<tag> or c=<commit>.
 bench-data: bench-commit $(GLJ-CMD) $(BENCH-GLOAT-DEP) | $(BENCH-STORE)
 	$(BENCH-CMD) data $(BENCH-ARGS)
+
+# Measure two commits together, round by round, and store both data
+# sets: make bench-compare old=v0.7.25 new=current
+bench-compare: $(GO) $(GLJ-CMD) $(BENCH-GLOAT-DEP) | $(BENCH-STORE)
+	$(BENCH-CMD) compare $(BENCH-ARGS)
 
 # Stop before anything is built when c is missing or not a commit.
 bench-commit: $(GO) $(BENCH-GLOAT-DEP)

@@ -15,6 +15,7 @@ EXPORT =::
   load-side: [str, str, str]
   load-manifest: [str, str]
   set-base: [str, str]
+  set-norm: [str, str]
   view-header: [float, str]
   view-overview: [float, str]
   view-workload: [str, float, str]
@@ -52,9 +53,11 @@ meta-fields =::
 - [Commit date, glojure_commit_date]
 - [Uncommitted changes, glojure_dirty]
 - [Measured, date]
+- [Session, session]
 - [Machine, machine]
 - [CPU, cpu]
 - [Cores, cores]
+- [Pinned to CPUs, cpus]
 - [Kernel, kernel]
 - [Runs per workload, runs]
 - [Gloat, gloat_version]
@@ -63,6 +66,20 @@ meta-fields =::
 - [GraalVM, graalvm]
 - [Quick mode, quick]
 - [Partial run, partial]
+- [Noisy run, noisy]
+
+# The state of the machine, from meta.conditions.
+cond-fields =::
+- [Power, power]
+- [Governor, governor]
+- [Platform profile, platform_profile]
+- [Turbo, turbo]
+- [Load average at start, load_start]
+- [Load average when timing, load_timed]
+- [Temperature at start, temp_start]
+- [Highest temperature, temp_max]
+- [Highest CPU use of others, busy_max]
+- [Seconds waited, waited_seconds]
 
 # Settings that make timings incomparable when they differ.
 watched =::
@@ -71,6 +88,7 @@ watched =::
 - [Go, go]
 - [GraalVM, graalvm]
 - [Run count, runs]
+- [CPU pinning, cpus]
 
 # The two data sets ('old' and 'new'), the manifest and the baseline
 # variant ('base'), by name.
@@ -101,6 +119,13 @@ defn set-base(variant):
   swap!: state assoc 'base' variant
   =>: 'ok'
 
+# Choose whether the old Glojure times are corrected for the speed of the
+# machine: 'on', 'off', or 'auto' for on when the two data sets were
+# not measured together.
+defn set-norm(choice):
+  swap!: state assoc 'norm' choice
+  =>: 'ok'
+
 # Warnings about settings that differ, and the settings of the runs.
 defn view-header(threshold):
   if engine?():
@@ -112,12 +137,14 @@ defn header-one():
   nm =: new.meta
   quick =: quick-chip(nm.quick)
   partial =: partial-chip(nm.partial)
+  noisy =: noisy-chip(nm.noisy)
   fields =: meta-fields.map(\(meta-one(nm _))).join('')
+  conds =: cond-fields.map(\(meta-one(nm.conditions _))).join('')
   bins =: variants.map(\(binary-one(new _))).join('')
-  =>: "<div class='chips'>$quick$partial</div>
+  =>: "<div class='chips'>$quick$partial$noisy</div>
     <details class='settings'><summary>Run settings</summary>
-    <div class='scroll'><table class='data'><tbody>$fields$bins</tbody>
-    </table></div></details>"
+    <div class='scroll'><table class='data'><tbody>$fields$conds$bins
+    </tbody></table></div></details>"
 
 defn header-two():
   old new =: side('old') side('new')
@@ -126,13 +153,18 @@ defn header-two():
   chips =: differ.map(\(differ-chip(om nm _))).join('')
   quick =: quick-chip(om.quick || nm.quick)
   partial =: partial-chip(om.partial || nm.partial)
+  noisy =: noisy-chip(om.noisy || nm.noisy)
+  together =: session-chip(om nm)
+  norm =: norm-chip(old new)
   fields =: meta-fields.map(\(meta-row(om nm _))).join('')
+  conds =:
+    cond-fields.map(\(meta-row(om.conditions nm.conditions _))): .join('')
   bins =: variants.map(\(binary-row(old new _))).join('')
-  =>: "<div class='chips'>$chips$quick$partial</div>
+  =>: "<div class='chips'>$together$norm$chips$quick$partial$noisy</div>
     <details class='settings'><summary>Run settings</summary>
     <div class='scroll'><table class='data'><thead><tr><th></th>
     <th>Old</th><th>New</th></tr></thead>
-    <tbody>$fields$bins</tbody></table></div></details>"
+    <tbody>$fields$conds$bins</tbody></table></div></details>"
 
 defn view-overview(threshold):
   all =: rows(threshold)
@@ -143,8 +175,8 @@ defn view-overview(threshold):
   what =: mode('Change' 'Ratio')
   about =:
     mode: +
-      'Glojure median wall time, new against old.
-      Bars to the right are slower.'
+      "Glojure median wall time, new against old$norm-note().
+      Bars to the right are slower."
       "Glojure median wall time over that of $base-name() in the same
       run, on a log scale. Bars to the right mean Glojure is slower."
   counts =: mode('a change only counts' 'a difference only counts')
@@ -246,17 +278,24 @@ defn rows(threshold):
   olds news =: by-name(old) by-name(new)
   names =: concat(new.workloads old.workloads).map(\(_.name)):distinct
   bv =: base()
-  names: .map(\(pair(_ get(olds _) get(news _) limit bv)))
+  whole =: applied-drift(old new)
+  names: .map(\(pair(_ get(olds _) get(news _) limit bv whole)))
 
-defn pair(name o n limit bv):
-  om nm =: stat(o bv 'median') stat(n 'glj' 'median')
-  omin nmin =: stat(o bv 'min') stat(n 'glj' 'min')
+# The old times of a row are multiplied by its drift when the page
+# normalizes; rom keeps the old median as it was measured.
+defn pair(name o n limit bv whole):
+  f =: scale(o n whole)
+  rom =: stat(o bv 'median')
+  om nm =: scaled(rom f) stat(n 'glj' 'median')
+  omin nmin =: scaled(stat(o bv 'min') f) stat(n 'glj' 'min')
   w =: n || o
   M+:
     :name name
     :category w.category
     :o o
     :n n
+    :f f
+    :rom rom
     :om om
     :nm nm
     :omin omin
@@ -303,6 +342,56 @@ defn mark(om nm omin nmin limit):
     ((nm * limit) < om) && ((nmin * limit) < omin): 'faster'
     else: 'same'
 
+# How much slower the machine was for the new data set than for the old
+# one, by a workload: the GraalVM binaries are the same in both, so the
+# change of their times is the machine. nil without GraalVM times.
+defn drift(o n):
+  geomean: levels.keep(\(ratio(stat(n _ 'median') stat(o _ 'median'))))
+
+# The drift of the whole pair of data sets.
+defn set-drift(old new):
+  olds =: by-name(old)
+  geomean: new.workloads.keep(\(drift(get(olds _.name) _)))
+
+defn together?(om nm):
+  om.session && (om.session == nm.session)
+
+# True when the old Glojure times are corrected for the drift.
+defn norm?():
+  choice =: get(deref(state) 'norm') || 'auto'
+  old new =: side('old') side('new')
+  cond:
+    engine?(): false
+    choice == 'on': true
+    choice == 'off': false
+    together?(old.meta new.meta): false
+    else: material?(set-drift(old new))
+
+# A drift within 3% is not corrected for unless asked: the correction
+# is per workload, and would add more noise than it removes.
+defn material?(d):
+  d && ((d > 1.03) || (d < 0.97))
+
+# The drift to correct for, nil when the page shows the raw times or
+# there is nothing to tell the drift by.
+defn applied-drift(old new):
+  when norm?():
+    set-drift: old new
+
+defn scale(o n whole):
+  if whole:
+    then: drift(o n) || whole
+    else: 1.0
+
+defn scaled(x f):
+  when x:
+    x * f
+
+defn norm-note():
+  if norm?():
+    then: ', the old times corrected for the speed of the machine'
+    else: ''
+
 defn count-kind(all kind):
   all.filter(\(_.kind == kind)): .#
 
@@ -319,7 +408,7 @@ defn mag(x):
 
 # Glojure over a GraalVM level, as a geometric mean over the rows.
 defn against-old(all level):
-  geomean: all.keep(\(ratio(_.om stat(_.o level 'median'))))
+  geomean: all.keep(\(ratio(_.rom stat(_.o level 'median'))))
 
 defn against-new(all level):
   geomean: all.keep(\(ratio(_.nm stat(_.n level 'median'))))
@@ -432,6 +521,34 @@ defn partial-chip(partial):
     "<span class='chip warn' data-tip='A filter left out part of the
     suite.'>&#9888; partial run</span>"
 
+defn noisy-chip(noisy):
+  when noisy:
+    "<span class='chip warn' data-tip='The machine broke a rule of its
+    config.yaml while this was measured.'>&#9888; noisy run</span>"
+
+defn session-chip(om nm):
+  if together?(om nm):
+    then: "<span class='chip' data-tip='Both data sets were measured in
+      one session, round by round, so they saw the same machine.'>&#10003;
+      measured together</span>"
+    else: "<span class='chip warn' data-tip='The data sets were measured
+      at different times.|The machine may have been faster or slower.'>
+      &#9888; separate sessions</span>"
+
+# The switch between raw and normalized times, with the drift it is about.
+defn norm-chip(old new):
+  d =: set-drift(old new)
+  cond:
+    d:nil?: ''
+    norm?(): "<a class='chip act on' href='#' data-norm='off'
+      data-tip='GraalVM took $times(d) of its old time, so the old
+      Glojure times are multiplied by that, per workload.|Select to show
+      the times as measured.'>&#8652; normalized, machine $times(d)</a>"
+    else: "<a class='chip act' href='#' data-norm='on'
+      data-tip='The times are shown as measured. GraalVM took $times(d)
+      of its old time.|Select to correct the old Glojure times for
+      that.'>&#8652; as measured, machine $times(d)</a>"
+
 defn meta-row(om nm field):
   title key =: field
   a b =: get(om key) get(nm key)
@@ -523,9 +640,13 @@ defn commit-tiles(all):
   size-text =: size.if(fx('%.1f MB' (size / 1048576.0)) '-')
   was =: ob.binary_bytes
   was-text =: was.if(fx('%.1f MB' (was / 1048576.0)) '-')
+  d =: set-drift(old new)
+  d-sub =: norm?().if('GraalVM new over old, corrected for'
+    'GraalVM new over old, not corrected for')
   tiles =:
     str:
       tile('Overall' pct(g) "geometric mean, $n workloads" tone(g))
+      tile('Machine' times(d) d-sub '')
       tile('Slower' count-kind(all 'slower') 'beyond the threshold' '')
       tile('Faster' count-kind(all 'faster') 'beyond the threshold' '')
       tile('Glojure / GraalVM -O3' times(o3-new)
@@ -700,7 +821,7 @@ defn commit-table(all):
     </tr></thead><tbody>$body</tbody></table></div>"
 
 defn trow(r):
-  o3-old =: ratio(r.om stat(r.o 'graal-O3' 'median'))
+  o3-old =: ratio(r.rom stat(r.o 'graal-O3' 'median'))
   o3-new =: ratio(r.nm stat(r.n 'graal-O3' 'median'))
   noise =: ratio(stat(r.n 'glj' 'stddev') r.nm)
   noise-text =: noise.if(fx('%.1f%%' (noise * 100.0)) '-')
@@ -831,7 +952,13 @@ defn reason(r threshold):
       percent apart."
     else: "Median $ms(r.om) &rarr; $ms(r.nm) ms ($pct(r.change)),
       fastest run $ms(r.omin) &rarr; $ms(r.nmin) ms ($pct(fastest)).
-      A change counts when both move by more than $t percent."
+      A change counts when both move by more than $t percent.$scaled-note(r)"
+
+defn scaled-note(r):
+  if norm?():
+    then: " The old times are multiplied by $fx('%.2f' r.f), the change
+      of the GraalVM times of this workload between the two runs."
+    else: ''
 
 defn workload-tiles(r):
   if engine?():
@@ -863,7 +990,7 @@ defn engine-wtiles(r):
 
 defn commit-wtiles(r):
   o n =: ran(r.o 'glj') ran(r.n 'glj')
-  o3-old =: ratio(r.om stat(r.o 'graal-O3' 'median'))
+  o3-old =: ratio(r.rom stat(r.o 'graal-O3' 'median'))
   o3-new =: ratio(r.nm stat(r.n 'graal-O3' 'median'))
   fastest =: ratio(r.nmin r.omin)
   mem =: ratio(n.rss_kb_median o.rss_kb_median)
@@ -988,7 +1115,7 @@ defn erow(variant r top):
 
 defn engine-note(r om nm):
   =>: "Glojure takes $times(ratio(r.nm nm)) of this, was
-    $times(ratio(r.om om))"
+    $times(ratio(r.rom om))"
 
 defn ebar(cls x top):
   w =: ((x || 0) / top) * 100.0

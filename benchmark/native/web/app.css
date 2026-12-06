@@ -167,6 +167,13 @@ input[type="range"] { width: 120px; accent-color: var(--ink-2); margin: 6px 0; }
   background: color-mix(in oklab, var(--warn) 22%, var(--surface));
   border-color: color-mix(in oklab, var(--warn) 60%, var(--surface));
 }
+/* A chip that switches something when selected */
+.chip.act { cursor: pointer; text-decoration: none; }
+.chip.act:hover { border-color: var(--ink); }
+.chip.act.on {
+  background: color-mix(in oklab, var(--blue) 20%, var(--surface));
+  border-color: color-mix(in oklab, var(--blue) 55%, var(--surface));
+}
 .chip.k-slower, .chip.k-broken, .chip.k-failed {
   background: color-mix(in oklab, var(--red) 20%, var(--surface));
   border-color: color-mix(in oklab, var(--red) 55%, var(--surface));

@@ -27,6 +27,7 @@ run, and measured from the outside, so every engine is treated the same way.
 make bench-build              # build the four binaries
 make bench-data c=current     # measure the worktree as it is
 make bench-data c=<commit>    # measure a commit, store its data set
+make bench-compare old=<commit> new=<commit>   # measure two together
 make bench-serve              # compare stored data sets in the browser
 ```
 
@@ -44,7 +45,10 @@ Settings are `make` variables:
 | `c` | what to measure: `current`, `HEAD`, a tag or a commit | required by `bench-data` |
 | `BENCH-WORKLOADS` | regexp matching whole workload names | all |
 | `BENCH-VARIANTS` | comma separated variants | all |
-| `BENCH-RUNS` | timed runs per workload and binary | 10 |
+| `old`, `new` | the two commits of `bench-compare` | required by `bench-compare` |
+| `BENCH-RUNS` | timed runs per workload and binary | `runs` of `config.yaml` |
+| `BENCH-CPUS` | CPUs the timed runs are pinned to: `auto`, `all` or a list like `0-3` | `cpus` of `config.yaml` |
+| `BENCH-NOISY` | set to measure although a rule of `config.yaml` is broken | unset |
 | `BENCH-JOBS` | parallel builds | 1 |
 | `BENCH-QUICK` | set to use tiny inputs (smoke test) | unset |
 | `BENCH-FORCE` | set to measure a stored commit again | unset |
@@ -70,7 +74,104 @@ Gloat needs the `-O` option for its `graalvm` engine (Gloat v0.1.94 or
 later).
 
 The runner can also be called directly:
-`go run ./benchmark/native <build|data|check|serve|machine> -h`.
+`go run ./benchmark/native <build|data|compare|check|serve|machine> -h`.
+
+## Quiet machine
+
+Timings are only worth comparing when the machine was in the same state
+for all of them.
+A laptop on a power saving profile that lets a run land on an efficiency
+core is easily twice as slow as the same laptop an hour earlier.
+So every tester's store has a `config.yaml` with the rules of that
+machine, and the harness enforces them.
+A store without one gets a copy of `store/config.yaml`:
+
+```yaml
+cpus: auto          # auto, all, or a list like 0-3,8
+runs: 10            # timed runs per workload and binary
+wait: 300           # seconds to wait for the max_* rules
+require:
+  power: ac
+  energy_preference: performance
+  platform_profile: performance
+  max_load: 1.0
+  max_busy: 5
+  max_temp: 80
+  max_spread: 5
+  min_speed: 85
+```
+
+- `cpus`: the timed runs are pinned to these CPUs; the builds use all of
+  them.
+  `auto` is the performance cores of a hybrid CPU
+  (`/sys/devices/cpu_core/cpus`) and no pinning elsewhere.
+  A pinned Glojure binary sees only those CPUs, which matters for the
+  `parallel` workload.
+- `power`, `energy_preference`, `platform_profile`, `governor`: checked
+  once, before anything is built.
+  The harness does not change them.
+  `powerprofilesctl set performance` sets the platform profile and, where
+  the `intel_pstate` or `amd_pstate` driver runs the CPUs, their energy
+  performance preference; the governor stays `powersave` there, and that
+  is fine.
+  With other drivers require `governor: performance` instead
+  (`sudo cpupower frequency-set -g performance`).
+- `max_load`: the 1 minute load average, before the builds and again
+  before timing starts.
+  The second check is also the cool down after the GraalVM builds.
+- `max_busy`: the percent of all CPUs that other processes use, sampled
+  before each workload.
+- `max_temp`: the CPU package temperature in C, before each workload.
+- `max_spread`: the standard deviation of a workload's wall times in
+  percent of the median.
+  A workload above it is measured again, up to two more times, and the
+  calmer attempt is kept.
+  Runs shorter than 50 ms are not judged.
+- `min_speed`: before a workload is measured again, the measured CPUs
+  are kept busy for a moment and their frequency is compared with what
+  they reached that way when timing started, in percent.
+  Firmware that throttles the CPUs after a hot stretch keeps them slow
+  for most of a minute, with a normal temperature and no other process
+  to blame; measuring again before that ends is wasted.
+
+Remove a rule to not enforce it; an unknown key is an error.
+For a `max_*` rule that is not met the harness waits up to `wait` seconds.
+A rule that is still broken then ends the run, and nothing is stored.
+`BENCH-NOISY=1` measures anyway: the broken rules are listed in the data
+set, which gets `noisy: true` and a chip on the page.
+`BENCH-QUICK` runs never refuse.
+The rules can only be read on Linux; a value that cannot be read is
+reported and not checked.
+
+Each data set records the pinned CPUs, the rules, and what the machine was
+like under `meta.conditions`: power source, governor, energy preference,
+platform profile, turbo, load average, temperature, the CPU use of others
+and the time spent waiting.
+
+Every session also writes a log in the store, named by its
+`meta.session` and what was measured, like
+`log/20261206T163653Z-v0.7.21.log`
+(`.cache/bench-native/compare/log/` for runs that are not stored).
+It has a line for every check of a rule, every wait and every timed run,
+each with the three load averages, the package temperature and the
+frequency of the measured CPUs at that moment.
+That is the place to look when a data set comes out unlike the others.
+
+### Two commits in one session
+
+Even a quiet machine drifts over an hour, so the surest comparison
+measures both commits together:
+
+```
+make bench-compare old=v0.7.25 new=current
+```
+
+It builds a Glojure binary for each commit and times them in the same
+rounds as the GraalVM binaries: old Glojure, new Glojure, `-O1`, `-O2`,
+`-O3`, starting one further each round.
+Both data sets are written as `bench-data` with `BENCH-FORCE=1` would, the
+GraalVM numbers shared, with the same `meta.session`.
+The page shows such a pair as measured together.
 
 ## What is measured
 
@@ -187,6 +288,8 @@ printed and nothing is built or measured.
 - `c=current` with a clean worktree is the same as `c=HEAD`.
 - A stored commit is reused, committed or not; set `BENCH-FORCE=1` to
   measure it again.
+  A stored set whose workloads are not those of the manifest is measured
+  again without that.
 - Runs that cannot be reproduced go to `.cache/bench-native/compare/`
   instead and never reach the data branch: a worktree with uncommitted
   changes under `pkg`, `cmd`, `internal`, `go.mod` or `go.sum`
@@ -242,6 +345,21 @@ both differ by more than the threshold (10 percent unless changed with the
 slider).
 The fastest run is the steadiest number on a busy or throttling machine, so
 one noisy session does not show up as a regression.
+
+Two data sets that were not measured in one session saw different
+machines.
+The GraalVM binaries are the same in both, so the change of their times is
+the change of the machine: per workload, the geometric mean over the three
+levels of the new GraalVM median over the old one.
+For such a pair the page multiplies the old Glojure times by that factor
+before anything is judged or drawn, when the factor of the whole pair is
+more than 3% away from 1.
+Below that the correction would add more noise than it removes.
+The chip under the title shows the factor of the whole pair and switches
+between the normalized times and the times as measured (`n=on` or `n=off`
+in the URL).
+The correction is only as good as the runs it comes from, so
+`make bench-compare` remains the better answer.
 
 The view, the baseline, the data set and the threshold are in the URL, so
 a view can be bookmarked and the Back button works.

@@ -1,0 +1,42 @@
+# How this machine measures.
+# See "Quiet machine" in benchmark/native/README.md on the code branches.
+#
+# Timings are only worth comparing when the machine was in the same
+# state for all of them. A run that cannot meet these rules stops and
+# stores nothing (BENCH-NOISY=1 measures anyway and marks the data set).
+
+# The CPUs the timed runs are pinned to: auto (the performance cores of
+# a hybrid CPU, else all), all, or a list like 0-3,8.
+cpus: auto
+
+# Timed runs per workload and binary.
+runs: 10
+
+# Seconds to wait for max_load, max_busy and max_temp before giving up.
+wait: 300
+
+# Remove a rule to not enforce it.
+require:
+  # ac or battery
+  power: ac
+  # Energy performance preference of the CPUs, which is what
+  # powerprofilesctl sets where the intel_pstate or amd_pstate driver
+  # runs them (the governor stays powersave there)
+  energy_preference: performance
+  # CPU frequency governor of the measured CPUs, for other drivers
+  # governor: performance
+  # ACPI platform profile (powerprofilesctl get)
+  platform_profile: performance
+  # 1 minute load average before the builds and before timing starts
+  max_load: 1.0
+  # Percent of all CPUs used by other processes, before each workload
+  max_busy: 5
+  # Package temperature in C, before each workload
+  max_temp: 80
+  # Percent stddev/median of the wall times; a workload above it is
+  # measured again, up to two more times
+  max_spread: 5
+  # Percent of the frequency the measured CPUs reached under load when
+  # timing started; below it they are throttled, and a workload is not
+  # measured again until they are back
+  min_speed: 85

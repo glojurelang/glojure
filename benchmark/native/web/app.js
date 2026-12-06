@@ -24,6 +24,7 @@ const state = {
   old: '',           // baseline: a data set id or a GraalVM level
   new: '',           // data set id
   threshold: 10,     // percent
+  norm: 'auto',      // correct for machine speed: auto, on or off
   view: 'overview',  // overview, w:<workload> or c:<category>
   filter: '',
   sort: null,        // {column, down}
@@ -111,6 +112,8 @@ async function loadEngine() {
 function readHash() {
   const params = new URLSearchParams(location.hash.slice(1));
   pick(params.get('old'), params.get('new'), params.get('t'));
+  const norm = params.get('n');
+  state.norm = norm === 'on' || norm === 'off' ? norm : 'auto';
   state.view = params.get('v') || 'overview';
 }
 
@@ -128,6 +131,8 @@ function writeHash(push) {
   const params = new URLSearchParams({
     old: state.old, new: state.new, t: state.threshold, v: state.view,
   });
+  // The choice belongs to this pair of data sets, so it is not saved.
+  if (state.norm !== 'auto') params.set('n', state.norm);
   save();
   const url = `#${params}`;
   if (url === location.hash) return;
@@ -300,6 +305,7 @@ function dataFile(id) {
 async function loadSides() {
   const level = isLevel(state.old);
   call('set-base', level ? state.old : 'glj');
+  call('set-norm', state.norm);
   for (const side of ['old', 'new']) {
     const id = level ? state.new : state[side];
     if (loaded[side] === id) continue;
@@ -460,6 +466,15 @@ function wire() {
       save();
       return;
     }
+    const norm = event.target.closest('[data-norm]');
+    if (norm) {
+      event.preventDefault();
+      hideTip();
+      state.norm = norm.dataset.norm;
+      writeHash(true);
+      render();
+      return;
+    }
     const link = event.target.closest('[data-view]');
     if (link) {
       event.preventDefault();
@@ -479,6 +494,7 @@ function wire() {
   for (const side of ['old', 'new']) {
     $(`#${side}`).addEventListener('change', event => {
       state[side] = event.target.value;
+      state.norm = 'auto';
       syncControls();
       writeHash(true);
       render();
@@ -487,6 +503,7 @@ function wire() {
   $('#swap').addEventListener('click', () => {
     if (isLevel(state.old)) return;
     [state.old, state.new] = [state.new, state.old];
+    state.norm = 'auto';
     syncControls();
     writeHash(true);
     render();

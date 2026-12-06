@@ -29,16 +29,21 @@ type Results struct {
 
 // Meta records what was measured, with what, and where.
 type Meta struct {
-	Date          string            `yaml:"date"`
-	Machine       string            `yaml:"machine"`
-	OS            string            `yaml:"os"`
-	Arch          string            `yaml:"arch"`
-	Kernel        string            `yaml:"kernel,omitempty"`
-	CPU           string            `yaml:"cpu,omitempty"`
-	Cores         int               `yaml:"cores"`
-	Runs          int               `yaml:"runs"`
-	Quick         bool              `yaml:"quick,omitempty"`
-	Partial       bool              `yaml:"partial,omitempty"`
+	Date    string `yaml:"date"`
+	Session string `yaml:"session,omitempty"`
+	Machine string `yaml:"machine"`
+	OS      string `yaml:"os"`
+	Arch    string `yaml:"arch"`
+	Kernel  string `yaml:"kernel,omitempty"`
+	CPU     string `yaml:"cpu,omitempty"`
+	Cores   int    `yaml:"cores"`
+	// CPUs lists the CPUs the timed runs were pinned to, empty for all.
+	CPUs    string `yaml:"cpus,omitempty"`
+	Runs    int    `yaml:"runs"`
+	Quick   bool   `yaml:"quick,omitempty"`
+	Partial bool   `yaml:"partial,omitempty"`
+	// Noisy marks a run that broke a rule of the machine config.
+	Noisy         bool              `yaml:"noisy,omitempty"`
 	GlojureCommit string            `yaml:"glojure_commit"`
 	GlojureDirty  bool              `yaml:"glojure_dirty,omitempty"`
 	CommitDate    string            `yaml:"glojure_commit_date,omitempty"`
@@ -48,6 +53,7 @@ type Meta struct {
 	Go            string            `yaml:"go,omitempty"`
 	GraalVM       string            `yaml:"graalvm,omitempty"`
 	Env           map[string]string `yaml:"env,omitempty"`
+	Conditions    *Conditions       `yaml:"conditions,omitempty"`
 }
 
 // BinaryInfo describes the binary of one variant.
@@ -290,9 +296,27 @@ func (r *VariantResult) fill(samples []sample) {
 	r.RSSMax = int64(percentile(rss, 100))
 }
 
-// measure verifies and times every variant of one workload.
-func measure(cfg *Config, w Workload, vs []Variant,
-	bins map[string]Binary) *WorkloadResult {
+// runner is one binary to time: a variant, or in a comparison the
+// Glojure binary of the other commit.
+type runner struct {
+	key string
+	bin Binary
+}
+
+// oldKey is the runner of the old commit's Glojure binary in a
+// comparison.
+const oldKey = "glj@old"
+
+func runners(vs []Variant, bins map[string]Binary) []runner {
+	var rs []runner
+	for _, v := range vs {
+		rs = append(rs, runner{v.Name, bins[v.Name]})
+	}
+	return rs
+}
+
+// measure verifies and times every runner of one workload.
+func measure(cfg *Config, w Workload, rs []runner) *WorkloadResult {
 	arg, expected := w.Arg, w.Expected
 	if cfg.Quick {
 		arg, expected = w.QuickArg, w.QuickExpected
@@ -303,11 +327,11 @@ func measure(cfg *Config, w Workload, vs []Variant,
 
 	// The verification run doubles as the warm-up run: it pulls the
 	// binary into the page cache before anything is timed.
-	var ready []Variant
-	for _, v := range vs {
-		b := bins[v.Name]
+	var ready []runner
+	for _, x := range rs {
+		b := x.bin
 		r := &VariantResult{Status: "ok"}
-		res.Variants[v.Name] = r
+		res.Variants[x.key] = r
 		if b.Err != "" {
 			r.fail("build", b.Err)
 			continue
@@ -324,32 +348,39 @@ func measure(cfg *Config, w Workload, vs []Variant,
 			r.fail("output", fmt.Sprintf("wrong output: got %s, want %s",
 				describe(out), expected))
 		default:
-			ready = append(ready, v)
+			ready = append(ready, x)
 		}
+		logbook.add("warm", "workload=%s bin=%s status=%q", w.Name, x.key,
+			r.Status)
 	}
 
-	// Each round runs every variant once. The starting variant rotates so
+	// Each round runs every binary once. The starting one rotates so
 	// that drift (thermal, background load) is spread over all of them.
 	samples := map[string][]sample{}
 	for n := 0; n < cfg.Runs; n++ {
 		for i := range ready {
-			v := ready[(i+n)%len(ready)]
-			r := res.Variants[v.Name]
+			x := ready[(i+n)%len(ready)]
+			r := res.Variants[x.key]
 			if r.Status != "ok" {
 				continue
 			}
-			s, _, err := runOnce(bins[v.Name].Path, w.Name, arg, timeout, false)
+			s, _, err := runOnce(x.bin.Path, w.Name, arg, timeout, false)
 			if err != nil {
 				r.failRun(err)
+				logbook.add("failed", "workload=%s round=%d bin=%s status=%q",
+					w.Name, n+1, x.key, r.Status)
 				continue
 			}
-			samples[v.Name] = append(samples[v.Name], s)
+			samples[x.key] = append(samples[x.key], s)
+			logbook.add("run", "workload=%s round=%d bin=%s wall=%.1f "+
+				"user=%.1f sys=%.1f rss=%d %s", w.Name, n+1, x.key, s.wall,
+				s.user, s.sys, s.rssKB, logbook.state())
 		}
 	}
-	for _, v := range ready {
-		r := res.Variants[v.Name]
-		if r.Status == "ok" && len(samples[v.Name]) > 0 {
-			r.fill(samples[v.Name])
+	for _, x := range ready {
+		r := res.Variants[x.key]
+		if r.Status == "ok" && len(samples[x.key]) > 0 {
+			r.fill(samples[x.key])
 		}
 	}
 	return res
@@ -382,33 +413,73 @@ func writeResults(path string, r *Results) error {
 	return os.WriteFile(path, data, 0o644)
 }
 
-// runSuite builds and measures the selected workloads. It returns the
-// results and the number of variants that failed.
-func runSuite(cfg *Config) (*Results, int, error) {
-	if cfg.Runs < 1 {
-		return nil, 0, errors.New("-runs must be at least 1")
-	}
+// session names one invocation of the harness. Data sets with the same
+// session were measured together, round by round, so they saw the same
+// machine.
+var session = time.Now().UTC().Format("20060102T150405Z")
+
+// suite is one measuring session: what to measure, and under which
+// rules.
+type suite struct {
+	m    *Manifest
+	ws   []Workload
+	vs   []Variant
+	cpus []int
+	gate *gate
+}
+
+// openSuite reads the manifest and the config of the machine, and
+// checks the machine before anything is built.
+func openSuite(cfg *Config) (*suite, error) {
 	m, err := loadManifest(filepath.Join(cfg.Dir, "manifest.yaml"))
 	if err != nil {
-		return nil, 0, err
+		return nil, err
 	}
-	ws, vs, err := cfg.selection(m)
+	s := &suite{m: m}
+	if s.ws, s.vs, err = cfg.selection(m); err != nil {
+		return nil, err
+	}
+	mc, err := loadMachine(cfg)
 	if err != nil {
-		return nil, 0, err
+		return nil, err
 	}
-	bins, tc, err := buildAll(cfg, m, vs)
-	if err != nil {
-		return nil, 0, err
+	// The command line overrides the config of the machine.
+	if cfg.Runs == 0 {
+		cfg.Runs = mc.Runs
 	}
+	if cfg.Runs < 1 {
+		return nil, errors.New("-runs must be at least 1")
+	}
+	if cfg.CPUs == "" {
+		cfg.CPUs = mc.CPUs
+	}
+	if s.cpus, err = pinnedCPUs(cfg.CPUs); err != nil {
+		return nil, err
+	}
+	logbook = openLog(cfg, s.cpus)
+	logbook.add("start", "session=%s args=%q runs=%d cpus=%s wait=%d "+
+		"rules=%+v", session, strings.Join(os.Args[1:], " "), cfg.Runs,
+		formatCPUs(s.cpus), mc.Wait, mc.Require)
+	s.gate = newGate(cfg, mc, s.cpus)
+	if err := s.gate.settings(); err != nil {
+		return nil, err
+	}
+	return s, s.gate.calm(false)
+}
 
+// newResults describes a run: the machine, the code and the binaries.
+func (s *suite) newResults(cfg *Config, tc *Toolchain,
+	bins map[string]Binary) *Results {
 	res := &Results{Meta: Meta{
 		Date:          time.Now().UTC().Format(time.RFC3339),
+		Session:       session,
 		Machine:       cfg.machine(),
 		OS:            runtime.GOOS,
 		Arch:          runtime.GOARCH,
 		Kernel:        output("", "uname", "-r"),
 		CPU:           cpuModel(),
 		Cores:         runtime.NumCPU(),
+		CPUs:          formatCPUs(s.cpus),
 		Runs:          cfg.Runs,
 		Quick:         cfg.Quick,
 		Partial:       cfg.partial(),
@@ -433,7 +504,7 @@ func runSuite(cfg *Config) (*Results, int, error) {
 
 	res.Meta.Go = goVersionOf(bins["glj"].Path)
 	res.Binaries = map[string]*BinaryInfo{}
-	for _, v := range vs {
+	for _, v := range s.vs {
 		b := bins[v.Name]
 		info := &BinaryInfo{Status: "ok", BinaryBytes: b.Meta.BinaryBytes,
 			BuildSeconds: b.Meta.BuildSeconds}
@@ -442,24 +513,122 @@ func runSuite(cfg *Config) (*Results, int, error) {
 		}
 		res.Binaries[v.Name] = info
 	}
+	return res
+}
 
+// time measures the selected workloads with the given binaries, once
+// the machine is calm. It returns the results and the number of
+// measurements that failed.
+func (s *suite) time(cfg *Config, rs []runner) ([]WorkloadResult, int,
+	error) {
+	g := s.gate
+	// The builds are over: wait for their load to decay, which also
+	// lets the machine cool down.
+	if err := g.calm(true); err != nil {
+		return nil, 0, err
+	}
+	if len(s.cpus) > 0 {
+		// Only now, so that the builds had every CPU.
+		if err := setAffinity(s.cpus); err != nil {
+			return nil, 0, err
+		}
+		fmt.Fprintf(os.Stderr, "run   pinned to CPUs %s\n",
+			formatCPUs(s.cpus))
+	}
+	logbook.add("timing", "pinned=%s %s", formatCPUs(s.cpus),
+		logbook.state())
+
+	var results []WorkloadResult
 	failures := 0
-	for i, w := range ws {
-		wr := measure(cfg, w, vs, bins)
-		res.Workloads = append(res.Workloads, *wr)
-		line := fmt.Sprintf("run   [%d/%d] %-22s", i+1, len(ws), w.Name)
-		for _, v := range vs {
-			r := wr.Variants[v.Name]
+	limit := g.rules.MaxSpread
+	if cfg.Quick {
+		// The tiny inputs are all startup; their spread says nothing.
+		limit = 0
+	}
+	for i, w := range s.ws {
+		if err := g.quiet(w.Name); err != nil {
+			return nil, 0, err
+		}
+		logbook.add("workload", "workload=%s %s", w.Name, logbook.state())
+		wr := measure(cfg, w, rs)
+		logbook.add("spread", "workload=%s spread=%.1f limit=%.1f", w.Name,
+			spread(wr), limit)
+		for try := 0; try < 2 && limit > 0 && spread(wr) > limit; try++ {
+			fmt.Fprintf(os.Stderr,
+				"again [%d/%d] %-22s spread %.1f%% is above %.1f%%\n", i+1,
+				len(s.ws), w.Name, spread(wr), limit)
+			if err := g.quiet(w.Name); err != nil {
+				return nil, 0, err
+			}
+			if err := g.recovered(); err != nil {
+				return nil, 0, err
+			}
+			logbook.add("again", "workload=%s try=%d %s", w.Name, try+1,
+				logbook.state())
+			again := measure(cfg, w, rs)
+			kept := measured(again) >= measured(wr) &&
+				spread(again) < spread(wr)
+			logbook.add("spread", "workload=%s spread=%.1f limit=%.1f "+
+				"kept=%v", w.Name, spread(again), limit, kept)
+			if kept {
+				wr = again
+			}
+		}
+		if limit > 0 && spread(wr) > limit {
+			g.cond.Spread = append(g.cond.Spread, w.Name)
+		}
+		results = append(results, *wr)
+		line := fmt.Sprintf("run   [%d/%d] %-22s", i+1, len(s.ws), w.Name)
+		for _, x := range rs {
+			r := wr.Variants[x.key]
 			if r.Status != "ok" {
 				failures++
-				line += fmt.Sprintf(" %s=FAILED", v.Name)
-				fmt.Fprintf(os.Stderr, "      %s %s: %s\n", w.Name, v.Name,
+				line += fmt.Sprintf(" %s=FAILED", x.key)
+				fmt.Fprintf(os.Stderr, "      %s %s: %s\n", w.Name, x.key,
 					r.Status)
 			} else {
-				line += fmt.Sprintf(" %s=%.0fms", v.Name, r.Wall.Median)
+				line += fmt.Sprintf(" %s=%.0fms", x.key, r.Wall.Median)
 			}
 		}
 		fmt.Fprintln(os.Stderr, line)
+		logbook.add("result", "%s", strings.TrimSpace(line[5:]))
 	}
+	if len(g.cond.Spread) > 0 {
+		fmt.Fprintf(os.Stderr,
+			"note  spread stayed above %.1f%% for: %s\n", limit,
+			strings.Join(g.cond.Spread, " "))
+	}
+	return results, failures, nil
+}
+
+// stamp records the conditions of the session in a data set.
+func (s *suite) stamp(res *Results) {
+	cond := s.gate.cond
+	res.Meta.Noisy = s.gate.noisy
+	res.Meta.Conditions = &cond
+	logbook.add("stamp", "commit=%s noisy=%v broken=%v spread_above=%v "+
+		"temp_max=%.0f busy_max=%.1f waited=%.1f", res.Meta.GlojureCommit,
+		s.gate.noisy, cond.Broken, cond.Spread, cond.TempMax, cond.BusyMax,
+		cond.Waited)
+}
+
+// runSuite builds and measures the selected workloads. It returns the
+// results and the number of variants that failed.
+func runSuite(cfg *Config) (*Results, int, error) {
+	s, err := openSuite(cfg)
+	if err != nil {
+		return nil, 0, err
+	}
+	bins, tc, err := buildAll(cfg, s.m, s.vs)
+	if err != nil {
+		return nil, 0, err
+	}
+	res := s.newResults(cfg, tc, bins)
+	var failures int
+	res.Workloads, failures, err = s.time(cfg, runners(s.vs, bins))
+	if err != nil {
+		return nil, 0, err
+	}
+	s.stamp(res)
 	return res, failures, nil
 }
