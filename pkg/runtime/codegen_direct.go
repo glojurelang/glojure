@@ -184,14 +184,15 @@ func (g *Generator) prepareAOTCallTargets(vars []namedVar) {
 		}
 		if target.float64Analysis != nil {
 			params := make([]string, target.arity)
-			for i := range params {
-				params[i] = "float64"
+			for i, typ := range target.float64Analysis.paramTypes() {
+				params[i] = aotGoType(typ)
 			}
 			fmt.Fprintf(
 				&g.aotDeclarations,
-				"var %s func(%s) (float64, bool)\n",
+				"var %s func(%s) (%s, bool)\n",
 				target.float64FnVar,
 				strings.Join(params, ", "),
+				aotGoType(target.float64Analysis.resultType()),
 			)
 		}
 	}

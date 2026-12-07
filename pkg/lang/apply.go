@@ -162,6 +162,13 @@ func Apply1(fn interface{}, a0 any) any {
 		default:
 			return Apply(fn, []any{a0})
 		}
+	case func(float64) float64:
+		// Host math functions (Math/sqrt and friends) called with the
+		// float they expect need no reflective coercion.
+		if x, ok := a0.(float64); ok {
+			return f(x)
+		}
+		return Apply(fn, []any{a0})
 	case func(string) string:
 		return f(a0.(string))
 	case func(string) *regexp.Regexp:

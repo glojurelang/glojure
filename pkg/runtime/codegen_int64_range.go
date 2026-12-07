@@ -25,6 +25,12 @@ func exactInt64AOTInterval(value int64) int64AOTInterval {
 type int64AOTRangeAnalyzer struct {
 	analysis         *int64AOTAnalysis
 	speculativeInt32 bool
+	// selfCalls counts the calls of the function to itself, and
+	// selfOutside the ones with an argument not proven to be a signed
+	// 32-bit value. sawLoop is set when the body has a loop.
+	selfCalls   int
+	selfOutside int
+	sawLoop     bool
 }
 
 func (a *int64AOTAnalysis) proveSafeOperations(method *ast.FnMethodNode) {
@@ -42,15 +48,97 @@ func (a *int64AOTAnalysis) proveSafeOperations(method *ast.FnMethodNode) {
 	for _, param := range method.Params {
 		locals[param.Sub.(*ast.BindingNode).Name] = int32AOTInterval()
 	}
-	(&int64AOTRangeAnalyzer{
+	guarded := &int64AOTRangeAnalyzer{
 		analysis:         &speculative,
 		speculativeInt32: true,
-	}).expr(method.Body, locals)
+	}
+	guarded.expr(method.Body, locals)
 	if len(speculative.uncheckedHostCalls) > len(a.uncheckedHostCalls) {
 		a.uncheckedHostCalls = speculative.uncheckedHostCalls
 		a.guardInt32Params = method.FixedArity > 0
 		a.guardInt32Loops = speculative.guardInt32Loops
+		// With every argument of every self call inside the guarded
+		// range, only the first call has to check its parameters.
+		a.hoistInt32Guard = a.guardInt32Params && guarded.selfCalls > 0 &&
+			guarded.selfOutside == 0 && !guarded.sawLoop
 	}
+}
+
+// contains reports whether every value of other lies in the interval.
+func (i int64AOTInterval) contains(other int64AOTInterval) bool {
+	return i.known && other.known && other.min >= i.min && other.max <= i.max
+}
+
+// refineInt64AOTBranches narrows the range of a local that the test of
+// an if compares with a constant: in (if (< n 2) a b), n is below 2 in a
+// and at least 2 in b. It returns the locals of the two branches.
+func refineInt64AOTBranches(
+	test *ast.Node,
+	locals map[*lang.Symbol]int64AOTInterval,
+) (thenLocals, elseLocals map[*lang.Symbol]int64AOTInterval) {
+	op, args, ok := int64AOTComparison(unwrapAOTDo(test))
+	if !ok {
+		return locals, locals
+	}
+	for _, arg := range args {
+		arg = unwrapAOTDo(arg)
+		if arg.Op != ast.OpLocal {
+			continue
+		}
+		local := arg.Sub.(*ast.LocalNode).Name
+		bound, localOp, ok := int64AOTComparisonBound(args, local, locals, op)
+		if !ok {
+			continue
+		}
+		return narrowInt64AOTLocal(locals, local, localOp, bound),
+			narrowInt64AOTLocal(locals, local,
+				invertInt64AOTComparison(localOp), bound)
+	}
+	return locals, locals
+}
+
+// narrowInt64AOTLocal returns locals with the range of local cut down to
+// the values for which (op local bound) holds. A range that would come
+// out empty, as in a branch that cannot run, is left as it was.
+func narrowInt64AOTLocal(
+	locals map[*lang.Symbol]int64AOTInterval,
+	local *lang.Symbol,
+	op string,
+	bound int64,
+) map[*lang.Symbol]int64AOTInterval {
+	current := locals[local]
+	if !current.known {
+		current = int64AOTInterval{
+			min: math.MinInt64, max: math.MaxInt64, known: true,
+		}
+	}
+	switch op {
+	case "lt":
+		if bound == math.MinInt64 {
+			return locals
+		}
+		current.max = min(current.max, bound-1)
+	case "lte":
+		current.max = min(current.max, bound)
+	case "gt":
+		if bound == math.MaxInt64 {
+			return locals
+		}
+		current.min = max(current.min, bound+1)
+	case "gte":
+		current.min = max(current.min, bound)
+	case "equiv":
+		current.min = max(current.min, bound)
+		current.max = min(current.max, bound)
+	default:
+		return locals
+	}
+	if current.min > current.max {
+		return locals
+	}
+	narrowed := cloneInt64AOTIntervals(locals)
+	narrowed[local] = current
+	return narrowed
 }
 
 func int32AOTInterval() int64AOTInterval {
@@ -92,17 +180,30 @@ func (a *int64AOTRangeAnalyzer) expr(
 		}
 		return a.expr(letNode.Body, nested)
 	case ast.OpLoop:
+		a.sawLoop = true
 		a.loop(node.Sub.(*ast.LetNode), locals)
 	case ast.OpIf:
 		ifNode := node.Sub.(*ast.IfNode)
 		a.expr(ifNode.Test, locals)
-		a.expr(ifNode.Then, locals)
-		a.expr(ifNode.Else, locals)
+		thenLocals, elseLocals := refineInt64AOTBranches(ifNode.Test, locals)
+		a.expr(ifNode.Then, thenLocals)
+		a.expr(ifNode.Else, elseLocals)
 	case ast.OpHostCall:
 		return a.hostCall(node.Sub.(*ast.HostCallNode), locals)
 	case ast.OpInvoke:
-		for _, arg := range node.Sub.(*ast.InvokeNode).Args {
-			a.expr(arg, locals)
+		invoke := node.Sub.(*ast.InvokeNode)
+		inside := true
+		for _, arg := range invoke.Args {
+			if !int32AOTInterval().contains(a.expr(arg, locals)) {
+				inside = false
+			}
+		}
+		if invoke.Fn.Op == ast.OpVar && a.analysis.target != nil &&
+			invoke.Fn.Sub.(*ast.VarNode).Var == a.analysis.target.vr {
+			a.selfCalls++
+			if !inside {
+				a.selfOutside++
+			}
 		}
 	}
 	return int64AOTInterval{}

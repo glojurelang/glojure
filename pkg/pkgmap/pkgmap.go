@@ -4,6 +4,7 @@ import (
 	"reflect"
 	"strings"
 	"sync"
+	"sync/atomic"
 )
 
 var (
@@ -269,4 +270,30 @@ func LookupHostMember(class, member string) (interface{}, bool) {
 		}
 	}
 	return nil, false
+}
+
+// HostMember is a call site's late-bound host member. It resolves the
+// member on each use until a lookup succeeds, and then keeps that value,
+// so a hot call site pays for the name lookup once.
+type HostMember struct {
+	class  string
+	member string
+	value  atomic.Pointer[interface{}]
+}
+
+// NewHostMember returns the unresolved host member class/member.
+func NewHostMember(class, member string) *HostMember {
+	return &HostMember{class: class, member: member}
+}
+
+// Lookup returns the member, as LookupHostMember does.
+func (h *HostMember) Lookup() (interface{}, bool) {
+	if value := h.value.Load(); value != nil {
+		return *value, true
+	}
+	value, ok := LookupHostMember(h.class, h.member)
+	if ok {
+		h.value.Store(&value)
+	}
+	return value, ok
 }

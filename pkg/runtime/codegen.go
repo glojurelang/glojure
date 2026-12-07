@@ -162,6 +162,7 @@ type Generator struct {
 	valueInits []*valueInit // map of value initializations
 
 	aotDeclarations bytes.Buffer
+	hostMembers     int
 	aotCallTargets  map[*lang.Var]*aotSpecializationTarget
 	// metaFnRaw maps the variable holding a metadata-carrying function
 	// wrapper (see lang.MetaFn) back to the raw FnFuncN variable, so
@@ -3549,8 +3550,12 @@ func (g *Generator) generateMaybeHostForm(node *ast.Node) string {
 	export := maybeHostNode.Class + "." + maybeHostNode.Field.Name()
 	resultID := g.allocateTempVar()
 	alias := g.addImportWithAlias("github.com/glojurelang/glojure/pkg/pkgmap")
-	g.writef("%s, ok := %s.LookupHostMember(%q, %q)\n",
-		resultID, alias, maybeHostNode.Class, maybeHostNode.Field.Name())
+	// The member is resolved once per call site, not once per call.
+	member := fmt.Sprintf("aotHostMember%d", g.hostMembers)
+	g.hostMembers++
+	fmt.Fprintf(&g.aotDeclarations, "var %s = %s.NewHostMember(%q, %q)\n",
+		member, alias, maybeHostNode.Class, maybeHostNode.Field.Name())
+	g.writef("%s, ok := %s.Lookup()\n", resultID, member)
 	g.writef("if !ok {\n")
 	g.writef("  panic(lang.NewIllegalArgumentError(%q))\n", "unable to resolve host form: "+export)
 	g.writef("}\n")

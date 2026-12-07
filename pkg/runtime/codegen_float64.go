@@ -12,16 +12,73 @@ import (
 )
 
 // float64 AOT specialization complements the integer specialization for
-// functions whose complete result is floating point. Parameters are guarded
-// at the boxed entry point, while integer constants and loop bindings retain
-// their integer type inside otherwise floating-point regions. The ordinary
-// generated function remains the fallback for non-float arguments and
-// redefined Vars.
+// functions that compute with floating point numbers. Parameters are
+// guarded at the boxed entry point, while integer constants and loop
+// bindings retain their integer type inside otherwise floating-point
+// regions. The ordinary generated function remains the fallback for
+// arguments of other types and redefined Vars.
+//
+// Most such functions take and return only floats. A function that does
+// not type check that way is tried with other signatures: each parameter
+// and the result is an int64 or a float64, as in the escape time loop of
+// a Mandelbrot set, which takes two floats and a limit and returns a
+// count. params and result hold the signature; when they are not set,
+// everything is a float64.
 type float64AOTAnalysis struct {
 	target   *aotSpecializationTarget
 	arity    int
+	params   []aotPrimitiveType
+	result   aotPrimitiveType
 	usesSelf bool
 	callees  map[*aotSpecializationTarget]struct{}
+}
+
+func (a *float64AOTAnalysis) paramTypes() []aotPrimitiveType {
+	if a.params != nil {
+		return a.params
+	}
+	return uniformAOTTypes(a.arity, float64AOTPrimitive)
+}
+
+func (a *float64AOTAnalysis) resultType() aotPrimitiveType {
+	if a.result == invalidAOTPrimitive {
+		return float64AOTPrimitive
+	}
+	return a.result
+}
+
+// float64AOTSignatures lists the signatures to try for a function of the
+// given arity: all floats first, then the ones with fewer and fewer
+// float parameters, each with a float and then an integer result. The
+// all-integer signature comes last; it is for integer functions that use
+// floats inside, which the integer specialization does not take.
+func float64AOTSignatures(arity int) [][]aotPrimitiveType {
+	var signatures [][]aotPrimitiveType
+	for floats := arity; floats >= 0; floats-- {
+		for mask := 0; mask < 1<<arity; mask++ {
+			signature := make([]aotPrimitiveType, arity+1)
+			count := 0
+			for i := 0; i < arity; i++ {
+				signature[i] = float64AOTPrimitive
+				if mask&(1<<i) != 0 {
+					signature[i] = int64AOTPrimitive
+				} else {
+					count++
+				}
+			}
+			if count != floats {
+				continue
+			}
+			for _, result := range []aotPrimitiveType{
+				float64AOTPrimitive, int64AOTPrimitive,
+			} {
+				with := append([]aotPrimitiveType(nil), signature...)
+				with[arity] = result
+				signatures = append(signatures, with)
+			}
+		}
+	}
+	return signatures
 }
 
 func analyzeFloat64AOTFunction(
@@ -32,20 +89,25 @@ func analyzeFloat64AOTFunction(
 	if target == nil || method.IsVariadic || method.FixedArity > 4 {
 		return nil
 	}
-	analysis := &float64AOTAnalysis{
-		target:  target,
-		arity:   method.FixedArity,
-		callees: make(map[*aotSpecializationTarget]struct{}),
+	arity := method.FixedArity
+	for _, signature := range float64AOTSignatures(arity) {
+		analysis := &float64AOTAnalysis{
+			target:  target,
+			arity:   arity,
+			params:  signature[:arity],
+			result:  signature[arity],
+			callees: make(map[*aotSpecializationTarget]struct{}),
+		}
+		analyzer := newFloat64AOTAnalyzer(analysis, targets)
+		locals := make(map[*lang.Symbol]aotPrimitiveType, arity)
+		for i, param := range method.Params {
+			locals[param.Sub.(*ast.BindingNode).Name] = analysis.params[i]
+		}
+		if analyzer.exprType(method.Body, locals) == analysis.result {
+			return analysis
+		}
 	}
-	analyzer := newFloat64AOTAnalyzer(analysis, targets)
-	locals := make(map[*lang.Symbol]aotPrimitiveType, method.FixedArity)
-	for _, param := range method.Params {
-		locals[param.Sub.(*ast.BindingNode).Name] = float64AOTPrimitive
-	}
-	if analyzer.exprType(method.Body, locals) != float64AOTPrimitive {
-		return nil
-	}
-	return analysis
+	return nil
 }
 
 func newFloat64AOTAnalyzer(
@@ -56,9 +118,19 @@ func newFloat64AOTAnalyzer(
 		target:     analysis.target,
 		arity:      analysis.arity,
 		paramType:  float64AOTPrimitive,
-		resultType: float64AOTPrimitive,
+		paramTypes: analysis.paramTypes(),
+		resultType: analysis.resultType(),
 		allowFloat: true,
 		targets:    targets,
+		signature: func(target *aotSpecializationTarget) (
+			[]aotPrimitiveType, aotPrimitiveType, bool,
+		) {
+			callee := target.float64Analysis
+			if callee == nil {
+				return nil, invalidAOTPrimitive, false
+			}
+			return callee.paramTypes(), callee.resultType(), true
+		},
 		markUsesSelf: func() {
 			analysis.usesSelf = true
 		},
@@ -97,19 +169,21 @@ func (g *Generator) generateFloat64SpecializedFixedFn(
 	typedParams := make([]string, method.FixedArity)
 	typedSignature := make([]string, method.FixedArity)
 	locals := make(map[*lang.Symbol]aotTypedLocal, method.FixedArity)
+	paramTypes := analysis.paramTypes()
+	resultType := aotGoType(analysis.resultType())
 	for i, param := range method.Params {
 		typedParams[i] = g.allocateTempVar()
-		typedSignature[i] = typedParams[i] + " float64"
+		typedSignature[i] = typedParams[i] + " " + aotGoType(paramTypes[i])
 		locals[param.Sub.(*ast.BindingNode).Name] = aotTypedLocal{
 			name: typedParams[i],
-			typ:  float64AOTPrimitive,
+			typ:  paramTypes[i],
 		}
 	}
 
-	g.writef("var %s func(%s) (float64, bool)\n",
-		helper, strings.Join(typedSignature, ", "))
-	g.writef("%s = func(%s) (float64, bool) {\n",
-		helper, strings.Join(typedSignature, ", "))
+	g.writef("var %s func(%s) (%s, bool)\n",
+		helper, strings.Join(typedSignature, ", "), resultType)
+	g.writef("%s = func(%s) (%s, bool) {\n",
+		helper, strings.Join(typedSignature, ", "), resultType)
 	if analysis.usesSelf && target.rootVersionVar != "" {
 		varName := g.allocVarVar(
 			target.vr.Namespace().Name().String(),
@@ -145,8 +219,8 @@ func (g *Generator) generateFloat64SpecializedFixedFn(
 	for i, paramName := range paramNames {
 		fastArgs[i] = g.allocateTempVar()
 		guardNames[i] = g.allocateTempVar()
-		g.writef("%s, %s := %s.(float64)\n",
-			fastArgs[i], guardNames[i], paramName)
+		g.writef("%s, %s := %s.(%s)\n",
+			fastArgs[i], guardNames[i], paramName, aotGoType(paramTypes[i]))
 	}
 	if arity > 0 {
 		g.writef("if %s {\n", strings.Join(guardNames, " && "))
@@ -250,7 +324,7 @@ func (e *float64AOTEmitter) emitLoop(
 ) string {
 	result := e.g.allocateTempVar()
 	label := "float64_loop_" + e.g.allocateTempVar()
-	e.g.writef("var %s float64\n", result)
+	e.g.writef("var %s %s\n", result, aotGoType(e.analysis.resultType()))
 	e.g.writef("{\n")
 	nested := cloneAOTLocals(locals)
 	bindings := make([]aotTypedLocal, len(loop.Bindings))

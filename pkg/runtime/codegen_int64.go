@@ -23,6 +23,7 @@ type int64AOTAnalysis struct {
 	usesSelf           bool
 	uncheckedHostCalls map[*ast.HostCallNode]bool
 	guardInt32Params   bool
+	hoistInt32Guard    bool
 	guardInt32Loops    map[*ast.LetNode]bool
 	callees            map[*aotSpecializationTarget]struct{}
 }
@@ -78,7 +79,10 @@ type int64AOTEmitter struct {
 	g        *Generator
 	analysis *int64AOTAnalysis
 	helper   string
-	callees  map[*aotSpecializationTarget]string
+	// inner is set when the parameter guard is hoisted: the function
+	// that self calls go to, which checks nothing and cannot fail.
+	inner   string
+	callees map[*aotSpecializationTarget]string
 }
 
 func (g *Generator) generateInt64SpecializedFixedFn(
@@ -111,6 +115,72 @@ func (g *Generator) generateInt64SpecializedFixedFn(
 
 	g.writef("var %s func(%s) (int64, bool)\n",
 		helper, strings.Join(typedSignature, ", "))
+	if analysis.selfCallsCannotFail(target) {
+		g.generateInt64HoistedGuardFn(
+			method, helper, typedParams, typedSignature, locals)
+	} else {
+		g.generateInt64GuardedFn(
+			method, helper, typedParams, typedSignature, locals)
+	}
+	g.writef("%s = %s\n", target.int64FnVar, helper)
+	g.generateInt64BoxedEntry(fnVar, helper, method, paramNames)
+	return true
+}
+
+// selfCallsCannotFail reports whether a recursive typed function can
+// call itself without a way to report failure: nothing in its body
+// falls back to the boxed function, and a parameter range guard, if it
+// has one, holds for every self call once it held for the first call.
+func (a *int64AOTAnalysis) selfCallsCannotFail(
+	target *aotSpecializationTarget,
+) bool {
+	if !a.usesSelf || target.rootVersionVar != "" || len(a.callees) != 0 ||
+		a.guardInt32Params && !a.hoistInt32Guard {
+		return false
+	}
+	for _, guarded := range a.guardInt32Loops {
+		if guarded {
+			return false
+		}
+	}
+	return true
+}
+
+// generateInt64HoistedGuardFn writes the typed function of a recursive
+// function in two parts. The helper checks the parameter range, when
+// that is needed, and calls an inner function, which calls itself
+// directly and returns a plain int64.
+func (g *Generator) generateInt64HoistedGuardFn(
+	method *ast.FnMethodNode,
+	helper string,
+	typedParams, typedSignature []string,
+	locals map[*lang.Symbol]aotTypedLocal,
+) {
+	analysis := g.specializationTarget.int64Analysis
+	inner := g.allocateTempVar()
+	signature := strings.Join(typedSignature, ", ")
+	g.writef("var %s func(%s) int64\n", inner, signature)
+	g.writef("%s = func(%s) int64 {\n", inner, signature)
+	emitter := int64AOTEmitter{g: g, analysis: analysis, inner: inner}
+	result := emitter.emitExpr(method.Body, locals)
+	g.writef("return %s\n", result)
+	g.writef("}\n")
+	g.writef("%s = func(%s) (int64, bool) {\n", helper, signature)
+	if analysis.guardInt32Params {
+		g.writeInt32AOTFallbackGuards(typedParams)
+	}
+	g.writef("return %s(%s), true\n", inner, strings.Join(typedParams, ", "))
+	g.writef("}\n")
+}
+
+func (g *Generator) generateInt64GuardedFn(
+	method *ast.FnMethodNode,
+	helper string,
+	typedParams, typedSignature []string,
+	locals map[*lang.Symbol]aotTypedLocal,
+) {
+	target := g.specializationTarget
+	analysis := target.int64Analysis
 	g.writef("%s = func(%s) (int64, bool) {\n",
 		helper, strings.Join(typedSignature, ", "))
 	if analysis.guardInt32Params {
@@ -140,8 +210,16 @@ func (g *Generator) generateInt64SpecializedFixedFn(
 	result := emitter.emitExpr(method.Body, locals)
 	g.writef("return %s, true\n", result)
 	g.writef("}\n")
-	g.writef("%s = %s\n", target.int64FnVar, helper)
+}
 
+// generateInt64BoxedEntry writes the function the Var holds: it tries
+// the typed helper for int64 arguments and falls back to the ordinary
+// generated body.
+func (g *Generator) generateInt64BoxedEntry(
+	fnVar, helper string,
+	method *ast.FnMethodNode,
+	paramNames []string,
+) {
 	arity := method.FixedArity
 	signature := ""
 	if arity > 0 {
@@ -172,7 +250,6 @@ func (g *Generator) generateInt64SpecializedFixedFn(
 
 	g.generateFnMethodFixed(method, paramNames)
 	g.writef("})\n")
-	return true
 }
 
 func (e *int64AOTEmitter) emitExpr(
@@ -460,6 +537,11 @@ func (e *int64AOTEmitter) emitInvoke(
 			e.g.writef("}\n")
 		}
 		helper = e.callees[target]
+	} else if e.inner != "" {
+		result := e.g.allocateTempVar()
+		e.g.writef("%s := %s(%s)\n",
+			result, e.inner, strings.Join(args, ", "))
+		return result
 	}
 	result := e.g.allocateTempVar()
 	ok := e.g.allocateTempVar()
