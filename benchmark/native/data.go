@@ -30,11 +30,12 @@ func commitDate(dir, commit string) string {
 }
 
 // dataName is the file name of a data set without its extension: the
-// date of the commit and its short hash or version, as in
-// 20261204-fc83f31 and 20261120-v0.7.21.
+// date and time of the commit and its short hash or version, as in
+// 20261204-2034-fc83f31 and 20261120-0800-v0.7.21.
 func dataName(date, label string) string {
-	if len(date) >= 10 {
-		return strings.ReplaceAll(date[:10], "-", "") + "-" + label
+	if len(date) >= 16 {
+		return strings.ReplaceAll(date[:10], "-", "") + "-" +
+			date[11:13] + date[14:16] + "-" + label
 	}
 	return label
 }

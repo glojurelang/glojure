@@ -233,25 +233,25 @@ func TestManifestUnknownKey(t *testing.T) {
 func TestStorePath(t *testing.T) {
 	cfg := &Config{Dir: "d", Cache: "c", Store: "s", Machine: "m"}
 	name := dataName("2026-12-04T20:34:00", "abc1234")
-	if want := "20261204-abc1234"; name != want {
+	if want := "20261204-2034-abc1234"; name != want {
 		t.Errorf("dataName = %q, want %q", name, want)
 	}
 	if got, want := dataName("2026-11-20T08:00:00", "v0.7.21"),
-		"20261120-v0.7.21"; got != want {
+		"20261120-0800-v0.7.21"; got != want {
 		t.Errorf("dataName = %q, want %q", got, want)
 	}
 	if got, want := cfg.storePath(name, false),
-		filepath.Join("s", "20261204-abc1234.yaml"); got != want {
+		filepath.Join("s", "20261204-2034-abc1234.yaml"); got != want {
 		t.Errorf("storePath = %q, want %q", got, want)
 	}
 	if got, want := cfg.storePath(name, true), filepath.Join("c", "compare",
-		"20261204-abc1234-dirty.yaml"); got != want {
+		"20261204-2034-abc1234-dirty.yaml"); got != want {
 		t.Errorf("dirty storePath = %q, want %q", got, want)
 	}
 	// Filtered and quick runs stay out of the stored history.
 	cfg.Workloads = "fib"
 	if got, want := cfg.storePath(name, false), filepath.Join("c", "compare",
-		"20261204-abc1234.yaml"); got != want {
+		"20261204-2034-abc1234.yaml"); got != want {
 		t.Errorf("partial storePath = %q, want %q", got, want)
 	}
 	// A run with more than the default variants is a full one, a run
@@ -308,10 +308,10 @@ func TestResolve(t *testing.T) {
 		t.Fatal(err)
 	}
 	for spec, name := range map[string]string{
-		"HEAD":    "20260304-" + head + ".yaml",
-		"current": "20260304-" + head + ".yaml",
-		head:      "20260304-" + head + ".yaml",
-		"v1.2.3":  "20260304-v1.2.3.yaml",
+		"HEAD":    "20260304-0506-" + head + ".yaml",
+		"current": "20260304-0506-" + head + ".yaml",
+		head:      "20260304-0506-" + head + ".yaml",
+		"v1.2.3":  "20260304-0506-v1.2.3.yaml",
 	} {
 		want := filepath.Join(store, name)
 		if err := os.WriteFile(want, []byte("meta: {}\n"), 0o644); err != nil {
