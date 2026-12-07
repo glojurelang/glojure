@@ -142,7 +142,6 @@ type varBlock struct {
 	root    varRoot
 	unbound UnboundVar
 	meta    Box
-	lazy    lazyVarMeta
 }
 
 func NewVar(ns *Namespace, sym *Symbol) *Var {
@@ -156,8 +155,8 @@ func NewVar(ns *Namespace, sym *Symbol) *Var {
 	b.root.version = &b.root.cell
 	v.root.Store(&b.root)
 	// The basis metadata (:ns and :name) is built on first use, so an
-	// intern costs no map allocation.
-	b.meta.val = &b.lazy
+	// intern costs no map allocation and no room in the block.
+	b.meta.val = pendingBasisMeta
 	v.meta.Store(&b.meta)
 	return v
 }
@@ -250,16 +249,26 @@ func (v *Var) basisMeta(meta IPersistentMap) IPersistentMap {
 	return Assoc(meta, KWName, v.sym).(IPersistentMap)
 }
 
+// pendingBasisMeta marks a Var whose metadata is still only its basis.
+// It is one shared value, so that a Var carries nothing for it.
+var pendingBasisMeta = &basisMetaPending{}
+
+type basisMetaPending struct{ _ byte }
+
 func (v *Var) Meta() IPersistentMap {
-	value := v.meta.Load().(*Box).val
+	box := v.meta.Load().(*Box)
+	value := box.val
+	if _, ok := value.(*basisMetaPending); ok {
+		meta := v.basisMeta(emptyMap)
+		if v.meta.CompareAndSwap(box, NewBox(meta)) {
+			return meta
+		}
+		return v.Meta()
+	}
 	if lazy, ok := value.(*lazyVarMeta); ok {
 		lazy.once.Do(func() {
-			var meta IPersistentMap = emptyMap
-			if lazy.fn != nil {
-				meta = lazy.fn()
-				lazy.fn = nil
-			}
-			lazy.meta = v.basisMeta(meta)
+			lazy.meta = v.basisMeta(lazy.fn())
+			lazy.fn = nil
 		})
 		return lazy.meta
 	}
