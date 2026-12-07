@@ -19,12 +19,24 @@ const levels = {
 };
 const isLevel = id => Object.hasOwn(levels, id);
 
+// The GraalVM levels that a data set can be compared with: those it
+// measured (a listing from before that was recorded has them all) and
+// those of the GraalVM times of the machine.
+let lentLevels = [];
+function levelsOf(id) {
+  const set = state.sets.find(s => s.id === id);
+  const own = set && set.levels ? set.levels : Object.keys(levels);
+  return Object.keys(levels).filter(
+    id => own.includes(id) || lentLevels.includes(id));
+}
+
 const state = {
   sets: [],          // index.json
   old: '',           // baseline: a data set id or a GraalVM level
   new: '',           // data set id
   threshold: 10,     // percent
   norm: 'auto',      // correct for machine speed: auto, on or off
+  graal: false,      // list the GraalVM levels as baselines
   view: 'overview',  // overview, w:<workload> or c:<category>
   filter: '',
   sort: null,        // {column, down}
@@ -145,10 +157,10 @@ function writeHash(push) {
 // The selections are kept in the browser, so a visit without them in the
 // URL starts where the last one ended. The view is not kept.
 function save() {
-  const {old, threshold, sort, filter} = state;
+  const {old, threshold, sort, filter, graal} = state;
   try {
-    localStorage.setItem('bench-state',
-      JSON.stringify({old, new: state.new, threshold, sort, filter}));
+    localStorage.setItem('bench-state', JSON.stringify(
+      {old, new: state.new, threshold, sort, filter, graal}));
   } catch {
     // The selections then last until the page is closed.
   }
@@ -164,6 +176,7 @@ function restore() {
   if (!saved || typeof saved !== 'object') return;
   pick(saved.old, saved.new, saved.threshold);
   if (typeof saved.filter === 'string') state.filter = saved.filter;
+  state.graal = Boolean(saved.graal);
   const sort = saved.sort;
   if (sort && Number.isInteger(sort.column) && sort.column >= 0) {
     state.sort = {column: sort.column, down: Boolean(sort.down)};
@@ -189,25 +202,17 @@ function setLabel(set) {
     (tags.length ? `  [${tags.join(', ')}]` : '');
 }
 
-// One group per user, in the order of the newest commit of each, and one
-// for the runs that are not stored. The baseline starts with the GraalVM
-// binaries.
+// One group per user, in the order of the newest commit of each, then one
+// for the runs that are not stored. The baseline can also list the GraalVM
+// binaries, in levelGroup.
+const levelGroup = document.createElement('optgroup');
+levelGroup.label = 'GraalVM, same data set as New';
+
 function fillSelects() {
   for (const side of ['old', 'new']) {
     const select = $(`#${side}`);
     select.textContent = '';
     const groups = new Map();
-    if (side === 'old') {
-      const group = document.createElement('optgroup');
-      group.label = 'GraalVM, same data set as New';
-      for (const [id, name] of Object.entries(levels)) {
-        const option = document.createElement('option');
-        option.value = id;
-        option.textContent = name;
-        group.append(option);
-      }
-      select.append(group);
-    }
     for (const set of state.sets) {
       if (!groups.has(set.group)) {
         const group = document.createElement('optgroup');
@@ -220,6 +225,33 @@ function fillSelects() {
       option.textContent = setLabel(set);
       groups.get(set.group).append(option);
     }
+    // A set without a user is a local run; those come last.
+    const local = state.sets.find(s => !s.user);
+    if (local) select.append(groups.get(local.group));
+  }
+}
+
+// The baseline offers the GraalVM levels of the new data set. A level
+// that it lacks falls back to -O3, which every full data set has.
+function fillLevels() {
+  const offered = levelsOf(state.new);
+  if (isLevel(state.old) && !offered.includes(state.old) &&
+      offered.includes('graal-O3')) {
+    state.old = 'graal-O3';
+  }
+  // The levels are listed when the checkbox asks for them, and always
+  // when one of them is the baseline.
+  if (isLevel(state.old)) state.graal = true;
+  $('#graal').checked = state.graal;
+  if (state.graal) $('#old').prepend(levelGroup);
+  else levelGroup.remove();
+  const group = levelGroup;
+  group.textContent = '';
+  for (const id of offered) {
+    const option = document.createElement('option');
+    option.value = id;
+    option.textContent = levels[id];
+    group.append(option);
   }
 }
 
@@ -246,6 +278,7 @@ function defaults() {
 }
 
 function syncControls() {
+  fillLevels();
   $('#old').value = state.old;
   $('#new').value = state.new;
   $('#thr').value = state.threshold;
@@ -500,6 +533,19 @@ function wire() {
       render();
     });
   }
+  $('#graal').addEventListener('change', event => {
+    state.graal = event.target.checked;
+    if (!state.graal && isLevel(state.old)) {
+      // The baseline becomes the newest other data set, if there is one.
+      const other = state.sets.find(s => s.id !== state.new);
+      if (other) state.old = other.id;
+      state.norm = 'auto';
+    }
+    syncControls();
+    save();
+    writeHash(true);
+    render();
+  });
   $('#swap').addEventListener('click', () => {
     if (isLevel(state.old)) return;
     [state.old, state.new] = [state.new, state.old];
@@ -573,6 +619,15 @@ async function start() {
     }
     await loadEngine();
     call('load-manifest', await fetchText('manifest.yaml'));
+    for (const id of Object.keys(levels)) {
+      try {
+        const text = await fetchText(dataURL(`graalvm/${id}.yaml`), true);
+        lentLevels = call('load-graalvm', id, text).split(',');
+      } catch (error) {
+        // Not kept or not measured: that level is offered only for the
+        // data sets that measured it.
+      }
+    }
   } catch (error) {
     showError(error);
     return;

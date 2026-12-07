@@ -502,7 +502,9 @@ func (s *suite) newResults(cfg *Config, tc *Toolchain,
 		}
 	}
 
-	res.Meta.Go = goVersionOf(bins["glj"].Path)
+	if glj, ok := bins["glj"]; ok {
+		res.Meta.Go = goVersionOf(glj.Path)
+	}
 	res.Binaries = map[string]*BinaryInfo{}
 	for _, v := range s.vs {
 		b := bins[v.Name]

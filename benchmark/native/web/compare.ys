@@ -14,6 +14,7 @@ use: yaml
 EXPORT =::
   load-side: [str, str, str]
   load-manifest: [str, str]
+  load-graalvm: [str, str, str]
   set-base: [str, str]
   set-norm: [str, str]
   view-header: [float, str]
@@ -102,8 +103,54 @@ state =: atom({})
 # Parse a data set and keep it as one side. Returns its label.
 defn load-side(side text):
   data =: yaml/load(text)
-  swap!: state assoc side data
+  swap!: state assoc side data "lent-$side" lend(data)
   label: data
+
+# Parse the file of a GraalVM binary kept on the data branch
+# (graalvm/<level>.yaml), which holds its times after `make
+# bench-graalvm`. A data set without that level is compared with those.
+# Returns the levels that can be used so far, separated by commas.
+defn load-graalvm(level text):
+  data =: yaml/load(text)
+  swap!: state assoc-in ['parts' level] data
+  swap!: state assoc 'graalvm' joined()
+  =>: lendable().join(',')
+
+defn parts():
+  get: deref(state) 'parts'
+
+# The levels with times of the session that measured -O3: a time is
+# scaled by the -O3 times, which only holds within one session.
+defn lendable():
+  all =: parts()
+  o3 =: get(all 'graal-O3')
+  =>: levels.filter(\(part-ok(get(all _) o3)))
+
+defn part-ok(p o3):
+  session =: p.meta.session
+  =>: p.workloads && session && (session == o3.meta.session)
+
+# Those levels as one data set.
+defn joined():
+  all have =: parts() lendable()
+  when have.#.?:
+    join-parts: all have
+
+defn join-parts(all have):
+  o3 =: get(all 'graal-O3')
+  bins =: have.map(\(part-binary(get(all _))))
+  named =: zipmap(have have.map(\(by-name(get(all _)))))
+  ws =: o3.workloads.map(\(join-workload(_ named have)))
+  =>: hash-map('meta' o3.meta 'binaries' zipmap(have bins)
+    'workloads' vec(ws))
+
+defn part-binary(p):
+  =>: hash-map('status' 'ok' 'binary_bytes' p.binary_bytes
+    'build_seconds' p.build_seconds)
+
+defn join-workload(w named have):
+  vs =: have.map(\(get(get(get(named _) w.name).variants _)))
+  =>: assoc(w 'variants' zipmap(have vs))
 
 defn load-manifest(text):
   data =: yaml/load(text)
@@ -138,10 +185,11 @@ defn header-one():
   quick =: quick-chip(nm.quick)
   partial =: partial-chip(nm.partial)
   noisy =: noisy-chip(nm.noisy)
+  lent =: lent-chip(new)
   fields =: meta-fields.map(\(meta-one(nm _))).join('')
   conds =: cond-fields.map(\(meta-one(nm.conditions _))).join('')
-  bins =: variants.map(\(binary-one(new _))).join('')
-  =>: "<div class='chips'>$quick$partial$noisy</div>
+  bins =: shown().map(\(binary-one(new _))).join('')
+  =>: "<div class='chips'>$quick$partial$noisy$lent</div>
     <details class='settings'><summary>Run settings</summary>
     <div class='scroll'><table class='data'><tbody>$fields$conds$bins
     </tbody></table></div></details>"
@@ -159,7 +207,7 @@ defn header-two():
   fields =: meta-fields.map(\(meta-row(om nm _))).join('')
   conds =:
     cond-fields.map(\(meta-row(om.conditions nm.conditions _))): .join('')
-  bins =: variants.map(\(binary-row(old new _))).join('')
+  bins =: shown().map(\(binary-row(old new _))).join('')
   =>: "<div class='chips'>$together$norm$chips$quick$partial$noisy</div>
     <details class='settings'><summary>Run settings</summary>
     <div class='scroll'><table class='data'><thead><tr><th></th>
@@ -231,8 +279,72 @@ defn view-category(name threshold):
 # Model: one row per workload
 #------------------------------------------------------------------------
 
+# Against a GraalVM level, a data set has the levels it did not measure
+# from the GraalVM times.
 defn side(name):
-  get: deref(state) name
+  if engine?():
+    then: get(deref(state) "lent-$name")
+    else: get(deref(state) name)
+
+# The speed of the machine for a data set relative to the GraalVM times,
+# by a workload: -O3 is in both.
+defn speed(w rw):
+  ratio: stat(w 'graal-O3' 'median') stat(rw 'graal-O3' 'median')
+
+# A data set with the GraalVM levels it lacks taken from the GraalVM
+# times, scaled per workload by the -O3 times of both.
+defn lend(data):
+  ref =: get(deref(state) 'graalvm')
+  if ref:
+    then: lend-set(data ref)
+    else: data
+
+defn lend-set(data ref):
+  refs =: by-name(ref)
+  whole =: geomean(data.workloads.keep(\(speed(_ get(refs _.name)))))
+  lacking =:
+    levels.filter(\(get(ref.binaries _) && not(get(data.binaries _))))
+  bins =: lacking.map(\(assoc(get(ref.binaries _) 'lent' ref.meta.date)))
+  ws =: data.workloads.map(\(lend-workload(_ get(refs _.name) lacking whole)))
+  all =: merge(data.binaries zipmap(lacking bins))
+  =>: assoc(data 'binaries' all 'workloads' vec(ws))
+
+defn lend-workload(w rw lacking whole):
+  f =: speed(w rw) || whole || 1.0
+  have =: lacking.filter(\(get(rw.variants _)))
+  lent =: have.map(\(lend-variant(get(rw.variants _) f)))
+  =>: assoc(w 'variants' merge(w.variants zipmap(have lent)))
+
+defn lend-variant(v f):
+  if v.status == 'ok':
+    then: lend-times(v f)
+    else: v
+
+defn lend-times(v f):
+  wall =: v.wall_ms
+  times =: zipmap(keys(wall) scale-all(vals(wall) f))
+  user sys =: scaled(v.user_ms_median f) scaled(v.sys_ms_median f)
+  timed =: assoc(v 'lent' f 'wall_ms' times 'samples' lend-samples(v.samples f))
+  =>: assoc(timed 'user_ms_median' user 'sys_ms_median' sys)
+
+defn lend-samples(s f):
+  when s:
+    assoc(s 'wall_ms' scale-all(s.wall_ms f)
+      'user_ms' scale-all(s.user_ms f)
+      'sys_ms' scale-all(s.sys_ms f))
+
+defn scale-all(xs f):
+  when xs:
+    vec: xs.map(\(_ * f))
+
+# Says where the times of the baseline are from, when not from the run.
+defn lent-chip(new):
+  day =: get(new.binaries base()).lent
+  when day:
+    "<span class='chip' data-tip='This data set did not measure
+    $base-name(). Its times are from the GraalVM times of this
+    machine ($esc(day)), scaled per workload by the -O3 times of
+    both.'>$base-name() from the GraalVM times</span>"
 
 # The variant that the old side is measured by.
 defn base():
@@ -250,6 +362,37 @@ defn mode(commits engines):
 
 defn base-name():
   get: level-names base()
+
+# The variants that a side of the comparison has a binary of. Data sets
+# hold Glojure and GraalVM -O3, and the other levels only on request.
+defn shown():
+  old new =: side('old') side('new')
+  =>: variants.filter(\(get(old.binaries _) || get(new.binaries _)))
+
+# The GraalVM levels shown next to the one that Glojure is compared with.
+defn others(level):
+  =>: shown().remove(\((_ == 'glj') || (_ == level)))
+
+# Glojure over one of those levels, f giving the ratio: -O1 1.50x
+defn other-text(f level):
+  short x =: level.replace('graal-' '-') f(level)
+  =>: "$short $times(x)"
+
+# A tile for the other levels of the run, when it has any.
+defn others-tile(f):
+  rest =: others(base())
+  text =: rest.map(\(other-text(f _))).join(' &middot; ')
+  when rest.#.?:
+    tile('Other GraalVM levels' text 'Glojure over each' '')
+
+defn other-head(level):
+  short =: level.replace('graal-' '-')
+  =>: "<th data-sort='num'
+    data-tip='Glojure over $get(level-names level)'>/ $short</th>"
+
+defn other-cell(r level):
+  x =: ratio(r.nm stat(r.n level 'median'))
+  num: x times(x)
 
 defn old-title():
   mode 'Old': base-name()
@@ -575,7 +718,12 @@ defn binary-text(b):
     b:nil?: '-'
     b.status != 'ok': esc(b.status)
     else: "$fx('%.1f' (size / 1048576.0)) MB, built in
-      $fx('%.1f' b.build_seconds) s"
+      $fx('%.1f' b.build_seconds) s$lent-text(b)"
+
+defn lent-text(b):
+  if b.lent:
+    then: ' (not measured in this run)'
+    else: ''
 
 
 #------------------------------------------------------------------------
@@ -601,8 +749,7 @@ defn engine-tiles(all):
   work =: timed.remove(\(_.category == 'startup'))
   g =: geomean(work.map(\(_.change)))
   n =: work.#
-  others =: levels.remove(\(_ == bv))
-  a b =: others.0 others.1
+  f =: \(against-new(work _))
   hello =: all.filter(\(_.name == 'hello')):first
   mem =: geomean(timed.keep(\(ratio(rss(_.n 'glj') rss(_.o bv)))))
   tiles =:
@@ -613,8 +760,7 @@ defn engine-tiles(all):
         'than GraalVM, beyond the threshold' '')
       tile('Faster' count-kind(all 'faster')
         'than GraalVM, beyond the threshold' '')
-      tile("Glojure / $get(level-names a)" times(against-new(work a))
-        "and $times(against-new(work b)) of $get(level-names b)" '')
+      others-tile(f)
       tile('Startup' "$ms(hello.nm) ms" "$name $ms(hello.om) ms"
         verdict-tone(hello))
       tile('Peak memory' times(mem) 'geometric mean of the ratio'
@@ -630,8 +776,9 @@ defn commit-tiles(all):
   g =: geomean(work.map(\(_.change)))
   n =: work.#
   o3-old o3-new =: against-old(work 'graal-O3') against-new(work 'graal-O3')
-  o1 =: "O1 $times(against-new(work 'graal-O1'))"
-  o2 =: "O2 $times(against-new(work 'graal-O2'))"
+  f =: \(against-new(work _))
+  rest =:
+    others('graal-O3').map(\(str(' &middot; ' other-text(f _)))): .join('')
   o3-tone =: tone(ratio(o3-new o3-old))
   hello =: all.filter(\(_.name == 'hello')):first
   mem =: geomean(timed.keep(\(ratio(rss(_.n 'glj') rss(_.o 'glj')))))
@@ -650,7 +797,7 @@ defn commit-tiles(all):
       tile('Slower' count-kind(all 'slower') 'beyond the threshold' '')
       tile('Faster' count-kind(all 'faster') 'beyond the threshold' '')
       tile('Glojure / GraalVM -O3' times(o3-new)
-        "was $times(o3-old) &middot; $o1 &middot; $o2" o3-tone)
+        "was $times(o3-old)$rest" o3-tone)
       tile('Startup' "$ms(hello.nm) ms" "was $ms(hello.om) ms"
         verdict-tone(hello))
       tile('Peak memory' pct(mem) 'geometric mean of the change' tone(mem))
@@ -757,10 +904,9 @@ defn table(all):
 
 defn engine-table(all):
   bv name =: base() base-name()
-  others =: levels.remove(\(_ == bv))
-  a b =: others.0 others.1
-  sa sb =: a.replace('graal-' '-') b.replace('graal-' '-')
-  body =: all.map(\(engine-row(_ bv a b))).join('')
+  rest =: others(bv)
+  heads =: rest.map(other-head).join('')
+  body =: all.map(\(engine-row(_ bv rest))).join('')
   =>: "<div class='tools'><input class='filter' type='search'
     placeholder='Filter by name, category or verdict'
     aria-label='Filter workloads'>
@@ -773,18 +919,14 @@ defn engine-table(all):
     <th data-sort='num'>Glojure min</th>
     <th data-sort='num' data-tip='Standard deviation over the median,
     Glojure'>Noise</th>
-    <th data-sort='num' data-tip='Glojure over $get(level-names a)'>
-    / $sa</th>
-    <th data-sort='num' data-tip='Glojure over $get(level-names b)'>
-    / $sb</th>
+    $heads
     <th data-sort='num'>$name RSS MB</th>
     <th data-sort='num'>Glojure RSS MB</th>
     <th data-sort='text'>Verdict</th>
     </tr></thead><tbody>$body</tbody></table></div>"
 
-defn engine-row(r bv a b):
-  ra =: ratio(r.nm stat(r.n a 'median'))
-  rb =: ratio(r.nm stat(r.n b 'median'))
+defn engine-row(r bv rest):
+  cells =: rest.map(\(other-cell(r _))).join('')
   noise =: ratio(stat(r.n 'glj' 'stddev') r.nm)
   noise-text =: noise.if(fx('%.1f%%' (noise * 100.0)) '-')
   bmem gmem =: rss(r.o bv) rss(r.n 'glj')
@@ -796,7 +938,7 @@ defn engine-row(r bv a b):
     $num(r.change times(r.change))<td>$rng(r)</td>
     $num(r.omin ms(r.omin))$num(r.nmin ms(r.nmin))
     $num(noise noise-text)
-    $num(ra times(ra))$num(rb times(rb))
+    $cells
     $num(bmem mb(bmem))$num(gmem mb(gmem))
     <td data-v='$(r.kind)'>$chip(r.kind)</td></tr>"
 
@@ -968,10 +1110,7 @@ defn workload-tiles(r):
 defn engine-wtiles(r):
   bv name =: base() base-name()
   o n =: ran(r.o bv) ran(r.n 'glj')
-  others =: levels.remove(\(_ == bv))
-  a b =: others.0 others.1
-  ra =: ratio(r.nm stat(r.n a 'median'))
-  rb =: ratio(r.nm stat(r.n b 'median'))
+  f =: \(ratio(r.nm stat(r.n _ 'median')))
   fastest =: ratio(r.nmin r.omin)
   mem =: ratio(n.rss_kb_median o.rss_kb_median)
   tiles =:
@@ -980,8 +1119,7 @@ defn engine-wtiles(r):
         verdict-tone(r))
       tile('Fastest run' "$ms(r.nmin) ms"
         "$name $ms(r.omin) ms, $times(fastest)" verdict-tone(r))
-      tile("Glojure / $get(level-names a)" times(ra)
-        "and $times(rb) of $get(level-names b)" '')
+      others-tile(f)
       tile('Peak memory' "$mb(n.rss_kb_median) MB"
         "$name $mb(o.rss_kb_median) MB, $times(mem)" tone(mem))
       tile('CPU over wall' fx('%.2f' n.cpu_ratio)
@@ -1010,7 +1148,7 @@ defn commit-wtiles(r):
 
 # Strip plots: every raw sample of each engine, old above new.
 defn strips(r):
-  variants.map(\(strip(_ r))): .join('')
+  shown().map(\(strip(_ r))): .join('')
 
 defn strip(variant r):
   if engine?():
@@ -1083,9 +1221,9 @@ defn engines(r):
     else: engines-two(r)
 
 defn engines-one(r):
-  all =: variants.map(\(stat(r.n _ 'median')))
+  all =: shown().map(\(stat(r.n _ 'median')))
   top =: apply(max 0.001 all.remove(nil?))
-  body =: variants.map(\(erow-one(_ r top))).join('')
+  body =: shown().map(\(erow-one(_ r top))).join('')
   =>: "<div class='ebars'>$body</div>"
 
 defn erow-one(variant r top):
@@ -1101,9 +1239,9 @@ defn erow-one(variant r top):
     <span class='enote'>$note</span></div>"
 
 defn engines-two(r):
-  all =: variants.mapcat(\([stat(r.o _ 'median') stat(r.n _ 'median')]))
+  all =: shown().mapcat(\([stat(r.o _ 'median') stat(r.n _ 'median')]))
   top =: apply(max 0.001 all.remove(nil?))
-  body =: variants.map(\(erow(_ r top))).join('')
+  body =: shown().map(\(erow(_ r top))).join('')
   =>: "<div class='ebars'>$body</div>"
 
 defn erow(variant r top):
@@ -1124,7 +1262,7 @@ defn ebar(cls x top):
     style='width:$f2(w)%'></i><span>$text</span></div>"
 
 defn numbers(r):
-  body =: variants.map(\(nrow(_ r))).join('')
+  body =: shown().map(\(nrow(_ r))).join('')
   =>: "<div class='scroll'><table class='data'><thead><tr>
     <th>Engine</th><th>$mode('Side' '')</th><th>Median</th><th>Fastest</th>
     <th>p95</th><th>Std dev</th><th>User ms</th><th>Sys ms</th>

@@ -8,15 +8,38 @@ data sets with each other, so a later commit can be checked for
 regressions.
 
 Every workload is one plain Clojure file.
-All of them are compiled together into four binaries, always through
-[Gloat](https://github.com/gloathub/gloat):
+All of them are compiled together into one binary per variant, always
+through [Gloat](https://github.com/gloathub/gloat):
 
-| Variant | Build |
-|---|---|
-| `glj` | `gloat -E glj` against a Glojure checkout or commit |
-| `graal-O1` | `gloat -E graalvm -O1` |
-| `graal-O2` | `gloat -E graalvm -O2` (the native-image default) |
-| `graal-O3` | `gloat -E graalvm -O3` |
+| Variant | Build | Measured |
+|---|---|---|
+| `glj` | `gloat -E glj` against a Glojure checkout or commit | always |
+| `graal-O3` | `gloat -E graalvm -O3` | always |
+| `graal-O1` | `gloat -E graalvm -O1` | on request |
+| `graal-O2` | `gloat -E graalvm -O2` (the native-image default) | on request |
+
+GraalVM `-O3` is the reference: what Glojure is compared with, and the
+measure of how fast the machine was in a session.
+The other two levels move with it from session to session, so they only
+say how the levels of GraalVM compare, at twice the time of a run.
+They are measured once per machine instead:
+
+```
+make bench-graalvm
+```
+
+That times all three levels in one session and stores the times of each
+in its file next to the kept binary, `./benchmarks/graalvm/graal-O1.yaml`
+and so on, after the record of the build.
+The GraalVM binaries do not depend on the Glojure commit, so the page
+can compare any data set with `-O1` or `-O2` from those times.
+A time is scaled by how fast the machine was for the data set, per
+workload: the `-O3` time of the data set over the `-O3` time in
+`graal-O3.yaml`.
+A binary that is built again loses its times, so run it again when the
+workloads or the GraalVM version change.
+`BENCH-VARIANTS=glj,graal-O1,graal-O2,graal-O3` still measures all
+levels in the run of a data set, and the page then uses those.
 
 A binary is run as `<binary> <workload> <arg>`, as a separate process per
 run, and measured from the outside, so every engine is treated the same way.
@@ -24,14 +47,14 @@ run, and measured from the outside, so every engine is treated the same way.
 ## Running
 
 ```
-make bench-build              # build the four binaries
+make bench-build              # build the binaries
 make bench-data c=current     # measure the worktree as it is
 make bench-data c=<commit>    # measure a commit, store its data set
 make bench-compare old=<commit> new=<commit>   # measure two together
 make bench-serve              # compare stored data sets in the browser
 ```
 
-The three GraalVM binaries take about six minutes to build.
+The GraalVM `-O3` binary takes about three minutes to build.
 They are cached in `.cache/bench-native/combined/` and only rebuilt when a
 workload source, the GraalVM version or Gloat's GraalVM build changes.
 The Glojure binary is rebuilt whenever the Glojure commit or its
@@ -44,7 +67,7 @@ Settings are `make` variables:
 |---|---|---|
 | `c` | what to measure: `current`, `HEAD`, a tag or a commit | required by `bench-data` |
 | `BENCH-WORKLOADS` | regexp matching whole workload names | all |
-| `BENCH-VARIANTS` | comma separated variants | all |
+| `BENCH-VARIANTS` | comma separated variants | `glj,graal-O3` |
 | `old`, `new` | the two commits of `bench-compare` | required by `bench-compare` |
 | `BENCH-RUNS` | timed runs per workload and binary | `runs` of `config.yaml` |
 | `BENCH-CPUS` | CPUs the timed runs are pinned to: `auto`, `all` or a list like `0-3` | `cpus` of `config.yaml` |
@@ -167,8 +190,8 @@ make bench-compare old=v0.7.25 new=current
 ```
 
 It builds a Glojure binary for each commit and times them in the same
-rounds as the GraalVM binaries: old Glojure, new Glojure, `-O1`, `-O2`,
-`-O3`, starting one further each round.
+rounds as the GraalVM binary: old Glojure, new Glojure, `-O3`, starting
+one further each round.
 Both data sets are written as `bench-data` with `BENCH-FORCE=1` would, the
 GraalVM numbers shared, with the same `meta.session`.
 The page shows such a pair as measured together.
@@ -247,12 +270,12 @@ The data branches of other people for the same machine name are read
 straight from git by `make bench-serve`, local or remote-tracking, so
 `git fetch` is all it takes to see them.
 
-The three GraalVM binaries are kept there too, gzipped, with the key they
+The GraalVM binaries are kept there too, gzipped, with the key they
 were built from:
 
 ```
-./benchmarks/graalvm/graal-O1.gz
-./benchmarks/graalvm/graal-O1.yaml
+./benchmarks/graalvm/graal-O3.gz
+./benchmarks/graalvm/graal-O3.yaml
 ```
 
 A checkout with an empty cache unpacks them instead of building them, as
@@ -294,7 +317,8 @@ printed and nothing is built or measured.
   instead and never reach the data branch: a worktree with uncommitted
   changes under `pkg`, `cmd`, `internal`, `go.mod` or `go.sum`
   (`<commit date>-<commit>-dirty.yaml`, measured again on every call), and
-  runs with `BENCH-WORKLOADS`, `BENCH-VARIANTS` or `BENCH-QUICK` set.
+  runs with `BENCH-WORKLOADS` or `BENCH-QUICK` set, or with a
+  `BENCH-VARIANTS` that leaves out `glj` or `graal-O3`.
 
 A file holds the metadata of the run (Glojure commit, Gloat, Go and GraalVM
 versions, CPU, kernel, date, run count), the size and build time of each
@@ -313,16 +337,18 @@ built with `gloat --glj-build`.
 Gloat generates code with that `glj`; without it Gloat falls back to its
 own pinned release, whose generated code need not match the runtime being
 linked.
-A data set is not stored when one of the four binaries fails to build.
+A data set is not stored when one of its binaries fails to build.
 
 ## Comparing data sets
 
 `make bench-serve` serves a page on `http://127.0.0.1:8642/`.
 Pick a data set as the new side and a baseline to compare it with:
 
-- A GraalVM level (`-O1`, `-O2` or `-O3`): the Glojure binary against that
-  GraalVM binary, both from the new data set.
-  The two were measured in the same run, in interleaved rounds.
+- A GraalVM level: the Glojure binary of the new data set against that
+  GraalVM binary.
+  `-O3` is from the same run, measured in interleaved rounds.
+  `-O1` and `-O2` are from the run too where it measured them, and else
+  from `make bench-graalvm`, scaled by the `-O3` times (a chip says so).
   Differences are shown as factors (`3.24x`), and the bars use a log scale
   centered on `1x`.
 - Another data set: commit against commit, as percent changes of the
@@ -336,7 +362,7 @@ they were measured on is named once, under the title.
   Glojure against GraalVM, startup, memory and binary size; the difference
   of every workload as a bar; the difference per category; a table that
   sorts and filters; and the workloads that did not run on both sides.
-- Select a workload to see every timed run of the four binaries, the
+- Select a workload to see every timed run of each binary, the
   medians side by side, CPU and memory numbers, and the source.
 - Select a category to see only its workloads.
 
@@ -349,8 +375,8 @@ one noisy session does not show up as a regression.
 Two data sets that were not measured in one session saw different
 machines.
 The GraalVM binaries are the same in both, so the change of their times is
-the change of the machine: per workload, the geometric mean over the three
-levels of the new GraalVM median over the old one.
+the change of the machine: per workload, the new GraalVM median over the
+old one (the geometric mean over the levels that both data sets have).
 For such a pair the page multiplies the old Glojure times by that factor
 before anything is judged or drawn, when the factor of the whole pair is
 more than 3% away from 1.
@@ -424,7 +450,7 @@ push in `./benchmarks`.
    For large outputs use `sha256:` followed by the SHA-256 of the output.
 3. Run `make bench-data c=current BENCH-WORKLOADS=<name>` to check it,
    then build new data sets with `make bench-data c=<commit>`.
-   The new source changes all four binaries, so the GraalVM ones are
+   The new source changes every binary, so the GraalVM ones are
    rebuilt.
 
 ## Failing workloads

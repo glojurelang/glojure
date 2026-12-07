@@ -18,10 +18,12 @@
     <label class="thr">Threshold <output id="thr-out">10%</output>
       <input id="thr" type="range" min="1" max="50" step="1" value="10">
     </label>
-    <label>Baseline
+    <div class="field">
+      <label class="check"><input id="graal" type="checkbox">
+        Show GraalVM in Baseline</label>
       <select id="old" aria-label="Baseline: a GraalVM binary or an older
         data set"></select>
-    </label>
+    </div>
     <button id="swap" type="button" title="Swap baseline and new"
       aria-label="Swap baseline and new">&#8646;</button>
     <label>New

@@ -15,25 +15,26 @@ import (
 
 // DataSet is one entry of /data/index.json.
 type DataSet struct {
-	ID        string `json:"id"`
-	Group     string `json:"group"`
-	User      string `json:"user"`
-	Own       bool   `json:"own"`
-	Commit    string `json:"commit"`
-	Version   string `json:"version"`
-	Dirty     bool   `json:"dirty"`
-	Subject   string `json:"subject"`
-	Committed string `json:"committed"` // date of the commit
-	Date      string `json:"date"`      // date of the measurement
-	Machine   string `json:"machine"`
-	CPU       string `json:"cpu"`
-	Cores     int    `json:"cores"`
-	Runs      int    `json:"runs"`
-	Quick     bool   `json:"quick"`
-	Partial   bool   `json:"partial"`
-	Workloads int    `json:"workloads"`
-	URL       string `json:"url,omitempty"`
-	File      string `json:"file,omitempty"`
+	ID        string   `json:"id"`
+	Group     string   `json:"group"`
+	User      string   `json:"user"`
+	Own       bool     `json:"own"`
+	Commit    string   `json:"commit"`
+	Version   string   `json:"version"`
+	Dirty     bool     `json:"dirty"`
+	Subject   string   `json:"subject"`
+	Committed string   `json:"committed"` // date of the commit
+	Date      string   `json:"date"`      // date of the measurement
+	Machine   string   `json:"machine"`
+	CPU       string   `json:"cpu"`
+	Cores     int      `json:"cores"`
+	Runs      int      `json:"runs"`
+	Quick     bool     `json:"quick"`
+	Partial   bool     `json:"partial"`
+	Levels    []string `json:"levels"` // GraalVM variants measured
+	Workloads int      `json:"workloads"`
+	URL       string   `json:"url,omitempty"`
+	File      string   `json:"file,omitempty"`
 
 	data []byte
 }
@@ -143,6 +144,7 @@ func dataSets(cfg *Config) []DataSet {
 				Runs:      m.Runs,
 				Quick:     m.Quick,
 				Partial:   m.Partial,
+				Levels:    graalLevels(res),
 				Workloads: len(res.Workloads),
 				URL:       url,
 				data:      data,
@@ -187,6 +189,18 @@ func dataSets(cfg *Config) []DataSet {
 		return sets[i].ID < sets[j].ID
 	})
 	return sets
+}
+
+// graalLevels names the GraalVM variants that a data set has a binary
+// of, which are the baselines it can be compared with.
+func graalLevels(res *Results) []string {
+	levels := []string{}
+	for _, v := range allVariants {
+		if v.Engine == "graalvm" && res.Binaries[v.Name] != nil {
+			levels = append(levels, v.Name)
+		}
+	}
+	return levels
 }
 
 // newer reports whether file a was modified after file b, or b is missing.
@@ -273,6 +287,11 @@ func handler(cfg *Config, built string) http.Handler {
 		_, _ = w.Write([]byte("{}\n"))
 	})
 
+	// The times of the GraalVM levels, kept with their binaries.
+	for _, v := range graalVariants() {
+		name := filepath.Join("graalvm", v.Name+".yaml")
+		file("/data/"+filepath.ToSlash(name), filepath.Join(cfg.Store, name))
+	}
 	mux.HandleFunc("GET /data/index.json", func(w http.ResponseWriter,
 		r *http.Request) {
 		sets := dataSets(cfg)

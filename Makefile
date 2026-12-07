@@ -346,7 +346,7 @@ BENCH-ARGS = \
   $(if $(old),-old $(old)) \
   $(if $(new),-new $(new))
 
-# Build the four binaries (Glojure, GraalVM -O1, -O2 and -O3).
+# Build the binaries (Glojure and GraalVM -O3, or BENCH-VARIANTS).
 bench-build: $(GO) $(GLJ-CMD) $(BENCH-GLOAT-DEP) | $(BENCH-STORE)
 	$(BENCH-CMD) build $(BENCH-ARGS)
 
@@ -359,6 +359,11 @@ bench-data: bench-commit $(GLJ-CMD) $(BENCH-GLOAT-DEP) | $(BENCH-STORE)
 # sets: make bench-compare old=v0.7.25 new=current
 bench-compare: $(GO) $(GLJ-CMD) $(BENCH-GLOAT-DEP) | $(BENCH-STORE)
 	$(BENCH-CMD) compare $(BENCH-ARGS)
+
+# Measure every GraalVM level once. The page compares a data set that
+# lacks -O1 and -O2 with these times, scaled by its own -O3 times.
+bench-graalvm: $(GO) $(BENCH-GLOAT-DEP) | $(BENCH-STORE)
+	$(BENCH-CMD) graalvm $(BENCH-ARGS)
 
 # Stop before anything is built when c is missing or not a commit.
 bench-commit: $(GO) $(BENCH-GLOAT-DEP)

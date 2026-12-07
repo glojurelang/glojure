@@ -47,6 +47,9 @@ func readTrim(path string) string {
 
 // powerSource reports ac or battery.
 func powerSource() string {
+	if onMac {
+		return macPower(output("", "pmset", "-g", "batt"))
+	}
 	dirs, _ := filepath.Glob("/sys/class/power_supply/*")
 	battery := ""
 	for _, dir := range dirs {
@@ -132,6 +135,9 @@ func packageTemp() (float64, bool) {
 
 // loadAverage returns the 1 minute load average.
 func loadAverage() (float64, bool) {
+	if onMac {
+		return macLoad(output("", "sysctl", "-n", "vm.loadavg"))
+	}
 	fields := strings.Fields(readTrim("/proc/loadavg"))
 	if len(fields) == 0 {
 		return 0, false
@@ -169,6 +175,9 @@ func parseTicks(stat string) (busy, total float64, ok bool) {
 // busyShare returns the percent of all CPUs that was in use during d.
 // The harness sleeps meanwhile, so that is the work of other processes.
 func busyShare(d time.Duration) (float64, bool) {
+	if onMac {
+		return macBusyShare(d)
+	}
 	b0, t0, ok := parseTicks(readTrim("/proc/stat"))
 	if !ok {
 		return 0, false

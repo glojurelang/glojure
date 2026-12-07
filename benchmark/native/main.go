@@ -1,9 +1,10 @@
 // Command native builds and measures the native binary benchmark suite.
 //
-// All workloads in manifest.yaml are compiled together into four binaries
-// (Glojure, and GraalVM native-image at -O1, -O2 and -O3), all through
-// Gloat. A binary is run as a separate process per workload and measured
-// from the outside, so every engine is treated the same way.
+// All workloads in manifest.yaml are compiled together into one binary
+// per variant (Glojure and GraalVM native-image at -O3, and on request
+// at -O1 and -O2), all through Gloat. A binary is run as a separate
+// process per workload and measured from the outside, so every engine is
+// treated the same way.
 //
 // See README.md in this directory.
 package main
@@ -32,6 +33,11 @@ var allVariants = []Variant{
 	{Name: "graal-O2", Engine: "graalvm", Level: "2"},
 	{Name: "graal-O3", Engine: "graalvm", Level: "3"},
 }
+
+// defaultVariants are measured unless -variant names others. GraalVM -O3
+// is the reference for the speed of the machine; -O1 and -O2 move with
+// it and only say how the levels of GraalVM compare.
+var defaultVariants = []Variant{allVariants[0], allVariants[3]}
 
 // Workload is one manifest entry.
 type Workload struct {
@@ -128,7 +134,7 @@ func (c *Config) flags(fs *flag.FlagSet) {
 	fs.StringVar(&c.Workloads, "workload", "",
 		"regexp selecting workloads to measure (default: all)")
 	fs.StringVar(&c.Variants, "variant", "",
-		"comma separated variants (default: all)")
+		"comma separated variants (default: glj,graal-O3)")
 	fs.IntVar(&c.Runs, "runs", 0,
 		"timed runs per workload and binary (default: config.yaml)")
 	fs.StringVar(&c.CPUs, "cpus", "",
@@ -183,7 +189,7 @@ func (c *Config) selection(m *Manifest) ([]Workload, []Variant, error) {
 	if len(ws) == 0 {
 		return nil, nil, fmt.Errorf("no workload matches %q", c.Workloads)
 	}
-	vs := allVariants
+	vs := defaultVariants
 	if c.Variants != "" {
 		vs = nil
 		for _, name := range strings.Split(c.Variants, ",") {
@@ -197,9 +203,25 @@ func (c *Config) selection(m *Manifest) ([]Workload, []Variant, error) {
 	return ws, vs, nil
 }
 
-// partial reports whether the filters leave out part of the suite.
+// partial reports whether the filters leave out part of the suite: a
+// workload, or one of the default variants.
 func (c *Config) partial() bool {
-	return c.Workloads != "" || c.Variants != ""
+	if c.Workloads != "" {
+		return true
+	}
+	if c.Variants == "" {
+		return false
+	}
+	chosen := map[string]bool{}
+	for _, name := range strings.Split(c.Variants, ",") {
+		chosen[strings.TrimSpace(name)] = true
+	}
+	for _, v := range defaultVariants {
+		if !chosen[v.Name] {
+			return true
+		}
+	}
+	return false
 }
 
 func findVariant(name string) (Variant, bool) {
@@ -217,6 +239,7 @@ commands:
   build    build missing or stale binaries
   data     measure a commit or the worktree (-commit) and store its data set
   compare  measure two commits (-old, -new) together, round by round
+  graalvm  measure every GraalVM level, for data sets without -O1 and -O2
   check    check that -commit names something to measure
   serve    serve the page that compares stored data sets
   index    write the list of data sets that the published page reads
@@ -245,6 +268,8 @@ func main() {
 		err = cmdData(cfg)
 	case "compare":
 		err = cmdCompare(cfg)
+	case "graalvm":
+		err = cmdGraalvm(cfg)
 	case "check":
 		err = checkCommit(cfg, cfg.Commit)
 	case "serve":

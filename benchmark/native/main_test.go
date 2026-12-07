@@ -8,9 +8,12 @@ import (
 	"os"
 	"os/exec"
 	"path/filepath"
+	"reflect"
 	"strings"
 	"testing"
 	"time"
+
+	"go.yaml.in/yaml/v4"
 )
 
 func near(a, b float64) bool { return math.Abs(a-b) < 1e-9 }
@@ -251,6 +254,19 @@ func TestStorePath(t *testing.T) {
 		"20261204-abc1234.yaml"); got != want {
 		t.Errorf("partial storePath = %q, want %q", got, want)
 	}
+	// A run with more than the default variants is a full one, a run
+	// without one of them is not.
+	for variants, want := range map[string]bool{
+		"":                               false,
+		"glj, graal-O3":                  false,
+		"glj,graal-O1,graal-O2,graal-O3": false,
+		"glj":                            true,
+		"glj,graal-O1":                   true,
+	} {
+		if got := (&Config{Variants: variants}).partial(); got != want {
+			t.Errorf("partial(%q) = %v, want %v", variants, got, want)
+		}
+	}
 }
 
 // TestResolve checks what a commit argument selects, without measuring:
@@ -452,8 +468,11 @@ func TestKeptBinary(t *testing.T) {
 }
 
 func TestResolveNoGit(t *testing.T) {
-	if _, err := resolve(&Config{Glojure: t.TempDir()},
-		"HEAD"); err == nil {
+	// The temporary directory can be inside a checkout (make shell puts
+	// it below .cache), and git would then measure that checkout.
+	dir := t.TempDir()
+	t.Setenv("GIT_CEILING_DIRECTORIES", filepath.Dir(dir))
+	if _, err := resolve(&Config{Glojure: dir}, "HEAD"); err == nil {
 		t.Error("a directory without git should be rejected")
 	}
 }
@@ -742,5 +761,67 @@ func TestGateFloor(t *testing.T) {
 	}
 	if mhz, ok := loadedMHz([]int{0}); ok && mhz <= 0 {
 		t.Errorf("loadedMHz = %v", mhz)
+	}
+}
+
+// TestMacReaders checks the parsers of the macOS tools on their output.
+func TestMacReaders(t *testing.T) {
+	for text, want := range map[string]string{
+		"Now drawing from 'AC Power'\n":                       "ac",
+		"Now drawing from 'Battery Power'\n -InternalBattery": "battery",
+		"": "",
+	} {
+		if got := macPower(text); got != want {
+			t.Errorf("macPower(%q) = %q, want %q", text, got, want)
+		}
+	}
+	if x, ok := macLoad("{ 2.21 1.80 1.07 }\n"); !ok || x != 2.21 {
+		t.Errorf("macLoad = %v, %v, want 2.21", x, ok)
+	}
+	if _, ok := macLoad(""); ok {
+		t.Error("macLoad of nothing should not be a reading")
+	}
+	top := "Processes: 300 total\n" +
+		"CPU usage: 20.00% user, 30.00% sys, 50.00% idle \n" +
+		"Processes: 300 total\n" +
+		"CPU usage: 3.40% user, 5.10% sys, 91.50% idle \n"
+	if x, ok := macBusy(top); !ok || x != 8.5 {
+		t.Errorf("macBusy = %v, %v, want 8.5", x, ok)
+	}
+	// One sample is the average since boot, not a reading.
+	if _, ok := macBusy("CPU usage: 3.4% user, 5.1% sys, 91.5% idle"); ok {
+		t.Error("macBusy of one sample should not be a reading")
+	}
+}
+
+// TestLevelTimes checks that the file of a kept GraalVM binary still
+// reads as its build record once it holds times, and holds only the
+// times of its own level.
+func TestLevelTimes(t *testing.T) {
+	res := &Results{Meta: Meta{Session: "s1"}, Workloads: []WorkloadResult{{
+		Name: "fib", Variants: map[string]*VariantResult{
+			"graal-O1": {Status: "ok", Wall: &Stats{Median: 3}},
+			"graal-O3": {Status: "ok", Wall: &Stats{Median: 2}},
+		}}}}
+	build := BuildMeta{Key: "k", BinaryBytes: 7}
+	data, err := yaml.Dump(levelTimes(res, build, "graal-O1"))
+	if err != nil {
+		t.Fatal(err)
+	}
+	path := filepath.Join(t.TempDir(), "graal-O1.yaml")
+	if err := os.WriteFile(path, data, 0o644); err != nil {
+		t.Fatal(err)
+	}
+	if got, ok := loadBuildMeta(path); !ok || !reflect.DeepEqual(got, build) {
+		t.Errorf("build record = %+v, %v, want %+v", got, ok, build)
+	}
+	var lt LevelTimes
+	if err := yaml.Load(data, &lt); err != nil {
+		t.Fatal(err)
+	}
+	vs := lt.Workloads[0].Variants
+	if len(vs) != 1 || vs["graal-O1"].Wall.Median != 3 ||
+		lt.Meta.Session != "s1" {
+		t.Errorf("times = %+v, meta %+v", vs, lt.Meta)
 	}
 }

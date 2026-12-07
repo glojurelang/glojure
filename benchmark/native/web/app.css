@@ -102,6 +102,14 @@ a:hover { text-decoration: underline; }
   text-transform: uppercase;
   letter-spacing: 0.05em;
 }
+.pick .field { display: grid; gap: 2px; }
+.pick label.check {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+}
+.pick label.check input { margin: 0; }
 .pick output { color: var(--ink); }
 select, button, input[type="search"] {
   font: inherit;
