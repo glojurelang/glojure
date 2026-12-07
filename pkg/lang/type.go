@@ -39,6 +39,12 @@ func HasType(target any, v interface{}) bool {
 	if vType == t {
 		return true
 	}
+	// A value is assignable to a type of another kind only when that
+	// type is an interface, so the common miss (a long tested against
+	// a float type) needs no assignability walk.
+	if kind := t.Kind(); kind != reflect.Interface && kind != vType.Kind() {
+		return false
+	}
 	return vType.AssignableTo(t)
 }
 
