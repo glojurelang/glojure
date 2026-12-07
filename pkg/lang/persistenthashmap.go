@@ -265,7 +265,13 @@ func (m *PersistentHashMap) Cons(o any) Conser {
 }
 
 func (m *PersistentHashMap) ContainsKey(k any) bool {
-	return apersistentmapContainsKey(m, k)
+	// Ask the trie directly: EntryAt would allocate an entry only to
+	// have it compared with nil.
+	if m.root == nil {
+		return false
+	}
+	_, _, found := m.root.find(0, HashEq(k), k)
+	return found
 }
 
 func (m *PersistentHashMap) Equiv(o any) bool {

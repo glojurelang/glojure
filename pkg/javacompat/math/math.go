@@ -291,33 +291,35 @@ func init() {
 		return Random()
 	}))
 
-	register("abs", "Abs", lang.FnFunc(func(args ...any) any { return Abs(args[0]) }))
-	register("max", "Max", lang.FnFunc(func(args ...any) any { return Max(args[0], args[1]) }))
-	register("min", "Min", lang.FnFunc(func(args ...any) any { return Min(args[0], args[1]) }))
-	register("floorDiv", "FloorDiv", lang.FnFunc(func(args ...any) any { return FloorDiv(args[0], args[1]) }))
-	register("floorMod", "FloorMod", lang.FnFunc(func(args ...any) any { return FloorMod(args[0], args[1]) }))
-	register("addExact", "AddExact", lang.FnFunc(func(args ...any) any { return AddExact(args[0], args[1]) }))
-	register("subtractExact", "SubtractExact", lang.FnFunc(func(args ...any) any { return SubtractExact(args[0], args[1]) }))
-	register("multiplyExact", "MultiplyExact", lang.FnFunc(func(args ...any) any { return MultiplyExact(args[0], args[1]) }))
-	register("negateExact", "NegateExact", lang.FnFunc(func(args ...any) any { return NegateExact(args[0]) }))
-	register("incrementExact", "IncrementExact", lang.FnFunc(func(args ...any) any { return IncrementExact(args[0]) }))
-	register("decrementExact", "DecrementExact", lang.FnFunc(func(args ...any) any { return DecrementExact(args[0]) }))
-	register("toIntExact", "ToIntExact", lang.FnFunc(func(args ...any) any { return ToIntExact(args[0]) }))
-	register("ulp", "Ulp", lang.FnFunc(func(args ...any) any { return Ulp(args[0]) }))
-	register("getExponent", "GetExponent", lang.FnFunc(func(args ...any) any { return GetExponent(args[0]) }))
-	register("nextAfter", "NextAfter", lang.FnFunc(func(args ...any) any { return NextAfter(args[0], args[1]) }))
-	register("nextUp", "NextUp", lang.FnFunc(func(args ...any) any { return NextUp(args[0]) }))
-	register("nextDown", "NextDown", lang.FnFunc(func(args ...any) any { return NextDown(args[0]) }))
-	register("scalb", "Scalb", lang.FnFunc(func(args ...any) any { return Scalb(args[0], args[1]) }))
+	register("abs", "Abs", lang.FnFunc1(func(x any) any { return Abs(x) }))
+	register("max", "Max", lang.FnFunc2(func(x, y any) any { return Max(x, y) }))
+	register("min", "Min", lang.FnFunc2(func(x, y any) any { return Min(x, y) }))
+	register("floorDiv", "FloorDiv", lang.FnFunc2(func(x, y any) any { return FloorDiv(x, y) }))
+	register("floorMod", "FloorMod", lang.FnFunc2(func(x, y any) any { return FloorMod(x, y) }))
+	register("addExact", "AddExact", lang.FnFunc2(func(x, y any) any { return AddExact(x, y) }))
+	register("subtractExact", "SubtractExact", lang.FnFunc2(func(x, y any) any { return SubtractExact(x, y) }))
+	register("multiplyExact", "MultiplyExact", lang.FnFunc2(func(x, y any) any { return MultiplyExact(x, y) }))
+	register("negateExact", "NegateExact", lang.FnFunc1(func(x any) any { return NegateExact(x) }))
+	register("incrementExact", "IncrementExact", lang.FnFunc1(func(x any) any { return IncrementExact(x) }))
+	register("decrementExact", "DecrementExact", lang.FnFunc1(func(x any) any { return DecrementExact(x) }))
+	register("toIntExact", "ToIntExact", lang.FnFunc1(func(x any) any { return ToIntExact(x) }))
+	register("ulp", "Ulp", lang.FnFunc1(func(x any) any { return Ulp(x) }))
+	register("getExponent", "GetExponent", lang.FnFunc1(func(x any) any { return GetExponent(x) }))
+	register("nextAfter", "NextAfter", lang.FnFunc2(func(x, y any) any { return NextAfter(x, y) }))
+	register("nextUp", "NextUp", lang.FnFunc1(func(x any) any { return NextUp(x) }))
+	register("nextDown", "NextDown", lang.FnFunc1(func(x any) any { return NextDown(x) }))
+	register("scalb", "Scalb", lang.FnFunc2(func(x, y any) any { return Scalb(x, y) }))
 }
 
+// fn1Float64 and fn2Float64 return fixed arity functions, so that a call
+// needs no argument slice.
 func fn1Float64(f func(float64) float64) lang.IFn {
-	return lang.FnFunc(func(args ...any) any { return f(toFloat64(args[0])) })
+	return lang.FnFunc1(func(x any) any { return f(toFloat64(x)) })
 }
 
 func fn2Float64(f func(float64, float64) float64) lang.IFn {
-	return lang.FnFunc(func(args ...any) any {
-		return f(toFloat64(args[0]), toFloat64(args[1]))
+	return lang.FnFunc2(func(x, y any) any {
+		return f(toFloat64(x), toFloat64(y))
 	})
 }
 
