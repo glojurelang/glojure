@@ -232,13 +232,13 @@ Each person and machine has a data branch, checked out as a git worktree in
 ```
 branch     benchmarks/<user>/<machine>
 directory  ./benchmarks/
-file       ./benchmarks/<commit date>-<commit time>-<commit>.yaml
+file       ./benchmarks/<commit date>T<commit time>-<commit>.yaml
 ```
 
 A file is named after the date and time of the commit and its short hash,
-so the files sort in commit order: `20260921-1908-fc83f31.yaml`.
+so the files sort in commit order: `20260921T1908-fc83f31.yaml`.
 When a tag was measured the tag takes the place of the hash:
-`make bench-data c=v0.7.21` writes `20260921-1908-v0.7.21.yaml`.
+`make bench-data c=v0.7.21` writes `20260921T1908-v0.7.21.yaml`.
 
 `make bench-data` and `make bench-serve` create that directory when it is
 missing (`benchmark/native/bin/bench-worktree`):
