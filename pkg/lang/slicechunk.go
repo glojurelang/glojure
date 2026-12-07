@@ -58,8 +58,9 @@ func (sc *SliceChunk) fieldOrMethod(name string) (interface{}, bool) {
 
 func (sc *SliceChunk) ReduceInit(fn IFn, init interface{}) interface{} {
 	ret := init
+	step := reducingFn2(fn)
 	for _, value := range sc.slc {
-		ret = Apply2(fn, ret, value)
+		ret = step(ret, value)
 		if IsReduced(ret) {
 			return ret
 		}

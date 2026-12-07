@@ -63,8 +63,9 @@ func (s *mappedSeq) realize() {
 				continue
 			}
 			values := make([]any, input.Count())
+			fn := mappingFn1(s.fn)
 			for i := range values {
-				values[i] = Apply1(s.fn, input.Nth(i))
+				values[i] = fn(input.Nth(i))
 			}
 			s.value = NewChunkedCons(NewSliceChunk(values),
 				NewLazyMappedSeq(s.fn, chunked.ChunkedMore()))

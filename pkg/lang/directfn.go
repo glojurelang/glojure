@@ -53,3 +53,20 @@ func DirectFn4(fn any) (FnFunc4, bool) {
 	}
 	return nil, false
 }
+
+// reducingFn2 resolves fn once for a loop that calls it with two
+// arguments on every step, so the loop skips the dispatch in Apply2.
+func reducingFn2(fn any) FnFunc2 {
+	if direct, ok := DirectFn2(fn); ok {
+		return direct
+	}
+	return func(a0, a1 any) any { return Apply2(fn, a0, a1) }
+}
+
+// mappingFn1 is reducingFn2 for one-argument calls.
+func mappingFn1(fn any) FnFunc1 {
+	if direct, ok := DirectFn1(fn); ok {
+		return direct
+	}
+	return func(a0 any) any { return Apply1(fn, a0) }
+}

@@ -208,8 +208,9 @@ func (r *LongRange) Reduce(f IFn) any {
 		return ret
 	}
 	var ret any = r.start
+	step := reducingFn2(f)
 	for i := r.start + r.step; i < r.end; i += r.step {
-		ret = Apply2(f, ret, i)
+		ret = step(ret, i)
 		if IsReduced(ret) {
 			return ret.(IDeref).Deref()
 		}
@@ -227,8 +228,9 @@ func (r *LongRange) ReduceInit(f IFn, init any) any {
 		}
 	}
 	var ret any = init
+	step := reducingFn2(f)
 	for i := r.start; i < r.end; i += r.step {
-		ret = Apply2(f, ret, i)
+		ret = step(ret, i)
 		if IsReduced(ret) {
 			return ret.(IDeref).Deref()
 		}
