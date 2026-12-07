@@ -489,6 +489,9 @@ func (e *float64AOTEmitter) emitHostCall(
 	case "equiv":
 		return "(" + args[0] + " == " + args[1] + ")"
 	}
+	if operator, ok := aotBitOperator(name); ok {
+		return "(" + args[0] + " " + operator + " " + args[1] + ")"
+	}
 	panic("unsupported float64 AOT host call")
 }
 
@@ -505,6 +508,9 @@ func (e *float64AOTEmitter) emitInvoke(
 		types[i] = analyzer.exprType(arg, localTypes)
 	}
 	vr := invoke.Fn.Sub.(*ast.VarNode).Var
+	if isAOTCoreMod(vr) {
+		return "lang.ModInt64(" + args[0] + ", " + args[1] + ")"
+	}
 	if vr.String() == "#'clojure.core/=" {
 		if types[0] != types[1] {
 			if types[0] == int64AOTPrimitive {

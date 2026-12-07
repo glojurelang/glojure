@@ -508,6 +508,9 @@ func (e *int64AOTEmitter) emitHostCall(
 	case "equiv":
 		return "(" + args[0] + " == " + args[1] + ")"
 	}
+	if operator, ok := aotBitOperator(name); ok {
+		return "(" + args[0] + " " + operator + " " + args[1] + ")"
+	}
 	panic("unsupported int64 AOT host call")
 }
 
@@ -522,6 +525,9 @@ func (e *int64AOTEmitter) emitInvoke(
 	vr := invoke.Fn.Sub.(*ast.VarNode).Var
 	if vr.String() == "#'clojure.core/=" {
 		return "(" + args[0] + " == " + args[1] + ")"
+	}
+	if isAOTCoreMod(vr) {
+		return "lang.ModInt64(" + args[0] + ", " + args[1] + ")"
 	}
 	helper := e.helper
 	if vr != e.analysis.target.vr {

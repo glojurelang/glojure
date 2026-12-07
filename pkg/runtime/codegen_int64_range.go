@@ -192,6 +192,11 @@ func (a *int64AOTRangeAnalyzer) expr(
 		return a.hostCall(node.Sub.(*ast.HostCallNode), locals)
 	case ast.OpInvoke:
 		invoke := node.Sub.(*ast.InvokeNode)
+		if invoke.Fn.Op == ast.OpVar && len(invoke.Args) == 2 &&
+			isAOTCoreMod(invoke.Fn.Sub.(*ast.VarNode).Var) {
+			a.expr(invoke.Args[0], locals)
+			return int64AOTModRange(a.expr(invoke.Args[1], locals))
+		}
 		inside := true
 		for _, arg := range invoke.Args {
 			if !int32AOTInterval().contains(a.expr(arg, locals)) {
@@ -246,6 +251,8 @@ func (a *int64AOTRangeAnalyzer) hostCall(
 		result, safe = int64AOTBinaryRange("mul", args[0], args[1])
 	case len(args) == 2 && name == "quotient":
 		result, safe = int64AOTQuotientRange(args[0], args[1])
+	case len(args) == 2 && (name == "and" || name == "or" || name == "xor"):
+		result = int64AOTBitRange(args[0], args[1])
 	}
 	if safe && (name == "inc" || name == "dec" || name == "minus" ||
 		name == "add" || name == "multiply") {
@@ -276,6 +283,39 @@ func int64AOTBinaryRange(
 		}
 	}
 	return int64AOTRangeFromBig(values...)
+}
+
+// int64AOTBitRange bounds a bitwise and, or, or xor of two ranges by
+// the narrowest two's complement width that holds both.
+func int64AOTBitRange(left, right int64AOTInterval) int64AOTInterval {
+	if !left.known || !right.known {
+		return int64AOTInterval{}
+	}
+	for width := uint(0); width < 63; width++ {
+		low, high := -(int64(1) << width), int64(1)<<width-1
+		if left.min >= low && left.max <= high &&
+			right.min >= low && right.max <= high {
+			if left.min >= 0 && right.min >= 0 {
+				low = 0
+			}
+			return int64AOTInterval{min: low, max: high, known: true}
+		}
+	}
+	return int64AOTInterval{}
+}
+
+// int64AOTModRange bounds (mod x divisor), whose result has the sign of
+// the divisor and a smaller magnitude.
+func int64AOTModRange(divisor int64AOTInterval) int64AOTInterval {
+	switch {
+	case !divisor.known:
+		return int64AOTInterval{}
+	case divisor.min > 0:
+		return int64AOTInterval{min: 0, max: divisor.max - 1, known: true}
+	case divisor.max < 0:
+		return int64AOTInterval{min: divisor.min + 1, max: 0, known: true}
+	}
+	return int64AOTInterval{}
 }
 
 func int64AOTQuotientRange(

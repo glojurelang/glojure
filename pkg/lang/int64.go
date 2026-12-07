@@ -49,3 +49,16 @@ func CheckedNegateInt64(value int64) int64 {
 	}
 	return -value
 }
+
+// ModInt64 implements Clojure's mod on fixed-width integers: the
+// remainder truncated toward negative infinity.
+func ModInt64(num, div int64) int64 {
+	if div == 0 {
+		panic(NewArithmeticError("divide by zero"))
+	}
+	m := num % div
+	if m != 0 && (m < 0) != (div < 0) {
+		m += div
+	}
+	return m
+}

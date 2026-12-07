@@ -208,7 +208,7 @@ func (a *primitiveAOTAnalyzer) hostCallType(
 		if left == float64AOTPrimitive || right == float64AOTPrimitive {
 			return float64AOTPrimitive
 		}
-	case "quotient", "remainder":
+	case "quotient", "remainder", "and", "or", "xor", "andnot":
 		if left == int64AOTPrimitive && right == int64AOTPrimitive {
 			return int64AOTPrimitive
 		}
@@ -243,6 +243,13 @@ func (a *primitiveAOTAnalyzer) invokeType(
 			return result
 		}
 	}
+	if isAOTCoreMod(vr) && len(invoke.Args) == 2 {
+		if a.exprType(invoke.Args[0], locals) == int64AOTPrimitive &&
+			a.exprType(invoke.Args[1], locals) == int64AOTPrimitive {
+			return int64AOTPrimitive
+		}
+		return invalidAOTPrimitive
+	}
 	if vr.String() == "#'clojure.core/=" && len(invoke.Args) == 2 {
 		left := a.exprType(invoke.Args[0], locals)
 		right := a.exprType(invoke.Args[1], locals)
@@ -251,6 +258,28 @@ func (a *primitiveAOTAnalyzer) invokeType(
 		}
 	}
 	return invalidAOTPrimitive
+}
+
+// isAOTCoreMod reports whether vr is clojure.core/mod, which typed code
+// computes on int64 values without a call.
+func isAOTCoreMod(vr *lang.Var) bool {
+	return vr.String() == "#'clojure.core/mod"
+}
+
+// aotBitOperator returns the Go operator of a lower-cased Numbers bit
+// method.
+func aotBitOperator(name string) (string, bool) {
+	switch name {
+	case "and":
+		return "&", true
+	case "or":
+		return "|", true
+	case "xor":
+		return "^", true
+	case "andnot":
+		return "&^", true
+	}
+	return "", false
 }
 
 // ownParams returns the parameter types of the function being analyzed.
