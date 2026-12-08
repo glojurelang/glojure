@@ -1503,7 +1503,6 @@ func LoadNS() {
 	sym__STAR_data_DASH_readers_STAR_ := lang.NewSymbolUnchecked("*data-readers*")
 	sym__STAR_default_DASH_data_DASH_reader_DASH_fn_STAR_ := lang.NewSymbolUnchecked("*default-data-reader-fn*")
 	sym__STAR_e := lang.NewSymbolUnchecked("*e")
-	sym__STAR_err_STAR_ := lang.NewSymbolUnchecked("*err*")
 	sym__STAR_file_STAR_ := lang.NewSymbolUnchecked("*file*")
 	sym__STAR_flush_DASH_on_DASH_newline_STAR_ := lang.NewSymbolUnchecked("*flush-on-newline*")
 	sym__STAR_glojure_DASH_version_STAR_ := lang.NewSymbolUnchecked("*glojure-version*")
@@ -2876,8 +2875,6 @@ func LoadNS() {
 	var_clojure_DOT_core__STAR_default_DASH_data_DASH_reader_DASH_fn_STAR_ := lang.InternVarName(sym_clojure_DOT_core, sym__STAR_default_DASH_data_DASH_reader_DASH_fn_STAR_)
 	// var clojure.core/*e
 	var_clojure_DOT_core__STAR_e := lang.InternVarName(sym_clojure_DOT_core, sym__STAR_e)
-	// var clojure.core/*err*
-	var_clojure_DOT_core__STAR_err_STAR_ := lang.InternVarName(sym_clojure_DOT_core, sym__STAR_err_STAR_)
 	// var clojure.core/*file*
 	var_clojure_DOT_core__STAR_file_STAR_ := lang.InternVarName(sym_clojure_DOT_core, sym__STAR_file_STAR_)
 	// var clojure.core/*flush-on-newline*
@@ -5287,14 +5284,6 @@ func LoadNS() {
 			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6138), kw_column, int(6), kw_end_DASH_line, int(6141), kw_end_DASH_column, int(3), kw_doc, "bound in a repl thread to the most recent exception caught by the repl", kw_added, "1.0", kw_dynamic, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__STAR_e)
 		}, false)
 		var_clojure_DOT_core__STAR_e.SetDynamic()
-	}
-	// *err*
-	{
-		tmp0 := sym__STAR_err_STAR_
-		var_clojure_DOT_core__STAR_err_STAR_ = ns.InternWithValue(tmp0, nil, true)
-		var_clojure_DOT_core__STAR_err_STAR_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__STAR_err_STAR_, kw_added, "1.0", kw_doc, "A java.io.Writer object representing standard error for print operations.\n\n  Defaults to System/err, wrapped in a PrintWriter")
-		}, false)
 	}
 	// *file*
 	{

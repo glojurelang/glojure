@@ -65,7 +65,6 @@ func newEnvironment(ctx context.Context, stdout, stderr io.Writer) *environment 
 		"compile-path",
 		"unchecked-math",
 		"compiler-options",
-		"err",
 		"flush-on-newline",
 		"print-meta",
 		"print-dup",

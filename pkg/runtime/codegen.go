@@ -187,6 +187,7 @@ var (
 		// initialized by the runtime
 		"#'clojure.core/*in*":            true,
 		"#'clojure.core/*out*":           true,
+		"#'clojure.core/*err*":           true,
 		"#'clojure.core/*compile-files*": true,
 		"#'clojure.core/load-file":       true,
 		"#'clojure.core/add-load-path":   true,
