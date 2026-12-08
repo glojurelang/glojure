@@ -922,35 +922,57 @@ func (g *Generator) generateValue(value any) string {
 
 		if rv.IsValid() && rv.Kind() == reflect.Func {
 			if fn := goruntime.FuncForPC(rv.Pointer()); fn != nil {
-				const langPrefix = "github.com/glojurelang/glojure/pkg/lang."
-				if name := strings.TrimPrefix(fn.Name(), langPrefix); name != fn.Name() && token.IsIdentifier(name) {
-					return "lang." + name
-				}
-				if name := strings.TrimPrefix(fn.Name(), "math."); name != fn.Name() && token.IsIdentifier(name) {
-					return g.addImportWithAlias("math") + "." + name
-				}
-				if pkgName, name, ok := strings.Cut(fn.Name(), "."); ok &&
-					token.IsIdentifier(name) &&
-					map[string]bool{
-						"errors":  true,
-						"fmt":     true,
-						"sort":    true,
-						"strings": true,
-					}[pkgName] {
-					return g.addImportWithAlias(pkgName) + "." + name
-				}
-				if dot := strings.LastIndexByte(fn.Name(), '.'); dot > 0 {
-					pkgPath, name := fn.Name()[:dot], fn.Name()[dot+1:]
-					pkgBase := pkgPath[strings.LastIndexByte(pkgPath, '/')+1:]
-					if !strings.ContainsRune(pkgBase, '.') && token.IsIdentifier(name) {
-						return g.addImportWithAlias(pkgPath) + "." + name
-					}
+				if name, ok := g.generateGoFuncName(fn.Name()); ok {
+					return name
 				}
 				panic(fmt.Sprintf("unsupported function value %T (%s)", v, fn.Name()))
 			}
 		}
 		panic(fmt.Sprintf("unsupported value type %T: %v", v, v))
 	}
+}
+
+// generateGoFuncName returns the Go expression that names a package level
+// function, given its full runtime name. A closure has no such name.
+func (g *Generator) generateGoFuncName(fullName string) (string, bool) {
+	const langPrefix = "github.com/glojurelang/glojure/pkg/lang."
+	if name := strings.TrimPrefix(fullName, langPrefix); name != fullName && token.IsIdentifier(name) {
+		return "lang." + name, true
+	}
+	if name := strings.TrimPrefix(fullName, "math."); name != fullName && token.IsIdentifier(name) {
+		return g.addImportWithAlias("math") + "." + name, true
+	}
+	if pkgName, name, ok := strings.Cut(fullName, "."); ok &&
+		token.IsIdentifier(name) &&
+		map[string]bool{
+			"errors":  true,
+			"fmt":     true,
+			"sort":    true,
+			"strings": true,
+		}[pkgName] {
+		return g.addImportWithAlias(pkgName) + "." + name, true
+	}
+	if dot := strings.LastIndexByte(fullName, '.'); dot > 0 {
+		pkgPath, name := fullName[:dot], fullName[dot+1:]
+		pkgBase := pkgPath[strings.LastIndexByte(pkgPath, '/')+1:]
+		if !strings.ContainsRune(pkgBase, '.') && token.IsIdentifier(name) {
+			return g.addImportWithAlias(pkgPath) + "." + name, true
+		}
+	}
+	return "", false
+}
+
+// isNamedGoFunc reports whether generateValue can name a function value.
+func (g *Generator) isNamedGoFunc(v any) bool {
+	if _, ok := getWellKnownFunctionName(v); ok {
+		return true
+	}
+	fn := goruntime.FuncForPC(reflect.ValueOf(v).Pointer())
+	if fn == nil {
+		return false
+	}
+	_, ok := g.generateGoFuncName(fn.Name())
+	return ok
 }
 
 // generateNamedScalarValue emits constants whose Go type has a name, such as
@@ -2123,6 +2145,9 @@ func (g *Generator) generateInvokeDefault(invokeNode *ast.InvokeNode) string {
 					break
 				}
 			}
+			// A closure, such as a registered host wrapper, has no name to
+			// call directly and takes the general path below.
+			directCall = directCall && g.isNamedGoFunc(value)
 			if directCall {
 				fnExpr = g.generateValue(value)
 			}
