@@ -13,6 +13,7 @@ import (
 	// bootstrap the runtime
 	_ "github.com/glojurelang/glojure/pkg/glj"
 
+	"github.com/glojurelang/glojure/pkg/javacompat/shutdown"
 	"github.com/glojurelang/glojure/pkg/lang"
 	"github.com/glojurelang/glojure/pkg/reader"
 	"github.com/glojurelang/glojure/pkg/runtime"
@@ -97,6 +98,8 @@ func usesProjectDeps(args []string) bool {
 }
 
 func runScript(input io.Reader, args []string) {
+	// A script that ends normally runs its shutdown hooks, as the JVM does.
+	defer shutdown.RunHooks()
 	env := lang.GlobalEnv
 
 	core := lang.FindNamespace(lang.NewSymbol("clojure.core"))
@@ -229,6 +232,8 @@ func Main(args []string) {
 		if len(args) < 2 {
 			log.Fatal("glj: -e requires an expression")
 		}
+		// An expression that ends normally runs its shutdown hooks too.
+		defer shutdown.RunHooks()
 		expr := args[1]
 		env := lang.GlobalEnv
 

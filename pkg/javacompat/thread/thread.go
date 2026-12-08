@@ -1,8 +1,9 @@
 // Package thread exposes JVM-faithful java.lang.Thread equivalents for code
-// running on glojure. Only the static methods whose semantics map cleanly
-// onto Go's runtime are registered here; instance methods (start, join,
-// interrupt, ...) would require a synthetic per-goroutine identity layer
-// and are out of scope for now.
+// running on glojure. The static methods whose semantics map cleanly onto
+// Go's runtime are registered here, plus the (Thread. runnable) constructor
+// and .run, which the java.lang.Runtime shutdown hooks need. Instance methods
+// that need a goroutine identity (start, join, interrupt, ...) are out of
+// scope for now.
 package thread
 
 import (
@@ -16,13 +17,39 @@ import (
 
 const pkg = "github.com/glojurelang/glojure/pkg/javacompat/thread"
 
-// Thread is a lightweight hosted representation of the current goroutine.
-// Go does not expose a stable goroutine identity or JVM-shaped frames, but a
-// concrete value with an empty stack preserves portable feature-detection and
-// non-REPL control flow.
-type Thread struct{}
+// Thread is a lightweight hosted representation of a thread: the current
+// goroutine for Thread/currentThread, or a runnable for (Thread. f). Go does
+// not expose a stable goroutine identity or JVM-shaped frames, but a concrete
+// value with an empty stack preserves portable feature-detection and non-REPL
+// control flow.
+type Thread struct {
+	runnable any
+	name     string
+}
 
-func CurrentThread() any { return &Thread{} }
+func CurrentThread() any { return &Thread{name: "main"} }
+
+// NewThread mirrors the (Runnable) and (Runnable, String) constructors. The
+// runnable is a Clojure IFn or a Go function of no arguments.
+func NewThread(args ...any) *Thread {
+	switch len(args) {
+	case 1:
+		return &Thread{runnable: args[0]}
+	case 2:
+		return &Thread{runnable: args[0], name: fmt.Sprint(args[1])}
+	}
+	panic(fmt.Sprintf("Thread.: wrong number of args (%d)", len(args)))
+}
+
+// Run mirrors Thread.run: call the runnable on the current goroutine.
+func (thread *Thread) Run() {
+	if thread.runnable != nil {
+		lang.Apply(thread.runnable, nil)
+	}
+}
+
+// GetName mirrors Thread.getName.
+func (thread *Thread) GetName() string { return thread.name }
 
 func (thread *Thread) GetStackTrace() []any { return []any{} }
 
@@ -48,6 +75,8 @@ func register(jvmName, goName string, v any) {
 }
 
 func init() {
+	lang.RegisterHostConstructor("java.lang.Thread",
+		lang.FnFunc(func(args ...any) any { return NewThread(args...) }))
 	register("sleep", "Sleep", lang.FnFunc(func(args ...any) any { return Sleep(args...) }))
 	register("currentThread", "CurrentThread", lang.FnFunc0(CurrentThread))
 }

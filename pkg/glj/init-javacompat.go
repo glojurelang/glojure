@@ -16,6 +16,8 @@ import (
 	_ "github.com/glojurelang/glojure/pkg/javacompat/mapentry"
 	_ "github.com/glojurelang/glojure/pkg/javacompat/math"
 	_ "github.com/glojurelang/glojure/pkg/javacompat/regex"
+	_ "github.com/glojurelang/glojure/pkg/javacompat/shutdown"
+	_ "github.com/glojurelang/glojure/pkg/javacompat/signal"
 	_ "github.com/glojurelang/glojure/pkg/javacompat/streams"
 	_ "github.com/glojurelang/glojure/pkg/javacompat/string"
 	_ "github.com/glojurelang/glojure/pkg/javacompat/stringbuilder"

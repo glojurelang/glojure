@@ -17,6 +17,7 @@ import (
 	"reflect"
 
 	jsys "github.com/gloathub/gojava/system"
+	"github.com/glojurelang/glojure/pkg/javacompat/shutdown"
 	"github.com/glojurelang/glojure/pkg/lang"
 	"github.com/glojurelang/glojure/pkg/pkgmap"
 )
@@ -116,7 +117,10 @@ func ClearProperty(name any) any {
 	return old
 }
 
+// Exit runs the registered shutdown hooks, then terminates, as
+// System.exit does.
 func Exit(code any) {
+	shutdown.RunHooks()
 	jsys.Exit(toInt32(code))
 }
 

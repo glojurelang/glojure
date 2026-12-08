@@ -17,3 +17,22 @@ func TestCurrentThreadCompatibility(t *testing.T) {
 		t.Fatalf("stack trace length = %d, want 0", got)
 	}
 }
+
+func TestThreadConstructorAndRun(t *testing.T) {
+	class, ok := pkgmap.Get("java.lang.Thread")
+	if !ok {
+		t.Fatal("java.lang.Thread is not a host class")
+	}
+	ran := false
+	thread := lang.NewHostInstance(class, lang.FnFunc(func(args ...any) any {
+		ran = true
+		return nil
+	}), "worker").(*Thread)
+	if thread.GetName() != "worker" {
+		t.Fatalf("GetName = %q, want worker", thread.GetName())
+	}
+	thread.Run()
+	if !ran {
+		t.Fatal("Run did not call the runnable")
+	}
+}
