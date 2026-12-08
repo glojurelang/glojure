@@ -324,6 +324,10 @@ BENCH-USER ?= $(USER)
 # The data sets: a worktree of the branch benchmarks/<user>/<machine>.
 BENCH-STORE := benchmarks
 BENCH-CMD := go run ./$(BENCH-DIR)
+# Measuring commands pause the LocalSearch file indexer of GNOME while
+# they run, where it is installed. The builds give it a lot to index.
+BENCH-QUIET := \
+  $(if $(shell command -v localsearch),localsearch inhibit)
 PUBLISH-REMOTE ?= origin
 BENCH-SITE-DIR := doc/benchmark
 BENCH-SITE-REPO ?= glojurelang/glojure
@@ -353,17 +357,17 @@ bench-build: $(GO) $(GLJ-CMD) $(BENCH-GLOAT-DEP) | $(BENCH-STORE)
 # Measure what c names and store the data set: c=current (the worktree),
 # c=HEAD, c=<tag> or c=<commit>.
 bench-data: bench-commit $(GLJ-CMD) $(BENCH-GLOAT-DEP) | $(BENCH-STORE)
-	$(BENCH-CMD) data $(BENCH-ARGS)
+	$(BENCH-QUIET) $(BENCH-CMD) data $(BENCH-ARGS)
 
 # Measure two commits together, round by round, and store both data
 # sets: make bench-compare old=v0.7.25 new=current
 bench-compare: $(GO) $(GLJ-CMD) $(BENCH-GLOAT-DEP) | $(BENCH-STORE)
-	$(BENCH-CMD) compare $(BENCH-ARGS)
+	$(BENCH-QUIET) $(BENCH-CMD) compare $(BENCH-ARGS)
 
 # Measure every GraalVM level once. The page compares a data set that
 # lacks -O1 and -O2 with these times, scaled by its own -O3 times.
 bench-graalvm: $(GO) $(BENCH-GLOAT-DEP) | $(BENCH-STORE)
-	$(BENCH-CMD) graalvm $(BENCH-ARGS)
+	$(BENCH-QUIET) $(BENCH-CMD) graalvm $(BENCH-ARGS)
 
 # Stop before anything is built when c is missing or not a commit.
 bench-commit: $(GO) $(BENCH-GLOAT-DEP)
