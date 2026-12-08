@@ -150,9 +150,10 @@ func glojureState(dir string) (commit string, dirty bool, state string) {
 func (tc *Toolchain) key(v Variant, source string) string {
 	if v.Engine == "graalvm" {
 		// GraalVM binaries do not depend on Glojure, so they survive
-		// Glojure commits and are built once.
+		// Glojure commits and are built once. Gloat only drives the
+		// build: its templates decide the binary, its version does not.
 		return hashOf("graalvm", v.Level, source, tc.GraalVM,
-			tc.GloatVersion, tc.graalTemplate)
+			tc.graalTemplate)
 	}
 	return hashOf("glj", source, tc.GlojureCommit, tc.glojureState,
 		tc.GloatVersion, tc.GloatCommit)
