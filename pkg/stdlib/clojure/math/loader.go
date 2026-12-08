@@ -230,6 +230,7 @@ func LoadNS() {
 	kw_inline := lang.NewKeyword("inline")
 	kw_inline_DASH_arities := lang.NewKeyword("inline-arities")
 	kw_line := lang.NewKeyword("line")
+	kw_name := lang.NewKeyword("name")
 	kw_ns := lang.NewKeyword("ns")
 	kw_tag := lang.NewKeyword("tag")
 	// var clojure.core/concat
@@ -585,7 +586,7 @@ func LoadNS() {
 		tmp0 := sym_E
 		var_clojure_DOT_math_E = ns.InternWithValue(tmp0, float64(2.718281828459045), true)
 		var_clojure_DOT_math_E.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(25), kw_column, int(3), kw_end_DASH_line, int(30), kw_end_DASH_column, int(3), kw_doc, "Constant for e, the base for natural logarithms.\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#E", kw_added, "1.11", kw_const, true, kw_tag, sym_double, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(25), kw_column, int(3), kw_end_DASH_line, int(30), kw_end_DASH_column, int(3), kw_doc, "Constant for e, the base for natural logarithms.\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#E", kw_added, "1.11", kw_const, true, kw_tag, sym_double, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math), kw_name, sym_E)
 		}, false)
 	}
 	// IEEE-remainder
@@ -628,7 +629,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(68), kw_column, int(7), kw_end_DASH_line, int(68), kw_end_DASH_column, int(20), kw_arglists, lang.NewList(lang.NewVector(sym_dividend, sym_divisor)), kw_doc, "Returns the remainder per IEEE 754 such that\n    remainder = dividend - divisor * n\n  where n is the integer closest to the exact value of dividend / divisor.\n  If two integers are equally close, then n is the even one.\n  If the remainder is zero, sign will match dividend.\n  If dividend or divisor is ##NaN, or dividend is ##Inf or ##-Inf, or divisor is zero => ##NaN\n  If dividend is finite and divisor is infinite => dividend\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#IEEEremainder-double-double-", kw_inline_DASH_arities, lang.NewSet(int64(2)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(68), kw_column, int(7), kw_end_DASH_line, int(68), kw_end_DASH_column, int(20), kw_arglists, lang.NewList(lang.NewVector(sym_dividend, sym_divisor)), kw_doc, "Returns the remainder per IEEE 754 such that\n    remainder = dividend - divisor * n\n  where n is the integer closest to the exact value of dividend / divisor.\n  If two integers are equally close, then n is the even one.\n  If the remainder is zero, sign will match dividend.\n  If dividend or divisor is ##NaN, or dividend is ##Inf or ##-Inf, or divisor is zero => ##NaN\n  If dividend is finite and divisor is infinite => dividend\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#IEEEremainder-double-double-", kw_inline_DASH_arities, lang.NewSet(int64(2)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math), kw_name, sym_IEEE_DASH_remainder)
 		}, false)
 	}
 	// PI
@@ -636,7 +637,7 @@ func LoadNS() {
 		tmp0 := sym_PI
 		var_clojure_DOT_math_PI = ns.InternWithValue(tmp0, float64(3.141592653589793), true)
 		var_clojure_DOT_math_PI.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(34), kw_column, int(3), kw_end_DASH_line, int(39), kw_end_DASH_column, int(4), kw_doc, "Constant for pi, the ratio of the circumference of a circle to its diameter.\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#PI", kw_added, "1.11", kw_const, true, kw_tag, sym_double, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(34), kw_column, int(3), kw_end_DASH_line, int(39), kw_end_DASH_column, int(4), kw_doc, "Constant for pi, the ratio of the circumference of a circle to its diameter.\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#PI", kw_added, "1.11", kw_const, true, kw_tag, sym_double, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math), kw_name, sym_PI)
 		}, false)
 	}
 	// acos
@@ -671,7 +672,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(50), kw_column, int(7), kw_end_DASH_line, int(50), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "Returns the arc cosine of a, in the range 0.0 to pi.\n  If a is ##NaN or |a|>1 => ##NaN\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#acos-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(50), kw_column, int(7), kw_end_DASH_line, int(50), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "Returns the arc cosine of a, in the range 0.0 to pi.\n  If a is ##NaN or |a|>1 => ##NaN\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#acos-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math), kw_name, sym_acos)
 		}, false)
 	}
 	// add-exact
@@ -714,7 +715,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(92), kw_column, int(7), kw_end_DASH_line, int(92), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_y)), kw_doc, "Returns the sum of x and y, throws ArithmeticException on overflow.\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#addExact-long-long-", kw_inline_DASH_arities, lang.NewSet(int64(2)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(92), kw_column, int(7), kw_end_DASH_line, int(92), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_y)), kw_doc, "Returns the sum of x and y, throws ArithmeticException on overflow.\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#addExact-long-long-", kw_inline_DASH_arities, lang.NewSet(int64(2)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math), kw_name, sym_add_DASH_exact)
 		}, false)
 	}
 	// asin
@@ -749,7 +750,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(48), kw_column, int(7), kw_end_DASH_line, int(48), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "Returns the arc sine of an angle, in the range -pi/2 to pi/2.\n  If a is ##NaN or |a|>1 => ##NaN\n  If a is zero => zero with the same sign as a\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#asin-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(48), kw_column, int(7), kw_end_DASH_line, int(48), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "Returns the arc sine of an angle, in the range -pi/2 to pi/2.\n  If a is ##NaN or |a|>1 => ##NaN\n  If a is zero => zero with the same sign as a\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#asin-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math), kw_name, sym_asin)
 		}, false)
 	}
 	// atan
@@ -784,7 +785,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(52), kw_column, int(7), kw_end_DASH_line, int(52), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "Returns the arc tangent of a, in the range of -pi/2 to pi/2.\n  If a is ##NaN => ##NaN\n  If a is zero => zero with the same sign as a\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#atan-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(52), kw_column, int(7), kw_end_DASH_line, int(52), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "Returns the arc tangent of a, in the range of -pi/2 to pi/2.\n  If a is ##NaN => ##NaN\n  If a is zero => zero with the same sign as a\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#atan-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math), kw_name, sym_atan)
 		}, false)
 	}
 	// atan2
@@ -827,7 +828,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(76), kw_column, int(7), kw_end_DASH_line, int(76), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_y, sym_x)), kw_doc, "Returns the angle theta from the conversion of rectangular coordinates (x, y) to polar coordinates (r, theta).\n  Computes the phase theta by computing an arc tangent of y/x in the range of -pi to pi.\n  For more details on special cases, see:\n  https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#atan2-double-double-", kw_inline_DASH_arities, lang.NewSet(int64(2)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(76), kw_column, int(7), kw_end_DASH_line, int(76), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_y, sym_x)), kw_doc, "Returns the angle theta from the conversion of rectangular coordinates (x, y) to polar coordinates (r, theta).\n  Computes the phase theta by computing an arc tangent of y/x in the range of -pi to pi.\n  For more details on special cases, see:\n  https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#atan2-double-double-", kw_inline_DASH_arities, lang.NewSet(int64(2)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math), kw_name, sym_atan2)
 		}, false)
 	}
 	// cbrt
@@ -862,7 +863,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(66), kw_column, int(7), kw_end_DASH_line, int(66), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "Returns the cube root of a.\n  If a is ##NaN => ##NaN\n  If a is ##Inf or ##-Inf => a\n  If a is zero => zero with sign matching a\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#cbrt-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(66), kw_column, int(7), kw_end_DASH_line, int(66), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "Returns the cube root of a.\n  If a is ##NaN => ##NaN\n  If a is ##Inf or ##-Inf => a\n  If a is zero => zero with sign matching a\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#cbrt-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math), kw_name, sym_cbrt)
 		}, false)
 	}
 	// ceil
@@ -897,7 +898,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(70), kw_column, int(7), kw_end_DASH_line, int(70), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "Returns the smallest double greater than or equal to a, and equal to a\n  mathematical integer.\n  If a is ##NaN or ##Inf or ##-Inf or already equal to an integer => a\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#ceil-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(70), kw_column, int(7), kw_end_DASH_line, int(70), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "Returns the smallest double greater than or equal to a, and equal to a\n  mathematical integer.\n  If a is ##NaN or ##Inf or ##-Inf or already equal to an integer => a\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#ceil-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math), kw_name, sym_ceil)
 		}, false)
 	}
 	// copy-sign
@@ -940,7 +941,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(124), kw_column, int(7), kw_end_DASH_line, int(124), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_magnitude, sym_sign)), kw_doc, "Returns a double with the magnitude of the first argument and the sign of\n  the second.\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#copySign-double-double-", kw_inline_DASH_arities, lang.NewSet(int64(2)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(124), kw_column, int(7), kw_end_DASH_line, int(124), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_magnitude, sym_sign)), kw_doc, "Returns a double with the magnitude of the first argument and the sign of\n  the second.\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#copySign-double-double-", kw_inline_DASH_arities, lang.NewSet(int64(2)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math), kw_name, sym_copy_DASH_sign)
 		}, false)
 	}
 	// cos
@@ -975,7 +976,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(44), kw_column, int(7), kw_end_DASH_line, int(44), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "Returns the cosine of an angle.\n  If a is ##NaN, ##-Inf, ##Inf => ##NaN\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#cos-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(44), kw_column, int(7), kw_end_DASH_line, int(44), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "Returns the cosine of an angle.\n  If a is ##NaN, ##-Inf, ##Inf => ##NaN\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#cos-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math), kw_name, sym_cos)
 		}, false)
 	}
 	// cosh
@@ -1010,7 +1011,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(114), kw_column, int(7), kw_end_DASH_line, int(114), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns the hyperbolic cosine of x, (e^x + e^-x)/2.\n  If x is ##NaN => ##NaN\n  If x is ##Inf or ##-Inf => ##Inf\n  If x is zero => 1.0\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#cosh-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(114), kw_column, int(7), kw_end_DASH_line, int(114), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns the hyperbolic cosine of x, (e^x + e^-x)/2.\n  If x is ##NaN => ##NaN\n  If x is ##Inf or ##-Inf => ##Inf\n  If x is zero => 1.0\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#cosh-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math), kw_name, sym_cosh)
 		}, false)
 	}
 	// decrement-exact
@@ -1045,7 +1046,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(100), kw_column, int(7), kw_end_DASH_line, int(100), kw_end_DASH_column, int(21), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "Returns a decremented by 1, throws ArithmeticException on overflow.\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#decrementExact-long-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(100), kw_column, int(7), kw_end_DASH_line, int(100), kw_end_DASH_column, int(21), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "Returns a decremented by 1, throws ArithmeticException on overflow.\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#decrementExact-long-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math), kw_name, sym_decrement_DASH_exact)
 		}, false)
 	}
 	// exp
@@ -1080,7 +1081,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(58), kw_column, int(7), kw_end_DASH_line, int(58), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "Returns Euler's number e raised to the power of a.\n  If a is ##NaN => ##NaN\n  If a is ##Inf => ##Inf\n  If a is ##-Inf => +0.0\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#exp-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(58), kw_column, int(7), kw_end_DASH_line, int(58), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "Returns Euler's number e raised to the power of a.\n  If a is ##NaN => ##NaN\n  If a is ##Inf => ##Inf\n  If a is ##-Inf => +0.0\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#exp-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math), kw_name, sym_exp)
 		}, false)
 	}
 	// expm1
@@ -1115,7 +1116,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(120), kw_column, int(7), kw_end_DASH_line, int(120), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns e^x - 1. Near 0, expm1(x)+1 is more accurate to e^x than exp(x).\n  If x is ##NaN => ##NaN\n  If x is ##Inf => #Inf\n  If x is ##-Inf => -1.0\n  If x is zero => x\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#expm1-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(120), kw_column, int(7), kw_end_DASH_line, int(120), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns e^x - 1. Near 0, expm1(x)+1 is more accurate to e^x than exp(x).\n  If x is ##NaN => ##NaN\n  If x is ##Inf => #Inf\n  If x is ##-Inf => -1.0\n  If x is zero => x\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#expm1-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math), kw_name, sym_expm1)
 		}, false)
 	}
 	// floor
@@ -1150,7 +1151,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(72), kw_column, int(7), kw_end_DASH_line, int(72), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "Returns the largest double less than or equal to a, and equal to a\n  mathematical integer.\n  If a is ##NaN or ##Inf or ##-Inf or already equal to an integer => a\n  If a is less than zero but greater than -1.0 => -0.0\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#floor-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(72), kw_column, int(7), kw_end_DASH_line, int(72), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "Returns the largest double less than or equal to a, and equal to a\n  mathematical integer.\n  If a is ##NaN or ##Inf or ##-Inf or already equal to an integer => a\n  If a is less than zero but greater than -1.0 => -0.0\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#floor-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math), kw_name, sym_floor)
 		}, false)
 	}
 	// floor-div
@@ -1193,7 +1194,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(104), kw_column, int(7), kw_end_DASH_line, int(104), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_y)), kw_doc, "Integer division that rounds to negative infinity (as opposed to zero).\n  The special case (floorDiv Long/MIN_VALUE -1) overflows and returns Long/MIN_VALUE.\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#floorDiv-long-long-", kw_inline_DASH_arities, lang.NewSet(int64(2)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(104), kw_column, int(7), kw_end_DASH_line, int(104), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_y)), kw_doc, "Integer division that rounds to negative infinity (as opposed to zero).\n  The special case (floorDiv Long/MIN_VALUE -1) overflows and returns Long/MIN_VALUE.\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#floorDiv-long-long-", kw_inline_DASH_arities, lang.NewSet(int64(2)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math), kw_name, sym_floor_DASH_div)
 		}, false)
 	}
 	// floor-mod
@@ -1236,7 +1237,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(106), kw_column, int(7), kw_end_DASH_line, int(106), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_y)), kw_doc, "Integer modulus x - (floorDiv(x, y) * y). Sign matches y and is in the\n  range -|y| < r < |y|.\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#floorMod-long-long-", kw_inline_DASH_arities, lang.NewSet(int64(2)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(106), kw_column, int(7), kw_end_DASH_line, int(106), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_y)), kw_doc, "Integer modulus x - (floorDiv(x, y) * y). Sign matches y and is in the\n  range -|y| < r < |y|.\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#floorMod-long-long-", kw_inline_DASH_arities, lang.NewSet(int64(2)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math), kw_name, sym_floor_DASH_mod)
 		}, false)
 	}
 	// get-exponent
@@ -1271,7 +1272,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(126), kw_column, int(7), kw_end_DASH_line, int(126), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_d)), kw_doc, "Returns the exponent of d.\n  If d is ##NaN, ##Inf, ##-Inf => Double/MAX_EXPONENT + 1\n  If d is zero or subnormal => Double/MIN_EXPONENT - 1\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#getExponent-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(126), kw_column, int(7), kw_end_DASH_line, int(126), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_d)), kw_doc, "Returns the exponent of d.\n  If d is ##NaN, ##Inf, ##-Inf => Double/MAX_EXPONENT + 1\n  If d is zero or subnormal => Double/MIN_EXPONENT - 1\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#getExponent-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math), kw_name, sym_get_DASH_exponent)
 		}, false)
 	}
 	// hypot
@@ -1314,7 +1315,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(118), kw_column, int(7), kw_end_DASH_line, int(118), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_y)), kw_doc, "Returns sqrt(x^2 + y^2) without intermediate underflow or overflow.\n  If x or y is ##Inf or ##-Inf => ##Inf\n  If x or y is ##NaN and neither is ##Inf or ##-Inf => ##NaN\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#hypot-double-double-", kw_inline_DASH_arities, lang.NewSet(int64(2)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(118), kw_column, int(7), kw_end_DASH_line, int(118), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_y)), kw_doc, "Returns sqrt(x^2 + y^2) without intermediate underflow or overflow.\n  If x or y is ##Inf or ##-Inf => ##Inf\n  If x or y is ##NaN and neither is ##Inf or ##-Inf => ##NaN\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#hypot-double-double-", kw_inline_DASH_arities, lang.NewSet(int64(2)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math), kw_name, sym_hypot)
 		}, false)
 	}
 	// increment-exact
@@ -1349,7 +1350,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(98), kw_column, int(7), kw_end_DASH_line, int(98), kw_end_DASH_column, int(21), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "Returns a incremented by 1, throws ArithmeticException on overflow.\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#incrementExact-long-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(98), kw_column, int(7), kw_end_DASH_line, int(98), kw_end_DASH_column, int(21), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "Returns a incremented by 1, throws ArithmeticException on overflow.\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#incrementExact-long-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math), kw_name, sym_increment_DASH_exact)
 		}, false)
 	}
 	// log
@@ -1384,7 +1385,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(60), kw_column, int(7), kw_end_DASH_line, int(60), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "Returns the natural logarithm (base e) of a.\n  If a is ##NaN or negative => ##NaN\n  If a is ##Inf => ##Inf\n  If a is zero => ##-Inf\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#log-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(60), kw_column, int(7), kw_end_DASH_line, int(60), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "Returns the natural logarithm (base e) of a.\n  If a is ##NaN or negative => ##NaN\n  If a is ##Inf => ##Inf\n  If a is zero => ##-Inf\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#log-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math), kw_name, sym_log)
 		}, false)
 	}
 	// log10
@@ -1419,7 +1420,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(62), kw_column, int(7), kw_end_DASH_line, int(62), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "Returns the logarithm (base 10) of a.\n  If a is ##NaN or negative => ##NaN\n  If a is ##Inf => ##Inf\n  If a is zero => ##-Inf\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#log10-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(62), kw_column, int(7), kw_end_DASH_line, int(62), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "Returns the logarithm (base 10) of a.\n  If a is ##NaN or negative => ##NaN\n  If a is ##Inf => ##Inf\n  If a is zero => ##-Inf\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#log10-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math), kw_name, sym_log10)
 		}, false)
 	}
 	// log1p
@@ -1454,7 +1455,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(122), kw_column, int(7), kw_end_DASH_line, int(122), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns ln(1+x). For small values of x, log1p(x) is more accurate than\n  log(1.0+x).\n  If x is ##NaN or < -1 => ##NaN\n  If x is ##Inf => ##Inf\n  If x is -1 => ##-Inf\n  If x is 0 => 0 with sign matching x\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#log1p-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(122), kw_column, int(7), kw_end_DASH_line, int(122), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns ln(1+x). For small values of x, log1p(x) is more accurate than\n  log(1.0+x).\n  If x is ##NaN or < -1 => ##NaN\n  If x is ##Inf => ##Inf\n  If x is -1 => ##-Inf\n  If x is 0 => 0 with sign matching x\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#log1p-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math), kw_name, sym_log1p)
 		}, false)
 	}
 	// multiply-exact
@@ -1497,7 +1498,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(96), kw_column, int(7), kw_end_DASH_line, int(96), kw_end_DASH_column, int(20), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_y)), kw_doc, "Returns the product of x and y, throws ArithmeticException on overflow.\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#multiplyExact-long-long-", kw_inline_DASH_arities, lang.NewSet(int64(2)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(96), kw_column, int(7), kw_end_DASH_line, int(96), kw_end_DASH_column, int(20), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_y)), kw_doc, "Returns the product of x and y, throws ArithmeticException on overflow.\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#multiplyExact-long-long-", kw_inline_DASH_arities, lang.NewSet(int64(2)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math), kw_name, sym_multiply_DASH_exact)
 		}, false)
 	}
 	// negate-exact
@@ -1532,7 +1533,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(102), kw_column, int(7), kw_end_DASH_line, int(102), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "Returns the negation of a, throws ArithmeticException on overflow.\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#negateExact-long-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(102), kw_column, int(7), kw_end_DASH_line, int(102), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "Returns the negation of a, throws ArithmeticException on overflow.\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#negateExact-long-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math), kw_name, sym_negate_DASH_exact)
 		}, false)
 	}
 	// next-after
@@ -1575,7 +1576,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(128), kw_column, int(7), kw_end_DASH_line, int(128), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_start, sym_direction)), kw_doc, "Returns the adjacent floating point number to start in the direction of\n  the second argument. If the arguments are equal, the second is returned.\n  If either arg is #NaN => #NaN\n  If both arguments are signed zeros => direction\n  If start is +-Double/MIN_VALUE and direction would cause a smaller magnitude\n    => zero with sign matching start\n  If start is ##Inf or ##-Inf and direction would cause a smaller magnitude\n    => Double/MAX_VALUE with same sign as start\n  If start is equal to +=Double/MAX_VALUE and direction would cause a larger magnitude\n    => ##Inf or ##-Inf with sign matching start\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#nextAfter-double-double-", kw_inline_DASH_arities, lang.NewSet(int64(2)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(128), kw_column, int(7), kw_end_DASH_line, int(128), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_start, sym_direction)), kw_doc, "Returns the adjacent floating point number to start in the direction of\n  the second argument. If the arguments are equal, the second is returned.\n  If either arg is #NaN => #NaN\n  If both arguments are signed zeros => direction\n  If start is +-Double/MIN_VALUE and direction would cause a smaller magnitude\n    => zero with sign matching start\n  If start is ##Inf or ##-Inf and direction would cause a smaller magnitude\n    => Double/MAX_VALUE with same sign as start\n  If start is equal to +=Double/MAX_VALUE and direction would cause a larger magnitude\n    => ##Inf or ##-Inf with sign matching start\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#nextAfter-double-double-", kw_inline_DASH_arities, lang.NewSet(int64(2)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math), kw_name, sym_next_DASH_after)
 		}, false)
 	}
 	// next-down
@@ -1610,7 +1611,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(132), kw_column, int(7), kw_end_DASH_line, int(132), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_d)), kw_doc, "Returns the adjacent double of d in the direction of ##-Inf.\n  If d is ##NaN => ##NaN\n  If d is ##-Inf => ##-Inf\n  If d is zero => -Double/MIN_VALUE\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#nextDown-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(132), kw_column, int(7), kw_end_DASH_line, int(132), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_d)), kw_doc, "Returns the adjacent double of d in the direction of ##-Inf.\n  If d is ##NaN => ##NaN\n  If d is ##-Inf => ##-Inf\n  If d is zero => -Double/MIN_VALUE\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#nextDown-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math), kw_name, sym_next_DASH_down)
 		}, false)
 	}
 	// next-up
@@ -1645,7 +1646,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(130), kw_column, int(7), kw_end_DASH_line, int(130), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_d)), kw_doc, "Returns the adjacent double of d in the direction of ##Inf.\n  If d is ##NaN => ##NaN\n  If d is ##Inf => ##Inf\n  If d is zero => Double/MIN_VALUE\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#nextUp-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(130), kw_column, int(7), kw_end_DASH_line, int(130), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_d)), kw_doc, "Returns the adjacent double of d in the direction of ##Inf.\n  If d is ##NaN => ##NaN\n  If d is ##Inf => ##Inf\n  If d is zero => Double/MIN_VALUE\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#nextUp-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math), kw_name, sym_next_DASH_up)
 		}, false)
 	}
 	// pow
@@ -1688,7 +1689,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(78), kw_column, int(7), kw_end_DASH_line, int(78), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_a, sym_b)), kw_doc, "Returns the value of a raised to the power of b.\n  For more details on special cases, see:\n  https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#pow-double-double-", kw_inline_DASH_arities, lang.NewSet(int64(2)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(78), kw_column, int(7), kw_end_DASH_line, int(78), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_a, sym_b)), kw_doc, "Returns the value of a raised to the power of b.\n  For more details on special cases, see:\n  https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#pow-double-double-", kw_inline_DASH_arities, lang.NewSet(int64(2)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math), kw_name, sym_pow)
 		}, false)
 	}
 	// rint
@@ -1723,7 +1724,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(74), kw_column, int(7), kw_end_DASH_line, int(74), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "Returns the double closest to a and equal to a mathematical integer.\n  If two values are equally close, return the even one.\n  If a is ##NaN or ##Inf or ##-Inf or zero => a\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#rint-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(74), kw_column, int(7), kw_end_DASH_line, int(74), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "Returns the double closest to a and equal to a mathematical integer.\n  If two values are equally close, return the even one.\n  If a is ##NaN or ##Inf or ##-Inf or zero => a\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#rint-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math), kw_name, sym_rint)
 		}, false)
 	}
 	// round
@@ -1758,7 +1759,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(80), kw_column, int(7), kw_end_DASH_line, int(80), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "Returns the closest long to a. If equally close to two values, return the one\n  closer to ##Inf.\n  If a is ##NaN => 0\n  If a is ##-Inf or < Long/MIN_VALUE => Long/MIN_VALUE\n  If a is ##Inf or > Long/MAX_VALUE => Long/MAX_VALUE\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#round-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(80), kw_column, int(7), kw_end_DASH_line, int(80), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "Returns the closest long to a. If equally close to two values, return the one\n  closer to ##Inf.\n  If a is ##NaN => 0\n  If a is ##-Inf or < Long/MIN_VALUE => Long/MIN_VALUE\n  If a is ##Inf or > Long/MAX_VALUE => Long/MAX_VALUE\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#round-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math), kw_name, sym_round)
 		}, false)
 	}
 	// scalb
@@ -1798,7 +1799,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(134), kw_column, int(7), kw_end_DASH_line, int(134), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_d, sym_scaleFactor)), kw_doc, "Returns d * 2^scaleFactor, scaling by a factor of 2. If the exponent\n  is between Double/MIN_EXPONENT and Double/MAX_EXPONENT, the answer is exact.\n  If d is ##NaN => ##NaN\n  If d is ##Inf or ##-Inf => ##Inf or ##-Inf respectively\n  If d is zero => zero of same sign as d\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#nextDown-double-", kw_inline_DASH_arities, lang.NewSet(int64(2)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(134), kw_column, int(7), kw_end_DASH_line, int(134), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_d, sym_scaleFactor)), kw_doc, "Returns d * 2^scaleFactor, scaling by a factor of 2. If the exponent\n  is between Double/MIN_EXPONENT and Double/MAX_EXPONENT, the answer is exact.\n  If d is ##NaN => ##NaN\n  If d is ##Inf or ##-Inf => ##Inf or ##-Inf respectively\n  If d is zero => zero of same sign as d\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#nextDown-double-", kw_inline_DASH_arities, lang.NewSet(int64(2)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math), kw_name, sym_scalb)
 		}, false)
 	}
 	// signum
@@ -1833,7 +1834,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(110), kw_column, int(7), kw_end_DASH_line, int(110), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_d)), kw_doc, "Returns the signum function of d - zero for zero, 1.0 if >0, -1.0 if <0.\n  If d is ##NaN => ##NaN\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#signum-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(110), kw_column, int(7), kw_end_DASH_line, int(110), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_d)), kw_doc, "Returns the signum function of d - zero for zero, 1.0 if >0, -1.0 if <0.\n  If d is ##NaN => ##NaN\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#signum-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math), kw_name, sym_signum)
 		}, false)
 	}
 	// sin
@@ -1868,7 +1869,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(42), kw_column, int(7), kw_end_DASH_line, int(42), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "Returns the sine of an angle.\n  If a is ##NaN, ##-Inf, ##Inf => ##NaN\n  If a is zero => zero with the same sign as a\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#sin-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(42), kw_column, int(7), kw_end_DASH_line, int(42), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "Returns the sine of an angle.\n  If a is ##NaN, ##-Inf, ##Inf => ##NaN\n  If a is zero => zero with the same sign as a\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#sin-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math), kw_name, sym_sin)
 		}, false)
 	}
 	// sinh
@@ -1903,7 +1904,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(112), kw_column, int(7), kw_end_DASH_line, int(112), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns the hyperbolic sine of x, (e^x - e^-x)/2.\n  If x is ##NaN => ##NaN\n  If x is ##Inf or ##-Inf or zero => x\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#sinh-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(112), kw_column, int(7), kw_end_DASH_line, int(112), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns the hyperbolic sine of x, (e^x - e^-x)/2.\n  If x is ##NaN => ##NaN\n  If x is ##Inf or ##-Inf or zero => x\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#sinh-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math), kw_name, sym_sinh)
 		}, false)
 	}
 	// sqrt
@@ -1938,7 +1939,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(64), kw_column, int(7), kw_end_DASH_line, int(64), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "Returns the positive square root of a.\n  If a is ##NaN or negative => ##NaN\n  If a is ##Inf => ##Inf\n  If a is zero => a\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#sqrt-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(64), kw_column, int(7), kw_end_DASH_line, int(64), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "Returns the positive square root of a.\n  If a is ##NaN or negative => ##NaN\n  If a is ##Inf => ##Inf\n  If a is zero => a\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#sqrt-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math), kw_name, sym_sqrt)
 		}, false)
 	}
 	// subtract-exact
@@ -1981,7 +1982,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(94), kw_column, int(7), kw_end_DASH_line, int(94), kw_end_DASH_column, int(20), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_y)), kw_doc, "Returns the difference of x and y, throws ArithmeticException on overflow.\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#subtractExact-long-long-", kw_inline_DASH_arities, lang.NewSet(int64(2)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(94), kw_column, int(7), kw_end_DASH_line, int(94), kw_end_DASH_column, int(20), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_y)), kw_doc, "Returns the difference of x and y, throws ArithmeticException on overflow.\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#subtractExact-long-long-", kw_inline_DASH_arities, lang.NewSet(int64(2)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math), kw_name, sym_subtract_DASH_exact)
 		}, false)
 	}
 	// tan
@@ -2016,7 +2017,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(46), kw_column, int(7), kw_end_DASH_line, int(46), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "Returns the tangent of an angle.\n  If a is ##NaN, ##-Inf, ##Inf => ##NaN\n  If a is zero => zero with the same sign as a\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#tan-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(46), kw_column, int(7), kw_end_DASH_line, int(46), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "Returns the tangent of an angle.\n  If a is ##NaN, ##-Inf, ##Inf => ##NaN\n  If a is zero => zero with the same sign as a\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#tan-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math), kw_name, sym_tan)
 		}, false)
 	}
 	// tanh
@@ -2051,7 +2052,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(116), kw_column, int(7), kw_end_DASH_line, int(116), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns the hyperbolic tangent of x, sinh(x)/cosh(x).\n  If x is ##NaN => ##NaN\n  If x is zero => zero, with same sign\n  If x is ##Inf => +1.0\n  If x is ##-Inf => -1.0\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#tanh-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(116), kw_column, int(7), kw_end_DASH_line, int(116), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns the hyperbolic tangent of x, sinh(x)/cosh(x).\n  If x is ##NaN => ##NaN\n  If x is zero => zero, with same sign\n  If x is ##Inf => +1.0\n  If x is ##-Inf => -1.0\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#tanh-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math), kw_name, sym_tanh)
 		}, false)
 	}
 	// to-degrees
@@ -2086,7 +2087,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(56), kw_column, int(7), kw_end_DASH_line, int(56), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_r)), kw_doc, "Converts an angle in radians to an approximate equivalent angle in degrees.\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#toDegrees-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(56), kw_column, int(7), kw_end_DASH_line, int(56), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_r)), kw_doc, "Converts an angle in radians to an approximate equivalent angle in degrees.\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#toDegrees-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math), kw_name, sym_to_DASH_degrees)
 		}, false)
 	}
 	// to-radians
@@ -2121,7 +2122,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(54), kw_column, int(7), kw_end_DASH_line, int(54), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_deg)), kw_doc, "Converts an angle in degrees to an approximate equivalent angle in radians.\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#toRadians-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(54), kw_column, int(7), kw_end_DASH_line, int(54), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_deg)), kw_doc, "Converts an angle in degrees to an approximate equivalent angle in radians.\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#toRadians-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math), kw_name, sym_to_DASH_radians)
 		}, false)
 	}
 	// ulp
@@ -2156,7 +2157,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(108), kw_column, int(7), kw_end_DASH_line, int(108), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_d)), kw_doc, "Returns the size of an ulp (unit in last place) for d.\n  If d is ##NaN => ##NaN\n  If d is ##Inf or ##-Inf => ##Inf\n  If d is zero => Double/MIN_VALUE\n  If d is +/- Double/MAX_VALUE => 2^971\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#ulp-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(108), kw_column, int(7), kw_end_DASH_line, int(108), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_d)), kw_doc, "Returns the size of an ulp (unit in last place) for d.\n  If d is ##NaN => ##NaN\n  If d is ##Inf or ##-Inf => ##Inf\n  If d is zero => Double/MIN_VALUE\n  If d is +/- Double/MAX_VALUE => 2^971\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#ulp-double-", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math), kw_name, sym_ulp)
 		}, false)
 	}
 	// random
@@ -2183,7 +2184,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(82), kw_column, int(7), kw_end_DASH_line, int(82), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector()), kw_doc, "Returns a positive double between 0.0 and 1.0, chosen pseudorandomly with\n  approximately random distribution.\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#random--", kw_inline_DASH_arities, lang.NewSet(int64(0)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/math.glj", kw_line, int(82), kw_column, int(7), kw_end_DASH_line, int(82), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector()), kw_doc, "Returns a positive double between 0.0 and 1.0, chosen pseudorandomly with\n  approximately random distribution.\n  See: https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#random--", kw_inline_DASH_arities, lang.NewSet(int64(0)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_math), kw_name, sym_random)
 		}, false)
 	}
 }

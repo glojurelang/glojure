@@ -209,6 +209,7 @@ func LoadNS() {
 	kw_end_DASH_line := lang.NewKeyword("end-line")
 	kw_file := lang.NewKeyword("file")
 	kw_line := lang.NewKeyword("line")
+	kw_name := lang.NewKeyword("name")
 	kw_ns := lang.NewKeyword("ns")
 	kw_private := lang.NewKeyword("private")
 	kw_tag := lang.NewKeyword("tag")
@@ -450,7 +451,7 @@ func LoadNS() {
 		aotDirectFn2 = tmp1
 		var_clojure_DOT_set_index = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_set_index.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/set.glj", kw_line, int(95), kw_column, int(7), kw_end_DASH_line, int(95), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_xrel, sym_ks)), kw_doc, "Returns a map of the distinct values of ks in the xrel mapped to a\n  set of the maps in xrel with the corresponding values of ks.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_set))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/set.glj", kw_line, int(95), kw_column, int(7), kw_end_DASH_line, int(95), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_xrel, sym_ks)), kw_doc, "Returns a map of the distinct values of ks in the xrel mapped to a\n  set of the maps in xrel with the corresponding values of ks.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_set), kw_name, sym_index)
 		}, false)
 	}
 	// intersection
@@ -541,7 +542,7 @@ func LoadNS() {
 		aotDirectFn3 = tmp1
 		var_clojure_DOT_set_intersection = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_set_intersection.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/set.glj", kw_line, int(33), kw_column, int(7), kw_end_DASH_line, int(33), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_s1), lang.NewVector(sym_s1, sym_s2), lang.NewVector(sym_s1, sym_s2, sym__AMP_, sym_sets)), kw_doc, "Return a set that is the intersection of the input sets", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_set))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/set.glj", kw_line, int(33), kw_column, int(7), kw_end_DASH_line, int(33), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_s1), lang.NewVector(sym_s1, sym_s2), lang.NewVector(sym_s1, sym_s2, sym__AMP_, sym_sets)), kw_doc, "Return a set that is the intersection of the input sets", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_set), kw_name, sym_intersection)
 		}, false)
 	}
 	// join
@@ -745,7 +746,7 @@ func LoadNS() {
 		aotDirectFn4 = tmp1
 		var_clojure_DOT_set_join = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_set_join.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/set.glj", kw_line, int(115), kw_column, int(7), kw_end_DASH_line, int(115), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_xrel, sym_yrel), lang.NewVector(sym_xrel, sym_yrel, sym_km)), kw_doc, "When passed 2 rels, returns the rel corresponding to the natural\n  join. When passed an additional keymap, joins on the corresponding\n  keys.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_set))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/set.glj", kw_line, int(115), kw_column, int(7), kw_end_DASH_line, int(115), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_xrel, sym_yrel), lang.NewVector(sym_xrel, sym_yrel, sym_km)), kw_doc, "When passed 2 rels, returns the rel corresponding to the natural\n  join. When passed an additional keymap, joins on the corresponding\n  keys.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_set), kw_name, sym_join)
 		}, false)
 	}
 	// map-invert
@@ -774,7 +775,7 @@ func LoadNS() {
 		aotDirectFn5 = tmp1
 		var_clojure_DOT_set_map_DASH_invert = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_set_map_DASH_invert.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/set.glj", kw_line, int(106), kw_column, int(7), kw_end_DASH_line, int(106), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_m)), kw_doc, "Returns the map with the vals mapped to the keys.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_set))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/set.glj", kw_line, int(106), kw_column, int(7), kw_end_DASH_line, int(106), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_m)), kw_doc, "Returns the map with the vals mapped to the keys.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_set), kw_name, sym_map_DASH_invert)
 		}, false)
 	}
 	// project
@@ -802,7 +803,7 @@ func LoadNS() {
 		aotDirectFn6 = tmp1
 		var_clojure_DOT_set_project = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_set_project.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/set.glj", kw_line, int(72), kw_column, int(7), kw_end_DASH_line, int(72), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_xrel, sym_ks)), kw_doc, "Returns a rel of the elements of xrel with only the keys in ks", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_set))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/set.glj", kw_line, int(72), kw_column, int(7), kw_end_DASH_line, int(72), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_xrel, sym_ks)), kw_doc, "Returns a rel of the elements of xrel with only the keys in ks", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_set), kw_name, sym_project)
 		}, false)
 	}
 	// rename
@@ -830,7 +831,7 @@ func LoadNS() {
 		aotDirectFn7 = tmp1
 		var_clojure_DOT_set_rename = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_set_rename.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/set.glj", kw_line, int(89), kw_column, int(7), kw_end_DASH_line, int(89), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_xrel, sym_kmap)), kw_doc, "Returns a rel of the maps in xrel with the keys in kmap renamed to the vals in kmap", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_set))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/set.glj", kw_line, int(89), kw_column, int(7), kw_end_DASH_line, int(89), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_xrel, sym_kmap)), kw_doc, "Returns a rel of the maps in xrel with the keys in kmap renamed to the vals in kmap", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_set), kw_name, sym_rename)
 		}, false)
 	}
 	// select
@@ -864,7 +865,7 @@ func LoadNS() {
 		aotDirectFn9 = tmp1
 		var_clojure_DOT_set_select = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_set_select.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/set.glj", kw_line, int(65), kw_column, int(7), kw_end_DASH_line, int(65), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_pred, sym_xset)), kw_doc, "Returns a set of the elements for which pred is true", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_set))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/set.glj", kw_line, int(65), kw_column, int(7), kw_end_DASH_line, int(65), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_pred, sym_xset)), kw_doc, "Returns a set of the elements for which pred is true", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_set), kw_name, sym_select)
 		}, false)
 	}
 	// subset?
@@ -906,7 +907,7 @@ func LoadNS() {
 		var_clojure_DOT_set_subset_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_set_subset_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp2 := reflect.TypeOf(false)
-			return lang.NewMapUniqueKeys(kw_file, "clojure/set.glj", kw_line, int(146), kw_column, int(7), kw_end_DASH_line, int(146), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_set1, sym_set2)), kw_doc, "Is set1 a subset of set2?", kw_added, "1.2", kw_tag, tmp2, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_set))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/set.glj", kw_line, int(146), kw_column, int(7), kw_end_DASH_line, int(146), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_set1, sym_set2)), kw_doc, "Is set1 a subset of set2?", kw_added, "1.2", kw_tag, tmp2, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_set), kw_name, sym_subset_QMARK_)
 		}, false)
 	}
 	// superset?
@@ -948,7 +949,7 @@ func LoadNS() {
 		var_clojure_DOT_set_superset_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_set_superset_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp2 := reflect.TypeOf(false)
-			return lang.NewMapUniqueKeys(kw_file, "clojure/set.glj", kw_line, int(154), kw_column, int(7), kw_end_DASH_line, int(154), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_set1, sym_set2)), kw_doc, "Is set1 a superset of set2?", kw_added, "1.2", kw_tag, tmp2, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_set))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/set.glj", kw_line, int(154), kw_column, int(7), kw_end_DASH_line, int(154), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_set1, sym_set2)), kw_doc, "Is set1 a superset of set2?", kw_added, "1.2", kw_tag, tmp2, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_set), kw_name, sym_superset_QMARK_)
 		}, false)
 	}
 	// bubble-max-key
@@ -983,7 +984,7 @@ func LoadNS() {
 		aotDirectFn0 = tmp1
 		var_clojure_DOT_set_bubble_DASH_max_DASH_key = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_set_bubble_DASH_max_DASH_key.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/set.glj", kw_line, int(13), kw_column, int(8), kw_end_DASH_line, int(13), kw_end_DASH_column, int(21), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_k, sym_coll)), kw_doc, "Move a maximal element of coll according to fn k (which returns a\n  number) to the front of coll.", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_set))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/set.glj", kw_line, int(13), kw_column, int(8), kw_end_DASH_line, int(13), kw_end_DASH_column, int(21), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_k, sym_coll)), kw_doc, "Move a maximal element of coll according to fn k (which returns a\n  number) to the front of coll.", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_set), kw_name, sym_bubble_DASH_max_DASH_key)
 		}, false)
 	}
 	// difference
@@ -1053,7 +1054,7 @@ func LoadNS() {
 		aotDirectFn1 = tmp1
 		var_clojure_DOT_set_difference = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_set_difference.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/set.glj", kw_line, int(49), kw_column, int(7), kw_end_DASH_line, int(49), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_s1), lang.NewVector(sym_s1, sym_s2), lang.NewVector(sym_s1, sym_s2, sym__AMP_, sym_sets)), kw_doc, "Return a set that is the first set without elements of the remaining sets", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_set))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/set.glj", kw_line, int(49), kw_column, int(7), kw_end_DASH_line, int(49), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_s1), lang.NewVector(sym_s1, sym_s2), lang.NewVector(sym_s1, sym_s2, sym__AMP_, sym_sets)), kw_doc, "Return a set that is the first set without elements of the remaining sets", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_set), kw_name, sym_difference)
 		}, false)
 	}
 	// rename-keys
@@ -1107,7 +1108,7 @@ func LoadNS() {
 		aotDirectFn8 = tmp1
 		var_clojure_DOT_set_rename_DASH_keys = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_set_rename_DASH_keys.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/set.glj", kw_line, int(78), kw_column, int(7), kw_end_DASH_line, int(78), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_map, sym_kmap)), kw_doc, "Returns the map with the keys in kmap renamed to the vals in kmap", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_set))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/set.glj", kw_line, int(78), kw_column, int(7), kw_end_DASH_line, int(78), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_map, sym_kmap)), kw_doc, "Returns the map with the keys in kmap renamed to the vals in kmap", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_set), kw_name, sym_rename_DASH_keys)
 		}, false)
 	}
 	// union
@@ -1176,7 +1177,7 @@ func LoadNS() {
 		aotDirectFn12 = tmp1
 		var_clojure_DOT_set_union = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_set_union.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/set.glj", kw_line, int(20), kw_column, int(7), kw_end_DASH_line, int(20), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym_s1), lang.NewVector(sym_s1, sym_s2), lang.NewVector(sym_s1, sym_s2, sym__AMP_, sym_sets)), kw_doc, "Return a set that is the union of the input sets", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_set))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/set.glj", kw_line, int(20), kw_column, int(7), kw_end_DASH_line, int(20), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym_s1), lang.NewVector(sym_s1, sym_s2), lang.NewVector(sym_s1, sym_s2, sym__AMP_, sym_sets)), kw_doc, "Return a set that is the union of the input sets", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_set), kw_name, sym_union)
 		}, false)
 	}
 }

@@ -888,7 +888,7 @@ func LoadNS() {
 		tmp0 := sym__STAR_initial_DASH_report_DASH_counters_STAR_
 		var_clojure_DOT_test__STAR_initial_DASH_report_DASH_counters_STAR_ = ns.InternWithValue(tmp0, aotKeywordMapNew0(int64(0), int64(0), int64(0), int64(0)), true)
 		var_clojure_DOT_test__STAR_initial_DASH_report_DASH_counters_STAR_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "clojure/test.glj", kw_line, int(263), kw_column, int(6), kw_end_DASH_line, int(263), kw_end_DASH_column, int(40), kw_dynamic, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(263), kw_column, int(6), kw_end_DASH_line, int(263), kw_end_DASH_column, int(40), kw_dynamic, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_name, sym__STAR_initial_DASH_report_DASH_counters_STAR_)
 		}, false)
 		var_clojure_DOT_test__STAR_initial_DASH_report_DASH_counters_STAR_.SetDynamic()
 	}
@@ -897,7 +897,7 @@ func LoadNS() {
 		tmp0 := sym__STAR_load_DASH_tests_STAR_
 		var_clojure_DOT_test__STAR_load_DASH_tests_STAR_ = ns.InternWithValue(tmp0, true, true)
 		var_clojure_DOT_test__STAR_load_DASH_tests_STAR_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(244), kw_column, int(10), kw_end_DASH_line, int(249), kw_end_DASH_column, int(14), kw_doc, "True by default.  If set to false, no test functions will\n   be created by deftest, set-test, or with-test.  Use this to omit\n   tests when compiling or loading production code.", kw_added, "1.1", kw_dynamic, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(244), kw_column, int(10), kw_end_DASH_line, int(249), kw_end_DASH_column, int(14), kw_doc, "True by default.  If set to false, no test functions will\n   be created by deftest, set-test, or with-test.  Use this to omit\n   tests when compiling or loading production code.", kw_added, "1.1", kw_dynamic, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_name, sym__STAR_load_DASH_tests_STAR_)
 		}, false)
 		var_clojure_DOT_test__STAR_load_DASH_tests_STAR_.SetDynamic()
 	}
@@ -906,7 +906,7 @@ func LoadNS() {
 		tmp0 := sym__STAR_report_DASH_counters_STAR_
 		var_clojure_DOT_test__STAR_report_DASH_counters_STAR_ = ns.InternWithValue(tmp0, nil, true)
 		var_clojure_DOT_test__STAR_report_DASH_counters_STAR_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "clojure/test.glj", kw_line, int(261), kw_column, int(6), kw_end_DASH_line, int(261), kw_end_DASH_column, int(32), kw_dynamic, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(261), kw_column, int(6), kw_end_DASH_line, int(261), kw_end_DASH_column, int(32), kw_dynamic, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_name, sym__STAR_report_DASH_counters_STAR_)
 		}, false)
 		var_clojure_DOT_test__STAR_report_DASH_counters_STAR_.SetDynamic()
 	}
@@ -915,7 +915,7 @@ func LoadNS() {
 		tmp0 := sym__STAR_stack_DASH_trace_DASH_depth_STAR_
 		var_clojure_DOT_test__STAR_stack_DASH_trace_DASH_depth_STAR_ = ns.InternWithValue(tmp0, nil, true)
 		var_clojure_DOT_test__STAR_stack_DASH_trace_DASH_depth_STAR_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(251), kw_column, int(6), kw_end_DASH_line, int(256), kw_end_DASH_column, int(20), kw_doc, "The maximum depth of stack traces to print when an Exception\n  is thrown during a test.  Defaults to nil, which means print the\n  complete stack trace.", kw_added, "1.1", kw_dynamic, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(251), kw_column, int(6), kw_end_DASH_line, int(256), kw_end_DASH_column, int(20), kw_doc, "The maximum depth of stack traces to print when an Exception\n  is thrown during a test.  Defaults to nil, which means print the\n  complete stack trace.", kw_added, "1.1", kw_dynamic, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_name, sym__STAR_stack_DASH_trace_DASH_depth_STAR_)
 		}, false)
 		var_clojure_DOT_test__STAR_stack_DASH_trace_DASH_depth_STAR_.SetDynamic()
 	}
@@ -924,7 +924,7 @@ func LoadNS() {
 		tmp0 := sym__STAR_test_DASH_out_STAR_
 		var_clojure_DOT_test__STAR_test_DASH_out_STAR_ = ns.InternWithValue(tmp0, nil, true)
 		var_clojure_DOT_test__STAR_test_DASH_out_STAR_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "clojure/test.glj", kw_line, int(270), kw_column, int(6), kw_end_DASH_line, int(270), kw_end_DASH_column, int(32), kw_dynamic, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(270), kw_column, int(6), kw_end_DASH_line, int(270), kw_end_DASH_column, int(32), kw_dynamic, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_name, sym__STAR_test_DASH_out_STAR_)
 		}, false)
 		var_clojure_DOT_test__STAR_test_DASH_out_STAR_.SetDynamic()
 	}
@@ -933,7 +933,7 @@ func LoadNS() {
 		tmp0 := sym__STAR_testing_DASH_contexts_STAR_
 		var_clojure_DOT_test__STAR_testing_DASH_contexts_STAR_ = ns.InternWithValue(tmp0, lang.NewList(), true)
 		var_clojure_DOT_test__STAR_testing_DASH_contexts_STAR_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "clojure/test.glj", kw_line, int(268), kw_column, int(6), kw_end_DASH_line, int(268), kw_end_DASH_column, int(33), kw_dynamic, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(268), kw_column, int(6), kw_end_DASH_line, int(268), kw_end_DASH_column, int(33), kw_dynamic, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_name, sym__STAR_testing_DASH_contexts_STAR_)
 		}, false)
 		var_clojure_DOT_test__STAR_testing_DASH_contexts_STAR_.SetDynamic()
 	}
@@ -942,7 +942,7 @@ func LoadNS() {
 		tmp0 := sym__STAR_testing_DASH_vars_STAR_
 		var_clojure_DOT_test__STAR_testing_DASH_vars_STAR_ = ns.InternWithValue(tmp0, lang.NewList(), true)
 		var_clojure_DOT_test__STAR_testing_DASH_vars_STAR_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "clojure/test.glj", kw_line, int(266), kw_column, int(6), kw_end_DASH_line, int(266), kw_end_DASH_column, int(29), kw_dynamic, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(266), kw_column, int(6), kw_end_DASH_line, int(266), kw_end_DASH_column, int(29), kw_dynamic, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_name, sym__STAR_testing_DASH_vars_STAR_)
 		}, false)
 		var_clojure_DOT_test__STAR_testing_DASH_vars_STAR_.SetDynamic()
 	}
@@ -972,7 +972,7 @@ func LoadNS() {
 		aotDirectFn3 = tmp1
 		var_clojure_DOT_test_compose_DASH_fixtures = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_test_compose_DASH_fixtures.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(670), kw_column, int(7), kw_end_DASH_line, int(670), kw_end_DASH_column, int(22), kw_arglists, lang.NewList(lang.NewVector(sym_f1, sym_f2)), kw_doc, "Composes two fixture functions, creating a new fixture function\n  that combines their behavior.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(670), kw_column, int(7), kw_end_DASH_line, int(670), kw_end_DASH_column, int(22), kw_arglists, lang.NewList(lang.NewVector(sym_f1, sym_f2)), kw_doc, "Composes two fixture functions, creating a new fixture function\n  that combines their behavior.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_name, sym_compose_DASH_fixtures)
 		}, false)
 	}
 	// default-fixture
@@ -988,7 +988,7 @@ func LoadNS() {
 		aotDirectFn4 = tmp1
 		var_clojure_DOT_test_default_DASH_fixture = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_test_default_DASH_fixture.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(664), kw_column, int(8), kw_end_DASH_line, int(664), kw_end_DASH_column, int(22), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_f)), kw_doc, "The default, empty, fixture function.  Just calls its argument.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(664), kw_column, int(8), kw_end_DASH_line, int(664), kw_end_DASH_column, int(22), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_f)), kw_doc, "The default, empty, fixture function.  Just calls its argument.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_name, sym_default_DASH_fixture)
 		}, false)
 	}
 	// file-and-line
@@ -1062,7 +1062,7 @@ func LoadNS() {
 		aotDirectFn6 = tmp1
 		var_clojure_DOT_test_file_DASH_and_DASH_line = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_test_file_DASH_and_DASH_line.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(324), kw_column, int(8), kw_end_DASH_line, int(324), kw_end_DASH_column, int(20), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_exception, sym_depth)), kw_deprecated, "1.8", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(324), kw_column, int(8), kw_end_DASH_line, int(324), kw_end_DASH_column, int(20), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_exception, sym_depth)), kw_deprecated, "1.8", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_name, sym_file_DASH_and_DASH_line)
 		}, false)
 	}
 	// file-position
@@ -1078,7 +1078,7 @@ func LoadNS() {
 		aotDirectFn7 = tmp1
 		var_clojure_DOT_test_file_DASH_position = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_test_file_DASH_position.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(281), kw_column, int(7), kw_end_DASH_line, int(281), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_n)), kw_doc, "Returns a vector [filename line-number] for the nth call up the\n  stack.\n\n  Deprecated in 1.2: The information needed for test reporting is\n  now on :file and :line keys in the result map.", kw_added, "1.1", kw_deprecated, "1.2", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(281), kw_column, int(7), kw_end_DASH_line, int(281), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_n)), kw_doc, "Returns a vector [filename line-number] for the nth call up the\n  stack.\n\n  Deprecated in 1.2: The information needed for test reporting is\n  now on :file and :line keys in the result map.", kw_added, "1.1", kw_deprecated, "1.2", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_name, sym_file_DASH_position)
 		}, false)
 	}
 	// function?
@@ -1158,7 +1158,7 @@ func LoadNS() {
 		aotDirectFn8 = tmp1
 		var_clojure_DOT_test_function_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_test_function_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(405), kw_column, int(7), kw_end_DASH_line, int(405), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns true if argument is a function or a symbol that resolves to\n  a function (not a macro).", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(405), kw_column, int(7), kw_end_DASH_line, int(405), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns true if argument is a function or a symbol that resolves to\n  a function (not a macro).", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_name, sym_function_QMARK_)
 		}, false)
 	}
 	// get-possibly-unbound-var
@@ -1189,7 +1189,7 @@ func LoadNS() {
 		aotDirectFn9 = tmp1
 		var_clojure_DOT_test_get_DASH_possibly_DASH_unbound_DASH_var = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_test_get_DASH_possibly_DASH_unbound_DASH_var.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(398), kw_column, int(7), kw_end_DASH_line, int(398), kw_end_DASH_column, int(30), kw_arglists, lang.NewList(lang.NewVector(sym_v)), kw_doc, "Like var-get but returns nil if the var is unbound.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(398), kw_column, int(7), kw_end_DASH_line, int(398), kw_end_DASH_column, int(30), kw_arglists, lang.NewList(lang.NewVector(sym_v)), kw_doc, "Like var-get but returns nil if the var is unbound.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_name, sym_get_DASH_possibly_DASH_unbound_DASH_var)
 		}, false)
 	}
 	// join-fixtures
@@ -1207,7 +1207,7 @@ func LoadNS() {
 		aotDirectFn11 = tmp1
 		var_clojure_DOT_test_join_DASH_fixtures = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_test_join_DASH_fixtures.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(677), kw_column, int(7), kw_end_DASH_line, int(677), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_fixtures)), kw_doc, "Composes a collection of fixtures, in order.  Always returns a valid\n  fixture function, even if the collection is empty.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(677), kw_column, int(7), kw_end_DASH_line, int(677), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_fixtures)), kw_doc, "Composes a collection of fixtures, in order.  Always returns a valid\n  fixture function, even if the collection is empty.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_name, sym_join_DASH_fixtures)
 		}, false)
 	}
 	// run-test-var
@@ -1267,7 +1267,7 @@ func LoadNS() {
 		aotDirectFn13 = tmp1
 		var_clojure_DOT_test_run_DASH_test_DASH_var = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_test_run_DASH_test_DASH_var.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(778), kw_column, int(7), kw_end_DASH_line, int(778), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_v)), kw_doc, "Runs the tests for a single Var, with fixtures executed around the test, and summary output after.", kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(778), kw_column, int(7), kw_end_DASH_line, int(778), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_v)), kw_doc, "Runs the tests for a single Var, with fixtures executed around the test, and summary output after.", kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_name, sym_run_DASH_test_DASH_var)
 		}, false)
 	}
 	// stacktrace-file-and-line
@@ -1320,7 +1320,7 @@ func LoadNS() {
 		aotDirectFn15 = tmp1
 		var_clojure_DOT_test_stacktrace_DASH_file_DASH_and_DASH_line = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_test_stacktrace_DASH_file_DASH_and_DASH_line.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(333), kw_column, int(8), kw_end_DASH_line, int(333), kw_end_DASH_column, int(31), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_stacktrace)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(333), kw_column, int(8), kw_end_DASH_line, int(333), kw_end_DASH_column, int(31), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_stacktrace)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_name, sym_stacktrace_DASH_file_DASH_and_DASH_line)
 		}, false)
 	}
 	// successful?
@@ -1352,7 +1352,7 @@ func LoadNS() {
 		aotDirectFn16 = tmp1
 		var_clojure_DOT_test_successful_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_test_successful_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(770), kw_column, int(7), kw_end_DASH_line, int(770), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_summary)), kw_doc, "Returns true if the given test summary indicates all tests\n  were successful, false otherwise.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(770), kw_column, int(7), kw_end_DASH_line, int(770), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_summary)), kw_doc, "Returns true if the given test summary indicates all tests\n  were successful, false otherwise.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_name, sym_successful_QMARK_)
 		}, false)
 	}
 	// test-all-vars
@@ -1370,7 +1370,7 @@ func LoadNS() {
 		aotDirectFn17 = tmp1
 		var_clojure_DOT_test_test_DASH_all_DASH_vars = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_test_test_DASH_all_DASH_vars.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(718), kw_column, int(7), kw_end_DASH_line, int(718), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_ns)), kw_doc, "Calls test-vars on every var interned in the namespace, with fixtures.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(718), kw_column, int(7), kw_end_DASH_line, int(718), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_ns)), kw_doc, "Calls test-vars on every var interned in the namespace, with fixtures.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_name, sym_test_DASH_all_DASH_vars)
 		}, false)
 	}
 	// test-ns
@@ -1447,7 +1447,7 @@ func LoadNS() {
 		aotDirectFn18 = tmp1
 		var_clojure_DOT_test_test_DASH_ns = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_test_test_DASH_ns.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(724), kw_column, int(7), kw_end_DASH_line, int(724), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_ns)), kw_doc, "If the namespace defines a function named test-ns-hook, calls that.\n  Otherwise, calls test-all-vars on the namespace.  'ns' is a\n  namespace object or a symbol.\n\n  Internally binds *report-counters* to a ref initialized to\n  *initial-report-counters*.  Returns the final, dereferenced state of\n  *report-counters*.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(724), kw_column, int(7), kw_end_DASH_line, int(724), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_ns)), kw_doc, "If the namespace defines a function named test-ns-hook, calls that.\n  Otherwise, calls test-all-vars on the namespace.  'ns' is a\n  namespace object or a symbol.\n\n  Internally binds *report-counters* to a ref initialized to\n  *initial-report-counters*.  Returns the final, dereferenced state of\n  *report-counters*.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_name, sym_test_DASH_ns)
 		}, false)
 	}
 	// test-var
@@ -1526,7 +1526,7 @@ func LoadNS() {
 		})
 		var_clojure_DOT_test_test_DASH_var = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_test_test_DASH_var.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(689), kw_column, int(7), kw_end_DASH_line, int(689), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_v)), kw_doc, "If v has a function in its :test metadata, calls that function,\n  with *testing-vars* bound to (conj *testing-vars* v).", kw_dynamic, true, kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(689), kw_column, int(7), kw_end_DASH_line, int(689), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_v)), kw_doc, "If v has a function in its :test metadata, calls that function,\n  with *testing-vars* bound to (conj *testing-vars* v).", kw_dynamic, true, kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_name, sym_test_DASH_var)
 		}, false)
 		var_clojure_DOT_test_test_DASH_var.SetDynamic()
 	}
@@ -1589,7 +1589,7 @@ func LoadNS() {
 		tmp1.AddMethod(kw_once, tmp4)
 		var_clojure_DOT_test_use_DASH_fixtures = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_test_use_DASH_fixtures.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(651), kw_column, int(11), kw_end_DASH_line, int(651), kw_end_DASH_column, int(22), kw_added, "1.1", kw_doc, "Wrap test runs in a fixture function to perform setup and\n  teardown. Using a fixture-type of :each wraps every test\n  individually, while :once wraps the whole run in a single function.", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(651), kw_column, int(11), kw_end_DASH_line, int(651), kw_end_DASH_column, int(22), kw_added, "1.1", kw_doc, "Wrap test runs in a fixture function to perform setup and\n  teardown. Using a fixture-type of :each wraps every test\n  individually, while :once wraps the whole run in a single function.", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_name, sym_use_DASH_fixtures)
 		}, false)
 	}
 	// add-ns-meta
@@ -1609,7 +1609,7 @@ func LoadNS() {
 		aotDirectFn0 = tmp1
 		var_clojure_DOT_test_add_DASH_ns_DASH_meta = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_test_add_DASH_ns_DASH_meta.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(644), kw_column, int(8), kw_end_DASH_line, int(644), kw_end_DASH_column, int(18), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_key, sym_coll)), kw_doc, "Adds elements in coll to the current namespace metadata as the\n  value of key.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(644), kw_column, int(8), kw_end_DASH_line, int(644), kw_end_DASH_column, int(18), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_key, sym_coll)), kw_doc, "Adds elements in coll to the current namespace metadata as the\n  value of key.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_name, sym_add_DASH_ns_DASH_meta)
 		}, false)
 	}
 	// are
@@ -1722,7 +1722,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_test_are = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_test_are.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(553), kw_column, int(11), kw_end_DASH_line, int(553), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_argv, sym_expr, sym__AMP_, sym_args)), kw_doc, "Checks multiple assertions with a template expression.\n  See clojure.template/do-template for an explanation of\n  templates.\n\n  Example: (are [x y] (= x y)\n                2 (+ 1 1)\n                4 (* 2 2))\n  Expands to:\n           (do (is (= 2 (+ 1 1)))\n               (is (= 4 (* 2 2))))\n\n  Note: This breaks some reporting features, such as line numbers.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(553), kw_column, int(11), kw_end_DASH_line, int(553), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_argv, sym_expr, sym__AMP_, sym_args)), kw_doc, "Checks multiple assertions with a template expression.\n  See clojure.template/do-template for an explanation of\n  templates.\n\n  Example: (are [x y] (= x y)\n                2 (+ 1 1)\n                4 (* 2 2))\n  Expands to:\n           (do (is (= 2 (+ 1 1)))\n               (is (= 4 (* 2 2))))\n\n  Note: This breaks some reporting features, such as line numbers.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_name, sym_are, kw_macro, true)
 		}, true)
 	}
 	// assert-any
@@ -1833,7 +1833,7 @@ func LoadNS() {
 		aotDirectFn1 = tmp1
 		var_clojure_DOT_test_assert_DASH_any = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_test_assert_DASH_any.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(436), kw_column, int(7), kw_end_DASH_line, int(436), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_msg, sym_form)), kw_doc, "Returns generic assertion code for any test, including macros, Java\n  method calls, or isolated symbols.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(436), kw_column, int(7), kw_end_DASH_line, int(436), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_msg, sym_form)), kw_doc, "Returns generic assertion code for any test, including macros, Java\n  method calls, or isolated symbols.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_name, sym_assert_DASH_any)
 		}, false)
 	}
 	// assert-expr
@@ -2364,7 +2364,7 @@ func LoadNS() {
 		tmp1.AddMethod(sym_thrown_DASH_with_DASH_msg_QMARK_, tmp7)
 		var_clojure_DOT_test_assert_DASH_expr = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_test_assert_DASH_expr.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "clojure/test.glj", kw_line, int(457), kw_column, int(11), kw_end_DASH_line, int(457), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test))
+			return lang.NewMap(kw_file, "clojure/test.glj", kw_line, int(457), kw_column, int(11), kw_end_DASH_line, int(457), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_name, sym_assert_DASH_expr)
 		}, false)
 	}
 	// assert-predicate
@@ -2545,7 +2545,7 @@ func LoadNS() {
 		aotDirectFn2 = tmp1
 		var_clojure_DOT_test_assert_DASH_predicate = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_test_assert_DASH_predicate.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(417), kw_column, int(7), kw_end_DASH_line, int(417), kw_end_DASH_column, int(22), kw_arglists, lang.NewList(lang.NewVector(sym_msg, sym_form)), kw_doc, "Returns generic assertion code for any functional predicate.  The\n  'expected' argument to 'report' will contains the original form, the\n  'actual' argument will contain the form with all its sub-forms\n  evaluated.  If the predicate returns false, the 'actual' form will\n  be wrapped in (not...).", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(417), kw_column, int(7), kw_end_DASH_line, int(417), kw_end_DASH_column, int(22), kw_arglists, lang.NewList(lang.NewVector(sym_msg, sym_form)), kw_doc, "Returns generic assertion code for any functional predicate.  The\n  'expected' argument to 'report' will contains the original form, the\n  'actual' argument will contain the form with all its sub-forms\n  evaluated.  If the predicate returns false, the 'actual' form will\n  be wrapped in (not...).", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_name, sym_assert_DASH_predicate)
 		}, false)
 	}
 	// deftest
@@ -2623,7 +2623,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_test_deftest = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_test_deftest.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(603), kw_column, int(11), kw_end_DASH_line, int(603), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_name, sym__AMP_, sym_body)), kw_doc, "Defines a test function with no arguments.  Test functions may call\n  other tests, so tests may be composed.  If you compose tests, you\n  should also define a function named test-ns-hook; run-tests will\n  call test-ns-hook instead of testing all vars.\n\n  Note: Actually, the test body goes in the :test metadata on the var,\n  and the real function (the value of the var) calls test-var on\n  itself.\n\n  When *load-tests* is false, deftest is ignored.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(603), kw_column, int(11), kw_end_DASH_line, int(603), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_name, sym__AMP_, sym_body)), kw_doc, "Defines a test function with no arguments.  Test functions may call\n  other tests, so tests may be composed.  If you compose tests, you\n  should also define a function named test-ns-hook; run-tests will\n  call test-ns-hook instead of testing all vars.\n\n  Note: Actually, the test body goes in the :test metadata on the var,\n  and the real function (the value of the var) calls test-var on\n  itself.\n\n  When *load-tests* is false, deftest is ignored.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_name, sym_deftest, kw_macro, true)
 		}, true)
 	}
 	// deftest-
@@ -2702,7 +2702,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_test_deftest_DASH_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_test_deftest_DASH_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(620), kw_column, int(11), kw_end_DASH_line, int(620), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_name, sym__AMP_, sym_body)), kw_doc, "Like deftest but creates a private var.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(620), kw_column, int(11), kw_end_DASH_line, int(620), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_name, sym__AMP_, sym_body)), kw_doc, "Like deftest but creates a private var.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_name, sym_deftest_DASH_, kw_macro, true)
 		}, true)
 	}
 	// do-report
@@ -2750,7 +2750,7 @@ func LoadNS() {
 		aotDirectFn5 = tmp1
 		var_clojure_DOT_test_do_DASH_report = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_test_do_DASH_report.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(340), kw_column, int(7), kw_end_DASH_line, int(340), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_m)), kw_doc, "Add file and line information to a test result and call report.\n   If you are writing a custom assert-expr method, call this function\n   to pass test results to report.", kw_added, "1.2", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(340), kw_column, int(7), kw_end_DASH_line, int(340), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_m)), kw_doc, "Add file and line information to a test result and call report.\n   If you are writing a custom assert-expr method, call this function\n   to pass test results to report.", kw_added, "1.2", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_name, sym_do_DASH_report)
 		}, false)
 	}
 	// inc-report-counter
@@ -2782,7 +2782,7 @@ func LoadNS() {
 		aotDirectFn10 = tmp1
 		var_clojure_DOT_test_inc_DASH_report_DASH_counter = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_test_inc_DASH_report_DASH_counter.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(303), kw_column, int(7), kw_end_DASH_line, int(303), kw_end_DASH_column, int(24), kw_arglists, lang.NewList(lang.NewVector(sym_name)), kw_doc, "Increments the named counter in *report-counters*, a ref to a map.\n  Does nothing if *report-counters* is nil.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(303), kw_column, int(7), kw_end_DASH_line, int(303), kw_end_DASH_column, int(24), kw_arglists, lang.NewList(lang.NewVector(sym_name)), kw_doc, "Increments the named counter in *report-counters*, a ref to a map.\n  Does nothing if *report-counters* is nil.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_name, sym_inc_DASH_report_DASH_counter)
 		}, false)
 	}
 	// is
@@ -2834,7 +2834,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_test_is = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_test_is.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(535), kw_column, int(11), kw_end_DASH_line, int(535), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_form), lang.NewVector(sym_form, sym_msg)), kw_doc, "Generic assertion macro.  'form' is any predicate test.\n  'msg' is an optional message to attach to the assertion.\n\n  Example: (is (= 4 (+ 2 2)) \"Two plus two should be 4\")\n\n  Special forms:\n\n  (is (thrown? c body)) checks that an instance of c is thrown from\n  body, fails if not; then returns the thing thrown.\n\n  (is (thrown-with-msg? c re body)) checks that an instance of c is\n  thrown AND that the message on the exception matches (with\n  re-find) the regular expression re.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(535), kw_column, int(11), kw_end_DASH_line, int(535), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_form), lang.NewVector(sym_form, sym_msg)), kw_doc, "Generic assertion macro.  'form' is any predicate test.\n  'msg' is an optional message to attach to the assertion.\n\n  Example: (is (= 4 (+ 2 2)) \"Two plus two should be 4\")\n\n  Special forms:\n\n  (is (thrown? c body)) checks that an instance of c is thrown from\n  body, fails if not; then returns the thing thrown.\n\n  (is (thrown-with-msg? c re body)) checks that an instance of c is\n  thrown AND that the message on the exception matches (with\n  re-find) the regular expression re.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_name, sym_is, kw_macro, true)
 		}, true)
 	}
 	// report
@@ -3225,7 +3225,7 @@ func LoadNS() {
 		tmp1.AddMethod(kw_end_DASH_test_DASH_var, tmp10)
 		var_clojure_DOT_test_report = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_test_report.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(314), kw_column, int(3), kw_end_DASH_line, int(322), kw_end_DASH_column, int(8), kw_doc, "Generic reporting function, may be overridden to plug in\n   different report formats (e.g., TAP, JUnit).  Assertions such as\n   'is' call 'report' to indicate results.  The argument given to\n   'report' will be a map with a :type key.  See the documentation at\n   the top of test_is.clj for more information on the types of\n   arguments for 'report'.", kw_dynamic, true, kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(314), kw_column, int(3), kw_end_DASH_line, int(322), kw_end_DASH_column, int(8), kw_doc, "Generic reporting function, may be overridden to plug in\n   different report formats (e.g., TAP, JUnit).  Assertions such as\n   'is' call 'report' to indicate results.  The argument given to\n   'report' will be a map with a :type key.  See the documentation at\n   the top of test_is.clj for more information on the types of\n   arguments for 'report'.", kw_dynamic, true, kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_name, sym_report)
 		}, false)
 		var_clojure_DOT_test_report.SetDynamic()
 	}
@@ -3269,7 +3269,7 @@ func LoadNS() {
 		aotDirectFn12 = tmp1
 		var_clojure_DOT_test_run_DASH_all_DASH_tests = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_test_run_DASH_all_DASH_tests.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(761), kw_column, int(7), kw_end_DASH_line, int(761), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym_re)), kw_doc, "Runs all tests in all namespaces; prints results.\n  Optional argument is a regular expression; only namespaces with\n  names matching the regular expression (with re-matches) will be\n  tested.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(761), kw_column, int(7), kw_end_DASH_line, int(761), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym_re)), kw_doc, "Runs all tests in all namespaces; prints results.\n  Optional argument is a regular expression; only namespaces with\n  names matching the regular expression (with re-matches) will be\n  tested.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_name, sym_run_DASH_all_DASH_tests)
 		}, false)
 	}
 	// run-test
@@ -3353,7 +3353,7 @@ func LoadNS() {
 		})
 		var_clojure_DOT_test_run_DASH_test = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_test_run_DASH_test.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(794), kw_column, int(11), kw_end_DASH_line, int(794), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_test_DASH_symbol)), kw_doc, "Runs a single test.\n\n  Because the intent is to run a single test, there is no check for the namespace test-ns-hook.", kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(794), kw_column, int(11), kw_end_DASH_line, int(794), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_test_DASH_symbol)), kw_doc, "Runs a single test.\n\n  Because the intent is to run a single test, there is no check for the namespace test-ns-hook.", kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_name, sym_run_DASH_test, kw_macro, true)
 		}, true)
 	}
 	// run-tests
@@ -3397,7 +3397,7 @@ func LoadNS() {
 		aotDirectFn14 = tmp1
 		var_clojure_DOT_test_run_DASH_tests = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_test_run_DASH_tests.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(749), kw_column, int(7), kw_end_DASH_line, int(749), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym__AMP_, sym_namespaces)), kw_doc, "Runs all tests in the given namespaces; prints results.\n  Defaults to current namespace if none given.  Returns a map\n  summarizing test results.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(749), kw_column, int(7), kw_end_DASH_line, int(749), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym__AMP_, sym_namespaces)), kw_doc, "Runs all tests in the given namespaces; prints results.\n  Defaults to current namespace if none given.  Returns a map\n  summarizing test results.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_name, sym_run_DASH_tests)
 		}, false)
 	}
 	// set-test
@@ -3460,7 +3460,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_test_set_DASH_test = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_test_set_DASH_test.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(629), kw_column, int(11), kw_end_DASH_line, int(629), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_name, sym__AMP_, sym_body)), kw_doc, "Experimental.\n  Sets :test metadata of the named var to a fn with the given body.\n  The var must already exist.  Does not modify the value of the var.\n\n  When *load-tests* is false, set-test is ignored.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(629), kw_column, int(11), kw_end_DASH_line, int(629), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_name, sym__AMP_, sym_body)), kw_doc, "Experimental.\n  Sets :test metadata of the named var to a fn with the given body.\n  The var must already exist.  Does not modify the value of the var.\n\n  When *load-tests* is false, set-test is ignored.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_name, sym_set_DASH_test, kw_macro, true)
 		}, true)
 	}
 	// test-vars
@@ -3922,7 +3922,7 @@ func LoadNS() {
 		aotDirectFn19 = tmp1
 		var_clojure_DOT_test_test_DASH_vars = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_test_test_DASH_vars.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(704), kw_column, int(7), kw_end_DASH_line, int(704), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_vars)), kw_doc, "Groups vars by their namespace and runs test-var on them with\n  appropriate fixtures applied.", kw_added, "1.6", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(704), kw_column, int(7), kw_end_DASH_line, int(704), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_vars)), kw_doc, "Groups vars by their namespace and runs test-var on them with\n  appropriate fixtures applied.", kw_added, "1.6", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_name, sym_test_DASH_vars)
 		}, false)
 	}
 	// testing
@@ -3972,7 +3972,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_test_testing = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_test_testing.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(578), kw_column, int(11), kw_end_DASH_line, int(578), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_string, sym__AMP_, sym_body)), kw_doc, "Adds a new string to the list of testing contexts.  May be nested,\n  but must occur inside a test function (deftest).", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(578), kw_column, int(11), kw_end_DASH_line, int(578), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_string, sym__AMP_, sym_body)), kw_doc, "Adds a new string to the list of testing contexts.  May be nested,\n  but must occur inside a test function (deftest).", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_name, sym_testing, kw_macro, true)
 		}, true)
 	}
 	// testing-contexts-str
@@ -3990,7 +3990,7 @@ func LoadNS() {
 		aotDirectFn20 = tmp1
 		var_clojure_DOT_test_testing_DASH_contexts_DASH_str = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_test_testing_DASH_contexts_DASH_str.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(296), kw_column, int(7), kw_end_DASH_line, int(296), kw_end_DASH_column, int(26), kw_arglists, lang.NewList(lang.NewVector()), kw_doc, "Returns a string representation of the current test context. Joins\n  strings in *testing-contexts* with spaces.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(296), kw_column, int(7), kw_end_DASH_line, int(296), kw_end_DASH_column, int(26), kw_arglists, lang.NewList(lang.NewVector()), kw_doc, "Returns a string representation of the current test context. Joins\n  strings in *testing-contexts* with spaces.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_name, sym_testing_DASH_contexts_DASH_str)
 		}, false)
 	}
 	// testing-vars-str
@@ -4061,7 +4061,7 @@ func LoadNS() {
 		aotDirectFn21 = tmp1
 		var_clojure_DOT_test_testing_DASH_vars_DASH_str = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_test_testing_DASH_vars_DASH_str.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(283), kw_column, int(7), kw_end_DASH_line, int(283), kw_end_DASH_column, int(22), kw_arglists, lang.NewList(lang.NewVector(sym_m)), kw_doc, "Returns a string representation of the current test.  Renders names\n  in *testing-vars* as a list, then the source file and line of\n  current assertion.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(283), kw_column, int(7), kw_end_DASH_line, int(283), kw_end_DASH_column, int(22), kw_arglists, lang.NewList(lang.NewVector(sym_m)), kw_doc, "Returns a string representation of the current test.  Renders names\n  in *testing-vars* as a list, then the source file and line of\n  current assertion.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_name, sym_testing_DASH_vars_DASH_str)
 		}, false)
 	}
 	// try-expr
@@ -4134,7 +4134,7 @@ func LoadNS() {
 		})
 		var_clojure_DOT_test_try_DASH_expr = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_test_try_DASH_expr.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(519), kw_column, int(11), kw_end_DASH_line, int(519), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_msg, sym_form)), kw_doc, "Used by the 'is' macro to catch unexpected exceptions.\n  You don't call this.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(519), kw_column, int(11), kw_end_DASH_line, int(519), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_msg, sym_form)), kw_doc, "Used by the 'is' macro to catch unexpected exceptions.\n  You don't call this.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_name, sym_try_DASH_expr, kw_macro, true)
 		}, true)
 	}
 	// with-test
@@ -4197,7 +4197,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_test_with_DASH_test = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_test_with_DASH_test.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(590), kw_column, int(11), kw_end_DASH_line, int(590), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_definition, sym__AMP_, sym_body)), kw_doc, "Takes any definition form (that returns a Var) as the first argument.\n  Remaining body goes in the :test metadata function for that Var.\n\n  When *load-tests* is false, only evaluates the definition, ignoring\n  the tests.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(590), kw_column, int(11), kw_end_DASH_line, int(590), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_definition, sym__AMP_, sym_body)), kw_doc, "Takes any definition form (that returns a Var) as the first argument.\n  Remaining body goes in the :test metadata function for that Var.\n\n  When *load-tests* is false, only evaluates the definition, ignoring\n  the tests.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_name, sym_with_DASH_test, kw_macro, true)
 		}, true)
 	}
 	// with-test-out
@@ -4245,7 +4245,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_test_with_DASH_test_DASH_out = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_test_with_DASH_test_DASH_out.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(272), kw_column, int(11), kw_end_DASH_line, int(272), kw_end_DASH_column, int(23), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_body)), kw_doc, "Runs body with *out* bound to the value of *test-out*.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/test.glj", kw_line, int(272), kw_column, int(11), kw_end_DASH_line, int(272), kw_end_DASH_column, int(23), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_body)), kw_doc, "Runs body with *out* bound to the value of *test-out*.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_test), kw_name, sym_with_DASH_test_DASH_out, kw_macro, true)
 		}, true)
 	}
 }

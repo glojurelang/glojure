@@ -1152,14 +1152,24 @@ func aotKeywordMapNew13(v0 any) lang.IPersistentMap {
 	)
 }
 
+var aotHostMember0 = pkgmap5.NewHostMember("clojure.lang.RT", "addURL")
 var aotKeywordSite1 lang.KeywordSite
 var aotKeywordSite2 lang.KeywordSite
 var aotKeywordSite3 lang.KeywordSite
 var aotKeywordSite4 lang.KeywordSite
 var aotKeywordSite5 lang.KeywordSite
 var aotKeywordSite6 lang.KeywordSite
+var aotHostMember1 = pkgmap5.NewHostMember("clojure.core", "Array")
+var aotHostMember2 = pkgmap5.NewHostMember("clojure.core", "Array")
+var aotHostMember3 = pkgmap5.NewHostMember("clojure.core", "Array")
+var aotHostMember4 = pkgmap5.NewHostMember("clojure.core", "Array")
+var aotHostMember5 = pkgmap5.NewHostMember("clojure.core", "Array")
+var aotHostMember6 = pkgmap5.NewHostMember("clojure.core", "Array")
+var aotHostMember7 = pkgmap5.NewHostMember("clojure.core", "Array")
+var aotHostMember8 = pkgmap5.NewHostMember("clojure.core", "Array")
 var aotKeywordSite7 lang.KeywordSite
 var aotKeywordSite8 lang.KeywordSite
+var aotHostMember9 = pkgmap5.NewHostMember("Byte", "TYPE")
 var aotKeywordMapShape14 = lang.NewKeywordMapShape("tag")
 
 type aotKeywordMapStorage14 struct {
@@ -1278,6 +1288,11 @@ var aotKeywordSite21 lang.KeywordSite
 var aotKeywordSite22 lang.KeywordSite
 var aotKeywordSite23 lang.KeywordSite
 var aotKeywordSite24 lang.KeywordSite
+var aotHostMember10 = pkgmap5.NewHostMember("Math", "ceil")
+var aotHostMember11 = pkgmap5.NewHostMember("clojure.lang.EnumerationSeq", "create")
+var aotHostMember12 = pkgmap5.NewHostMember("clojure.lang.Keyword", "find")
+var aotHostMember13 = pkgmap5.NewHostMember("clojure.lang.Keyword", "find")
+var aotHostMember14 = pkgmap5.NewHostMember("clojure.lang.Keyword", "find")
 var aotKeywordSite25 lang.KeywordSite
 var aotKeywordSite26 lang.KeywordSite
 var aotKeywordSite27 lang.KeywordSite
@@ -1317,19 +1332,26 @@ func aotKeywordMapNew21(v0 any) lang.IPersistentMap {
 	)
 }
 
+var aotHostMember15 = pkgmap5.NewHostMember("clojure.lang.Murmur3", "hashOrdered")
+var aotHostMember16 = pkgmap5.NewHostMember("clojure.lang.Murmur3", "hashUnordered")
 var aotKeywordSite30 lang.KeywordSite
 var aotKeywordSite31 lang.KeywordSite
 var aotKeywordSite32 lang.KeywordSite
 var aotKeywordSite33 lang.KeywordSite
 var aotKeywordSite34 lang.KeywordSite
 var aotKeywordSite35 lang.KeywordSite
+var aotHostMember17 = pkgmap5.NewHostMember("Double", "isInfinite")
 var aotKeywordSite36 lang.KeywordSite
 var aotKeywordSite37 lang.KeywordSite
+var aotHostMember18 = pkgmap5.NewHostMember("clojure.lang.RT", "chunkIteratorSeq")
 var aotKeywordSite38 lang.KeywordSite
 var aotKeywordSite39 lang.KeywordSite
 var aotKeywordSite40 lang.KeywordSite
 var aotKeywordSite41 lang.KeywordSite
 var aotKeywordSite42 lang.KeywordSite
+var aotHostMember19 = pkgmap5.NewHostMember("clojure.lang.Murmur3", "mixCollHash")
+var aotHostMember20 = pkgmap5.NewHostMember("Math", "ceil")
+var aotHostMember21 = pkgmap5.NewHostMember("Math", "ceil")
 var aotKeywordSite43 lang.KeywordSite
 var aotKeywordSite44 lang.KeywordSite
 var aotKeywordSite45 lang.KeywordSite
@@ -1348,12 +1370,25 @@ var aotKeywordSite57 lang.KeywordSite
 var aotKeywordSite58 lang.KeywordSite
 var aotKeywordSite59 lang.KeywordSite
 var aotKeywordSite60 lang.KeywordSite
+var aotHostMember22 = pkgmap5.NewHostMember("clojure.lang.Agent", "releasePendingSends")
 var aotKeywordSite61 lang.KeywordSite
+var aotHostMember23 = pkgmap5.NewHostMember("clojure.lang.Agent", "pooledExecutor")
+var aotHostMember24 = pkgmap5.NewHostMember("clojure.lang.Agent", "soloExecutor")
+var aotHostMember25 = pkgmap5.NewHostMember("clojure.lang.RT", "chunkIteratorSeq")
+var aotHostMember26 = pkgmap5.NewHostMember("clojure.lang.TransformerIterator", "create")
+var aotHostMember27 = pkgmap5.NewHostMember("clojure.lang.RT", "iter")
+var aotHostMember28 = pkgmap5.NewHostMember("clojure.lang.RT", "chunkIteratorSeq")
+var aotHostMember29 = pkgmap5.NewHostMember("clojure.lang.TransformerIterator", "createMulti")
+var aotHostMember30 = pkgmap5.NewHostMember("clojure.lang.RT", "iter")
 var aotKeywordSite62 lang.KeywordSite
 var aotKeywordSite63 lang.KeywordSite
 var aotKeywordSite64 lang.KeywordSite
 var aotKeywordSite65 lang.KeywordSite
 var aotKeywordSite66 lang.KeywordSite
+var aotHostMember31 = pkgmap5.NewHostMember("gio", "writer")
+var aotHostMember32 = pkgmap5.NewHostMember("clojure.core.protocols", "iterator-reduce!")
+var aotHostMember33 = pkgmap5.NewHostMember("clojure.core.protocols", "iterator-reduce!")
+var aotHostMember34 = pkgmap5.NewHostMember("clojure.lang.TaggedLiteral", "create")
 var aotKeywordSite67 lang.KeywordSite
 var aotKeywordSite68 lang.KeywordSite
 var aotKeywordSite69 lang.KeywordSite
@@ -4510,7 +4545,7 @@ func LoadNS() {
 		aotDirectFn16 = tmp1
 		var_clojure_DOT_core_StackTraceElement_DASH__GT_vec = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_StackTraceElement_DASH__GT_vec.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core_print.glj", kw_line, int(436), kw_column, int(7), kw_end_DASH_line, int(436), kw_end_DASH_column, int(28), kw_arglists, lang.NewList(lang.NewVector(sym_o)), kw_doc, "Constructs a data representation for a StackTraceElement: [class method file line]", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core_print.glj", kw_line, int(436), kw_column, int(7), kw_end_DASH_line, int(436), kw_end_DASH_column, int(28), kw_arglists, lang.NewList(lang.NewVector(sym_o)), kw_doc, "Constructs a data representation for a StackTraceElement: [class method file line]", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_StackTraceElement_DASH__GT_vec)
 		}, false)
 	}
 	// -protocols
@@ -5124,7 +5159,7 @@ func LoadNS() {
 		tmp1 := lang.NewAtom(lang.NewMap(sym_CollReduce, tmp2, sym_InternalReduce, tmp14, sym_IKVReduce, tmp22, sym_Datafiable, tmp25, sym_Navigable, tmp29))
 		var_clojure_DOT_core__DASH_protocols = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core__DASH_protocols.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core_deftype.glj", kw_line, int(21), kw_column, int(3), kw_end_DASH_line, int(26), kw_end_DASH_column, int(12), kw_private, true, kw_doc, "Private store of protocols. Go's reflection capabilities\n    don't yet support a native interface-based implementation, so\n    protocols are implemented in Glojure as maps from type to protocol\n    method implementations.", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core_deftype.glj", kw_line, int(21), kw_column, int(3), kw_end_DASH_line, int(26), kw_end_DASH_column, int(12), kw_private, true, kw_doc, "Private store of protocols. Go's reflection capabilities\n    don't yet support a native interface-based implementation, so\n    protocols are implemented in Glojure as maps from type to protocol\n    method implementations.", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__DASH_protocols)
 		}, false)
 	}
 	// >0?
@@ -5140,7 +5175,7 @@ func LoadNS() {
 		aotDirectFn12 = tmp1
 		var_clojure_DOT_core__GT_0_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core__GT_0_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(965), kw_column, int(7), kw_end_DASH_line, int(965), kw_end_DASH_column, int(19), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_n)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(965), kw_column, int(7), kw_end_DASH_line, int(965), kw_end_DASH_column, int(19), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_n)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__GT_0_QMARK_)
 		}, false)
 	}
 	// >1?
@@ -5156,7 +5191,7 @@ func LoadNS() {
 		aotDirectFn13 = tmp1
 		var_clojure_DOT_core__GT_1_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core__GT_1_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(964), kw_column, int(7), kw_end_DASH_line, int(964), kw_end_DASH_column, int(19), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_n)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(964), kw_column, int(7), kw_end_DASH_line, int(964), kw_end_DASH_column, int(19), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_n)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__GT_1_QMARK_)
 		}, false)
 	}
 	// *1
@@ -5164,7 +5199,7 @@ func LoadNS() {
 		tmp0 := sym__STAR_1
 		var_clojure_DOT_core__STAR_1 = ns.Intern(tmp0)
 		var_clojure_DOT_core__STAR_1.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6123), kw_column, int(6), kw_end_DASH_line, int(6126), kw_end_DASH_column, int(3), kw_doc, "bound in a repl thread to the most recent value printed", kw_added, "1.0", kw_dynamic, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6123), kw_column, int(6), kw_end_DASH_line, int(6126), kw_end_DASH_column, int(3), kw_doc, "bound in a repl thread to the most recent value printed", kw_added, "1.0", kw_dynamic, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__STAR_1)
 		}, false)
 		var_clojure_DOT_core__STAR_1.SetDynamic()
 	}
@@ -5173,7 +5208,7 @@ func LoadNS() {
 		tmp0 := sym__STAR_2
 		var_clojure_DOT_core__STAR_2 = ns.Intern(tmp0)
 		var_clojure_DOT_core__STAR_2.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6128), kw_column, int(6), kw_end_DASH_line, int(6131), kw_end_DASH_column, int(3), kw_doc, "bound in a repl thread to the second most recent value printed", kw_added, "1.0", kw_dynamic, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6128), kw_column, int(6), kw_end_DASH_line, int(6131), kw_end_DASH_column, int(3), kw_doc, "bound in a repl thread to the second most recent value printed", kw_added, "1.0", kw_dynamic, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__STAR_2)
 		}, false)
 		var_clojure_DOT_core__STAR_2.SetDynamic()
 	}
@@ -5182,7 +5217,7 @@ func LoadNS() {
 		tmp0 := sym__STAR_3
 		var_clojure_DOT_core__STAR_3 = ns.Intern(tmp0)
 		var_clojure_DOT_core__STAR_3.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6133), kw_column, int(6), kw_end_DASH_line, int(6136), kw_end_DASH_column, int(3), kw_doc, "bound in a repl thread to the third most recent value printed", kw_added, "1.0", kw_dynamic, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6133), kw_column, int(6), kw_end_DASH_line, int(6136), kw_end_DASH_column, int(3), kw_doc, "bound in a repl thread to the third most recent value printed", kw_added, "1.0", kw_dynamic, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__STAR_3)
 		}, false)
 		var_clojure_DOT_core__STAR_3.SetDynamic()
 	}
@@ -5191,7 +5226,7 @@ func LoadNS() {
 		tmp0 := sym__STAR_agent_STAR_
 		var_clojure_DOT_core__STAR_agent_STAR_ = ns.InternWithValue(tmp0, nil, true)
 		var_clojure_DOT_core__STAR_agent_STAR_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMap(kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__STAR_agent_STAR_, kw_added, "1.0")
 		}, false)
 	}
 	// *assert*
@@ -5199,7 +5234,7 @@ func LoadNS() {
 		tmp0 := sym__STAR_assert_STAR_
 		var_clojure_DOT_core__STAR_assert_STAR_ = ns.InternWithValue(tmp0, false, true)
 		var_clojure_DOT_core__STAR_assert_STAR_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_added, "1.0", kw_doc, "When set to logical false, 'assert' will omit assertion checks in\n  compiled code. Defaults to true.", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMap(kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__STAR_assert_STAR_, kw_added, "1.0", kw_doc, "When set to logical false, 'assert' will omit assertion checks in\n  compiled code. Defaults to true.")
 		}, false)
 	}
 	// *command-line-args*
@@ -5207,7 +5242,7 @@ func LoadNS() {
 		tmp0 := sym__STAR_command_DASH_line_DASH_args_STAR_
 		var_clojure_DOT_core__STAR_command_DASH_line_DASH_args_STAR_ = ns.InternWithValue(tmp0, nil, true)
 		var_clojure_DOT_core__STAR_command_DASH_line_DASH_args_STAR_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_added, "1.0", kw_doc, "A sequence of the supplied command line arguments, or nil if\n  none were supplied", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMap(kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__STAR_command_DASH_line_DASH_args_STAR_, kw_added, "1.0", kw_doc, "A sequence of the supplied command line arguments, or nil if\n  none were supplied")
 		}, false)
 	}
 	// *compile-path*
@@ -5215,7 +5250,7 @@ func LoadNS() {
 		tmp0 := sym__STAR_compile_DASH_path_STAR_
 		var_clojure_DOT_core__STAR_compile_DASH_path_STAR_ = ns.InternWithValue(tmp0, nil, true)
 		var_clojure_DOT_core__STAR_compile_DASH_path_STAR_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_added, "1.0", kw_doc, "Specifies the directory where 'compile' will write out .class\n  files. This directory must be in the classpath for 'compile' to\n  work.\n\n  Defaults to \"classes\"", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMap(kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__STAR_compile_DASH_path_STAR_, kw_added, "1.0", kw_doc, "Specifies the directory where 'compile' will write out .class\n  files. This directory must be in the classpath for 'compile' to\n  work.\n\n  Defaults to \"classes\"")
 		}, false)
 	}
 	// *compiler-options*
@@ -5223,7 +5258,7 @@ func LoadNS() {
 		tmp0 := sym__STAR_compiler_DASH_options_STAR_
 		var_clojure_DOT_core__STAR_compiler_DASH_options_STAR_ = ns.InternWithValue(tmp0, nil, true)
 		var_clojure_DOT_core__STAR_compiler_DASH_options_STAR_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_added, "1.4", kw_doc, "A map of keys to options.\n  Note, when binding dynamically make sure to merge with previous value.\n  Supported options:\n  :elide-meta - a collection of metadata keys to elide during compilation.\n  :disable-locals-clearing - set to true to disable clearing, useful for using a debugger\n  :direct-linking - set to true to use direct static invocation of functions, rather than vars\n    Note that call sites compiled with direct linking will not be affected by var redefinition.\n    Use ^:redef (or ^:dynamic) on a var to prevent direct linking and allow redefinition.\n  See https://clojure.org/reference/compilation for more information.", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMap(kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__STAR_compiler_DASH_options_STAR_, kw_added, "1.4", kw_doc, "A map of keys to options.\n  Note, when binding dynamically make sure to merge with previous value.\n  Supported options:\n  :elide-meta - a collection of metadata keys to elide during compilation.\n  :disable-locals-clearing - set to true to disable clearing, useful for using a debugger\n  :direct-linking - set to true to use direct static invocation of functions, rather than vars\n    Note that call sites compiled with direct linking will not be affected by var redefinition.\n    Use ^:redef (or ^:dynamic) on a var to prevent direct linking and allow redefinition.\n  See https://clojure.org/reference/compilation for more information.")
 		}, false)
 	}
 	// *data-readers*
@@ -5231,7 +5266,7 @@ func LoadNS() {
 		tmp0 := sym__STAR_data_DASH_readers_STAR_
 		var_clojure_DOT_core__STAR_data_DASH_readers_STAR_ = ns.InternWithValue(tmp0, lang.NewMap(), true)
 		var_clojure_DOT_core__STAR_data_DASH_readers_STAR_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7597), kw_column, int(6), kw_end_DASH_line, int(7597), kw_end_DASH_column, int(49), kw_added, "1.4", kw_dynamic, true, kw_doc, "Map from reader tag symbols to data reader Vars.\n\n  When Clojure starts, it searches for files named 'data_readers.clj'\n  and 'data_readers.cljc' at the root of the classpath. Each such file\n  must contain a literal map of symbols, like this:\n\n      {foo/bar my.project.foo/bar\n       foo/baz my.project/baz}\n\n  The first symbol in each pair is a tag that will be recognized by\n  the Clojure reader. The second symbol in the pair is the\n  fully-qualified name of a Var which will be invoked by the reader to\n  parse the form following the tag. For example, given the\n  data_readers.clj file above, the Clojure reader would parse this\n  form:\n\n      #foo/bar [1 2 3]\n\n  by invoking the Var #'my.project.foo/bar on the vector [1 2 3]. The\n  data reader function is invoked on the form AFTER it has been read\n  as a normal Clojure data structure by the reader.\n\n  Reader tags without namespace qualifiers are reserved for\n  Clojure. Default reader tags are defined in\n  clojure.core/default-data-readers but may be overridden in\n  data_readers.clj, data_readers.cljc, or by rebinding this Var.", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7597), kw_column, int(6), kw_end_DASH_line, int(7597), kw_end_DASH_column, int(49), kw_added, "1.4", kw_dynamic, true, kw_doc, "Map from reader tag symbols to data reader Vars.\n\n  When Clojure starts, it searches for files named 'data_readers.clj'\n  and 'data_readers.cljc' at the root of the classpath. Each such file\n  must contain a literal map of symbols, like this:\n\n      {foo/bar my.project.foo/bar\n       foo/baz my.project/baz}\n\n  The first symbol in each pair is a tag that will be recognized by\n  the Clojure reader. The second symbol in the pair is the\n  fully-qualified name of a Var which will be invoked by the reader to\n  parse the form following the tag. For example, given the\n  data_readers.clj file above, the Clojure reader would parse this\n  form:\n\n      #foo/bar [1 2 3]\n\n  by invoking the Var #'my.project.foo/bar on the vector [1 2 3]. The\n  data reader function is invoked on the form AFTER it has been read\n  as a normal Clojure data structure by the reader.\n\n  Reader tags without namespace qualifiers are reserved for\n  Clojure. Default reader tags are defined in\n  clojure.core/default-data-readers but may be overridden in\n  data_readers.clj, data_readers.cljc, or by rebinding this Var.", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__STAR_data_DASH_readers_STAR_)
 		}, false)
 		var_clojure_DOT_core__STAR_data_DASH_readers_STAR_.SetDynamic()
 	}
@@ -5240,7 +5275,7 @@ func LoadNS() {
 		tmp0 := sym__STAR_default_DASH_data_DASH_reader_DASH_fn_STAR_
 		var_clojure_DOT_core__STAR_default_DASH_data_DASH_reader_DASH_fn_STAR_ = ns.InternWithValue(tmp0, nil, true)
 		var_clojure_DOT_core__STAR_default_DASH_data_DASH_reader_DASH_fn_STAR_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7626), kw_column, int(6), kw_end_DASH_line, int(7626), kw_end_DASH_column, int(59), kw_added, "1.5", kw_dynamic, true, kw_doc, "When no data reader is found for a tag and *default-data-reader-fn*\n  is non-nil, it will be called with two arguments,\n  the tag and the value.  If *default-data-reader-fn* is nil (the\n  default), an exception will be thrown for the unknown tag.", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7626), kw_column, int(6), kw_end_DASH_line, int(7626), kw_end_DASH_column, int(59), kw_added, "1.5", kw_dynamic, true, kw_doc, "When no data reader is found for a tag and *default-data-reader-fn*\n  is non-nil, it will be called with two arguments,\n  the tag and the value.  If *default-data-reader-fn* is nil (the\n  default), an exception will be thrown for the unknown tag.", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__STAR_default_DASH_data_DASH_reader_DASH_fn_STAR_)
 		}, false)
 		var_clojure_DOT_core__STAR_default_DASH_data_DASH_reader_DASH_fn_STAR_.SetDynamic()
 	}
@@ -5249,7 +5284,7 @@ func LoadNS() {
 		tmp0 := sym__STAR_e
 		var_clojure_DOT_core__STAR_e = ns.Intern(tmp0)
 		var_clojure_DOT_core__STAR_e.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6138), kw_column, int(6), kw_end_DASH_line, int(6141), kw_end_DASH_column, int(3), kw_doc, "bound in a repl thread to the most recent exception caught by the repl", kw_added, "1.0", kw_dynamic, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6138), kw_column, int(6), kw_end_DASH_line, int(6141), kw_end_DASH_column, int(3), kw_doc, "bound in a repl thread to the most recent exception caught by the repl", kw_added, "1.0", kw_dynamic, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__STAR_e)
 		}, false)
 		var_clojure_DOT_core__STAR_e.SetDynamic()
 	}
@@ -5258,7 +5293,7 @@ func LoadNS() {
 		tmp0 := sym__STAR_err_STAR_
 		var_clojure_DOT_core__STAR_err_STAR_ = ns.InternWithValue(tmp0, nil, true)
 		var_clojure_DOT_core__STAR_err_STAR_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_added, "1.0", kw_doc, "A java.io.Writer object representing standard error for print operations.\n\n  Defaults to System/err, wrapped in a PrintWriter", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMap(kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__STAR_err_STAR_, kw_added, "1.0", kw_doc, "A java.io.Writer object representing standard error for print operations.\n\n  Defaults to System/err, wrapped in a PrintWriter")
 		}, false)
 	}
 	// *file*
@@ -5266,7 +5301,7 @@ func LoadNS() {
 		tmp0 := sym__STAR_file_STAR_
 		var_clojure_DOT_core__STAR_file_STAR_ = ns.InternWithValue(tmp0, "NO_SOURCE_FILE", true)
 		var_clojure_DOT_core__STAR_file_STAR_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_added, "1.0", kw_doc, "The path of the file being evaluated, as a String.\n\n  When there is no file, e.g. in the REPL, the value is not defined.", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMap(kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__STAR_file_STAR_, kw_added, "1.0", kw_doc, "The path of the file being evaluated, as a String.\n\n  When there is no file, e.g. in the REPL, the value is not defined.")
 		}, false)
 	}
 	// *flush-on-newline*
@@ -5274,7 +5309,7 @@ func LoadNS() {
 		tmp0 := sym__STAR_flush_DASH_on_DASH_newline_STAR_
 		var_clojure_DOT_core__STAR_flush_DASH_on_DASH_newline_STAR_ = ns.InternWithValue(tmp0, nil, true)
 		var_clojure_DOT_core__STAR_flush_DASH_on_DASH_newline_STAR_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_added, "1.0", kw_doc, "When set to true, output will be flushed whenever a newline is printed.\n\n  Defaults to true.", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMap(kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__STAR_flush_DASH_on_DASH_newline_STAR_, kw_added, "1.0", kw_doc, "When set to true, output will be flushed whenever a newline is printed.\n\n  Defaults to true.")
 		}, false)
 	}
 	// *glojure-version*
@@ -5282,7 +5317,7 @@ func LoadNS() {
 		tmp0 := sym__STAR_glojure_DASH_version_STAR_
 		var_clojure_DOT_core__STAR_glojure_DASH_version_STAR_ = ns.InternWithValue(tmp0, aotKeywordMapNew0(int(0), int(0), int(0), nil), true)
 		var_clojure_DOT_core__STAR_glojure_DASH_version_STAR_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap()
+			return lang.NewMap(kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__STAR_glojure_DASH_version_STAR_)
 		}, false)
 	}
 	// *loaded-libs*
@@ -5290,7 +5325,7 @@ func LoadNS() {
 		tmp0 := sym__STAR_loaded_DASH_libs_STAR_
 		var_clojure_DOT_core__STAR_loaded_DASH_libs_STAR_ = ns.InternWithValue(tmp0, lang.NewRef(lang.NewSet()), true)
 		var_clojure_DOT_core__STAR_loaded_DASH_libs_STAR_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5693), kw_column, int(10), kw_end_DASH_line, int(5696), kw_end_DASH_column, int(15), kw_private, true, kw_doc, "A ref to a sorted set of symbols representing loaded libs", kw_dynamic, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5693), kw_column, int(10), kw_end_DASH_line, int(5696), kw_end_DASH_column, int(15), kw_private, true, kw_doc, "A ref to a sorted set of symbols representing loaded libs", kw_dynamic, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__STAR_loaded_DASH_libs_STAR_)
 		}, false)
 		var_clojure_DOT_core__STAR_loaded_DASH_libs_STAR_.SetDynamic()
 	}
@@ -5299,7 +5334,7 @@ func LoadNS() {
 		tmp0 := sym__STAR_loading_DASH_verbosely_STAR_
 		var_clojure_DOT_core__STAR_loading_DASH_verbosely_STAR_ = ns.InternWithValue(tmp0, false, true)
 		var_clojure_DOT_core__STAR_loading_DASH_verbosely_STAR_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5703), kw_column, int(10), kw_end_DASH_line, int(5706), kw_end_DASH_column, int(21), kw_private, true, kw_doc, "True while a verbose load is pending", kw_dynamic, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5703), kw_column, int(10), kw_end_DASH_line, int(5706), kw_end_DASH_column, int(21), kw_private, true, kw_doc, "True while a verbose load is pending", kw_dynamic, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__STAR_loading_DASH_verbosely_STAR_)
 		}, false)
 		var_clojure_DOT_core__STAR_loading_DASH_verbosely_STAR_.SetDynamic()
 	}
@@ -5308,7 +5343,7 @@ func LoadNS() {
 		tmp0 := sym__STAR_ns_STAR_
 		var_clojure_DOT_core__STAR_ns_STAR_ = ns.InternWithValue(tmp0, lang.FindOrCreateNamespace(sym_clojure_DOT_core), true)
 		var_clojure_DOT_core__STAR_ns_STAR_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_added, "1.0", kw_doc, "A clojure.lang.Namespace object representing the current namespace.", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMap(kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__STAR_ns_STAR_, kw_added, "1.0", kw_doc, "A clojure.lang.Namespace object representing the current namespace.")
 		}, false)
 	}
 	// *pending-paths*
@@ -5316,7 +5351,7 @@ func LoadNS() {
 		tmp0 := sym__STAR_pending_DASH_paths_STAR_
 		var_clojure_DOT_core__STAR_pending_DASH_paths_STAR_ = ns.InternWithValue(tmp0, lang.NewList(), true)
 		var_clojure_DOT_core__STAR_pending_DASH_paths_STAR_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5698), kw_column, int(10), kw_end_DASH_line, int(5701), kw_end_DASH_column, int(17), kw_private, true, kw_doc, "A stack of paths currently being loaded by this thread", kw_dynamic, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5698), kw_column, int(10), kw_end_DASH_line, int(5701), kw_end_DASH_column, int(17), kw_private, true, kw_doc, "A stack of paths currently being loaded by this thread", kw_dynamic, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__STAR_pending_DASH_paths_STAR_)
 		}, false)
 		var_clojure_DOT_core__STAR_pending_DASH_paths_STAR_.SetDynamic()
 	}
@@ -5325,7 +5360,7 @@ func LoadNS() {
 		tmp0 := sym__STAR_print_DASH_dup_STAR_
 		var_clojure_DOT_core__STAR_print_DASH_dup_STAR_ = ns.InternWithValue(tmp0, nil, true)
 		var_clojure_DOT_core__STAR_print_DASH_dup_STAR_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_added, "1.0", kw_doc, "When set to logical true, objects will be printed in a way that preserves\n  their type when read in later.\n\n  Defaults to false.", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMap(kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__STAR_print_DASH_dup_STAR_, kw_added, "1.0", kw_doc, "When set to logical true, objects will be printed in a way that preserves\n  their type when read in later.\n\n  Defaults to false.")
 		}, false)
 	}
 	// *print-length*
@@ -5333,7 +5368,7 @@ func LoadNS() {
 		tmp0 := sym__STAR_print_DASH_length_STAR_
 		var_clojure_DOT_core__STAR_print_DASH_length_STAR_ = ns.InternWithValue(tmp0, nil, true)
 		var_clojure_DOT_core__STAR_print_DASH_length_STAR_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core_print.glj", kw_line, int(14), kw_column, int(6), kw_end_DASH_line, int(23), kw_end_DASH_column, int(15), kw_doc, "*print-length* controls how many items of each collection the\n  printer will print. If it is bound to logical false, there is no\n  limit. Otherwise, it must be bound to an integer indicating the maximum\n  number of items of each collection to print. If a collection contains\n  more items, the printer will print items up to the limit followed by\n  '...' to represent the remaining items. The root binding is nil\n  indicating no limit.", kw_added, "1.0", kw_dynamic, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core_print.glj", kw_line, int(14), kw_column, int(6), kw_end_DASH_line, int(23), kw_end_DASH_column, int(15), kw_doc, "*print-length* controls how many items of each collection the\n  printer will print. If it is bound to logical false, there is no\n  limit. Otherwise, it must be bound to an integer indicating the maximum\n  number of items of each collection to print. If a collection contains\n  more items, the printer will print items up to the limit followed by\n  '...' to represent the remaining items. The root binding is nil\n  indicating no limit.", kw_added, "1.0", kw_dynamic, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__STAR_print_DASH_length_STAR_)
 		}, false)
 		var_clojure_DOT_core__STAR_print_DASH_length_STAR_.SetDynamic()
 	}
@@ -5342,7 +5377,7 @@ func LoadNS() {
 		tmp0 := sym__STAR_print_DASH_level_STAR_
 		var_clojure_DOT_core__STAR_print_DASH_level_STAR_ = ns.InternWithValue(tmp0, nil, true)
 		var_clojure_DOT_core__STAR_print_DASH_level_STAR_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core_print.glj", kw_line, int(25), kw_column, int(6), kw_end_DASH_line, int(35), kw_end_DASH_column, int(14), kw_doc, "*print-level* controls how many levels deep the printer will\n  print nested objects. If it is bound to logical false, there is no\n  limit. Otherwise, it must be bound to an integer indicating the maximum\n  level to print. Each argument to print is at level 0; if an argument is a\n  collection, its items are at level 1; and so on. If an object is a\n  collection and is at a level greater than or equal to the value bound to\n  *print-level*, the printer prints '#' to represent it. The root binding\n  is nil indicating no limit.", kw_added, "1.0", kw_dynamic, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core_print.glj", kw_line, int(25), kw_column, int(6), kw_end_DASH_line, int(35), kw_end_DASH_column, int(14), kw_doc, "*print-level* controls how many levels deep the printer will\n  print nested objects. If it is bound to logical false, there is no\n  limit. Otherwise, it must be bound to an integer indicating the maximum\n  level to print. Each argument to print is at level 0; if an argument is a\n  collection, its items are at level 1; and so on. If an object is a\n  collection and is at a level greater than or equal to the value bound to\n  *print-level*, the printer prints '#' to represent it. The root binding\n  is nil indicating no limit.", kw_added, "1.0", kw_dynamic, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__STAR_print_DASH_level_STAR_)
 		}, false)
 		var_clojure_DOT_core__STAR_print_DASH_level_STAR_.SetDynamic()
 	}
@@ -5351,7 +5386,7 @@ func LoadNS() {
 		tmp0 := sym__STAR_print_DASH_meta_STAR_
 		var_clojure_DOT_core__STAR_print_DASH_meta_STAR_ = ns.InternWithValue(tmp0, nil, true)
 		var_clojure_DOT_core__STAR_print_DASH_meta_STAR_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_added, "1.0", kw_doc, "If set to logical true, when printing an object, its metadata will also\n  be printed in a form that can be read back by the reader.\n\n  Defaults to false.", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMap(kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__STAR_print_DASH_meta_STAR_, kw_added, "1.0", kw_doc, "If set to logical true, when printing an object, its metadata will also\n  be printed in a form that can be read back by the reader.\n\n  Defaults to false.")
 		}, false)
 	}
 	// *print-namespace-maps*
@@ -5359,7 +5394,7 @@ func LoadNS() {
 		tmp0 := sym__STAR_print_DASH_namespace_DASH_maps_STAR_
 		var_clojure_DOT_core__STAR_print_DASH_namespace_DASH_maps_STAR_ = ns.InternWithValue(tmp0, false, true)
 		var_clojure_DOT_core__STAR_print_DASH_namespace_DASH_maps_STAR_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core_print.glj", kw_line, int(39), kw_column, int(6), kw_end_DASH_line, int(44), kw_end_DASH_column, int(23), kw_doc, "*print-namespace-maps* controls whether the printer will print\n  namespace map literal syntax. It defaults to false, but the REPL binds\n  to true.", kw_added, "1.9", kw_dynamic, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core_print.glj", kw_line, int(39), kw_column, int(6), kw_end_DASH_line, int(44), kw_end_DASH_column, int(23), kw_doc, "*print-namespace-maps* controls whether the printer will print\n  namespace map literal syntax. It defaults to false, but the REPL binds\n  to true.", kw_added, "1.9", kw_dynamic, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__STAR_print_DASH_namespace_DASH_maps_STAR_)
 		}, false)
 		var_clojure_DOT_core__STAR_print_DASH_namespace_DASH_maps_STAR_.SetDynamic()
 	}
@@ -5368,7 +5403,7 @@ func LoadNS() {
 		tmp0 := sym__STAR_print_DASH_readably_STAR_
 		var_clojure_DOT_core__STAR_print_DASH_readably_STAR_ = ns.InternWithValue(tmp0, true, true)
 		var_clojure_DOT_core__STAR_print_DASH_readably_STAR_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_added, "1.0", kw_doc, "When set to logical false, strings and characters will be printed with\n  non-alphanumeric characters converted to the appropriate escape sequences.\n\n  Defaults to true", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMap(kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__STAR_print_DASH_readably_STAR_, kw_added, "1.0", kw_doc, "When set to logical false, strings and characters will be printed with\n  non-alphanumeric characters converted to the appropriate escape sequences.\n\n  Defaults to true")
 		}, false)
 	}
 	// *read-eval*
@@ -5376,7 +5411,7 @@ func LoadNS() {
 		tmp0 := sym__STAR_read_DASH_eval_STAR_
 		var_clojure_DOT_core__STAR_read_DASH_eval_STAR_ = ns.InternWithValue(tmp0, nil, true)
 		var_clojure_DOT_core__STAR_read_DASH_eval_STAR_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_added, "1.0", kw_doc, "Defaults to true (or value specified by system property, see below)\n  ***This setting implies that the full power of the reader is in play,\n  including syntax that can cause code to execute. It should never be\n  used with untrusted sources. See also: clojure.edn/read.***\n\n  When set to logical false in the thread-local binding,\n  the eval reader (#=) and record/type literal syntax are disabled in read/load.\n  Example (will fail): (binding [*read-eval* false] (read-string \"#=(* 2 21)\"))\n\n  The default binding can be controlled by the system property\n  'clojure.read.eval' System properties can be set on the command line\n  like this:\n\n  java -Dclojure.read.eval=false ...\n\n  The system property can also be set to 'unknown' via\n  -Dclojure.read.eval=unknown, in which case the default binding\n  is :unknown and all reads will fail in contexts where *read-eval*\n  has not been explicitly bound to either true or false. This setting\n  can be a useful diagnostic tool to ensure that all of your reads\n  occur in considered contexts. You can also accomplish this in a\n  particular scope by binding *read-eval* to :unknown\n  ", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMap(kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__STAR_read_DASH_eval_STAR_, kw_added, "1.0", kw_doc, "Defaults to true (or value specified by system property, see below)\n  ***This setting implies that the full power of the reader is in play,\n  including syntax that can cause code to execute. It should never be\n  used with untrusted sources. See also: clojure.edn/read.***\n\n  When set to logical false in the thread-local binding,\n  the eval reader (#=) and record/type literal syntax are disabled in read/load.\n  Example (will fail): (binding [*read-eval* false] (read-string \"#=(* 2 21)\"))\n\n  The default binding can be controlled by the system property\n  'clojure.read.eval' System properties can be set on the command line\n  like this:\n\n  java -Dclojure.read.eval=false ...\n\n  The system property can also be set to 'unknown' via\n  -Dclojure.read.eval=unknown, in which case the default binding\n  is :unknown and all reads will fail in contexts where *read-eval*\n  has not been explicitly bound to either true or false. This setting\n  can be a useful diagnostic tool to ensure that all of your reads\n  occur in considered contexts. You can also accomplish this in a\n  particular scope by binding *read-eval* to :unknown\n  ")
 		}, false)
 	}
 	// *repl*
@@ -5384,7 +5419,7 @@ func LoadNS() {
 		tmp0 := sym__STAR_repl_STAR_
 		var_clojure_DOT_core__STAR_repl_STAR_ = ns.InternWithValue(tmp0, false, true)
 		var_clojure_DOT_core__STAR_repl_STAR_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6143), kw_column, int(6), kw_end_DASH_line, int(6146), kw_end_DASH_column, int(8), kw_doc, "Bound to true in a repl thread", kw_added, "1.12", kw_dynamic, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6143), kw_column, int(6), kw_end_DASH_line, int(6146), kw_end_DASH_column, int(8), kw_doc, "Bound to true in a repl thread", kw_added, "1.12", kw_dynamic, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__STAR_repl_STAR_)
 		}, false)
 		var_clojure_DOT_core__STAR_repl_STAR_.SetDynamic()
 	}
@@ -5393,7 +5428,7 @@ func LoadNS() {
 		tmp0 := sym__STAR_unchecked_DASH_math_STAR_
 		var_clojure_DOT_core__STAR_unchecked_DASH_math_STAR_ = ns.InternWithValue(tmp0, nil, true)
 		var_clojure_DOT_core__STAR_unchecked_DASH_math_STAR_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_added, "1.3", kw_doc, "While bound to true, compilations of +, -, *, inc, dec and the\n  coercions will be done without overflow checks. While bound\n  to :warn-on-boxed, same behavior as true, and a warning is emitted\n  when compilation uses boxed math. Default: false.", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMap(kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__STAR_unchecked_DASH_math_STAR_, kw_added, "1.3", kw_doc, "While bound to true, compilations of +, -, *, inc, dec and the\n  coercions will be done without overflow checks. While bound\n  to :warn-on-boxed, same behavior as true, and a warning is emitted\n  when compilation uses boxed math. Default: false.")
 		}, false)
 	}
 	// *verbose-defrecords*
@@ -5401,7 +5436,7 @@ func LoadNS() {
 		tmp0 := sym__STAR_verbose_DASH_defrecords_STAR_
 		var_clojure_DOT_core__STAR_verbose_DASH_defrecords_STAR_ = ns.InternWithValue(tmp0, false, true)
 		var_clojure_DOT_core__STAR_verbose_DASH_defrecords_STAR_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "clojure/core_print.glj", kw_line, int(37), kw_column, int(6), kw_end_DASH_line, int(37), kw_end_DASH_column, int(35), kw_dynamic, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core_print.glj", kw_line, int(37), kw_column, int(6), kw_end_DASH_line, int(37), kw_end_DASH_column, int(35), kw_dynamic, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__STAR_verbose_DASH_defrecords_STAR_)
 		}, false)
 		var_clojure_DOT_core__STAR_verbose_DASH_defrecords_STAR_.SetDynamic()
 	}
@@ -5410,7 +5445,7 @@ func LoadNS() {
 		tmp0 := sym__STAR_warn_DASH_on_DASH_reflection_STAR_
 		var_clojure_DOT_core__STAR_warn_DASH_on_DASH_reflection_STAR_ = ns.InternWithValue(tmp0, nil, true)
 		var_clojure_DOT_core__STAR_warn_DASH_on_DASH_reflection_STAR_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_added, "1.0", kw_doc, "When set to true, the compiler will emit warnings when reflection is\n  needed to resolve Java method calls or field accesses.\n\n  Defaults to false.", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMap(kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__STAR_warn_DASH_on_DASH_reflection_STAR_, kw_added, "1.0", kw_doc, "When set to true, the compiler will emit warnings when reflection is\n  needed to resolve Java method calls or field accesses.\n\n  Defaults to false.")
 		}, false)
 	}
 	// accessor
@@ -5428,7 +5463,7 @@ func LoadNS() {
 		aotDirectFn19 = tmp1
 		var_clojure_DOT_core_accessor = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_accessor.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4012), kw_column, int(7), kw_end_DASH_line, int(4012), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_s, sym_key)), kw_doc, "Returns a fn that, given an instance of a structmap with the basis,\n  returns the value at the key.  The key must be in the basis. The\n  returned function should be (slightly) more efficient than using\n  get, but such use of accessors should be limited to known\n  performance-critical areas.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4012), kw_column, int(7), kw_end_DASH_line, int(4012), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_s, sym_key)), kw_doc, "Returns a fn that, given an instance of a structmap with the basis,\n  returns the value at the key.  The key must be in the basis. The\n  returned function should be (slightly) more efficient than using\n  get, but such use of accessors should be limited to known\n  performance-critical areas.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_accessor)
 		}, false)
 	}
 	// add-classpath
@@ -5440,7 +5475,7 @@ func LoadNS() {
 			_ = v2
 			tmp3 := aotDirectFn369.Invoke1("WARNING: add-classpath is deprecated")
 			_ = tmp3
-			tmp4, ok := pkgmap5.LookupHostMember("clojure.lang.RT", "addURL")
+			tmp4, ok := aotHostMember0.Lookup()
 			if !ok {
 				panic(lang.NewIllegalArgumentError("unable to resolve host form: clojure.lang.RT.addURL"))
 			}
@@ -5450,7 +5485,7 @@ func LoadNS() {
 		aotDirectFn21 = tmp1
 		var_clojure_DOT_core_add_DASH_classpath = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_add_DASH_classpath.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5091), kw_column, int(7), kw_end_DASH_line, int(5091), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_url)), kw_doc, "DEPRECATED\n\n  Adds the url (String or URL object) to the classpath per\n  URLClassLoader.addURL", kw_added, "1.0", kw_deprecated, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5091), kw_column, int(7), kw_end_DASH_line, int(5091), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_url)), kw_doc, "DEPRECATED\n\n  Adds the url (String or URL object) to the classpath per\n  URLClassLoader.addURL", kw_added, "1.0", kw_deprecated, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_add_DASH_classpath)
 		}, false)
 	}
 	// add-watch
@@ -5470,7 +5505,7 @@ func LoadNS() {
 		aotDirectFn22 = tmp1
 		var_clojure_DOT_core_add_DASH_watch = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_add_DASH_watch.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2138), kw_column, int(7), kw_end_DASH_line, int(2138), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_reference, sym_key, sym_fn)), kw_doc, "Adds a watch function to an agent/atom/var/ref reference. The watch\n  fn must be a fn of 4 args: a key, the reference, its old-state, its\n  new-state. Whenever the reference's state might have been changed,\n  any registered watches will have their functions called. The watch fn\n  will be called synchronously, on the agent's thread if an agent,\n  before any pending sends if agent or ref. Note that an atom's or\n  ref's state may have changed again prior to the fn call, so use\n  old/new-state rather than derefing the reference. Note also that watch\n  fns may be called from multiple threads simultaneously. Var watchers\n  are triggered only by root binding changes, not thread-local\n  set!s. Keys must be unique per reference, and can be used to remove\n  the watch with remove-watch, but are otherwise considered opaque by\n  the watch mechanism.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2138), kw_column, int(7), kw_end_DASH_line, int(2138), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_reference, sym_key, sym_fn)), kw_doc, "Adds a watch function to an agent/atom/var/ref reference. The watch\n  fn must be a fn of 4 args: a key, the reference, its old-state, its\n  new-state. Whenever the reference's state might have been changed,\n  any registered watches will have their functions called. The watch fn\n  will be called synchronously, on the agent's thread if an agent,\n  before any pending sends if agent or ref. Note that an atom's or\n  ref's state may have changed again prior to the fn call, so use\n  old/new-state rather than derefing the reference. Note also that watch\n  fns may be called from multiple threads simultaneously. Var watchers\n  are triggered only by root binding changes, not thread-local\n  set!s. Keys must be unique per reference, and can be used to remove\n  the watch with remove-watch, but are otherwise considered opaque by\n  the watch mechanism.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_add_DASH_watch)
 		}, false)
 	}
 	// agent-error
@@ -5496,7 +5531,7 @@ func LoadNS() {
 		aotDirectFn24 = tmp1
 		var_clojure_DOT_core_agent_DASH_error = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_agent_DASH_error.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2163), kw_column, int(7), kw_end_DASH_line, int(2163), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "Returns the exception thrown during an asynchronous action of the\n  agent if the agent is failed.  Returns nil if the agent is not\n  failed.", kw_added, "1.2", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2163), kw_column, int(7), kw_end_DASH_line, int(2163), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "Returns the exception thrown during an asynchronous action of the\n  agent if the agent is failed.  Returns nil if the agent is not\n  failed.", kw_added, "1.2", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_agent_DASH_error)
 		}, false)
 	}
 	// alias
@@ -5520,7 +5555,7 @@ func LoadNS() {
 		aotDirectFn28 = tmp1
 		var_clojure_DOT_core_alias = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_alias.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4197), kw_column, int(7), kw_end_DASH_line, int(4197), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_alias, sym_namespace_DASH_sym)), kw_doc, "Add an alias in the current namespace to another\n  namespace. Arguments are two symbols: the alias to be used, and\n  the symbolic name of the target namespace. Use :as in the ns macro in preference\n  to calling this directly.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4197), kw_column, int(7), kw_end_DASH_line, int(4197), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_alias, sym_namespace_DASH_sym)), kw_doc, "Add an alias in the current namespace to another\n  namespace. Arguments are two symbols: the alias to be used, and\n  the symbolic name of the target namespace. Use :as in the ns macro in preference\n  to calling this directly.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_alias)
 		}, false)
 	}
 	// all-ns
@@ -5534,7 +5569,7 @@ func LoadNS() {
 		aotDirectFn29 = tmp1
 		var_clojure_DOT_core_all_DASH_ns = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_all_DASH_ns.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4080), kw_column, int(7), kw_end_DASH_line, int(4080), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector()), kw_doc, "Returns a sequence of all namespaces.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4080), kw_column, int(7), kw_end_DASH_line, int(4080), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector()), kw_doc, "Returns a sequence of all namespaces.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_all_DASH_ns)
 		}, false)
 	}
 	// alter
@@ -5562,7 +5597,7 @@ func LoadNS() {
 		aotDirectFn30 = tmp1
 		var_clojure_DOT_core_alter = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_alter.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2431), kw_column, int(7), kw_end_DASH_line, int(2431), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_ref, sym_fun, sym__AMP_, sym_args)), kw_doc, "Must be called in a transaction. Sets the in-transaction-value of\n  ref to:\n\n  (apply fun in-transaction-value-of-ref args)\n\n  and returns the in-transaction-value of ref.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2431), kw_column, int(7), kw_end_DASH_line, int(2431), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_ref, sym_fun, sym__AMP_, sym_args)), kw_doc, "Must be called in a transaction. Sets the in-transaction-value of\n  ref to:\n\n  (apply fun in-transaction-value-of-ref args)\n\n  and returns the in-transaction-value of ref.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_alter)
 		}, false)
 	}
 	// alter-meta!
@@ -5594,7 +5629,7 @@ func LoadNS() {
 		aotDirectFn31 = tmp1
 		var_clojure_DOT_core_alter_DASH_meta_BANG_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_alter_DASH_meta_BANG_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2394), kw_column, int(7), kw_end_DASH_line, int(2394), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_iref, sym_f, sym__AMP_, sym_args)), kw_doc, "Atomically sets the metadata for a namespace/var/ref/agent/atom to be:\n\n  (apply f its-current-meta args)\n\n  f must be free of side-effects", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2394), kw_column, int(7), kw_end_DASH_line, int(2394), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_iref, sym_f, sym__AMP_, sym_args)), kw_doc, "Atomically sets the metadata for a namespace/var/ref/agent/atom to be:\n\n  (apply f its-current-meta args)\n\n  f must be free of side-effects", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_alter_DASH_meta_BANG_)
 		}, false)
 	}
 	// alter-var-root
@@ -5622,7 +5657,7 @@ func LoadNS() {
 		aotDirectFn32 = tmp1
 		var_clojure_DOT_core_alter_DASH_var_DASH_root = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_alter_DASH_var_DASH_root.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5355), kw_column, int(7), kw_end_DASH_line, int(5355), kw_end_DASH_column, int(20), kw_arglists, lang.NewList(lang.NewVector(sym_v, sym_f, sym__AMP_, sym_args)), kw_doc, "Atomically alters the root binding of var v by applying f to its\n  current value plus any args", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5355), kw_column, int(7), kw_end_DASH_line, int(5355), kw_end_DASH_column, int(20), kw_arglists, lang.NewList(lang.NewVector(sym_v, sym_f, sym__AMP_, sym_args)), kw_doc, "Atomically alters the root binding of var v by applying f to its\n  current value plus any args", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_alter_DASH_var_DASH_root)
 		}, false)
 	}
 	// any?
@@ -5638,7 +5673,7 @@ func LoadNS() {
 		var_clojure_DOT_core_any_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_any_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp2 := reflect.TypeOf(false)
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(539), kw_column, int(7), kw_end_DASH_line, int(539), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns true given any argument.", kw_tag, tmp2, kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(539), kw_column, int(7), kw_end_DASH_line, int(539), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns true given any argument.", kw_tag, tmp2, kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_any_QMARK_)
 		}, false)
 	}
 	// apply
@@ -5726,7 +5761,7 @@ func LoadNS() {
 		aotDirectFn35 = tmp1
 		var_clojure_DOT_core_apply = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_apply.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(655), kw_column, int(7), kw_end_DASH_line, int(655), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_f, sym_args), lang.NewVector(sym_f, sym_x, sym_args), lang.NewVector(sym_f, sym_x, sym_y, sym_args), lang.NewVector(sym_f, sym_x, sym_y, sym_z, sym_args), lang.NewVector(sym_f, sym_a, sym_b, sym_c, sym_d, sym__AMP_, sym_args)), kw_doc, "Applies fn f to the argument list formed by prepending intervening arguments to args.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(655), kw_column, int(7), kw_end_DASH_line, int(655), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_f, sym_args), lang.NewVector(sym_f, sym_x, sym_args), lang.NewVector(sym_f, sym_x, sym_y, sym_args), lang.NewVector(sym_f, sym_x, sym_y, sym_z, sym_args), lang.NewVector(sym_f, sym_a, sym_b, sym_c, sym_d, sym__AMP_, sym_args)), kw_doc, "Applies fn f to the argument list formed by prepending intervening arguments to args.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_apply)
 		}, false)
 	}
 	// array
@@ -5750,7 +5785,7 @@ func LoadNS() {
 		aotDirectFn36 = tmp1
 		var_clojure_DOT_core_array = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_array.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3451), kw_column, int(7), kw_end_DASH_line, int(3452), kw_end_DASH_column, int(7), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_items)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3451), kw_column, int(7), kw_end_DASH_line, int(3452), kw_end_DASH_column, int(7), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_items)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_array)
 		}, false)
 	}
 	// array-map
@@ -5797,7 +5832,7 @@ func LoadNS() {
 		aotDirectFn37 = tmp1
 		var_clojure_DOT_core_array_DASH_map = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_array_DASH_map.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4312), kw_column, int(7), kw_end_DASH_line, int(4312), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym__AMP_, sym_keyvals)), kw_doc, "Constructs an array-map. If any keys are equal, they are handled as\n  if by repeated uses of assoc.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4312), kw_column, int(7), kw_end_DASH_line, int(4312), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym__AMP_, sym_keyvals)), kw_doc, "Constructs an array-map. If any keys are equal, they are handled as\n  if by repeated uses of assoc.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_array_DASH_map)
 		}, false)
 	}
 	// aset-boolean
@@ -5811,7 +5846,7 @@ func LoadNS() {
 			_ = v3
 			v4 := p2
 			_ = v4
-			tmp5, ok := pkgmap5.LookupHostMember("clojure.core", "Array")
+			tmp5, ok := aotHostMember1.Lookup()
 			if !ok {
 				panic(lang.NewIllegalArgumentError("unable to resolve host form: clojure.core.Array"))
 			}
@@ -5849,7 +5884,7 @@ func LoadNS() {
 		aotDirectFn39 = tmp1
 		var_clojure_DOT_core_aset_DASH_boolean = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_aset_DASH_boolean.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3913), kw_column, int(3), kw_end_DASH_line, int(3915), kw_end_DASH_column, int(14), kw_doc, "Sets the value at the index/indices. Works on arrays of boolean. Returns val.", kw_added, "1.0", kw_arglists, lang.NewList(lang.NewVector(sym_array, sym_idx, sym_val), lang.NewVector(sym_array, sym_idx, sym_idx2, sym__AMP_, sym_idxv)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3913), kw_column, int(3), kw_end_DASH_line, int(3915), kw_end_DASH_column, int(14), kw_doc, "Sets the value at the index/indices. Works on arrays of boolean. Returns val.", kw_added, "1.0", kw_arglists, lang.NewList(lang.NewVector(sym_array, sym_idx, sym_val), lang.NewVector(sym_array, sym_idx, sym_idx2, sym__AMP_, sym_idxv)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_aset_DASH_boolean)
 		}, false)
 	}
 	// aset-byte
@@ -5863,7 +5898,7 @@ func LoadNS() {
 			_ = v3
 			v4 := p2
 			_ = v4
-			tmp5, ok := pkgmap5.LookupHostMember("clojure.core", "Array")
+			tmp5, ok := aotHostMember2.Lookup()
 			if !ok {
 				panic(lang.NewIllegalArgumentError("unable to resolve host form: clojure.core.Array"))
 			}
@@ -5901,7 +5936,7 @@ func LoadNS() {
 		aotDirectFn40 = tmp1
 		var_clojure_DOT_core_aset_DASH_byte = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_aset_DASH_byte.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3933), kw_column, int(3), kw_end_DASH_line, int(3935), kw_end_DASH_column, int(11), kw_doc, "Sets the value at the index/indices. Works on arrays of byte. Returns val.", kw_added, "1.0", kw_arglists, lang.NewList(lang.NewVector(sym_array, sym_idx, sym_val), lang.NewVector(sym_array, sym_idx, sym_idx2, sym__AMP_, sym_idxv)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3933), kw_column, int(3), kw_end_DASH_line, int(3935), kw_end_DASH_column, int(11), kw_doc, "Sets the value at the index/indices. Works on arrays of byte. Returns val.", kw_added, "1.0", kw_arglists, lang.NewList(lang.NewVector(sym_array, sym_idx, sym_val), lang.NewVector(sym_array, sym_idx, sym_idx2, sym__AMP_, sym_idxv)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_aset_DASH_byte)
 		}, false)
 	}
 	// aset-char
@@ -5915,7 +5950,7 @@ func LoadNS() {
 			_ = v3
 			v4 := p2
 			_ = v4
-			tmp5, ok := pkgmap5.LookupHostMember("clojure.core", "Array")
+			tmp5, ok := aotHostMember3.Lookup()
 			if !ok {
 				panic(lang.NewIllegalArgumentError("unable to resolve host form: clojure.core.Array"))
 			}
@@ -5953,7 +5988,7 @@ func LoadNS() {
 		aotDirectFn41 = tmp1
 		var_clojure_DOT_core_aset_DASH_char = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_aset_DASH_char.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3938), kw_column, int(3), kw_end_DASH_line, int(3940), kw_end_DASH_column, int(11), kw_doc, "Sets the value at the index/indices. Works on arrays of char. Returns val.", kw_added, "1.0", kw_arglists, lang.NewList(lang.NewVector(sym_array, sym_idx, sym_val), lang.NewVector(sym_array, sym_idx, sym_idx2, sym__AMP_, sym_idxv)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3938), kw_column, int(3), kw_end_DASH_line, int(3940), kw_end_DASH_column, int(11), kw_doc, "Sets the value at the index/indices. Works on arrays of char. Returns val.", kw_added, "1.0", kw_arglists, lang.NewList(lang.NewVector(sym_array, sym_idx, sym_val), lang.NewVector(sym_array, sym_idx, sym_idx2, sym__AMP_, sym_idxv)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_aset_DASH_char)
 		}, false)
 	}
 	// aset-double
@@ -5967,7 +6002,7 @@ func LoadNS() {
 			_ = v3
 			v4 := p2
 			_ = v4
-			tmp5, ok := pkgmap5.LookupHostMember("clojure.core", "Array")
+			tmp5, ok := aotHostMember4.Lookup()
 			if !ok {
 				panic(lang.NewIllegalArgumentError("unable to resolve host form: clojure.core.Array"))
 			}
@@ -6005,7 +6040,7 @@ func LoadNS() {
 		aotDirectFn42 = tmp1
 		var_clojure_DOT_core_aset_DASH_double = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_aset_DASH_double.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3923), kw_column, int(3), kw_end_DASH_line, int(3925), kw_end_DASH_column, int(13), kw_doc, "Sets the value at the index/indices. Works on arrays of double. Returns val.", kw_added, "1.0", kw_arglists, lang.NewList(lang.NewVector(sym_array, sym_idx, sym_val), lang.NewVector(sym_array, sym_idx, sym_idx2, sym__AMP_, sym_idxv)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3923), kw_column, int(3), kw_end_DASH_line, int(3925), kw_end_DASH_column, int(13), kw_doc, "Sets the value at the index/indices. Works on arrays of double. Returns val.", kw_added, "1.0", kw_arglists, lang.NewList(lang.NewVector(sym_array, sym_idx, sym_val), lang.NewVector(sym_array, sym_idx, sym_idx2, sym__AMP_, sym_idxv)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_aset_DASH_double)
 		}, false)
 	}
 	// aset-float
@@ -6019,7 +6054,7 @@ func LoadNS() {
 			_ = v3
 			v4 := p2
 			_ = v4
-			tmp5, ok := pkgmap5.LookupHostMember("clojure.core", "Array")
+			tmp5, ok := aotHostMember5.Lookup()
 			if !ok {
 				panic(lang.NewIllegalArgumentError("unable to resolve host form: clojure.core.Array"))
 			}
@@ -6057,7 +6092,7 @@ func LoadNS() {
 		aotDirectFn43 = tmp1
 		var_clojure_DOT_core_aset_DASH_float = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_aset_DASH_float.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3918), kw_column, int(3), kw_end_DASH_line, int(3920), kw_end_DASH_column, int(12), kw_doc, "Sets the value at the index/indices. Works on arrays of float. Returns val.", kw_added, "1.0", kw_arglists, lang.NewList(lang.NewVector(sym_array, sym_idx, sym_val), lang.NewVector(sym_array, sym_idx, sym_idx2, sym__AMP_, sym_idxv)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3918), kw_column, int(3), kw_end_DASH_line, int(3920), kw_end_DASH_column, int(12), kw_doc, "Sets the value at the index/indices. Works on arrays of float. Returns val.", kw_added, "1.0", kw_arglists, lang.NewList(lang.NewVector(sym_array, sym_idx, sym_val), lang.NewVector(sym_array, sym_idx, sym_idx2, sym__AMP_, sym_idxv)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_aset_DASH_float)
 		}, false)
 	}
 	// aset-int
@@ -6071,7 +6106,7 @@ func LoadNS() {
 			_ = v3
 			v4 := p2
 			_ = v4
-			tmp5, ok := pkgmap5.LookupHostMember("clojure.core", "Array")
+			tmp5, ok := aotHostMember6.Lookup()
 			if !ok {
 				panic(lang.NewIllegalArgumentError("unable to resolve host form: clojure.core.Array"))
 			}
@@ -6109,7 +6144,7 @@ func LoadNS() {
 		aotDirectFn44 = tmp1
 		var_clojure_DOT_core_aset_DASH_int = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_aset_DASH_int.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3903), kw_column, int(3), kw_end_DASH_line, int(3905), kw_end_DASH_column, int(10), kw_doc, "Sets the value at the index/indices. Works on arrays of int. Returns val.", kw_added, "1.0", kw_arglists, lang.NewList(lang.NewVector(sym_array, sym_idx, sym_val), lang.NewVector(sym_array, sym_idx, sym_idx2, sym__AMP_, sym_idxv)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3903), kw_column, int(3), kw_end_DASH_line, int(3905), kw_end_DASH_column, int(10), kw_doc, "Sets the value at the index/indices. Works on arrays of int. Returns val.", kw_added, "1.0", kw_arglists, lang.NewList(lang.NewVector(sym_array, sym_idx, sym_val), lang.NewVector(sym_array, sym_idx, sym_idx2, sym__AMP_, sym_idxv)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_aset_DASH_int)
 		}, false)
 	}
 	// aset-long
@@ -6123,7 +6158,7 @@ func LoadNS() {
 			_ = v3
 			v4 := p2
 			_ = v4
-			tmp5, ok := pkgmap5.LookupHostMember("clojure.core", "Array")
+			tmp5, ok := aotHostMember7.Lookup()
 			if !ok {
 				panic(lang.NewIllegalArgumentError("unable to resolve host form: clojure.core.Array"))
 			}
@@ -6161,7 +6196,7 @@ func LoadNS() {
 		aotDirectFn45 = tmp1
 		var_clojure_DOT_core_aset_DASH_long = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_aset_DASH_long.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3908), kw_column, int(3), kw_end_DASH_line, int(3910), kw_end_DASH_column, int(11), kw_doc, "Sets the value at the index/indices. Works on arrays of long. Returns val.", kw_added, "1.0", kw_arglists, lang.NewList(lang.NewVector(sym_array, sym_idx, sym_val), lang.NewVector(sym_array, sym_idx, sym_idx2, sym__AMP_, sym_idxv)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3908), kw_column, int(3), kw_end_DASH_line, int(3910), kw_end_DASH_column, int(11), kw_doc, "Sets the value at the index/indices. Works on arrays of long. Returns val.", kw_added, "1.0", kw_arglists, lang.NewList(lang.NewVector(sym_array, sym_idx, sym_val), lang.NewVector(sym_array, sym_idx, sym_idx2, sym__AMP_, sym_idxv)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_aset_DASH_long)
 		}, false)
 	}
 	// aset-short
@@ -6175,7 +6210,7 @@ func LoadNS() {
 			_ = v3
 			v4 := p2
 			_ = v4
-			tmp5, ok := pkgmap5.LookupHostMember("clojure.core", "Array")
+			tmp5, ok := aotHostMember8.Lookup()
 			if !ok {
 				panic(lang.NewIllegalArgumentError("unable to resolve host form: clojure.core.Array"))
 			}
@@ -6213,7 +6248,7 @@ func LoadNS() {
 		aotDirectFn46 = tmp1
 		var_clojure_DOT_core_aset_DASH_short = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_aset_DASH_short.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3928), kw_column, int(3), kw_end_DASH_line, int(3930), kw_end_DASH_column, int(12), kw_doc, "Sets the value at the index/indices. Works on arrays of short. Returns val.", kw_added, "1.0", kw_arglists, lang.NewList(lang.NewVector(sym_array, sym_idx, sym_val), lang.NewVector(sym_array, sym_idx, sym_idx2, sym__AMP_, sym_idxv)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3928), kw_column, int(3), kw_end_DASH_line, int(3930), kw_end_DASH_column, int(12), kw_doc, "Sets the value at the index/indices. Works on arrays of short. Returns val.", kw_added, "1.0", kw_arglists, lang.NewList(lang.NewVector(sym_array, sym_idx, sym_val), lang.NewVector(sym_array, sym_idx, sym_idx2, sym__AMP_, sym_idxv)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_aset_DASH_short)
 		}, false)
 	}
 	// assert-valid-fdecl
@@ -6288,7 +6323,7 @@ func LoadNS() {
 		})
 		var_clojure_DOT_core_assert_DASH_valid_DASH_fdecl = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_assert_DASH_valid_DASH_fdecl.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7359), kw_column, int(8), kw_end_DASH_line, int(7359), kw_end_DASH_column, int(42), kw_dynamic, true, kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_fdecl)), kw_doc, "A good fdecl looks like (([a] ...) ([a b] ...)) near the end of defn.", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7359), kw_column, int(8), kw_end_DASH_line, int(7359), kw_end_DASH_column, int(42), kw_dynamic, true, kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_fdecl)), kw_doc, "A good fdecl looks like (([a] ...) ([a b] ...)) near the end of defn.", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_assert_DASH_valid_DASH_fdecl)
 		}, false)
 		var_clojure_DOT_core_assert_DASH_valid_DASH_fdecl.SetDynamic()
 	}
@@ -6367,7 +6402,7 @@ func LoadNS() {
 		aotDirectFn47 = tmp1
 		var_clojure_DOT_core_assoc = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_assoc.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(183), kw_column, int(2), kw_end_DASH_line, int(190), kw_end_DASH_column, int(6), kw_arglists, lang.NewList(lang.NewVector(sym_map, sym_key, sym_val), lang.NewVector(sym_map, sym_key, sym_val, sym__AMP_, sym_kvs)), kw_doc, "assoc[iate]. When applied to a map, returns a new map of the\n    same (hashed/sorted) type, that contains the mapping of key(s) to\n    val(s). When applied to a vector, returns a new vector that\n    contains val at index. Note - index must be <= (count vector).", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(183), kw_column, int(2), kw_end_DASH_line, int(190), kw_end_DASH_column, int(6), kw_arglists, lang.NewList(lang.NewVector(sym_map, sym_key, sym_val), lang.NewVector(sym_map, sym_key, sym_val, sym__AMP_, sym_kvs)), kw_doc, "assoc[iate]. When applied to a map, returns a new map of the\n    same (hashed/sorted) type, that contains the mapping of key(s) to\n    val(s). When applied to a vector, returns a new vector that\n    contains val at index. Note - index must be <= (count vector).", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_assoc)
 		}, false)
 	}
 	// assoc!
@@ -6444,7 +6479,7 @@ func LoadNS() {
 		aotDirectFn48 = tmp1
 		var_clojure_DOT_core_assoc_BANG_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_assoc_BANG_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3349), kw_column, int(7), kw_end_DASH_line, int(3349), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_coll, sym_key, sym_val), lang.NewVector(sym_coll, sym_key, sym_val, sym__AMP_, sym_kvs)), kw_doc, "When applied to a transient map, adds mapping of key(s) to\n  val(s). When applied to a transient vector, sets the val at index.\n  Note - index must be <= (count vector). Returns coll.", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3349), kw_column, int(7), kw_end_DASH_line, int(3349), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_coll, sym_key, sym_val), lang.NewVector(sym_coll, sym_key, sym_val, sym__AMP_, sym_kvs)), kw_doc, "When applied to a transient map, adds mapping of key(s) to\n  val(s). When applied to a transient vector, sets the val at index.\n  Note - index must be <= (count vector). Returns coll.", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_assoc_BANG_)
 		}, false)
 	}
 	// assoc-in
@@ -6500,7 +6535,7 @@ func LoadNS() {
 		aotDirectFn49 = tmp1
 		var_clojure_DOT_core_assoc_DASH_in = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_assoc_DASH_in.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6002), kw_column, int(7), kw_end_DASH_line, int(6002), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_m, lang.NewVector(sym_k, sym__AMP_, sym_ks), sym_v)), kw_doc, "Associates a value in a nested associative structure, where ks is a\n  sequence of keys and v is the new value and returns a new nested structure.\n  If any levels do not exist, hash-maps will be created.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6002), kw_column, int(7), kw_end_DASH_line, int(6002), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_m, lang.NewVector(sym_k, sym__AMP_, sym_ks), sym_v)), kw_doc, "Associates a value in a nested associative structure, where ks is a\n  sequence of keys and v is the new value and returns a new nested structure.\n  If any levels do not exist, hash-maps will be created.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_assoc_DASH_in)
 		}, false)
 	}
 	// associative?
@@ -6516,7 +6551,7 @@ func LoadNS() {
 		aotDirectFn50 = tmp1
 		var_clojure_DOT_core_associative_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_associative_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6078), kw_column, int(7), kw_end_DASH_line, int(6078), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Returns true if coll implements Associative", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6078), kw_column, int(7), kw_end_DASH_line, int(6078), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Returns true if coll implements Associative", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_associative_QMARK_)
 		}, false)
 	}
 	// atom
@@ -6549,7 +6584,7 @@ func LoadNS() {
 		aotDirectFn51 = tmp1
 		var_clojure_DOT_core_atom = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_atom.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2321), kw_column, int(7), kw_end_DASH_line, int(2321), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_x), lang.NewVector(sym_x, sym__AMP_, sym_options)), kw_doc, "Creates and returns an Atom with an initial value of x and zero or\n  more options (in any order):\n\n  :meta metadata-map\n\n  :validator validate-fn\n\n  If metadata-map is supplied, it will become the metadata on the\n  atom. validate-fn must be nil or a side-effect-free fn of one\n  argument, which will be passed the intended new state on any state\n  change. If the new state is unacceptable, the validate-fn should\n  return false or throw an exception.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2321), kw_column, int(7), kw_end_DASH_line, int(2321), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_x), lang.NewVector(sym_x, sym__AMP_, sym_options)), kw_doc, "Creates and returns an Atom with an initial value of x and zero or\n  more options (in any order):\n\n  :meta metadata-map\n\n  :validator validate-fn\n\n  If metadata-map is supplied, it will become the metadata on the\n  atom. validate-fn must be nil or a side-effect-free fn of one\n  argument, which will be passed the intended new state on any state\n  change. If the new state is unacceptable, the validate-fn should\n  return false or throw an exception.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_atom)
 		}, false)
 	}
 	// await
@@ -6579,7 +6614,7 @@ func LoadNS() {
 		aotDirectFn52 = tmp1
 		var_clojure_DOT_core_await = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_await.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3277), kw_column, int(7), kw_end_DASH_line, int(3277), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_agents)), kw_doc, "Blocks the current thread (indefinitely!) until all actions\n  dispatched thus far, from this thread or agent, to the agent(s) have\n  occurred.  Will block on failed agents.  Will never return if\n  a failed agent is restarted with :clear-actions true or shutdown-agents was called.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3277), kw_column, int(7), kw_end_DASH_line, int(3277), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_agents)), kw_doc, "Blocks the current thread (indefinitely!) until all actions\n  dispatched thus far, from this thread or agent, to the agent(s) have\n  occurred.  Will block on failed agents.  Will never return if\n  a failed agent is restarted with :clear-actions true or shutdown-agents was called.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_await)
 		}, false)
 	}
 	// await1
@@ -6613,7 +6648,7 @@ func LoadNS() {
 		aotDirectFn54 = tmp1
 		var_clojure_DOT_core_await1 = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_await1.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3279), kw_column, int(7), kw_end_DASH_line, int(3279), kw_end_DASH_column, int(21), kw_static, true, kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3279), kw_column, int(7), kw_end_DASH_line, int(3279), kw_end_DASH_column, int(21), kw_static, true, kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_await1)
 		}, false)
 	}
 	// await-for
@@ -6646,7 +6681,7 @@ func LoadNS() {
 		aotDirectFn53 = tmp1
 		var_clojure_DOT_core_await_DASH_for = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_await_DASH_for.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3284), kw_column, int(7), kw_end_DASH_line, int(3284), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_timeout_DASH_ms, sym__AMP_, sym_agents)), kw_doc, "Blocks the current thread until all actions dispatched thus\n  far (from this thread or agent) to the agents have occurred, or the\n  timeout (in milliseconds) has elapsed. Returns logical false if\n  returning due to timeout, logical true otherwise.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3284), kw_column, int(7), kw_end_DASH_line, int(3284), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_timeout_DASH_ms, sym__AMP_, sym_agents)), kw_doc, "Blocks the current thread until all actions dispatched thus\n  far (from this thread or agent) to the agents have occurred, or the\n  timeout (in milliseconds) has elapsed. Returns logical false if\n  returning due to timeout, logical true otherwise.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_await_DASH_for)
 		}, false)
 	}
 	// bases
@@ -6684,7 +6719,7 @@ func LoadNS() {
 		aotDirectFn55 = tmp1
 		var_clojure_DOT_core_bases = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_bases.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5393), kw_column, int(7), kw_end_DASH_line, int(5393), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_c)), kw_doc, "Returns the immediate superclass and direct interfaces of c, if any", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5393), kw_column, int(7), kw_end_DASH_line, int(5393), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_c)), kw_doc, "Returns the immediate superclass and direct interfaces of c, if any", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_bases)
 		}, false)
 	}
 	// bigdec
@@ -6774,7 +6809,7 @@ func LoadNS() {
 		var_clojure_DOT_core_bigdec = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_bigdec.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp2 := reflect.TypeOf((*lang.BigDecimal)(nil))
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3658), kw_column, int(7), kw_end_DASH_line, int(3658), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Coerce to BigDecimal", kw_tag, tmp2, kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3658), kw_column, int(7), kw_end_DASH_line, int(3658), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Coerce to BigDecimal", kw_tag, tmp2, kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_bigdec)
 		}, false)
 	}
 	// bigint
@@ -6890,7 +6925,7 @@ func LoadNS() {
 		var_clojure_DOT_core_bigint = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_bigint.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp2 := reflect.TypeOf((*lang.BigInt)(nil))
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3614), kw_column, int(7), kw_end_DASH_line, int(3614), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Coerce to BigInt", kw_tag, tmp2, kw_static, true, kw_added, "1.3", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3614), kw_column, int(7), kw_end_DASH_line, int(3614), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Coerce to BigInt", kw_tag, tmp2, kw_static, true, kw_added, "1.3", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_bigint)
 		}, false)
 	}
 	// biginteger
@@ -6992,7 +7027,7 @@ func LoadNS() {
 		var_clojure_DOT_core_biginteger = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_biginteger.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp2 := reflect.TypeOf((*big6.Int)(nil))
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3639), kw_column, int(7), kw_end_DASH_line, int(3639), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Coerce to BigInteger", kw_tag, tmp2, kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3639), kw_column, int(7), kw_end_DASH_line, int(3639), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Coerce to BigInteger", kw_tag, tmp2, kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_biginteger)
 		}, false)
 	}
 	// binding-conveyor-fn
@@ -7070,7 +7105,7 @@ func LoadNS() {
 		aotDirectFn59 = tmp1
 		var_clojure_DOT_core_binding_DASH_conveyor_DASH_fn = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_binding_DASH_conveyor_DASH_fn.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2016), kw_column, int(7), kw_end_DASH_line, int(2016), kw_end_DASH_column, int(25), kw_arglists, lang.NewList(lang.NewVector(sym_f)), kw_private, true, kw_added, "1.3", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2016), kw_column, int(7), kw_end_DASH_line, int(2016), kw_end_DASH_column, int(25), kw_arglists, lang.NewList(lang.NewVector(sym_f)), kw_private, true, kw_added, "1.3", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_binding_DASH_conveyor_DASH_fn)
 		}, false)
 	}
 	// bit-clear
@@ -7088,7 +7123,7 @@ func LoadNS() {
 		aotDirectFn62 = tmp1
 		var_clojure_DOT_core_bit_DASH_clear = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_bit_DASH_clear.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1343), kw_column, int(7), kw_end_DASH_line, int(1343), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_n)), kw_doc, "Clear bit at index n", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1343), kw_column, int(7), kw_end_DASH_line, int(1343), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_n)), kw_doc, "Clear bit at index n", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_bit_DASH_clear)
 		}, false)
 	}
 	// bit-flip
@@ -7106,7 +7141,7 @@ func LoadNS() {
 		aotDirectFn63 = tmp1
 		var_clojure_DOT_core_bit_DASH_flip = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_bit_DASH_flip.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1355), kw_column, int(7), kw_end_DASH_line, int(1355), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_n)), kw_doc, "Flip bit at index n", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1355), kw_column, int(7), kw_end_DASH_line, int(1355), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_n)), kw_doc, "Flip bit at index n", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_bit_DASH_flip)
 		}, false)
 	}
 	// bit-set
@@ -7124,7 +7159,7 @@ func LoadNS() {
 		aotDirectFn66 = tmp1
 		var_clojure_DOT_core_bit_DASH_set = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_bit_DASH_set.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1349), kw_column, int(7), kw_end_DASH_line, int(1349), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_n)), kw_doc, "Set bit at index n", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1349), kw_column, int(7), kw_end_DASH_line, int(1349), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_n)), kw_doc, "Set bit at index n", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_bit_DASH_set)
 		}, false)
 	}
 	// bit-test
@@ -7142,7 +7177,7 @@ func LoadNS() {
 		aotDirectFn69 = tmp1
 		var_clojure_DOT_core_bit_DASH_test = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_bit_DASH_test.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1361), kw_column, int(7), kw_end_DASH_line, int(1361), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_n)), kw_doc, "Test bit at index n", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1361), kw_column, int(7), kw_end_DASH_line, int(1361), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_n)), kw_doc, "Test bit at index n", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_bit_DASH_test)
 		}, false)
 	}
 	// boolean?
@@ -7158,7 +7193,7 @@ func LoadNS() {
 		aotDirectFn73 = tmp1
 		var_clojure_DOT_core_boolean_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_boolean_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(520), kw_column, int(7), kw_end_DASH_line, int(520), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x is a Boolean", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(520), kw_column, int(7), kw_end_DASH_line, int(520), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x is a Boolean", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_boolean_QMARK_)
 		}, false)
 	}
 	// bound?
@@ -7189,7 +7224,7 @@ func LoadNS() {
 		aotDirectFn76 = tmp1
 		var_clojure_DOT_core_bound_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_bound_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5362), kw_column, int(7), kw_end_DASH_line, int(5362), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_vars)), kw_doc, "Returns true if all of the vars provided as arguments have any bound value, root or thread-local.\n   Implies that deref'ing the provided vars will succeed. Returns true if no vars are provided.", kw_added, "1.2", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5362), kw_column, int(7), kw_end_DASH_line, int(5362), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_vars)), kw_doc, "Returns true if all of the vars provided as arguments have any bound value, root or thread-local.\n   Implies that deref'ing the provided vars will succeed. Returns true if no vars are provided.", kw_added, "1.2", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_bound_QMARK_)
 		}, false)
 	}
 	// bounded-count
@@ -7254,7 +7289,7 @@ func LoadNS() {
 		aotDirectFn77 = tmp1
 		var_clojure_DOT_core_bounded_DASH_count = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_bounded_DASH_count.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7267), kw_column, int(7), kw_end_DASH_line, int(7267), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_n, sym_coll)), kw_doc, "If coll is counted? returns its count, else will count at most the first n\n  elements of coll using its seq", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7267), kw_column, int(7), kw_end_DASH_line, int(7267), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_n, sym_coll)), kw_doc, "If coll is counted? returns its count, else will count at most the first n\n  elements of coll using its seq", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_bounded_DASH_count)
 		}, false)
 	}
 	// butlast
@@ -7302,7 +7337,7 @@ func LoadNS() {
 		aotDirectFn78 = tmp1
 		var_clojure_DOT_core_butlast = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_butlast.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(274), kw_column, int(2), kw_end_DASH_line, int(278), kw_end_DASH_column, int(8), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Return a seq of all but the last item in coll, in linear time", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(274), kw_column, int(2), kw_end_DASH_line, int(278), kw_end_DASH_column, int(8), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Return a seq of all but the last item in coll, in linear time", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_butlast)
 		}, false)
 	}
 	// bytes?
@@ -7329,7 +7364,7 @@ func LoadNS() {
 				default:
 					tmp7 = tmp6
 				}
-				tmp8, ok := pkgmap5.LookupHostMember("Byte", "TYPE")
+				tmp8, ok := aotHostMember9.Lookup()
 				if !ok {
 					panic(lang.NewIllegalArgumentError("unable to resolve host form: Byte.TYPE"))
 				}
@@ -7341,7 +7376,7 @@ func LoadNS() {
 		aotDirectFn82 = tmp1
 		var_clojure_DOT_core_bytes_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_bytes_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5327), kw_column, int(7), kw_end_DASH_line, int(5327), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x is a byte array", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5327), kw_column, int(7), kw_end_DASH_line, int(5327), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x is a byte array", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_bytes_QMARK_)
 		}, false)
 	}
 	// cast
@@ -7363,7 +7398,7 @@ func LoadNS() {
 		aotDirectFn84 = tmp1
 		var_clojure_DOT_core_cast = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_cast.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(347), kw_column, int(7), kw_end_DASH_line, int(347), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_c, sym_x)), kw_doc, "Throws a ClassCastException if x is not a c, else returns x.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(347), kw_column, int(7), kw_end_DASH_line, int(347), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_c, sym_x)), kw_doc, "Throws a ClassCastException if x is not a c, else returns x.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_cast)
 		}, false)
 	}
 	// cat
@@ -7411,7 +7446,7 @@ func LoadNS() {
 		aotDirectFn85 = tmp1
 		var_clojure_DOT_core_cat = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_cat.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7502), kw_column, int(7), kw_end_DASH_line, int(7502), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_rf)), kw_doc, "A transducer which concatenates the contents of each input, which must be a\n  collection, into the reduction.", kw_added, "1.7", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7502), kw_column, int(7), kw_end_DASH_line, int(7502), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_rf)), kw_doc, "A transducer which concatenates the contents of each input, which must be a\n  collection, into the reduction.", kw_added, "1.7", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_cat)
 		}, false)
 	}
 	// char-escape-string
@@ -7420,7 +7455,7 @@ func LoadNS() {
 		var_clojure_DOT_core_char_DASH_escape_DASH_string = ns.InternWithValue(tmp0, lang.NewMap(lang.NewChar(10), "\\n", lang.NewChar(9), "\\t", lang.NewChar(13), "\\r", lang.NewChar(34), "\\\"", lang.NewChar(92), "\\\\", lang.NewChar(12), "\\f", lang.NewChar(8), "\\b"), true)
 		var_clojure_DOT_core_char_DASH_escape_DASH_string.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp1 := reflect.TypeOf("")
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core_print.glj", kw_line, int(214), kw_column, int(6), kw_end_DASH_line, int(217), kw_end_DASH_column, int(20), kw_tag, tmp1, kw_doc, "Returns escape string for char or nil if none", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core_print.glj", kw_line, int(214), kw_column, int(6), kw_end_DASH_line, int(217), kw_end_DASH_column, int(20), kw_tag, tmp1, kw_doc, "Returns escape string for char or nil if none", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_char_DASH_escape_DASH_string)
 		}, false)
 	}
 	// char-name-string
@@ -7429,7 +7464,7 @@ func LoadNS() {
 		var_clojure_DOT_core_char_DASH_name_DASH_string = ns.InternWithValue(tmp0, lang.NewMap(lang.NewChar(10), "newline", lang.NewChar(9), "tab", lang.NewChar(32), "space", lang.NewChar(8), "backspace", lang.NewChar(12), "formfeed", lang.NewChar(13), "return"), true)
 		var_clojure_DOT_core_char_DASH_name_DASH_string.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp1 := reflect.TypeOf("")
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core_print.glj", kw_line, int(335), kw_column, int(6), kw_end_DASH_line, int(338), kw_end_DASH_column, int(17), kw_tag, tmp1, kw_doc, "Returns name string for char or nil if none", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core_print.glj", kw_line, int(335), kw_column, int(6), kw_end_DASH_line, int(338), kw_end_DASH_column, int(17), kw_tag, tmp1, kw_doc, "Returns name string for char or nil if none", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_char_DASH_name_DASH_string)
 		}, false)
 	}
 	// char?
@@ -7450,7 +7485,7 @@ func LoadNS() {
 		aotDirectFn88 = tmp1
 		var_clojure_DOT_core_char_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_char_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(155), kw_column, int(2), kw_end_DASH_line, int(159), kw_end_DASH_column, int(6), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x is a Character", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(155), kw_column, int(2), kw_end_DASH_line, int(159), kw_end_DASH_column, int(6), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x is a Character", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_char_QMARK_)
 		}, false)
 	}
 	// chunk
@@ -7467,7 +7502,7 @@ func LoadNS() {
 		var_clojure_DOT_core_chunk = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_chunk.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp2 := reflect.TypeOf((*lang.IChunk)(nil)).Elem()
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(693), kw_column, int(7), kw_end_DASH_line, int(693), kw_end_DASH_column, int(41), kw_tag, tmp2, kw_static, true, kw_arglists, lang.NewList(lang.NewVector(sym_b)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(693), kw_column, int(7), kw_end_DASH_line, int(693), kw_end_DASH_column, int(41), kw_tag, tmp2, kw_static, true, kw_arglists, lang.NewList(lang.NewVector(sym_b)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_chunk)
 		}, false)
 	}
 	// chunk-append
@@ -7489,7 +7524,7 @@ func LoadNS() {
 		aotDirectFn93 = tmp1
 		var_clojure_DOT_core_chunk_DASH_append = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_chunk_DASH_append.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(690), kw_column, int(7), kw_end_DASH_line, int(690), kw_end_DASH_column, int(27), kw_static, true, kw_arglists, lang.NewList(lang.NewVector(sym_b, sym_x)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(690), kw_column, int(7), kw_end_DASH_line, int(690), kw_end_DASH_column, int(27), kw_static, true, kw_arglists, lang.NewList(lang.NewVector(sym_b, sym_x)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_chunk_DASH_append)
 		}, false)
 	}
 	// chunk-buffer
@@ -7506,7 +7541,7 @@ func LoadNS() {
 		var_clojure_DOT_core_chunk_DASH_buffer = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_chunk_DASH_buffer.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp2 := reflect.TypeOf((*lang.ChunkBuffer)(nil))
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(687), kw_column, int(7), kw_end_DASH_line, int(687), kw_end_DASH_column, int(53), kw_tag, tmp2, kw_static, true, kw_arglists, lang.NewList(lang.NewVector(sym_capacity)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(687), kw_column, int(7), kw_end_DASH_line, int(687), kw_end_DASH_column, int(53), kw_tag, tmp2, kw_static, true, kw_arglists, lang.NewList(lang.NewVector(sym_capacity)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_chunk_DASH_buffer)
 		}, false)
 	}
 	// chunk-cons
@@ -7532,7 +7567,7 @@ func LoadNS() {
 		aotDirectFn95 = tmp1
 		var_clojure_DOT_core_chunk_DASH_cons = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_chunk_DASH_cons.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(705), kw_column, int(7), kw_end_DASH_line, int(705), kw_end_DASH_column, int(25), kw_static, true, kw_arglists, lang.NewList(lang.NewVector(sym_chunk, sym_rest)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(705), kw_column, int(7), kw_end_DASH_line, int(705), kw_end_DASH_column, int(25), kw_static, true, kw_arglists, lang.NewList(lang.NewVector(sym_chunk, sym_rest)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_chunk_DASH_cons)
 		}, false)
 	}
 	// chunk-first
@@ -7549,7 +7584,7 @@ func LoadNS() {
 		var_clojure_DOT_core_chunk_DASH_first = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_chunk_DASH_first.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp2 := reflect.TypeOf((*lang.IChunk)(nil)).Elem()
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(696), kw_column, int(7), kw_end_DASH_line, int(696), kw_end_DASH_column, int(48), kw_tag, tmp2, kw_static, true, kw_arglists, lang.NewList(lang.NewVector(sym_s)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(696), kw_column, int(7), kw_end_DASH_line, int(696), kw_end_DASH_column, int(48), kw_tag, tmp2, kw_static, true, kw_arglists, lang.NewList(lang.NewVector(sym_s)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_chunk_DASH_first)
 		}, false)
 	}
 	// chunk-next
@@ -7566,7 +7601,7 @@ func LoadNS() {
 		var_clojure_DOT_core_chunk_DASH_next = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_chunk_DASH_next.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp2 := reflect.TypeOf((*lang.ISeq)(nil)).Elem()
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(702), kw_column, int(7), kw_end_DASH_line, int(702), kw_end_DASH_column, int(71), kw_tag, tmp2, kw_static, true, kw_arglists, lang.NewList(lang.NewVector(sym_s)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(702), kw_column, int(7), kw_end_DASH_line, int(702), kw_end_DASH_column, int(71), kw_tag, tmp2, kw_static, true, kw_arglists, lang.NewList(lang.NewVector(sym_s)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_chunk_DASH_next)
 		}, false)
 	}
 	// chunk-rest
@@ -7583,7 +7618,7 @@ func LoadNS() {
 		var_clojure_DOT_core_chunk_DASH_rest = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_chunk_DASH_rest.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp2 := reflect.TypeOf((*lang.ISeq)(nil)).Elem()
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(699), kw_column, int(7), kw_end_DASH_line, int(699), kw_end_DASH_column, int(71), kw_tag, tmp2, kw_static, true, kw_arglists, lang.NewList(lang.NewVector(sym_s)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(699), kw_column, int(7), kw_end_DASH_line, int(699), kw_end_DASH_column, int(71), kw_tag, tmp2, kw_static, true, kw_arglists, lang.NewList(lang.NewVector(sym_s)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_chunk_DASH_rest)
 		}, false)
 	}
 	// chunked-seq?
@@ -7599,7 +7634,7 @@ func LoadNS() {
 		aotDirectFn99 = tmp1
 		var_clojure_DOT_core_chunked_DASH_seq_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_chunked_DASH_seq_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(710), kw_column, int(7), kw_end_DASH_line, int(710), kw_end_DASH_column, int(27), kw_static, true, kw_arglists, lang.NewList(lang.NewVector(sym_s)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(710), kw_column, int(7), kw_end_DASH_line, int(710), kw_end_DASH_column, int(27), kw_static, true, kw_arglists, lang.NewList(lang.NewVector(sym_s)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_chunked_DASH_seq_QMARK_)
 		}, false)
 	}
 	// class
@@ -7622,7 +7657,7 @@ func LoadNS() {
 		aotDirectFn100 = tmp1
 		var_clojure_DOT_core_class = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_class.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3455), kw_column, int(7), kw_end_DASH_line, int(3455), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns the Class of x", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3455), kw_column, int(7), kw_end_DASH_line, int(3455), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns the Class of x", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_class)
 		}, false)
 	}
 	// class?
@@ -7638,7 +7673,7 @@ func LoadNS() {
 		aotDirectFn101 = tmp1
 		var_clojure_DOT_core_class_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_class_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5336), kw_column, int(7), kw_end_DASH_line, int(5336), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns true if x is an instance of Class", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5336), kw_column, int(7), kw_end_DASH_line, int(5336), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns true if x is an instance of Class", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_class_QMARK_)
 		}, false)
 	}
 	// clear-agent-errors
@@ -7655,7 +7690,7 @@ func LoadNS() {
 		aotDirectFn102 = tmp1
 		var_clojure_DOT_core_clear_DASH_agent_DASH_errors = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_clear_DASH_agent_DASH_errors.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2240), kw_column, int(7), kw_end_DASH_line, int(2240), kw_end_DASH_column, int(24), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "DEPRECATED: Use 'restart-agent' instead.\n  Clears any exceptions thrown during asynchronous actions of the\n  agent, allowing subsequent actions to occur.", kw_added, "1.0", kw_deprecated, "1.2", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2240), kw_column, int(7), kw_end_DASH_line, int(2240), kw_end_DASH_column, int(24), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "DEPRECATED: Use 'restart-agent' instead.\n  Clears any exceptions thrown during asynchronous actions of the\n  agent, allowing subsequent actions to occur.", kw_added, "1.0", kw_deprecated, "1.2", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_clear_DASH_agent_DASH_errors)
 		}, false)
 	}
 	// coll?
@@ -7671,7 +7706,7 @@ func LoadNS() {
 		aotDirectFn103 = tmp1
 		var_clojure_DOT_core_coll_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_coll_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6047), kw_column, int(7), kw_end_DASH_line, int(6047), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns true if x implements IPersistentCollection", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6047), kw_column, int(7), kw_end_DASH_line, int(6047), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns true if x implements IPersistentCollection", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_coll_QMARK_)
 		}, false)
 	}
 	// comment
@@ -7697,7 +7732,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_comment = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_comment.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4667), kw_column, int(11), kw_end_DASH_line, int(4667), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_body)), kw_doc, "Ignores body, yields nil", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4667), kw_column, int(11), kw_end_DASH_line, int(4667), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_body)), kw_doc, "Ignores body, yields nil", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_comment, kw_macro, true)
 		}, true)
 	}
 	// commute
@@ -7725,7 +7760,7 @@ func LoadNS() {
 		aotDirectFn104 = tmp1
 		var_clojure_DOT_core_commute = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_commute.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2410), kw_column, int(7), kw_end_DASH_line, int(2410), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_ref, sym_fun, sym__AMP_, sym_args)), kw_doc, "Must be called in a transaction. Sets the in-transaction-value of\n  ref to:\n\n  (apply fun in-transaction-value-of-ref args)\n\n  and returns the in-transaction-value of ref.\n\n  At the commit point of the transaction, sets the value of ref to be:\n\n  (apply fun most-recently-committed-value-of-ref args)\n\n  Thus fun should be commutative, or, failing that, you must accept\n  last-one-in-wins behavior.  commute allows for more concurrency than\n  ref-set.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2410), kw_column, int(7), kw_end_DASH_line, int(2410), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_ref, sym_fun, sym__AMP_, sym_args)), kw_doc, "Must be called in a transaction. Sets the in-transaction-value of\n  ref to:\n\n  (apply fun in-transaction-value-of-ref args)\n\n  and returns the in-transaction-value of ref.\n\n  At the commit point of the transaction, sets the value of ref to be:\n\n  (apply fun most-recently-committed-value-of-ref args)\n\n  Thus fun should be commutative, or, failing that, you must accept\n  last-one-in-wins behavior.  commute allows for more concurrency than\n  ref-set.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_commute)
 		}, false)
 	}
 	// comparator
@@ -7762,7 +7797,7 @@ func LoadNS() {
 		aotDirectFn106 = tmp1
 		var_clojure_DOT_core_comparator = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_comparator.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3087), kw_column, int(7), kw_end_DASH_line, int(3087), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_pred)), kw_doc, "Returns an implementation of java.util.Comparator based upon pred.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3087), kw_column, int(7), kw_end_DASH_line, int(3087), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_pred)), kw_doc, "Returns an implementation of java.util.Comparator based upon pred.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_comparator)
 		}, false)
 	}
 	// compare-and-set!
@@ -7782,7 +7817,7 @@ func LoadNS() {
 		aotDirectFn108 = tmp1
 		var_clojure_DOT_core_compare_DASH_and_DASH_set_BANG_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_compare_DASH_and_DASH_set_BANG_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2356), kw_column, int(7), kw_end_DASH_line, int(2356), kw_end_DASH_column, int(22), kw_arglists, lang.NewList(lang.NewVector(sym_atom, sym_oldval, sym_newval)), kw_doc, "Atomically sets the value of atom to newval if and only if the\n  current value of the atom is identical to oldval. Returns true if\n  set happened, else false", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2356), kw_column, int(7), kw_end_DASH_line, int(2356), kw_end_DASH_column, int(22), kw_arglists, lang.NewList(lang.NewVector(sym_atom, sym_oldval, sym_newval)), kw_doc, "Atomically sets the value of atom to newval if and only if the\n  current value of the atom is identical to oldval. Returns true if\n  set happened, else false", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_compare_DASH_and_DASH_set_BANG_)
 		}, false)
 	}
 	// compile
@@ -7815,7 +7850,7 @@ func LoadNS() {
 		aotDirectFn109 = tmp1
 		var_clojure_DOT_core_compile = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_compile.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5969), kw_column, int(7), kw_end_DASH_line, int(5969), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_lib)), kw_doc, "Compiles the namespace named by the symbol lib into a set of\n  classfiles. The source for the lib must be in a proper\n  classpath-relative directory. The output files will go into the\n  directory specified by *compile-path*, and that directory too must\n  be in the classpath.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5969), kw_column, int(7), kw_end_DASH_line, int(5969), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_lib)), kw_doc, "Compiles the namespace named by the symbol lib into a set of\n  classfiles. The source for the lib must be in a proper\n  classpath-relative directory. The output files will go into the\n  directory specified by *compile-path*, and that directory too must\n  be in the classpath.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_compile)
 		}, false)
 	}
 	// complement
@@ -7868,7 +7903,7 @@ func LoadNS() {
 		aotDirectFn110 = tmp1
 		var_clojure_DOT_core_complement = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_complement.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1432), kw_column, int(7), kw_end_DASH_line, int(1432), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_f)), kw_doc, "Takes a fn f and returns a fn that takes the same arguments as f,\n  has the same effects, if any, and returns the opposite truth value.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1432), kw_column, int(7), kw_end_DASH_line, int(1432), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_f)), kw_doc, "Takes a fn f and returns a fn that takes the same arguments as f,\n  has the same effects, if any, and returns the opposite truth value.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_complement)
 		}, false)
 	}
 	// concat
@@ -8018,7 +8053,7 @@ func LoadNS() {
 		aotDirectFn112 = tmp1
 		var_clojure_DOT_core_concat = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_concat.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(713), kw_column, int(7), kw_end_DASH_line, int(713), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym_x), lang.NewVector(sym_x, sym_y), lang.NewVector(sym_x, sym_y, sym__AMP_, sym_zs)), kw_doc, "Returns a lazy seq representing the concatenation of the elements in the supplied colls.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(713), kw_column, int(7), kw_end_DASH_line, int(713), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym_x), lang.NewVector(sym_x, sym_y), lang.NewVector(sym_x, sym_y, sym__AMP_, sym_zs)), kw_doc, "Returns a lazy seq representing the concatenation of the elements in the supplied colls.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_concat)
 		}, false)
 	}
 	// conj
@@ -8083,7 +8118,7 @@ func LoadNS() {
 		aotDirectFn113 = tmp1
 		var_clojure_DOT_core_conj = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_conj.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(75), kw_column, int(2), kw_end_DASH_line, int(83), kw_end_DASH_column, int(5), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym_coll), lang.NewVector(sym_coll, sym_x), lang.NewVector(sym_coll, sym_x, sym__AMP_, sym_xs)), kw_doc, "conj[oin]. Returns a new collection with the xs\n    'added'. (conj nil item) returns (item).\n    (conj coll) returns coll. (conj) returns [].\n    The 'addition' may happen at different 'places' depending\n    on the concrete type.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(75), kw_column, int(2), kw_end_DASH_line, int(83), kw_end_DASH_column, int(5), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym_coll), lang.NewVector(sym_coll, sym_x), lang.NewVector(sym_coll, sym_x, sym__AMP_, sym_xs)), kw_doc, "conj[oin]. Returns a new collection with the xs\n    'added'. (conj nil item) returns (item).\n    (conj coll) returns coll. (conj) returns [].\n    The 'addition' may happen at different 'places' depending\n    on the concrete type.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_conj)
 		}, false)
 	}
 	// conj!
@@ -8119,7 +8154,7 @@ func LoadNS() {
 		aotDirectFn114 = tmp1
 		var_clojure_DOT_core_conj_BANG_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_conj_BANG_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3339), kw_column, int(7), kw_end_DASH_line, int(3339), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym_coll), lang.NewVector(sym_coll, sym_x)), kw_doc, "Adds x to the transient collection, and return coll. The 'addition'\n  may happen at different 'places' depending on the concrete type.", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3339), kw_column, int(7), kw_end_DASH_line, int(3339), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym_coll), lang.NewVector(sym_coll, sym_x)), kw_doc, "Adds x to the transient collection, and return coll. The 'addition'\n  may happen at different 'places' depending on the concrete type.", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_conj_BANG_)
 		}, false)
 	}
 	// cons
@@ -8142,7 +8177,7 @@ func LoadNS() {
 		aotDirectFn115 = tmp1
 		var_clojure_DOT_core_cons = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_cons.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(23), kw_column, int(2), kw_end_DASH_line, int(29), kw_end_DASH_column, int(5), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_seq)), kw_doc, "Returns a new seq where x is the first element and seq is\n    the rest.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(23), kw_column, int(2), kw_end_DASH_line, int(29), kw_end_DASH_column, int(5), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_seq)), kw_doc, "Returns a new seq where x is the first element and seq is\n    the rest.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_cons)
 		}, false)
 	}
 	// constantly
@@ -8171,7 +8206,7 @@ func LoadNS() {
 		aotDirectFn116 = tmp1
 		var_clojure_DOT_core_constantly = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_constantly.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1444), kw_column, int(7), kw_end_DASH_line, int(1444), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns a function that takes any number of arguments and returns x.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1444), kw_column, int(7), kw_end_DASH_line, int(1444), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns a function that takes any number of arguments and returns x.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_constantly)
 		}, false)
 	}
 	// contains?
@@ -8189,7 +8224,7 @@ func LoadNS() {
 		aotDirectFn117 = tmp1
 		var_clojure_DOT_core_contains_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_contains_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1483), kw_column, int(7), kw_end_DASH_line, int(1483), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_coll, sym_key)), kw_doc, "Returns true if key is present in the given collection, otherwise\n  returns false.  Note that for numerically indexed collections like\n  vectors and Java arrays, this tests if the numeric key is within the\n  range of indexes. 'contains?' operates constant or logarithmic time;\n  it will not perform a linear search for a value.  See also 'some'.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1483), kw_column, int(7), kw_end_DASH_line, int(1483), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_coll, sym_key)), kw_doc, "Returns true if key is present in the given collection, otherwise\n  returns false.  Note that for numerically indexed collections like\n  vectors and Java arrays, this tests if the numeric key is within the\n  range of indexes. 'contains?' operates constant or logarithmic time;\n  it will not perform a linear search for a value.  See also 'some'.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_contains_QMARK_)
 		}, false)
 	}
 	// counted?
@@ -8205,7 +8240,7 @@ func LoadNS() {
 		aotDirectFn119 = tmp1
 		var_clojure_DOT_core_counted_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_counted_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6096), kw_column, int(7), kw_end_DASH_line, int(6096), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Returns true if coll implements count in constant time", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6096), kw_column, int(7), kw_end_DASH_line, int(6096), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Returns true if coll implements count in constant time", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_counted_QMARK_)
 		}, false)
 	}
 	// create-ns
@@ -8221,7 +8256,7 @@ func LoadNS() {
 		aotDirectFn120 = tmp1
 		var_clojure_DOT_core_create_DASH_ns = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_create_DASH_ns.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4065), kw_column, int(7), kw_end_DASH_line, int(4065), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_sym)), kw_doc, "Create a new namespace named by the symbol if one doesn't already\n  exist, returns it or the already-existing namespace of the same\n  name.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4065), kw_column, int(7), kw_end_DASH_line, int(4065), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_sym)), kw_doc, "Create a new namespace named by the symbol if one doesn't already\n  exist, returns it or the already-existing namespace of the same\n  name.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_create_DASH_ns)
 		}, false)
 	}
 	// create-struct
@@ -8245,7 +8280,7 @@ func LoadNS() {
 		aotDirectFn121 = tmp1
 		var_clojure_DOT_core_create_DASH_struct = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_create_DASH_struct.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3979), kw_column, int(7), kw_end_DASH_line, int(3979), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_keys)), kw_doc, "Returns a structure basis object.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3979), kw_column, int(7), kw_end_DASH_line, int(3979), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_keys)), kw_doc, "Returns a structure basis object.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_create_DASH_struct)
 		}, false)
 	}
 	// cycle
@@ -8262,7 +8297,7 @@ func LoadNS() {
 		aotDirectFn122 = tmp1
 		var_clojure_DOT_core_cycle = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_cycle.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2987), kw_column, int(7), kw_end_DASH_line, int(2987), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Returns a lazy (infinite!) sequence of repetitions of the items in coll.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2987), kw_column, int(7), kw_end_DASH_line, int(2987), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Returns a lazy (infinite!) sequence of repetitions of the items in coll.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_cycle)
 		}, false)
 	}
 	// data-reader-urls
@@ -8275,7 +8310,7 @@ func LoadNS() {
 		aotDirectFn123 = tmp1
 		var_clojure_DOT_core_data_DASH_reader_DASH_urls = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_data_DASH_reader_DASH_urls.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7633), kw_column, int(8), kw_end_DASH_line, int(7633), kw_end_DASH_column, int(23), kw_private, true, kw_arglists, lang.NewList(lang.NewVector()), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7633), kw_column, int(8), kw_end_DASH_line, int(7633), kw_end_DASH_column, int(23), kw_private, true, kw_arglists, lang.NewList(lang.NewVector()), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_data_DASH_reader_DASH_urls)
 		}, false)
 	}
 	// data-reader-var
@@ -8296,7 +8331,7 @@ func LoadNS() {
 		aotDirectFn124 = tmp1
 		var_clojure_DOT_core_data_DASH_reader_DASH_var = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_data_DASH_reader_DASH_var.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7635), kw_column, int(8), kw_end_DASH_line, int(7635), kw_end_DASH_column, int(22), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_sym)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7635), kw_column, int(8), kw_end_DASH_line, int(7635), kw_end_DASH_column, int(22), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_sym)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_data_DASH_reader_DASH_var)
 		}, false)
 	}
 	// decimal?
@@ -8312,7 +8347,7 @@ func LoadNS() {
 		aotDirectFn127 = tmp1
 		var_clojure_DOT_core_decimal_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_decimal_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3593), kw_column, int(7), kw_end_DASH_line, int(3593), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_n)), kw_doc, "Returns true if n is a BigDecimal", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3593), kw_column, int(7), kw_end_DASH_line, int(3593), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_n)), kw_doc, "Returns true if n is a BigDecimal", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_decimal_QMARK_)
 		}, false)
 	}
 	// dedupe
@@ -8397,7 +8432,7 @@ func LoadNS() {
 		aotDirectFn128 = tmp1
 		var_clojure_DOT_core_dedupe = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_dedupe.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7538), kw_column, int(7), kw_end_DASH_line, int(7538), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym_coll)), kw_doc, "Returns a lazy sequence removing consecutive duplicates in coll.\n  Returns a transducer when no collection is provided.", kw_added, "1.7", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7538), kw_column, int(7), kw_end_DASH_line, int(7538), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym_coll)), kw_doc, "Returns a lazy sequence removing consecutive duplicates in coll.\n  Returns a transducer when no collection is provided.", kw_added, "1.7", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_dedupe)
 		}, false)
 	}
 	// defn-
@@ -8430,7 +8465,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_defn_DASH_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_defn_DASH_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4862), kw_column, int(11), kw_end_DASH_line, int(4862), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_name, sym__AMP_, sym_decls)), kw_doc, "same as defn, yielding non-public def", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4862), kw_column, int(11), kw_end_DASH_line, int(4862), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_name, sym__AMP_, sym_decls)), kw_doc, "same as defn, yielding non-public def", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_defn_DASH_, kw_macro, true)
 		}, true)
 	}
 	// delay?
@@ -8446,7 +8481,7 @@ func LoadNS() {
 		aotDirectFn129 = tmp1
 		var_clojure_DOT_core_delay_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_delay_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(750), kw_column, int(7), kw_end_DASH_line, int(750), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "returns true if x is a Delay created with delay", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(750), kw_column, int(7), kw_end_DASH_line, int(750), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "returns true if x is a Delay created with delay", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_delay_QMARK_)
 		}, false)
 	}
 	// deliver
@@ -8464,7 +8499,7 @@ func LoadNS() {
 		aotDirectFn130 = tmp1
 		var_clojure_DOT_core_deliver = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_deliver.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6966), kw_column, int(7), kw_end_DASH_line, int(6966), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_promise, sym_val)), kw_doc, "Delivers the supplied value to the promise, releasing any pending\n  derefs. A subsequent call to deliver on a promise will have no effect.", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6966), kw_column, int(7), kw_end_DASH_line, int(6966), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_promise, sym_val)), kw_doc, "Delivers the supplied value to the promise, releasing any pending\n  derefs. A subsequent call to deliver on a promise will have no effect.", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_deliver)
 		}, false)
 	}
 	// denominator
@@ -8481,7 +8516,7 @@ func LoadNS() {
 		var_clojure_DOT_core_denominator = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_denominator.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp2 := reflect.TypeOf((*big6.Int)(nil))
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3585), kw_column, int(7), kw_end_DASH_line, int(3585), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_r)), kw_doc, "Returns the denominator part of a Ratio.", kw_tag, tmp2, kw_added, "1.2", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3585), kw_column, int(7), kw_end_DASH_line, int(3585), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_r)), kw_doc, "Returns the denominator part of a Ratio.", kw_tag, tmp2, kw_added, "1.2", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_denominator)
 		}, false)
 	}
 	// deref
@@ -8536,7 +8571,7 @@ func LoadNS() {
 		aotDirectFn132 = tmp1
 		var_clojure_DOT_core_deref = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_deref.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2300), kw_column, int(7), kw_end_DASH_line, int(2300), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_ref), lang.NewVector(sym_ref, sym_timeout_DASH_ms, sym_timeout_DASH_val)), kw_doc, "Also reader macro: @ref/@agent/@var/@atom/@delay/@future/@promise. Within a transaction,\n  returns the in-transaction-value of ref, else returns the\n  most-recently-committed value of ref. When applied to a var, agent\n  or atom, returns its current state. When applied to a delay, forces\n  it if not already forced. When applied to a future, will block if\n  computation not complete. When applied to a promise, will block\n  until a value is delivered.  The variant taking a timeout can be\n  used for blocking references (futures and promises), and will return\n  timeout-val if the timeout (in milliseconds) is reached before a\n  value is available. See also - realized?.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2300), kw_column, int(7), kw_end_DASH_line, int(2300), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_ref), lang.NewVector(sym_ref, sym_timeout_DASH_ms, sym_timeout_DASH_val)), kw_doc, "Also reader macro: @ref/@agent/@var/@atom/@delay/@future/@promise. Within a transaction,\n  returns the in-transaction-value of ref, else returns the\n  most-recently-committed value of ref. When applied to a var, agent\n  or atom, returns its current state. When applied to a delay, forces\n  it if not already forced. When applied to a future, will block if\n  computation not complete. When applied to a promise, will block\n  until a value is delivered.  The variant taking a timeout can be\n  used for blocking references (futures and promises), and will return\n  timeout-val if the timeout (in milliseconds) is reached before a\n  value is available. See also - realized?.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_deref)
 		}, false)
 	}
 	// deref-as-map
@@ -8649,7 +8684,7 @@ func LoadNS() {
 		aotDirectFn133 = tmp1
 		var_clojure_DOT_core_deref_DASH_as_DASH_map = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_deref_DASH_as_DASH_map.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core_print.glj", kw_line, int(408), kw_column, int(8), kw_end_DASH_line, int(408), kw_end_DASH_column, int(19), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_o)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core_print.glj", kw_line, int(408), kw_column, int(8), kw_end_DASH_line, int(408), kw_end_DASH_column, int(19), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_o)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_deref_DASH_as_DASH_map)
 		}, false)
 	}
 	// deref-future
@@ -8704,7 +8739,7 @@ func LoadNS() {
 		aotDirectFn134 = tmp1
 		var_clojure_DOT_core_deref_DASH_future = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_deref_DASH_future.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2292), kw_column, int(7), kw_end_DASH_line, int(2292), kw_end_DASH_column, int(28), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_fut), lang.NewVector(sym_fut, sym_timeout_DASH_ms, sym_timeout_DASH_val)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2292), kw_column, int(7), kw_end_DASH_line, int(2292), kw_end_DASH_column, int(28), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_fut), lang.NewVector(sym_fut, sym_timeout_DASH_ms, sym_timeout_DASH_val)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_deref_DASH_future)
 		}, false)
 	}
 	// derive
@@ -8945,7 +8980,7 @@ func LoadNS() {
 		aotDirectFn135 = tmp1
 		var_clojure_DOT_core_derive = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_derive.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5476), kw_column, int(7), kw_end_DASH_line, int(5476), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_tag, sym_parent), lang.NewVector(sym_h, sym_tag, sym_parent)), kw_doc, "Establishes a parent/child relationship between parent and\n  tag. Parent must be a namespace-qualified symbol or keyword and\n  child can be either a namespace-qualified symbol or keyword or a\n  class. h must be a hierarchy obtained from make-hierarchy, if not\n  supplied defaults to, and modifies, the global hierarchy.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5476), kw_column, int(7), kw_end_DASH_line, int(5476), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_tag, sym_parent), lang.NewVector(sym_h, sym_tag, sym_parent)), kw_doc, "Establishes a parent/child relationship between parent and\n  tag. Parent must be a namespace-qualified symbol or keyword and\n  child can be either a namespace-qualified symbol or keyword or a\n  class. h must be a hierarchy obtained from make-hierarchy, if not\n  supplied defaults to, and modifies, the global hierarchy.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_derive)
 		}, false)
 	}
 	// disj
@@ -9018,7 +9053,7 @@ func LoadNS() {
 		aotDirectFn138 = tmp1
 		var_clojure_DOT_core_disj = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_disj.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1518), kw_column, int(7), kw_end_DASH_line, int(1518), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_set), lang.NewVector(sym_set, sym_key), lang.NewVector(sym_set, sym_key, sym__AMP_, sym_ks)), kw_doc, "disj[oin]. Returns a new set of the same (hashed/sorted) type, that\n  does not contain key(s).", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1518), kw_column, int(7), kw_end_DASH_line, int(1518), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_set), lang.NewVector(sym_set, sym_key), lang.NewVector(sym_set, sym_key, sym__AMP_, sym_ks)), kw_doc, "disj[oin]. Returns a new set of the same (hashed/sorted) type, that\n  does not contain key(s).", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_disj)
 		}, false)
 	}
 	// disj!
@@ -9093,7 +9128,7 @@ func LoadNS() {
 		aotDirectFn139 = tmp1
 		var_clojure_DOT_core_disj_BANG_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_disj_BANG_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3392), kw_column, int(7), kw_end_DASH_line, int(3392), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_set), lang.NewVector(sym_set, sym_key), lang.NewVector(sym_set, sym_key, sym__AMP_, sym_ks)), kw_doc, "disj[oin]. Returns a transient set of the same (hashed/sorted) type, that\n  does not contain key(s).", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3392), kw_column, int(7), kw_end_DASH_line, int(3392), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_set), lang.NewVector(sym_set, sym_key), lang.NewVector(sym_set, sym_key, sym__AMP_, sym_ks)), kw_doc, "disj[oin]. Returns a transient set of the same (hashed/sorted) type, that\n  does not contain key(s).", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_disj_BANG_)
 		}, false)
 	}
 	// dissoc
@@ -9156,7 +9191,7 @@ func LoadNS() {
 		aotDirectFn140 = tmp1
 		var_clojure_DOT_core_dissoc = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_dissoc.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1504), kw_column, int(7), kw_end_DASH_line, int(1504), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_map), lang.NewVector(sym_map, sym_key), lang.NewVector(sym_map, sym_key, sym__AMP_, sym_ks)), kw_doc, "dissoc[iate]. Returns a new map of the same (hashed/sorted) type,\n  that does not contain a mapping for key(s).", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1504), kw_column, int(7), kw_end_DASH_line, int(1504), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_map), lang.NewVector(sym_map, sym_key), lang.NewVector(sym_map, sym_key, sym__AMP_, sym_ks)), kw_doc, "dissoc[iate]. Returns a new map of the same (hashed/sorted) type,\n  that does not contain a mapping for key(s).", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_dissoc)
 		}, false)
 	}
 	// dissoc!
@@ -9226,7 +9261,7 @@ func LoadNS() {
 		aotDirectFn141 = tmp1
 		var_clojure_DOT_core_dissoc_BANG_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_dissoc_BANG_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3366), kw_column, int(7), kw_end_DASH_line, int(3366), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_map, sym_key), lang.NewVector(sym_map, sym_key, sym__AMP_, sym_ks)), kw_doc, "Returns a transient map that doesn't contain a mapping for key(s).", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3366), kw_column, int(7), kw_end_DASH_line, int(3366), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_map, sym_key), lang.NewVector(sym_map, sym_key, sym__AMP_, sym_ks)), kw_doc, "Returns a transient map that doesn't contain a mapping for key(s).", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_dissoc_BANG_)
 		}, false)
 	}
 	// distinct
@@ -9390,7 +9425,7 @@ func LoadNS() {
 		aotDirectFn142 = tmp1
 		var_clojure_DOT_core_distinct = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_distinct.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4968), kw_column, int(7), kw_end_DASH_line, int(4968), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym_coll)), kw_doc, "Returns a lazy sequence of the elements of coll with duplicates removed.\n  Returns a stateful transducer when no collection is provided.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4968), kw_column, int(7), kw_end_DASH_line, int(4968), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym_coll)), kw_doc, "Returns a lazy sequence of the elements of coll with duplicates removed.\n  Returns a stateful transducer when no collection is provided.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_distinct)
 		}, false)
 	}
 	// distinct?
@@ -9536,7 +9571,7 @@ func LoadNS() {
 		var_clojure_DOT_core_distinct_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_distinct_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp2 := reflect.TypeOf(false)
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5540), kw_column, int(7), kw_end_DASH_line, int(5540), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_x), lang.NewVector(sym_x, sym_y), lang.NewVector(sym_x, sym_y, sym__AMP_, sym_more)), kw_doc, "Returns true if no two of the arguments are =", kw_tag, tmp2, kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5540), kw_column, int(7), kw_end_DASH_line, int(5540), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_x), lang.NewVector(sym_x, sym_y), lang.NewVector(sym_x, sym_y, sym__AMP_, sym_more)), kw_doc, "Returns true if no two of the arguments are =", kw_tag, tmp2, kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_distinct_QMARK_)
 		}, false)
 	}
 	// doall
@@ -9571,7 +9606,7 @@ func LoadNS() {
 		aotDirectFn144 = tmp1
 		var_clojure_DOT_core_doall = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_doall.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3141), kw_column, int(7), kw_end_DASH_line, int(3141), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_coll), lang.NewVector(sym_n, sym_coll)), kw_doc, "When lazy sequences are produced via functions that have side\n  effects, any effects other than those needed to produce the first\n  element in the seq do not occur until the seq is consumed. doall can\n  be used to force any effects. Walks through the successive nexts of\n  the seq, retains the head and returns it, thus causing the entire\n  seq to reside in memory at one time.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3141), kw_column, int(7), kw_end_DASH_line, int(3141), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_coll), lang.NewVector(sym_n, sym_coll)), kw_doc, "When lazy sequences are produced via functions that have side\n  effects, any effects other than those needed to produce the first\n  element in the seq do not occur until the seq is consumed. doall can\n  be used to force any effects. Walks through the successive nexts of\n  the seq, retains the head and returns it, thus causing the entire\n  seq to reside in memory at one time.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_doall)
 		}, false)
 	}
 	// dorun
@@ -9653,7 +9688,7 @@ func LoadNS() {
 		aotDirectFn145 = tmp1
 		var_clojure_DOT_core_dorun = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_dorun.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3126), kw_column, int(7), kw_end_DASH_line, int(3126), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_coll), lang.NewVector(sym_n, sym_coll)), kw_doc, "When lazy sequences are produced via functions that have side\n  effects, any effects other than those needed to produce the first\n  element in the seq do not occur until the seq is consumed. dorun can\n  be used to force any effects. Walks through the successive nexts of\n  the seq, does not retain the head and returns nil.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3126), kw_column, int(7), kw_end_DASH_line, int(3126), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_coll), lang.NewVector(sym_n, sym_coll)), kw_doc, "When lazy sequences are produced via functions that have side\n  effects, any effects other than those needed to produce the first\n  element in the seq do not occur until the seq is consumed. dorun can\n  be used to force any effects. Walks through the successive nexts of\n  the seq, does not retain the head and returns nil.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_dorun)
 		}, false)
 	}
 	// double?
@@ -9669,7 +9704,7 @@ func LoadNS() {
 		aotDirectFn148 = tmp1
 		var_clojure_DOT_core_double_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_double_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1425), kw_column, int(7), kw_end_DASH_line, int(1425), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x is a Double", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1425), kw_column, int(7), kw_end_DASH_line, int(1425), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x is a Double", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_double_QMARK_)
 		}, false)
 	}
 	// drop
@@ -9758,7 +9793,7 @@ func LoadNS() {
 						if lang.IsTruthy(tmp10) {
 							tmp9 = v2
 						} else {
-							tmp11, ok := pkgmap5.LookupHostMember("Math", "ceil")
+							tmp11, ok := aotHostMember10.Lookup()
 							if !ok {
 								panic(lang.NewIllegalArgumentError("unable to resolve host form: Math.ceil"))
 							}
@@ -9855,7 +9890,7 @@ func LoadNS() {
 		aotDirectFn150 = tmp1
 		var_clojure_DOT_core_drop = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_drop.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2911), kw_column, int(7), kw_end_DASH_line, int(2911), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_n), lang.NewVector(sym_n, sym_coll)), kw_doc, "Returns a laziness-preserving sequence of all but the first n items in coll.\n  Returns a stateful transducer when no collection is provided.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2911), kw_column, int(7), kw_end_DASH_line, int(2911), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_n), lang.NewVector(sym_n, sym_coll)), kw_doc, "Returns a laziness-preserving sequence of all but the first n items in coll.\n  Returns a stateful transducer when no collection is provided.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_drop)
 		}, false)
 	}
 	// drop-last
@@ -9897,7 +9932,7 @@ func LoadNS() {
 		aotDirectFn151 = tmp1
 		var_clojure_DOT_core_drop_DASH_last = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_drop_DASH_last.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2942), kw_column, int(7), kw_end_DASH_line, int(2942), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_coll), lang.NewVector(sym_n, sym_coll)), kw_doc, "Return a lazy sequence of all but the last n (default 1) items in coll", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2942), kw_column, int(7), kw_end_DASH_line, int(2942), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_coll), lang.NewVector(sym_n, sym_coll)), kw_doc, "Return a lazy sequence of all but the last n (default 1) items in coll", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_drop_DASH_last)
 		}, false)
 	}
 	// drop-while
@@ -10053,7 +10088,7 @@ func LoadNS() {
 		aotDirectFn152 = tmp1
 		var_clojure_DOT_core_drop_DASH_while = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_drop_DASH_while.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2960), kw_column, int(7), kw_end_DASH_line, int(2960), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_pred), lang.NewVector(sym_pred, sym_coll)), kw_doc, "Returns a lazy sequence of the items in coll starting from the\n  first item for which (pred item) returns logical false.  Returns a\n  stateful transducer when no collection is provided.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2960), kw_column, int(7), kw_end_DASH_line, int(2960), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_pred), lang.NewVector(sym_pred, sym_coll)), kw_doc, "Returns a lazy sequence of the items in coll starting from the\n  first item for which (pred item) returns logical false.  Returns a\n  stateful transducer when no collection is provided.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_drop_DASH_while)
 		}, false)
 	}
 	// elide-top-frames
@@ -10082,7 +10117,7 @@ func LoadNS() {
 		aotDirectFn153 = tmp1
 		var_clojure_DOT_core_elide_DASH_top_DASH_frames = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_elide_DASH_top_DASH_frames.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4721), kw_column, int(7), kw_end_DASH_line, int(4721), kw_end_DASH_column, int(32), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_ex, sym_class_DASH_name)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4721), kw_column, int(7), kw_end_DASH_line, int(4721), kw_end_DASH_column, int(32), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_ex, sym_class_DASH_name)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_elide_DASH_top_DASH_frames)
 		}, false)
 	}
 	// empty
@@ -10106,7 +10141,7 @@ func LoadNS() {
 		aotDirectFn157 = tmp1
 		var_clojure_DOT_core_empty = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_empty.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5180), kw_column, int(7), kw_end_DASH_line, int(5180), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Returns an empty collection of the same category as coll, or nil", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5180), kw_column, int(7), kw_end_DASH_line, int(5180), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Returns an empty collection of the same category as coll, or nil", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_empty)
 		}, false)
 	}
 	// empty?
@@ -10132,7 +10167,7 @@ func LoadNS() {
 		aotDirectFn158 = tmp1
 		var_clojure_DOT_core_empty_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_empty_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6102), kw_column, int(7), kw_end_DASH_line, int(6102), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Returns true if coll has no items. To check the emptiness of a seq,\n  please use the idiom (seq x) rather than (not (empty? x))", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6102), kw_column, int(7), kw_end_DASH_line, int(6102), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Returns true if coll has no items. To check the emptiness of a seq,\n  please use the idiom (seq x) rather than (not (empty? x))", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_empty_QMARK_)
 		}, false)
 	}
 	// ensure
@@ -10154,7 +10189,7 @@ func LoadNS() {
 		aotDirectFn159 = tmp1
 		var_clojure_DOT_core_ensure = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_ensure.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2476), kw_column, int(7), kw_end_DASH_line, int(2476), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_ref)), kw_doc, "Must be called in a transaction. Protects the ref from modification\n  by other transactions.  Returns the in-transaction-value of\n  ref. Allows for more concurrency than (ref-set ref @ref)", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2476), kw_column, int(7), kw_end_DASH_line, int(2476), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_ref)), kw_doc, "Must be called in a transaction. Protects the ref from modification\n  by other transactions.  Returns the in-transaction-value of\n  ref. Allows for more concurrency than (ref-set ref @ref)", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_ensure)
 		}, false)
 	}
 	// ensure-reduced
@@ -10177,7 +10212,7 @@ func LoadNS() {
 		aotDirectFn160 = tmp1
 		var_clojure_DOT_core_ensure_DASH_reduced = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_ensure_DASH_reduced.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2851), kw_column, int(7), kw_end_DASH_line, int(2851), kw_end_DASH_column, int(20), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "If x is already reduced?, returns it, else returns (reduced x)", kw_added, "1.7", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2851), kw_column, int(7), kw_end_DASH_line, int(2851), kw_end_DASH_column, int(20), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "If x is already reduced?, returns it, else returns (reduced x)", kw_added, "1.7", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_ensure_DASH_reduced)
 		}, false)
 	}
 	// enumeration-seq
@@ -10187,7 +10222,7 @@ func LoadNS() {
 		tmp1 = lang.FnFunc1(func(p0 any) any {
 			v2 := p0
 			_ = v2
-			tmp3, ok := pkgmap5.LookupHostMember("clojure.lang.EnumerationSeq", "create")
+			tmp3, ok := aotHostMember11.Lookup()
 			if !ok {
 				panic(lang.NewIllegalArgumentError("unable to resolve host form: clojure.lang.EnumerationSeq.create"))
 			}
@@ -10197,7 +10232,7 @@ func LoadNS() {
 		aotDirectFn161 = tmp1
 		var_clojure_DOT_core_enumeration_DASH_seq = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_enumeration_DASH_seq.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5586), kw_column, int(7), kw_end_DASH_line, int(5586), kw_end_DASH_column, int(21), kw_arglists, lang.NewList(lang.NewVector(sym_e)), kw_doc, "Returns a seq on a java.util.Enumeration", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5586), kw_column, int(7), kw_end_DASH_line, int(5586), kw_end_DASH_column, int(21), kw_arglists, lang.NewList(lang.NewVector(sym_e)), kw_doc, "Returns a seq on a java.util.Enumeration", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_enumeration_DASH_seq)
 		}, false)
 	}
 	// error-handler
@@ -10223,7 +10258,7 @@ func LoadNS() {
 		aotDirectFn162 = tmp1
 		var_clojure_DOT_core_error_DASH_handler = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_error_DASH_handler.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2198), kw_column, int(7), kw_end_DASH_line, int(2198), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "Returns the error-handler of agent a, or nil if there is none.\n  See set-error-handler!", kw_added, "1.2", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2198), kw_column, int(7), kw_end_DASH_line, int(2198), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "Returns the error-handler of agent a, or nil if there is none.\n  See set-error-handler!", kw_added, "1.2", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_error_DASH_handler)
 		}, false)
 	}
 	// error-mode
@@ -10249,7 +10284,7 @@ func LoadNS() {
 		aotDirectFn163 = tmp1
 		var_clojure_DOT_core_error_DASH_mode = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_error_DASH_mode.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2223), kw_column, int(7), kw_end_DASH_line, int(2223), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "Returns the error-mode of agent a.  See set-error-mode!", kw_added, "1.2", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2223), kw_column, int(7), kw_end_DASH_line, int(2223), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "Returns the error-mode of agent a.  See set-error-mode!", kw_added, "1.2", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_error_DASH_mode)
 		}, false)
 	}
 	// eval
@@ -10265,7 +10300,7 @@ func LoadNS() {
 		aotDirectFn164 = tmp1
 		var_clojure_DOT_core_eval = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_eval.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3213), kw_column, int(7), kw_end_DASH_line, int(3213), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_form)), kw_doc, "Evaluates the form data structure (not text!) and returns the result.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3213), kw_column, int(7), kw_end_DASH_line, int(3213), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_form)), kw_doc, "Evaluates the form data structure (not text!) and returns the result.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_eval)
 		}, false)
 	}
 	// even?
@@ -10292,7 +10327,7 @@ func LoadNS() {
 		aotDirectFn165 = tmp1
 		var_clojure_DOT_core_even_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_even_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1388), kw_column, int(7), kw_end_DASH_line, int(1388), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_n)), kw_doc, "Returns true if n is even, throws an exception if n is not an integer", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1388), kw_column, int(7), kw_end_DASH_line, int(1388), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_n)), kw_doc, "Returns true if n is even, throws an exception if n is not an integer", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_even_QMARK_)
 		}, false)
 	}
 	// every-pred
@@ -11119,7 +11154,7 @@ func LoadNS() {
 		aotDirectFn166 = tmp1
 		var_clojure_DOT_core_every_DASH_pred = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_every_DASH_pred.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7279), kw_column, int(7), kw_end_DASH_line, int(7279), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_p), lang.NewVector(sym_p1, sym_p2), lang.NewVector(sym_p1, sym_p2, sym_p3), lang.NewVector(sym_p1, sym_p2, sym_p3, sym__AMP_, sym_ps)), kw_doc, "Takes a set of predicates and returns a function f that returns true if all of its\n  composing predicates return a logical true value against all of its arguments, else it returns\n  false. Note that f is short-circuiting in that it will stop execution on the first\n  argument that triggers a logical false result against the original predicates.", kw_added, "1.3", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7279), kw_column, int(7), kw_end_DASH_line, int(7279), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_p), lang.NewVector(sym_p1, sym_p2), lang.NewVector(sym_p1, sym_p2, sym_p3), lang.NewVector(sym_p1, sym_p2, sym_p3, sym__AMP_, sym_ps)), kw_doc, "Takes a set of predicates and returns a function f that returns true if all of its\n  composing predicates return a logical true value against all of its arguments, else it returns\n  false. Note that f is short-circuiting in that it will stop execution on the first\n  argument that triggers a logical false result against the original predicates.", kw_added, "1.3", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_every_DASH_pred)
 		}, false)
 	}
 	// every?
@@ -11159,7 +11194,7 @@ func LoadNS() {
 		var_clojure_DOT_core_every_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_every_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp2 := reflect.TypeOf(false)
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2660), kw_column, int(7), kw_end_DASH_line, int(2660), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_pred, sym_coll)), kw_doc, "Returns true if (pred x) is logical true for every x in coll, else\n  false.", kw_tag, tmp2, kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2660), kw_column, int(7), kw_end_DASH_line, int(2660), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_pred, sym_coll)), kw_doc, "Returns true if (pred x) is logical true for every x in coll, else\n  false.", kw_tag, tmp2, kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_every_QMARK_)
 		}, false)
 	}
 	// ex-cause
@@ -11192,7 +11227,7 @@ func LoadNS() {
 		var_clojure_DOT_core_ex_DASH_cause = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_ex_DASH_cause.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp2 := reflect.TypeOf((*any)(nil)).Elem()
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4741), kw_column, int(7), kw_end_DASH_line, int(4741), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_ex)), kw_doc, "Returns the cause of ex if ex is a Throwable.\n  Otherwise returns nil.", kw_tag, tmp2, kw_added, "1.10", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4741), kw_column, int(7), kw_end_DASH_line, int(4741), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_ex)), kw_doc, "Returns the cause of ex if ex is a Throwable.\n  Otherwise returns nil.", kw_tag, tmp2, kw_added, "1.10", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_ex_DASH_cause)
 		}, false)
 	}
 	// ex-data
@@ -11208,7 +11243,7 @@ func LoadNS() {
 		aotDirectFn169 = tmp1
 		var_clojure_DOT_core_ex_DASH_data = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_ex_DASH_data.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4726), kw_column, int(7), kw_end_DASH_line, int(4726), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_ex)), kw_doc, "Returns exception data (a map) if ex is an IExceptionInfo.\n   Otherwise returns nil.", kw_added, "1.4", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4726), kw_column, int(7), kw_end_DASH_line, int(4726), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_ex)), kw_doc, "Returns exception data (a map) if ex is an IExceptionInfo.\n   Otherwise returns nil.", kw_added, "1.4", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_ex_DASH_data)
 		}, false)
 	}
 	// ex-info
@@ -11245,7 +11280,7 @@ func LoadNS() {
 		aotDirectFn170 = tmp1
 		var_clojure_DOT_core_ex_DASH_info = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_ex_DASH_info.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4723), kw_column, int(7), kw_end_DASH_line, int(4723), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_msg, sym_map), lang.NewVector(sym_msg, sym_map, sym_cause)), kw_doc, "Create an instance of ExceptionInfo, a RuntimeException subclass\n   that carries a map of additional data.", kw_added, "1.4", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4723), kw_column, int(7), kw_end_DASH_line, int(4723), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_msg, sym_map), lang.NewVector(sym_msg, sym_map, sym_cause)), kw_doc, "Create an instance of ExceptionInfo, a RuntimeException subclass\n   that carries a map of additional data.", kw_added, "1.4", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_ex_DASH_info)
 		}, false)
 	}
 	// ex-message
@@ -11277,7 +11312,7 @@ func LoadNS() {
 		aotDirectFn171 = tmp1
 		var_clojure_DOT_core_ex_DASH_message = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_ex_DASH_message.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4733), kw_column, int(7), kw_end_DASH_line, int(4733), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_ex)), kw_doc, "Returns the message attached to ex if ex is a Throwable.\n  Otherwise returns nil.", kw_added, "1.10", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4733), kw_column, int(7), kw_end_DASH_line, int(4733), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_ex)), kw_doc, "Returns the message attached to ex if ex is a Throwable.\n  Otherwise returns nil.", kw_added, "1.10", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_ex_DASH_message)
 		}, false)
 	}
 	// extend
@@ -11507,7 +11542,7 @@ func LoadNS() {
 		aotDirectFn172 = tmp1
 		var_clojure_DOT_core_extend = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_extend.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core_deftype.glj", kw_line, int(120), kw_column, int(7), kw_end_DASH_line, int(120), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_atype, sym__AMP_, sym_proto_PLUS_mmaps)), kw_doc, "Implementations of protocol methods can be provided using the extend construct:\n\n  (extend AType\n    AProtocol\n     {:foo an-existing-fn\n      :bar (fn [a b] ...)\n      :baz (fn ([a]...) ([a b] ...)...)}\n    BProtocol \n      {...} \n    ...)\n \n  extend takes a type/class (or interface, see below), and one or more\n  protocol + method map pairs. It will extend the polymorphism of the\n  protocol's methods to call the supplied methods when an AType is\n  provided as the first argument. \n\n  Method maps are maps of the keyword-ized method names to ordinary\n  fns. This facilitates easy reuse of existing fns and fn maps, for\n  code reuse/mixins without derivation or composition. You can extend\n  an interface to a protocol. This is primarily to facilitate interop\n  with the host (e.g. Java) but opens the door to incidental multiple\n  inheritance of implementation since a class can inherit from more\n  than one interface, both of which extend the protocol. It is TBD how\n  to specify which impl to use. You can extend a protocol on nil.\n\n  If you are supplying the definitions explicitly (i.e. not reusing\n  exsting functions or mixin maps), you may find it more convenient to\n  use the extend-type or extend-protocol macros.\n\n  Note that multiple independent extend clauses can exist for the same\n  type, not all protocols need be defined in a single extend call.\n\n  See also:\n  extends?, satisfies?, extenders", kw_added, "1.2", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core_deftype.glj", kw_line, int(120), kw_column, int(7), kw_end_DASH_line, int(120), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_atype, sym__AMP_, sym_proto_PLUS_mmaps)), kw_doc, "Implementations of protocol methods can be provided using the extend construct:\n\n  (extend AType\n    AProtocol\n     {:foo an-existing-fn\n      :bar (fn [a b] ...)\n      :baz (fn ([a]...) ([a b] ...)...)}\n    BProtocol \n      {...} \n    ...)\n \n  extend takes a type/class (or interface, see below), and one or more\n  protocol + method map pairs. It will extend the polymorphism of the\n  protocol's methods to call the supplied methods when an AType is\n  provided as the first argument. \n\n  Method maps are maps of the keyword-ized method names to ordinary\n  fns. This facilitates easy reuse of existing fns and fn maps, for\n  code reuse/mixins without derivation or composition. You can extend\n  an interface to a protocol. This is primarily to facilitate interop\n  with the host (e.g. Java) but opens the door to incidental multiple\n  inheritance of implementation since a class can inherit from more\n  than one interface, both of which extend the protocol. It is TBD how\n  to specify which impl to use. You can extend a protocol on nil.\n\n  If you are supplying the definitions explicitly (i.e. not reusing\n  exsting functions or mixin maps), you may find it more convenient to\n  use the extend-type or extend-protocol macros.\n\n  Note that multiple independent extend clauses can exist for the same\n  type, not all protocols need be defined in a single extend call.\n\n  See also:\n  extends?, satisfies?, extenders", kw_added, "1.2", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_extend)
 		}, false)
 	}
 	// extend-protocol
@@ -11536,7 +11571,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_extend_DASH_protocol = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_extend_DASH_protocol.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core_deftype.glj", kw_line, int(215), kw_column, int(11), kw_end_DASH_line, int(215), kw_end_DASH_column, int(25), kw_arglists, lang.NewList(lang.NewVector(sym_p, sym__AMP_, sym_specs)), kw_doc, "Useful when you want to provide several implementations of the same\n  protocol all at once. Takes a single protocol and the implementation\n  of that protocol for one or more types.\n\n  (extend-protocol Protocol\n    AType\n      (foo [x] ...)\n      (bar [x y] ...)\n    BType\n      (foo [x] ...)\n      (bar [x y] ...)\n    AClass\n      (foo [x] ...)\n      (bar [x y] ...)\n    nil\n      (foo [x] ...)\n      (bar [x y] ...))\n\n  expands into:\n\n  (do\n   (clojure.core/extend-type AType Protocol \n     (foo [x] ...) \n     (bar [x y] ...))\n   (clojure.core/extend-type BType Protocol \n     (foo [x] ...) \n     (bar [x y] ...))\n   (clojure.core/extend-type AClass Protocol \n     (foo [x] ...) \n     (bar [x y] ...))\n   (clojure.core/extend-type nil Protocol \n     (foo [x] ...) \n     (bar [x y] ...)))", kw_added, "1.2", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core_deftype.glj", kw_line, int(215), kw_column, int(11), kw_end_DASH_line, int(215), kw_end_DASH_column, int(25), kw_arglists, lang.NewList(lang.NewVector(sym_p, sym__AMP_, sym_specs)), kw_doc, "Useful when you want to provide several implementations of the same\n  protocol all at once. Takes a single protocol and the implementation\n  of that protocol for one or more types.\n\n  (extend-protocol Protocol\n    AType\n      (foo [x] ...)\n      (bar [x y] ...)\n    BType\n      (foo [x] ...)\n      (bar [x y] ...)\n    AClass\n      (foo [x] ...)\n      (bar [x y] ...)\n    nil\n      (foo [x] ...)\n      (bar [x y] ...))\n\n  expands into:\n\n  (do\n   (clojure.core/extend-type AType Protocol \n     (foo [x] ...) \n     (bar [x y] ...))\n   (clojure.core/extend-type BType Protocol \n     (foo [x] ...) \n     (bar [x y] ...))\n   (clojure.core/extend-type AClass Protocol \n     (foo [x] ...) \n     (bar [x y] ...))\n   (clojure.core/extend-type nil Protocol \n     (foo [x] ...) \n     (bar [x y] ...)))", kw_added, "1.2", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_extend_DASH_protocol, kw_macro, true)
 		}, true)
 	}
 	// extend-type
@@ -11565,7 +11600,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_extend_DASH_type = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_extend_DASH_type.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core_deftype.glj", kw_line, int(183), kw_column, int(11), kw_end_DASH_line, int(183), kw_end_DASH_column, int(21), kw_arglists, lang.NewList(lang.NewVector(sym_t, sym__AMP_, sym_specs)), kw_doc, "A macro that expands into an extend call. Useful when you are\n  supplying the definitions explicitly inline, extend-type\n  automatically creates the maps required by extend.  Propagates the\n  class as a type hint on the first argument of all fns.\n\n  (extend-type MyType \n    Countable\n      (cnt [c] ...)\n    Foo\n      (bar [x y] ...)\n      (baz ([x] ...) ([x y & zs] ...)))\n\n  expands into:\n\n  (extend MyType\n   Countable\n     {:cnt (fn [c] ...)}\n   Foo\n     {:baz (fn ([x] ...) ([x y & zs] ...))\n      :bar (fn [x y] ...)})", kw_added, "1.2", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core_deftype.glj", kw_line, int(183), kw_column, int(11), kw_end_DASH_line, int(183), kw_end_DASH_column, int(21), kw_arglists, lang.NewList(lang.NewVector(sym_t, sym__AMP_, sym_specs)), kw_doc, "A macro that expands into an extend call. Useful when you are\n  supplying the definitions explicitly inline, extend-type\n  automatically creates the maps required by extend.  Propagates the\n  class as a type hint on the first argument of all fns.\n\n  (extend-type MyType \n    Countable\n      (cnt [c] ...)\n    Foo\n      (bar [x y] ...)\n      (baz ([x] ...) ([x y & zs] ...)))\n\n  expands into:\n\n  (extend MyType\n   Countable\n     {:cnt (fn [c] ...)}\n   Foo\n     {:baz (fn ([x] ...) ([x y & zs] ...))\n      :bar (fn [x y] ...)})", kw_added, "1.2", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_extend_DASH_type, kw_macro, true)
 		}, true)
 	}
 	// false?
@@ -11582,7 +11617,7 @@ func LoadNS() {
 		var_clojure_DOT_core_false_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_false_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp2 := reflect.TypeOf(false)
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(506), kw_column, int(7), kw_end_DASH_line, int(506), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns true if x is the value false, false otherwise.", kw_tag, tmp2, kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(506), kw_column, int(7), kw_end_DASH_line, int(506), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns true if x is the value false, false otherwise.", kw_tag, tmp2, kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_false_QMARK_)
 		}, false)
 	}
 	// ffirst
@@ -11604,7 +11639,7 @@ func LoadNS() {
 		aotDirectFn174 = tmp1
 		var_clojure_DOT_core_ffirst = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_ffirst.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(100), kw_column, int(2), kw_end_DASH_line, int(104), kw_end_DASH_column, int(7), kw_doc, "Same as (first (first x))", kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(100), kw_column, int(2), kw_end_DASH_line, int(104), kw_end_DASH_column, int(7), kw_doc, "Same as (first (first x))", kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_ffirst)
 		}, false)
 	}
 	// file-seq
@@ -11635,7 +11670,7 @@ func LoadNS() {
 		aotDirectFn175 = tmp1
 		var_clojure_DOT_core_file_DASH_seq = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_file_DASH_seq.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4885), kw_column, int(7), kw_end_DASH_line, int(4885), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_dir)), kw_doc, "A tree seq on java.io.Files", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4885), kw_column, int(7), kw_end_DASH_line, int(4885), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_dir)), kw_doc, "A tree seq on java.io.Files", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_file_DASH_seq)
 		}, false)
 	}
 	// filter
@@ -11826,7 +11861,7 @@ func LoadNS() {
 		aotDirectFn176 = tmp1
 		var_clojure_DOT_core_filter = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_filter.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2795), kw_column, int(7), kw_end_DASH_line, int(2795), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_pred), lang.NewVector(sym_pred, sym_coll)), kw_doc, "Returns a lazy sequence of the items in coll for which\n  (pred item) returns logical true. pred must be free of side-effects.\n  Returns a transducer when no collection is provided.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2795), kw_column, int(7), kw_end_DASH_line, int(2795), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_pred), lang.NewVector(sym_pred, sym_coll)), kw_doc, "Returns a lazy sequence of the items in coll for which\n  (pred item) returns logical true. pred must be free of side-effects.\n  Returns a transducer when no collection is provided.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_filter)
 		}, false)
 	}
 	// filter-key
@@ -11890,7 +11925,7 @@ func LoadNS() {
 		aotDirectFn177 = tmp1
 		var_clojure_DOT_core_filter_DASH_key = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_filter_DASH_key.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4049), kw_column, int(7), kw_end_DASH_line, int(4051), kw_end_DASH_column, int(12), kw_private, true, kw_static, true, kw_arglists, lang.NewList(lang.NewVector(sym_keyfn, sym_pred, sym_amap)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4049), kw_column, int(7), kw_end_DASH_line, int(4051), kw_end_DASH_column, int(12), kw_private, true, kw_static, true, kw_arglists, lang.NewList(lang.NewVector(sym_keyfn, sym_pred, sym_amap)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_filter_DASH_key)
 		}, false)
 	}
 	// filterv
@@ -11926,7 +11961,7 @@ func LoadNS() {
 		aotDirectFn178 = tmp1
 		var_clojure_DOT_core_filterv = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_filterv.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6818), kw_column, int(7), kw_end_DASH_line, int(6818), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_pred, sym_coll)), kw_doc, "Returns a vector of the items in coll for which\n  (pred item) returns logical true. pred must be free of side-effects.", kw_added, "1.4", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6818), kw_column, int(7), kw_end_DASH_line, int(6818), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_pred, sym_coll)), kw_doc, "Returns a vector of the items in coll for which\n  (pred item) returns logical true. pred must be free of side-effects.", kw_added, "1.4", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_filterv)
 		}, false)
 	}
 	// find
@@ -11944,7 +11979,7 @@ func LoadNS() {
 		aotDirectFn179 = tmp1
 		var_clojure_DOT_core_find = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_find.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1534), kw_column, int(7), kw_end_DASH_line, int(1534), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_map, sym_key)), kw_doc, "Returns the map entry for key, or nil if key not present.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1534), kw_column, int(7), kw_end_DASH_line, int(1534), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_map, sym_key)), kw_doc, "Returns the map entry for key, or nil if key not present.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_find)
 		}, false)
 	}
 	// find-keyword
@@ -11962,7 +11997,7 @@ func LoadNS() {
 				var tmp5 any
 				tmp6 := aotDirectFn506(v2)
 				if lang.IsTruthy(tmp6) {
-					tmp7, ok := pkgmap5.LookupHostMember("clojure.lang.Keyword", "find")
+					tmp7, ok := aotHostMember12.Lookup()
 					if !ok {
 						panic(lang.NewIllegalArgumentError("unable to resolve host form: clojure.lang.Keyword.find"))
 					}
@@ -11972,7 +12007,7 @@ func LoadNS() {
 					var tmp9 any
 					tmp10 := aotDirectFn495(v2)
 					if lang.IsTruthy(tmp10) {
-						tmp11, ok := pkgmap5.LookupHostMember("clojure.lang.Keyword", "find")
+						tmp11, ok := aotHostMember13.Lookup()
 						if !ok {
 							panic(lang.NewIllegalArgumentError("unable to resolve host form: clojure.lang.Keyword.find"))
 						}
@@ -11991,7 +12026,7 @@ func LoadNS() {
 			_ = v2
 			v3 := p1
 			_ = v3
-			tmp4, ok := pkgmap5.LookupHostMember("clojure.lang.Keyword", "find")
+			tmp4, ok := aotHostMember14.Lookup()
 			if !ok {
 				panic(lang.NewIllegalArgumentError("unable to resolve host form: clojure.lang.Keyword.find"))
 			}
@@ -12011,7 +12046,7 @@ func LoadNS() {
 		var_clojure_DOT_core_find_DASH_keyword = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_find_DASH_keyword.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp2 := reflect.TypeOf((*lang.Keyword)(nil)).Elem()
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(620), kw_column, int(7), kw_end_DASH_line, int(620), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_name), lang.NewVector(sym_ns, sym_name)), kw_doc, "Returns a Keyword with the given namespace and name if one already\n  exists.  This function will not intern a new keyword. If the keyword\n  has not already been interned, it will return nil.  Do not use :\n  in the keyword strings, it will be added automatically.", kw_tag, tmp2, kw_added, "1.3", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(620), kw_column, int(7), kw_end_DASH_line, int(620), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_name), lang.NewVector(sym_ns, sym_name)), kw_doc, "Returns a Keyword with the given namespace and name if one already\n  exists.  This function will not intern a new keyword. If the keyword\n  has not already been interned, it will return nil.  Do not use :\n  in the keyword strings, it will be added automatically.", kw_tag, tmp2, kw_added, "1.3", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_find_DASH_keyword)
 		}, false)
 	}
 	// find-ns
@@ -12027,7 +12062,7 @@ func LoadNS() {
 		aotDirectFn181 = tmp1
 		var_clojure_DOT_core_find_DASH_ns = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_find_DASH_ns.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4059), kw_column, int(7), kw_end_DASH_line, int(4059), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_sym)), kw_doc, "Returns the namespace named by the symbol or nil if it doesn't exist.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4059), kw_column, int(7), kw_end_DASH_line, int(4059), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_sym)), kw_doc, "Returns the namespace named by the symbol or nil if it doesn't exist.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_find_DASH_ns)
 		}, false)
 	}
 	// find-var
@@ -12047,7 +12082,7 @@ func LoadNS() {
 		aotDirectFn182 = tmp1
 		var_clojure_DOT_core_find_DASH_var = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_find_DASH_var.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2009), kw_column, int(7), kw_end_DASH_line, int(2009), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_sym)), kw_doc, "Returns the global var named by the namespace-qualified symbol, or\n  nil if no var with that name.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2009), kw_column, int(7), kw_end_DASH_line, int(2009), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_sym)), kw_doc, "Returns the global var named by the namespace-qualified symbol, or\n  nil if no var with that name.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_find_DASH_var)
 		}, false)
 	}
 	// first
@@ -12068,7 +12103,7 @@ func LoadNS() {
 		aotDirectFn183 = tmp1
 		var_clojure_DOT_core_first = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_first.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(49), kw_column, int(2), kw_end_DASH_line, int(54), kw_end_DASH_column, int(6), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Returns the first item in the collection. Calls seq on its\n    argument. If coll is nil, returns nil.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(49), kw_column, int(2), kw_end_DASH_line, int(54), kw_end_DASH_column, int(6), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Returns the first item in the collection. Calls seq on its\n    argument. If coll is nil, returns nil.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_first)
 		}, false)
 	}
 	// float?
@@ -12098,7 +12133,7 @@ func LoadNS() {
 		aotDirectFn188 = tmp1
 		var_clojure_DOT_core_float_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_float_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3599), kw_column, int(7), kw_end_DASH_line, int(3599), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_n)), kw_doc, "Returns true if n is a floating point number", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3599), kw_column, int(7), kw_end_DASH_line, int(3599), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_n)), kw_doc, "Returns true if n is a floating point number", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_float_QMARK_)
 		}, false)
 	}
 	// fn?
@@ -12114,7 +12149,7 @@ func LoadNS() {
 		aotDirectFn191 = tmp1
 		var_clojure_DOT_core_fn_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_fn_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6071), kw_column, int(7), kw_end_DASH_line, int(6071), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns true if x implements Fn, i.e. is an object created via fn.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6071), kw_column, int(7), kw_end_DASH_line, int(6071), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns true if x implements Fn, i.e. is an object created via fn.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_fn_QMARK_)
 		}, false)
 	}
 	// fnext
@@ -12136,7 +12171,7 @@ func LoadNS() {
 		aotDirectFn192 = tmp1
 		var_clojure_DOT_core_fnext = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_fnext.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(114), kw_column, int(2), kw_end_DASH_line, int(118), kw_end_DASH_column, int(6), kw_doc, "Same as (first (next x))", kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(114), kw_column, int(2), kw_end_DASH_line, int(118), kw_end_DASH_column, int(6), kw_doc, "Same as (first (next x))", kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_fnext)
 		}, false)
 	}
 	// fnil
@@ -12424,7 +12459,7 @@ func LoadNS() {
 		aotDirectFn193 = tmp1
 		var_clojure_DOT_core_fnil = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_fnil.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6413), kw_column, int(7), kw_end_DASH_line, int(6413), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_f, sym_x), lang.NewVector(sym_f, sym_x, sym_y), lang.NewVector(sym_f, sym_x, sym_y, sym_z)), kw_doc, "Takes a function f, and returns a function that calls f, replacing\n  a nil first argument to f with the supplied value x. Higher arity\n  versions can replace arguments in the second and third\n  positions (y, z). Note that the function f can take any number of\n  arguments, not just the one(s) being nil-patched.", kw_added, "1.2", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6413), kw_column, int(7), kw_end_DASH_line, int(6413), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_f, sym_x), lang.NewVector(sym_f, sym_x, sym_y), lang.NewVector(sym_f, sym_x, sym_y, sym_z)), kw_doc, "Takes a function f, and returns a function that calls f, replacing\n  a nil first argument to f with the supplied value x. Higher arity\n  versions can replace arguments in the second and third\n  positions (y, z). Note that the function f can take any number of\n  arguments, not just the one(s) being nil-patched.", kw_added, "1.2", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_fnil)
 		}, false)
 	}
 	// force
@@ -12440,7 +12475,7 @@ func LoadNS() {
 		aotDirectFn194 = tmp1
 		var_clojure_DOT_core_force = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_force.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(756), kw_column, int(7), kw_end_DASH_line, int(756), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "If x is a Delay, returns the (possibly cached) value of its expression, else returns x", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(756), kw_column, int(7), kw_end_DASH_line, int(756), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "If x is a Delay, returns the (possibly cached) value of its expression, else returns x", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_force)
 		}, false)
 	}
 	// format
@@ -12466,7 +12501,7 @@ func LoadNS() {
 		aotDirectFn195 = tmp1
 		var_clojure_DOT_core_format = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_format.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5593), kw_column, int(7), kw_end_DASH_line, int(5593), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_fmt, sym__AMP_, sym_args)), kw_doc, "Formats a string using java.lang.String.format, see java.util.Formatter for format\n  string syntax", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5593), kw_column, int(7), kw_end_DASH_line, int(5593), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_fmt, sym__AMP_, sym_args)), kw_doc, "Formats a string using java.lang.String.format, see java.util.Formatter for format\n  string syntax", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_format)
 		}, false)
 	}
 	// frequencies
@@ -12495,7 +12530,7 @@ func LoadNS() {
 		aotDirectFn196 = tmp1
 		var_clojure_DOT_core_frequencies = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_frequencies.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7042), kw_column, int(7), kw_end_DASH_line, int(7042), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Returns a map from distinct items in coll to the number of times\n  they appear.", kw_added, "1.2", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7042), kw_column, int(7), kw_end_DASH_line, int(7042), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Returns a map from distinct items in coll to the number of times\n  they appear.", kw_added, "1.2", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_frequencies)
 		}, false)
 	}
 	// future-call
@@ -12522,7 +12557,7 @@ func LoadNS() {
 		aotDirectFn197 = tmp1
 		var_clojure_DOT_core_future_DASH_call = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_future_DASH_call.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6860), kw_column, int(7), kw_end_DASH_line, int(6860), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_f)), kw_doc, "Takes a function of no args and yields a future object that will\n  invoke the function in another thread, and will cache the result and\n  return it on all subsequent calls to deref/@. If the computation has\n  not yet finished, calls to deref/@ will block, unless the variant\n  of deref with timeout is used. See also - realized?.", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6860), kw_column, int(7), kw_end_DASH_line, int(6860), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_f)), kw_doc, "Takes a function of no args and yields a future object that will\n  invoke the function in another thread, and will cache the result and\n  return it on all subsequent calls to deref/@. If the computation has\n  not yet finished, calls to deref/@ will block, unless the variant\n  of deref with timeout is used. See also - realized?.", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_future_DASH_call)
 		}, false)
 	}
 	// future-cancel
@@ -12542,7 +12577,7 @@ func LoadNS() {
 		aotDirectFn198 = tmp1
 		var_clojure_DOT_core_future_DASH_cancel = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_future_DASH_cancel.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6876), kw_column, int(7), kw_end_DASH_line, int(6876), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_f)), kw_doc, "Cancels the future, if possible.", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6876), kw_column, int(7), kw_end_DASH_line, int(6876), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_f)), kw_doc, "Cancels the future, if possible.", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_future_DASH_cancel)
 		}, false)
 	}
 	// future-cancelled?
@@ -12568,7 +12603,7 @@ func LoadNS() {
 		aotDirectFn199 = tmp1
 		var_clojure_DOT_core_future_DASH_cancelled_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_future_DASH_cancelled_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6882), kw_column, int(7), kw_end_DASH_line, int(6882), kw_end_DASH_column, int(23), kw_arglists, lang.NewList(lang.NewVector(sym_f)), kw_doc, "Returns true if future f is cancelled", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6882), kw_column, int(7), kw_end_DASH_line, int(6882), kw_end_DASH_column, int(23), kw_arglists, lang.NewList(lang.NewVector(sym_f)), kw_doc, "Returns true if future f is cancelled", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_future_DASH_cancelled_QMARK_)
 		}, false)
 	}
 	// future-done?
@@ -12594,7 +12629,7 @@ func LoadNS() {
 		aotDirectFn200 = tmp1
 		var_clojure_DOT_core_future_DASH_done_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_future_DASH_done_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6393), kw_column, int(7), kw_end_DASH_line, int(6393), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_f)), kw_doc, "Returns true if future f is done", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6393), kw_column, int(7), kw_end_DASH_line, int(6393), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_f)), kw_doc, "Returns true if future f is done", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_future_DASH_done_QMARK_)
 		}, false)
 	}
 	// future?
@@ -12610,7 +12645,7 @@ func LoadNS() {
 		aotDirectFn201 = tmp1
 		var_clojure_DOT_core_future_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_future_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6387), kw_column, int(7), kw_end_DASH_line, int(6387), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns true if x is a future", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6387), kw_column, int(7), kw_end_DASH_line, int(6387), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns true if x is a future", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_future_QMARK_)
 		}, false)
 	}
 	// gen-class
@@ -12618,7 +12653,7 @@ func LoadNS() {
 		tmp0 := sym_gen_DASH_class
 		var_clojure_DOT_core_gen_DASH_class = ns.Intern(tmp0)
 		var_clojure_DOT_core_gen_DASH_class.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "clojure/core.glj", kw_line, int(5608), kw_column, int(10), kw_end_DASH_line, int(5608), kw_end_DASH_column, int(18), kw_declared, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5608), kw_column, int(10), kw_end_DASH_line, int(5608), kw_end_DASH_column, int(18), kw_declared, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_gen_DASH_class)
 		}, false)
 	}
 	// gensym
@@ -12650,7 +12685,7 @@ func LoadNS() {
 		aotDirectFn202 = tmp1
 		var_clojure_DOT_core_gensym = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_gensym.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(601), kw_column, int(7), kw_end_DASH_line, int(601), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym_prefix_DASH_string)), kw_doc, "Returns a new symbol with a unique name. If a prefix string is\n  supplied, the name is prefix# where # is some unique number. If\n  prefix is not supplied, the prefix is 'G__'.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(601), kw_column, int(7), kw_end_DASH_line, int(601), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym_prefix_DASH_string)), kw_doc, "Returns a new symbol with a unique name. If a prefix string is\n  supplied, the name is prefix# where # is some unique number. If\n  prefix is not supplied, the prefix is 'G__'.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_gensym)
 		}, false)
 	}
 	// get-method
@@ -12672,7 +12707,7 @@ func LoadNS() {
 		aotDirectFn205 = tmp1
 		var_clojure_DOT_core_get_DASH_method = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_get_DASH_method.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1811), kw_column, int(7), kw_end_DASH_line, int(1811), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_multifn, sym_dispatch_DASH_val)), kw_doc, "Given a multimethod and a dispatch value, returns the dispatch fn\n  that would apply to that value, or nil if none apply and no default", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1811), kw_column, int(7), kw_end_DASH_line, int(1811), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_multifn, sym_dispatch_DASH_val)), kw_doc, "Given a multimethod and a dispatch value, returns the dispatch fn\n  that would apply to that value, or nil if none apply and no default", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_get_DASH_method)
 		}, false)
 	}
 	// get-thread-bindings
@@ -12686,7 +12721,7 @@ func LoadNS() {
 		aotDirectFn206 = tmp1
 		var_clojure_DOT_core_get_DASH_thread_DASH_bindings = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_get_DASH_thread_DASH_bindings.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1933), kw_column, int(7), kw_end_DASH_line, int(1933), kw_end_DASH_column, int(25), kw_arglists, lang.NewList(lang.NewVector()), kw_doc, "Get a map with the Var/value pairs which is currently in effect for the\n  current thread.", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1933), kw_column, int(7), kw_end_DASH_line, int(1933), kw_end_DASH_column, int(25), kw_arglists, lang.NewList(lang.NewVector()), kw_doc, "Get a map with the Var/value pairs which is currently in effect for the\n  current thread.", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_get_DASH_thread_DASH_bindings)
 		}, false)
 	}
 	// get-validator
@@ -12706,7 +12741,7 @@ func LoadNS() {
 		aotDirectFn207 = tmp1
 		var_clojure_DOT_core_get_DASH_validator = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_get_DASH_validator.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2388), kw_column, int(7), kw_end_DASH_line, int(2388), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_iref)), kw_doc, "Gets the validator-fn for a var/ref/agent/atom.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2388), kw_column, int(7), kw_end_DASH_line, int(2388), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_iref)), kw_doc, "Gets the validator-fn for a var/ref/agent/atom.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_get_DASH_validator)
 		}, false)
 	}
 	// global-hierarchy
@@ -12714,7 +12749,7 @@ func LoadNS() {
 		tmp0 := sym_global_DASH_hierarchy
 		var_clojure_DOT_core_global_DASH_hierarchy = ns.InternWithValue(tmp0, aotKeywordMapNew20(lang.NewMap(), lang.NewMap(), lang.NewMap()), true)
 		var_clojure_DOT_core_global_DASH_hierarchy.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "clojure/core.glj", kw_line, int(5384), kw_column, int(6), kw_end_DASH_line, int(5385), kw_end_DASH_column, int(21), kw_private, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5384), kw_column, int(6), kw_end_DASH_line, int(5385), kw_end_DASH_column, int(21), kw_private, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_global_DASH_hierarchy)
 		}, false)
 	}
 	// group-by
@@ -12753,7 +12788,7 @@ func LoadNS() {
 		aotDirectFn208 = tmp1
 		var_clojure_DOT_core_group_DASH_by = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_group_DASH_by.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6985), kw_column, int(7), kw_end_DASH_line, int(6985), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_f, sym_coll)), kw_doc, "Returns a map of the elements of coll keyed by the result of\n  f on each element. The value at each key will be a vector of the\n  corresponding elements, in the order they appeared in coll.", kw_added, "1.2", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6985), kw_column, int(7), kw_end_DASH_line, int(6985), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_f, sym_coll)), kw_doc, "Returns a map of the elements of coll keyed by the result of\n  f on each element. The value at each key will be a vector of the\n  corresponding elements, in the order they appeared in coll.", kw_added, "1.2", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_group_DASH_by)
 		}, false)
 	}
 	// halt-when
@@ -12855,7 +12890,7 @@ func LoadNS() {
 		aotDirectFn209 = tmp1
 		var_clojure_DOT_core_halt_DASH_when = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_halt_DASH_when.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7514), kw_column, int(7), kw_end_DASH_line, int(7514), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_pred), lang.NewVector(sym_pred, sym_retf)), kw_doc, "Returns a transducer that ends transduction when pred returns true\n  for an input. When retf is supplied it must be a fn of 2 arguments -\n  it will be passed the (completed) result so far and the input that\n  triggered the predicate, and its return value (if it does not throw\n  an exception) will be the return value of the transducer. If retf\n  is not supplied, the input that triggered the predicate will be\n  returned. If the predicate never returns true the transduction is\n  unaffected.", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7514), kw_column, int(7), kw_end_DASH_line, int(7514), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_pred), lang.NewVector(sym_pred, sym_retf)), kw_doc, "Returns a transducer that ends transduction when pred returns true\n  for an input. When retf is supplied it must be a fn of 2 arguments -\n  it will be passed the (completed) result so far and the input that\n  triggered the predicate, and its return value (if it does not throw\n  an exception) will be the return value of the transducer. If retf\n  is not supplied, the input that triggered the predicate will be\n  returned. If the predicate never returns true the transduction is\n  unaffected.", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_halt_DASH_when)
 		}, false)
 	}
 	// hash
@@ -12871,7 +12906,7 @@ func LoadNS() {
 		aotDirectFn210 = tmp1
 		var_clojure_DOT_core_hash = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_hash.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5104), kw_column, int(7), kw_end_DASH_line, int(5104), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns the hash code of its argument. Note this is the hash code\n  consistent with =, and thus is different than .hashCode for Integer,\n  Short, Byte and Clojure collections.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5104), kw_column, int(7), kw_end_DASH_line, int(5104), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns the hash code of its argument. Note this is the hash code\n  consistent with =, and thus is different than .hashCode for Integer,\n  Short, Byte and Clojure collections.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_hash)
 		}, false)
 	}
 	// hash-map
@@ -12898,7 +12933,7 @@ func LoadNS() {
 		aotDirectFn211 = tmp1
 		var_clojure_DOT_core_hash_DASH_map = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_hash_DASH_map.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(380), kw_column, int(7), kw_end_DASH_line, int(380), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym__AMP_, sym_keyvals)), kw_doc, "keyval => key val\n  Returns a new hash map with supplied mappings.  If any keys are\n  equal, they are handled as if by repeated uses of assoc.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(380), kw_column, int(7), kw_end_DASH_line, int(380), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym__AMP_, sym_keyvals)), kw_doc, "keyval => key val\n  Returns a new hash map with supplied mappings.  If any keys are\n  equal, they are handled as if by repeated uses of assoc.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_hash_DASH_map)
 		}, false)
 	}
 	// hash-ordered-coll
@@ -12908,7 +12943,7 @@ func LoadNS() {
 		tmp1 = lang.FnFunc1(func(p0 any) any {
 			v2 := p0
 			_ = v2
-			tmp3, ok := pkgmap5.LookupHostMember("clojure.lang.Murmur3", "hashOrdered")
+			tmp3, ok := aotHostMember15.Lookup()
 			if !ok {
 				panic(lang.NewIllegalArgumentError("unable to resolve host form: clojure.lang.Murmur3.hashOrdered"))
 			}
@@ -12918,7 +12953,7 @@ func LoadNS() {
 		aotDirectFn212 = tmp1
 		var_clojure_DOT_core_hash_DASH_ordered_DASH_coll = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_hash_DASH_ordered_DASH_coll.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5125), kw_column, int(7), kw_end_DASH_line, int(5125), kw_end_DASH_column, int(23), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Returns the hash code, consistent with =, for an external ordered\n   collection implementing Iterable.\n   See http://clojure.org/data_structures#hash for full algorithms.", kw_added, "1.6", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5125), kw_column, int(7), kw_end_DASH_line, int(5125), kw_end_DASH_column, int(23), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Returns the hash code, consistent with =, for an external ordered\n   collection implementing Iterable.\n   See http://clojure.org/data_structures#hash for full algorithms.", kw_added, "1.6", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_hash_DASH_ordered_DASH_coll)
 		}, false)
 	}
 	// hash-set
@@ -12945,7 +12980,7 @@ func LoadNS() {
 		aotDirectFn213 = tmp1
 		var_clojure_DOT_core_hash_DASH_set = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_hash_DASH_set.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(390), kw_column, int(7), kw_end_DASH_line, int(390), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym__AMP_, sym_keys)), kw_doc, "Returns a new hash set with supplied keys.  Any equal keys are\n  handled as if by repeated uses of conj.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(390), kw_column, int(7), kw_end_DASH_line, int(390), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym__AMP_, sym_keys)), kw_doc, "Returns a new hash set with supplied keys.  Any equal keys are\n  handled as if by repeated uses of conj.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_hash_DASH_set)
 		}, false)
 	}
 	// hash-unordered-coll
@@ -12955,7 +12990,7 @@ func LoadNS() {
 		tmp1 = lang.FnFunc1(func(p0 any) any {
 			v2 := p0
 			_ = v2
-			tmp3, ok := pkgmap5.LookupHostMember("clojure.lang.Murmur3", "hashUnordered")
+			tmp3, ok := aotHostMember16.Lookup()
 			if !ok {
 				panic(lang.NewIllegalArgumentError("unable to resolve host form: clojure.lang.Murmur3.hashUnordered"))
 			}
@@ -12965,7 +13000,7 @@ func LoadNS() {
 		aotDirectFn214 = tmp1
 		var_clojure_DOT_core_hash_DASH_unordered_DASH_coll = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_hash_DASH_unordered_DASH_coll.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5134), kw_column, int(7), kw_end_DASH_line, int(5134), kw_end_DASH_column, int(25), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Returns the hash code, consistent with =, for an external unordered\n   collection implementing Iterable. For maps, the iterator should\n   return map entries whose hash is computed as\n     (hash-ordered-coll [k v]).\n   See http://clojure.org/data_structures#hash for full algorithms.", kw_added, "1.6", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5134), kw_column, int(7), kw_end_DASH_line, int(5134), kw_end_DASH_column, int(25), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Returns the hash code, consistent with =, for an external unordered\n   collection implementing Iterable. For maps, the iterator should\n   return map entries whose hash is computed as\n     (hash-ordered-coll [k v]).\n   See http://clojure.org/data_structures#hash for full algorithms.", kw_added, "1.6", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_hash_DASH_unordered_DASH_coll)
 		}, false)
 	}
 	// ident?
@@ -12995,7 +13030,7 @@ func LoadNS() {
 		aotDirectFn215 = tmp1
 		var_clojure_DOT_core_ident_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_ident_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1616), kw_column, int(7), kw_end_DASH_line, int(1616), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x is a symbol or keyword", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1616), kw_column, int(7), kw_end_DASH_line, int(1616), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x is a symbol or keyword", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_ident_QMARK_)
 		}, false)
 	}
 	// identity
@@ -13021,7 +13056,7 @@ func LoadNS() {
 		aotDirectFn217 = tmp1
 		var_clojure_DOT_core_identity = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_identity.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1450), kw_column, int(7), kw_end_DASH_line, int(1450), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns its argument.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1450), kw_column, int(7), kw_end_DASH_line, int(1450), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns its argument.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_identity)
 		}, false)
 	}
 	// ifn?
@@ -13037,7 +13072,7 @@ func LoadNS() {
 		aotDirectFn218 = tmp1
 		var_clojure_DOT_core_ifn_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_ifn_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6064), kw_column, int(7), kw_end_DASH_line, int(6064), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns true if x implements IFn. Note that many data structures\n  (e.g. sets and maps) implement IFn", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6064), kw_column, int(7), kw_end_DASH_line, int(6064), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns true if x implements IFn. Note that many data structures\n  (e.g. sets and maps) implement IFn", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_ifn_QMARK_)
 		}, false)
 	}
 	// indexed?
@@ -13053,7 +13088,7 @@ func LoadNS() {
 		aotDirectFn221 = tmp1
 		var_clojure_DOT_core_indexed_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_indexed_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6118), kw_column, int(7), kw_end_DASH_line, int(6118), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Return true if coll implements Indexed, indicating efficient lookup by index", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6118), kw_column, int(7), kw_end_DASH_line, int(6118), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Return true if coll implements Indexed, indicating efficient lookup by index", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_indexed_QMARK_)
 		}, false)
 	}
 	// inst-ms
@@ -13069,7 +13104,7 @@ func LoadNS() {
 		aotDirectFn223 = tmp1
 		var_clojure_DOT_core_inst_DASH_ms = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_inst_DASH_ms.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6686), kw_column, int(7), kw_end_DASH_line, int(6686), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_inst)), kw_doc, "Return the number of milliseconds since January 1, 1970, 00:00:00 GMT", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6686), kw_column, int(7), kw_end_DASH_line, int(6686), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_inst)), kw_doc, "Return the number of milliseconds since January 1, 1970, 00:00:00 GMT", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_inst_DASH_ms)
 		}, false)
 	}
 	// inst?
@@ -13084,7 +13119,7 @@ func LoadNS() {
 		aotDirectFn224 = tmp1
 		var_clojure_DOT_core_inst_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_inst_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6688), kw_column, int(7), kw_end_DASH_line, int(6688), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x satisfies Inst", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6688), kw_column, int(7), kw_end_DASH_line, int(6688), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x satisfies Inst", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_inst_QMARK_)
 		}, false)
 	}
 	// instance?
@@ -13107,7 +13142,7 @@ func LoadNS() {
 		aotDirectFn225 = tmp1
 		var_clojure_DOT_core_instance_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_instance_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(141), kw_column, int(2), kw_end_DASH_line, int(145), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_c, sym_x)), kw_doc, "Evaluates x and tests if it is an instance of the type\n    t. Returns true or false", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(141), kw_column, int(2), kw_end_DASH_line, int(145), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_c, sym_x)), kw_doc, "Evaluates x and tests if it is an instance of the type\n    t. Returns true or false", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_instance_QMARK_)
 		}, false)
 	}
 	// int?
@@ -13263,7 +13298,7 @@ func LoadNS() {
 		aotDirectFn228 = tmp1
 		var_clojure_DOT_core_int_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_int_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1402), kw_column, int(7), kw_end_DASH_line, int(1402), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x is a fixed precision integer", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1402), kw_column, int(7), kw_end_DASH_line, int(1402), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x is a fixed precision integer", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_int_QMARK_)
 		}, false)
 	}
 	// integer?
@@ -13279,7 +13314,7 @@ func LoadNS() {
 		aotDirectFn229 = tmp1
 		var_clojure_DOT_core_integer_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_integer_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1386), kw_column, int(7), kw_end_DASH_line, int(1386), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_n)), kw_doc, "Returns true if n is an integer", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1386), kw_column, int(7), kw_end_DASH_line, int(1386), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_n)), kw_doc, "Returns true if n is an integer", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_integer_QMARK_)
 		}, false)
 	}
 	// intern
@@ -13362,7 +13397,7 @@ func LoadNS() {
 		aotDirectFn231 = tmp1
 		var_clojure_DOT_core_intern = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_intern.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6166), kw_column, int(7), kw_end_DASH_line, int(6166), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_ns, sym_name), lang.NewVector(sym_ns, sym_name, sym_val)), kw_doc, "Finds or creates a var named by the symbol name in the namespace\n  ns (which can be a symbol or a namespace), setting its root binding\n  to val if supplied. The namespace must exist. The var will adopt any\n  metadata from the name symbol.  Returns the var.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6166), kw_column, int(7), kw_end_DASH_line, int(6166), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_ns, sym_name), lang.NewVector(sym_ns, sym_name, sym_val)), kw_doc, "Finds or creates a var named by the symbol name in the namespace\n  ns (which can be a symbol or a namespace), setting its root binding\n  to val if supplied. The namespace must exist. The var will adopt any\n  metadata from the name symbol.  Returns the var.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_intern)
 		}, false)
 	}
 	// interpose
@@ -13460,7 +13495,7 @@ func LoadNS() {
 		aotDirectFn232 = tmp1
 		var_clojure_DOT_core_interpose = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_interpose.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5145), kw_column, int(7), kw_end_DASH_line, int(5145), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_sep), lang.NewVector(sym_sep, sym_coll)), kw_doc, "Returns a lazy seq of the elements of coll separated by sep.\n  Returns a stateful transducer when no collection is provided.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5145), kw_column, int(7), kw_end_DASH_line, int(5145), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_sep), lang.NewVector(sym_sep, sym_coll)), kw_doc, "Returns a lazy seq of the elements of coll separated by sep.\n  Returns a stateful transducer when no collection is provided.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_interpose)
 		}, false)
 	}
 	// into
@@ -13563,7 +13598,7 @@ func LoadNS() {
 		aotDirectFn233 = tmp1
 		var_clojure_DOT_core_into = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_into.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6779), kw_column, int(7), kw_end_DASH_line, int(6779), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym_to), lang.NewVector(sym_to, sym_from), lang.NewVector(sym_to, sym_xform, sym_from)), kw_doc, "Returns a new coll consisting of to with all of the items of\n  from conjoined. A transducer may be supplied.\n  (into x) returns x. (into) returns [].", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6779), kw_column, int(7), kw_end_DASH_line, int(6779), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym_to), lang.NewVector(sym_to, sym_from), lang.NewVector(sym_to, sym_xform, sym_from)), kw_doc, "Returns a new coll consisting of to with all of the items of\n  from conjoined. A transducer may be supplied.\n  (into x) returns x. (into) returns [].", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_into)
 		}, false)
 	}
 	// into1
@@ -13593,7 +13628,7 @@ func LoadNS() {
 		aotDirectFn235 = tmp1
 		var_clojure_DOT_core_into1 = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_into1.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3410), kw_column, int(7), kw_end_DASH_line, int(3410), kw_end_DASH_column, int(21), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_to, sym_from)), kw_doc, "Returns a new coll consisting of to-coll with all of the items of\n  from-coll conjoined.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3410), kw_column, int(7), kw_end_DASH_line, int(3410), kw_end_DASH_column, int(21), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_to, sym_from)), kw_doc, "Returns a new coll consisting of to-coll with all of the items of\n  from-coll conjoined.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_into1)
 		}, false)
 	}
 	// into-array
@@ -13628,7 +13663,7 @@ func LoadNS() {
 		aotDirectFn234 = tmp1
 		var_clojure_DOT_core_into_DASH_array = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_into_DASH_array.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3438), kw_column, int(7), kw_end_DASH_line, int(3438), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_aseq), lang.NewVector(sym_type, sym_aseq)), kw_doc, "Returns an array with components set to the values in aseq. The array's\n  component type is type if provided, or the type of the first value in\n  aseq if present, or Object. All values in aseq must be compatible with\n  the component type. Class objects for the primitive types can be obtained\n  using, e.g., Integer/TYPE.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3438), kw_column, int(7), kw_end_DASH_line, int(3438), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_aseq), lang.NewVector(sym_type, sym_aseq)), kw_doc, "Returns an array with components set to the values in aseq. The array's\n  component type is type if provided, or the type of the first value in\n  aseq if present, or Object. All values in aseq must be compatible with\n  the component type. Class objects for the primitive types can be obtained\n  using, e.g., Integer/TYPE.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_into_DASH_array)
 		}, false)
 	}
 	// isa?
@@ -13862,7 +13897,7 @@ func LoadNS() {
 		aotDirectFn237 = tmp1
 		var_clojure_DOT_core_isa_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_isa_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5414), kw_column, int(7), kw_end_DASH_line, int(5414), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_child, sym_parent), lang.NewVector(sym_h, sym_child, sym_parent)), kw_doc, "Returns true if (= child parent), or child is directly or indirectly derived from\n  parent, either via a Java type inheritance relationship or a\n  relationship established via derive. h must be a hierarchy obtained\n  from make-hierarchy, if not supplied defaults to the global\n  hierarchy", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5414), kw_column, int(7), kw_end_DASH_line, int(5414), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_child, sym_parent), lang.NewVector(sym_h, sym_child, sym_parent)), kw_doc, "Returns true if (= child parent), or child is directly or indirectly derived from\n  parent, either via a Java type inheritance relationship or a\n  relationship established via derive. h must be a hierarchy obtained\n  from make-hierarchy, if not supplied defaults to the global\n  hierarchy", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_isa_QMARK_)
 		}, false)
 	}
 	// iterate
@@ -13880,7 +13915,7 @@ func LoadNS() {
 		aotDirectFn238 = tmp1
 		var_clojure_DOT_core_iterate = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_iterate.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3021), kw_column, int(7), kw_end_DASH_line, int(3021), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_f, sym_x)), kw_doc, "Returns a lazy (infinite!) sequence of x, (f x), (f (f x)) etc.\n  f must be free of side-effects", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3021), kw_column, int(7), kw_end_DASH_line, int(3021), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_f, sym_x)), kw_doc, "Returns a lazy (infinite!) sequence of x, (f x), (f (f x)) etc.\n  f must be free of side-effects", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_iterate)
 		}, false)
 	}
 	// iterator-seq
@@ -13890,7 +13925,7 @@ func LoadNS() {
 		tmp1 = lang.FnFunc1(func(p0 any) any {
 			v2 := p0
 			_ = v2
-			tmp3, ok := pkgmap5.LookupHostMember("clojure.lang.RT", "chunkIteratorSeq")
+			tmp3, ok := aotHostMember18.Lookup()
 			if !ok {
 				panic(lang.NewIllegalArgumentError("unable to resolve host form: clojure.lang.RT.chunkIteratorSeq"))
 			}
@@ -13900,7 +13935,7 @@ func LoadNS() {
 		aotDirectFn240 = tmp1
 		var_clojure_DOT_core_iterator_DASH_seq = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_iterator_DASH_seq.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5576), kw_column, int(7), kw_end_DASH_line, int(5576), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_iter)), kw_doc, "Returns a seq on a java.util.Iterator. Note that most collections\n  providing iterators implement Iterable and thus support seq directly.\n  Seqs cache values, thus iterator-seq should not be used on any\n  iterator that repeatedly returns the same mutable object.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5576), kw_column, int(7), kw_end_DASH_line, int(5576), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_iter)), kw_doc, "Returns a seq on a java.util.Iterator. Note that most collections\n  providing iterators implement Iterable and thus support seq directly.\n  Seqs cache values, thus iterator-seq should not be used on any\n  iterator that repeatedly returns the same mutable object.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_iterator_DASH_seq)
 		}, false)
 	}
 	// juxt
@@ -14218,7 +14253,7 @@ func LoadNS() {
 		aotDirectFn241 = tmp1
 		var_clojure_DOT_core_juxt = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_juxt.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2564), kw_column, int(7), kw_end_DASH_line, int(2564), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_f), lang.NewVector(sym_f, sym_g), lang.NewVector(sym_f, sym_g, sym_h), lang.NewVector(sym_f, sym_g, sym_h, sym__AMP_, sym_fs)), kw_doc, "Takes a set of functions and returns a fn that is the juxtaposition\n  of those fns.  The returned fn takes a variable number of args, and\n  returns a vector containing the result of applying each fn to the\n  args (left-to-right).\n  ((juxt a b c) x) => [(a x) (b x) (c x)]", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2564), kw_column, int(7), kw_end_DASH_line, int(2564), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_f), lang.NewVector(sym_f, sym_g), lang.NewVector(sym_f, sym_g, sym_h), lang.NewVector(sym_f, sym_g, sym_h, sym__AMP_, sym_fs)), kw_doc, "Takes a set of functions and returns a fn that is the juxtaposition\n  of those fns.  The returned fn takes a variable number of args, and\n  returns a vector containing the result of applying each fn to the\n  args (left-to-right).\n  ((juxt a b c) x) => [(a x) (b x) (c x)]", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_juxt)
 		}, false)
 	}
 	// keep
@@ -14417,7 +14452,7 @@ func LoadNS() {
 		aotDirectFn242 = tmp1
 		var_clojure_DOT_core_keep = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_keep.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7196), kw_column, int(7), kw_end_DASH_line, int(7196), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_f), lang.NewVector(sym_f, sym_coll)), kw_doc, "Returns a lazy sequence of the non-nil results of (f item). Note,\n  this means false return values will be included.  f must be free of\n  side-effects.  Returns a transducer when no collection is provided.", kw_added, "1.2", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7196), kw_column, int(7), kw_end_DASH_line, int(7196), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_f), lang.NewVector(sym_f, sym_coll)), kw_doc, "Returns a lazy sequence of the non-nil results of (f item). Note,\n  this means false return values will be included.  f must be free of\n  side-effects.  Returns a transducer when no collection is provided.", kw_added, "1.2", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_keep)
 		}, false)
 	}
 	// keep-indexed
@@ -14656,7 +14691,7 @@ func LoadNS() {
 		aotDirectFn243 = tmp1
 		var_clojure_DOT_core_keep_DASH_indexed = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_keep_DASH_indexed.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7229), kw_column, int(7), kw_end_DASH_line, int(7229), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_f), lang.NewVector(sym_f, sym_coll)), kw_doc, "Returns a lazy sequence of the non-nil results of (f index item). Note,\n  this means false return values will be included.  f must be free of\n  side-effects.  Returns a stateful transducer when no collection is\n  provided.", kw_added, "1.2", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7229), kw_column, int(7), kw_end_DASH_line, int(7229), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_f), lang.NewVector(sym_f, sym_coll)), kw_doc, "Returns a lazy sequence of the non-nil results of (f index item). Note,\n  this means false return values will be included.  f must be free of\n  side-effects.  Returns a stateful transducer when no collection is\n  provided.", kw_added, "1.2", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_keep_DASH_indexed)
 		}, false)
 	}
 	// key
@@ -14672,7 +14707,7 @@ func LoadNS() {
 		aotDirectFn244 = tmp1
 		var_clojure_DOT_core_key = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_key.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1567), kw_column, int(7), kw_end_DASH_line, int(1567), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_e)), kw_doc, "Returns the key of the map entry.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1567), kw_column, int(7), kw_end_DASH_line, int(1567), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_e)), kw_doc, "Returns the key of the map entry.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_key)
 		}, false)
 	}
 	// keys
@@ -14688,7 +14723,7 @@ func LoadNS() {
 		aotDirectFn245 = tmp1
 		var_clojure_DOT_core_keys = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_keys.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1555), kw_column, int(7), kw_end_DASH_line, int(1555), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_map)), kw_doc, "Returns a sequence of the map's keys, in the same order as (seq map).", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1555), kw_column, int(7), kw_end_DASH_line, int(1555), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_map)), kw_doc, "Returns a sequence of the map's keys, in the same order as (seq map).", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_keys)
 		}, false)
 	}
 	// keyword
@@ -14743,7 +14778,7 @@ func LoadNS() {
 		var_clojure_DOT_core_keyword = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_keyword.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp2 := reflect.TypeOf((*lang.Keyword)(nil)).Elem()
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(611), kw_column, int(7), kw_end_DASH_line, int(611), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_name), lang.NewVector(sym_ns, sym_name)), kw_doc, "Returns a Keyword with the given namespace and name.  Do not use :\n  in the keyword strings, it will be added automatically.", kw_tag, tmp2, kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(611), kw_column, int(7), kw_end_DASH_line, int(611), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_name), lang.NewVector(sym_ns, sym_name)), kw_doc, "Returns a Keyword with the given namespace and name.  Do not use :\n  in the keyword strings, it will be added automatically.", kw_tag, tmp2, kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_keyword)
 		}, false)
 	}
 	// keyword?
@@ -14759,7 +14794,7 @@ func LoadNS() {
 		aotDirectFn247 = tmp1
 		var_clojure_DOT_core_keyword_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_keyword_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(565), kw_column, int(7), kw_end_DASH_line, int(565), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x is a Keyword", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(565), kw_column, int(7), kw_end_DASH_line, int(565), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x is a Keyword", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_keyword_QMARK_)
 		}, false)
 	}
 	// last
@@ -14791,7 +14826,7 @@ func LoadNS() {
 		aotDirectFn248 = tmp1
 		var_clojure_DOT_core_last = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_last.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(264), kw_column, int(2), kw_end_DASH_line, int(268), kw_end_DASH_column, int(5), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Return the last item in coll, in linear time", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(264), kw_column, int(2), kw_end_DASH_line, int(268), kw_end_DASH_column, int(5), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Return the last item in coll, in linear time", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_last)
 		}, false)
 	}
 	// libspec?
@@ -14851,7 +14886,7 @@ func LoadNS() {
 		aotDirectFn249 = tmp1
 		var_clojure_DOT_core_libspec_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_libspec_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5710), kw_column, int(8), kw_end_DASH_line, int(5710), kw_end_DASH_column, int(15), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns true if x is a libspec", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5710), kw_column, int(8), kw_end_DASH_line, int(5710), kw_end_DASH_column, int(15), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns true if x is a libspec", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_libspec_QMARK_)
 		}, false)
 	}
 	// lift-ns
@@ -15040,7 +15075,7 @@ func LoadNS() {
 		aotDirectFn250 = tmp1
 		var_clojure_DOT_core_lift_DASH_ns = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_lift_DASH_ns.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core_print.glj", kw_line, int(261), kw_column, int(8), kw_end_DASH_line, int(261), kw_end_DASH_column, int(14), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_m)), kw_doc, "Returns [lifted-ns lifted-kvs] or nil if m can't be lifted.", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core_print.glj", kw_line, int(261), kw_column, int(8), kw_end_DASH_line, int(261), kw_end_DASH_column, int(14), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_m)), kw_doc, "Returns [lifted-ns lifted-kvs] or nil if m can't be lifted.", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_lift_DASH_ns)
 		}, false)
 	}
 	// line-seq
@@ -15092,7 +15127,7 @@ func LoadNS() {
 		aotDirectFn251 = tmp1
 		var_clojure_DOT_core_line_DASH_seq = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_line_DASH_seq.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3078), kw_column, int(7), kw_end_DASH_line, int(3078), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_rdr)), kw_doc, "Returns the lines of text from rdr as a lazy sequence of strings.\n  rdr must implement java.io.BufferedReader.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3078), kw_column, int(7), kw_end_DASH_line, int(3078), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_rdr)), kw_doc, "Returns the lines of text from rdr as a lazy sequence of strings.\n  rdr must implement java.io.BufferedReader.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_line_DASH_seq)
 		}, false)
 	}
 	// list
@@ -15100,7 +15135,7 @@ func LoadNS() {
 		tmp0 := sym_list
 		var_clojure_DOT_core_list = ns.InternWithValue(tmp0, lang.NewList, true)
 		var_clojure_DOT_core_list.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(17), kw_column, int(2), kw_end_DASH_line, int(20), kw_end_DASH_column, int(6), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_items)), kw_doc, "Creates a new list containing the items.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(17), kw_column, int(2), kw_end_DASH_line, int(20), kw_end_DASH_column, int(6), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_items)), kw_doc, "Creates a new list containing the items.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_list)
 		}, false)
 	}
 	// list?
@@ -15116,7 +15151,7 @@ func LoadNS() {
 		aotDirectFn253 = tmp1
 		var_clojure_DOT_core_list_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_list_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6053), kw_column, int(7), kw_end_DASH_line, int(6053), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns true if x implements IPersistentList", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6053), kw_column, int(7), kw_end_DASH_line, int(6053), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns true if x implements IPersistentList", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_list_QMARK_)
 		}, false)
 	}
 	// list*
@@ -15191,7 +15226,7 @@ func LoadNS() {
 		aotDirectFn252 = tmp1
 		var_clojure_DOT_core_list_STAR_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_list_STAR_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(643), kw_column, int(7), kw_end_DASH_line, int(643), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_args), lang.NewVector(sym_a, sym_args), lang.NewVector(sym_a, sym_b, sym_args), lang.NewVector(sym_a, sym_b, sym_c, sym_args), lang.NewVector(sym_a, sym_b, sym_c, sym_d, sym__AMP_, sym_more)), kw_doc, "Creates a new seq containing the items prepended to the rest, the\n  last of which will be treated as a sequence.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(643), kw_column, int(7), kw_end_DASH_line, int(643), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_args), lang.NewVector(sym_a, sym_args), lang.NewVector(sym_a, sym_b, sym_args), lang.NewVector(sym_a, sym_b, sym_c, sym_args), lang.NewVector(sym_a, sym_b, sym_c, sym_d, sym__AMP_, sym_more)), kw_doc, "Creates a new seq containing the items prepended to the rest, the\n  last of which will be treated as a sequence.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_list_STAR_)
 		}, false)
 	}
 	// load
@@ -15449,7 +15484,7 @@ func LoadNS() {
 		var_clojure_DOT_core_load = ns.InternWithValue(tmp0, tmp1, true)
 		aotRootVersion254 = var_clojure_DOT_core_load.RootVersion()
 		var_clojure_DOT_core_load.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5950), kw_column, int(7), kw_end_DASH_line, int(5950), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_paths)), kw_doc, "Loads Clojure code from resources in classpath. A path is interpreted as\n  classpath-relative if it begins with a slash or relative to the root\n  directory for the current namespace otherwise.", kw_redef, true, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5950), kw_column, int(7), kw_end_DASH_line, int(5950), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_paths)), kw_doc, "Loads Clojure code from resources in classpath. A path is interpreted as\n  classpath-relative if it begins with a slash or relative to the root\n  directory for the current namespace otherwise.", kw_redef, true, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_load)
 		}, false)
 	}
 	// load-all
@@ -15507,7 +15542,7 @@ func LoadNS() {
 		aotDirectFn255 = tmp1
 		var_clojure_DOT_core_load_DASH_all = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_load_DASH_all.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5754), kw_column, int(8), kw_end_DASH_line, int(5754), kw_end_DASH_column, int(15), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_lib, sym_need_DASH_ns, sym_require)), kw_doc, "Loads a lib given its name and forces a load of any libs it directly or\n  indirectly loads. If need-ns, ensures that the associated namespace\n  exists after loading. If require, records the load so any duplicate loads\n  can be skipped.", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5754), kw_column, int(8), kw_end_DASH_line, int(5754), kw_end_DASH_column, int(15), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_lib, sym_need_DASH_ns, sym_require)), kw_doc, "Loads a lib given its name and forces a load of any libs it directly or\n  indirectly loads. If need-ns, ensures that the associated namespace\n  exists after loading. If require, records the load so any duplicate loads\n  can be skipped.", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_load_DASH_all)
 		}, false)
 	}
 	// load-data-reader-file
@@ -15525,7 +15560,7 @@ func LoadNS() {
 		aotDirectFn256 = tmp1
 		var_clojure_DOT_core_load_DASH_data_DASH_reader_DASH_file = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_load_DASH_data_DASH_reader_DASH_file.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7639), kw_column, int(8), kw_end_DASH_line, int(7639), kw_end_DASH_column, int(28), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_mappings, sym_url)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7639), kw_column, int(8), kw_end_DASH_line, int(7639), kw_end_DASH_column, int(28), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_mappings, sym_url)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_load_DASH_data_DASH_reader_DASH_file)
 		}, false)
 	}
 	// load-data-readers
@@ -15549,7 +15584,7 @@ func LoadNS() {
 		aotDirectFn257 = tmp1
 		var_clojure_DOT_core_load_DASH_data_DASH_readers = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_load_DASH_data_DASH_readers.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7641), kw_column, int(8), kw_end_DASH_line, int(7641), kw_end_DASH_column, int(24), kw_private, true, kw_arglists, lang.NewList(lang.NewVector()), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7641), kw_column, int(8), kw_end_DASH_line, int(7641), kw_end_DASH_column, int(24), kw_private, true, kw_arglists, lang.NewList(lang.NewVector()), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_load_DASH_data_DASH_readers)
 		}, false)
 	}
 	// load-one
@@ -15612,7 +15647,7 @@ func LoadNS() {
 		aotDirectFn260 = tmp1
 		var_clojure_DOT_core_load_DASH_one = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_load_DASH_one.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5741), kw_column, int(8), kw_end_DASH_line, int(5741), kw_end_DASH_column, int(15), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_lib, sym_need_DASH_ns, sym_require)), kw_doc, "Loads a lib given its name. If need-ns, ensures that the associated\n  namespace exists after loading. If require, records the load so any\n  duplicate loads can be skipped.", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5741), kw_column, int(8), kw_end_DASH_line, int(5741), kw_end_DASH_column, int(15), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_lib, sym_need_DASH_ns, sym_require)), kw_doc, "Loads a lib given its name. If need-ns, ensures that the associated\n  namespace exists after loading. If require, records the load so any\n  duplicate loads can be skipped.", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_load_DASH_one)
 		}, false)
 	}
 	// load-reader
@@ -15632,7 +15667,7 @@ func LoadNS() {
 		aotDirectFn261 = tmp1
 		var_clojure_DOT_core_load_DASH_reader = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_load_DASH_reader.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4023), kw_column, int(7), kw_end_DASH_line, int(4023), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_rdr)), kw_doc, "Sequentially read and evaluate the set of forms contained in the\n  stream/file", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4023), kw_column, int(7), kw_end_DASH_line, int(4023), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_rdr)), kw_doc, "Sequentially read and evaluate the set of forms contained in the\n  stream/file", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_load_DASH_reader)
 		}, false)
 	}
 	// load-string
@@ -15648,7 +15683,7 @@ func LoadNS() {
 		aotDirectFn262 = tmp1
 		var_clojure_DOT_core_load_DASH_string = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_load_DASH_string.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4030), kw_column, int(7), kw_end_DASH_line, int(4030), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_s)), kw_doc, "Sequentially read and evaluate the set of forms contained in the\n  string", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4030), kw_column, int(7), kw_end_DASH_line, int(4030), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_s)), kw_doc, "Sequentially read and evaluate the set of forms contained in the\n  string", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_load_DASH_string)
 		}, false)
 	}
 	// loaded-libs
@@ -15663,7 +15698,7 @@ func LoadNS() {
 		aotDirectFn263 = tmp1
 		var_clojure_DOT_core_loaded_DASH_libs = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_loaded_DASH_libs.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5945), kw_column, int(7), kw_end_DASH_line, int(5945), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector()), kw_doc, "Returns a sorted set of symbols naming the currently loaded libs", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5945), kw_column, int(7), kw_end_DASH_line, int(5945), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector()), kw_doc, "Returns a sorted set of symbols naming the currently loaded libs", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_loaded_DASH_libs)
 		}, false)
 	}
 	// locking
@@ -15694,7 +15729,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_locking = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_locking.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1651), kw_column, int(11), kw_end_DASH_line, int(1651), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym__AMP_, sym_body)), kw_doc, "Executes exprs in an implicit do, while holding the monitor of x.\n  Will release the monitor of x in all circumstances.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1651), kw_column, int(11), kw_end_DASH_line, int(1651), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym__AMP_, sym_body)), kw_doc, "Executes exprs in an implicit do, while holding the monitor of x.\n  Will release the monitor of x in all circumstances.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_locking, kw_macro, true)
 		}, true)
 	}
 	// long
@@ -15735,7 +15770,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3475), kw_column, int(7), kw_end_DASH_line, int(3475), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Coerce to long", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3475), kw_column, int(7), kw_end_DASH_line, int(3475), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Coerce to long", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_long)
 		}, false)
 	}
 	// long-array
@@ -15803,7 +15838,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5279), kw_column, int(7), kw_end_DASH_line, int(5279), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_size_DASH_or_DASH_seq), lang.NewVector(sym_size, sym_init_DASH_val_DASH_or_DASH_seq)), kw_doc, "Creates an array of longs", kw_inline, tmp2, kw_inline_DASH_arities, lang.NewSet(int64(1), int64(2)), kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5279), kw_column, int(7), kw_end_DASH_line, int(5279), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_size_DASH_or_DASH_seq), lang.NewVector(sym_size, sym_init_DASH_val_DASH_or_DASH_seq)), kw_doc, "Creates an array of longs", kw_inline, tmp2, kw_inline_DASH_arities, lang.NewSet(int64(1), int64(2)), kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_long_DASH_array)
 		}, false)
 	}
 	// longs
@@ -15840,7 +15875,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5322), kw_column, int(12), kw_end_DASH_line, int(5322), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_xs)), kw_doc, "Casts to long[]", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_inline, tmp2)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5322), kw_column, int(12), kw_end_DASH_line, int(5322), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_xs)), kw_doc, "Casts to long[]", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_longs, kw_inline, tmp2)
 		}, false)
 	}
 	// macroexpand
@@ -15871,7 +15906,7 @@ func LoadNS() {
 		aotDirectFn267 = tmp1
 		var_clojure_DOT_core_macroexpand = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_macroexpand.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3967), kw_column, int(7), kw_end_DASH_line, int(3967), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_form)), kw_doc, "Repeatedly calls macroexpand-1 on form until it no longer\n  represents a macro form, then returns it.  Note neither\n  macroexpand-1 nor macroexpand expand macros in subforms.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3967), kw_column, int(7), kw_end_DASH_line, int(3967), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_form)), kw_doc, "Repeatedly calls macroexpand-1 on form until it no longer\n  represents a macro form, then returns it.  Note neither\n  macroexpand-1 nor macroexpand expand macros in subforms.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_macroexpand)
 		}, false)
 	}
 	// macroexpand-1
@@ -15887,7 +15922,7 @@ func LoadNS() {
 		aotDirectFn268 = tmp1
 		var_clojure_DOT_core_macroexpand_DASH_1 = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_macroexpand_DASH_1.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3959), kw_column, int(7), kw_end_DASH_line, int(3959), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_form)), kw_doc, "If form represents a macro form, returns its expansion,\n  else returns form.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3959), kw_column, int(7), kw_end_DASH_line, int(3959), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_form)), kw_doc, "If form represents a macro form, returns its expansion,\n  else returns form.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_macroexpand_DASH_1)
 		}, false)
 	}
 	// make-array
@@ -15923,7 +15958,7 @@ func LoadNS() {
 		aotDirectFn269 = tmp1
 		var_clojure_DOT_core_make_DASH_array = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_make_DASH_array.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3942), kw_column, int(7), kw_end_DASH_line, int(3942), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_type, sym_len), lang.NewVector(sym_type, sym_dim, sym__AMP_, sym_dims)), kw_doc, "Creates and returns an array of instances of the specified class of\n  the specified dimension(s).  Note that a class object is required.\n  Class objects can be obtained by using their imported or\n  fully-qualified name.  Class objects for the primitive types can be\n  obtained using, e.g., Integer/TYPE.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3942), kw_column, int(7), kw_end_DASH_line, int(3942), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_type, sym_len), lang.NewVector(sym_type, sym_dim, sym__AMP_, sym_dims)), kw_doc, "Creates and returns an array of instances of the specified class of\n  the specified dimension(s).  Note that a class object is required.\n  Class objects can be obtained by using their imported or\n  fully-qualified name.  Class objects for the primitive types can be\n  obtained using, e.g., Integer/TYPE.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_make_DASH_array)
 		}, false)
 	}
 	// make-hierarchy
@@ -15936,7 +15971,7 @@ func LoadNS() {
 		aotDirectFn270 = tmp1
 		var_clojure_DOT_core_make_DASH_hierarchy = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_make_DASH_hierarchy.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5378), kw_column, int(7), kw_end_DASH_line, int(5378), kw_end_DASH_column, int(20), kw_arglists, lang.NewList(lang.NewVector()), kw_doc, "Creates a hierarchy object for use with derive, isa? etc.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5378), kw_column, int(7), kw_end_DASH_line, int(5378), kw_end_DASH_column, int(20), kw_arglists, lang.NewList(lang.NewVector()), kw_doc, "Creates a hierarchy object for use with derive, isa? etc.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_make_DASH_hierarchy)
 		}, false)
 	}
 	// map-entry?
@@ -15952,7 +15987,7 @@ func LoadNS() {
 		aotDirectFn272 = tmp1
 		var_clojure_DOT_core_map_DASH_entry_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_map_DASH_entry_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1477), kw_column, int(7), kw_end_DASH_line, int(1477), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x is a map entry", kw_added, "1.8", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1477), kw_column, int(7), kw_end_DASH_line, int(1477), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x is a map entry", kw_added, "1.8", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_map_DASH_entry_QMARK_)
 		}, false)
 	}
 	// map-indexed
@@ -16145,7 +16180,7 @@ func LoadNS() {
 		aotDirectFn273 = tmp1
 		var_clojure_DOT_core_map_DASH_indexed = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_map_DASH_indexed.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7166), kw_column, int(7), kw_end_DASH_line, int(7166), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_f), lang.NewVector(sym_f, sym_coll)), kw_doc, "Returns a lazy sequence consisting of the result of applying f to 0\n  and the first item of coll, followed by applying f to 1 and the second\n  item in coll, etc, until coll is exhausted. Thus function f should\n  accept 2 arguments, index and item. Returns a stateful transducer when\n  no collection is provided.", kw_added, "1.2", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7166), kw_column, int(7), kw_end_DASH_line, int(7166), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_f), lang.NewVector(sym_f, sym_coll)), kw_doc, "Returns a lazy sequence consisting of the result of applying f to 0\n  and the first item of coll, followed by applying f to 1 and the second\n  item in coll, etc, until coll is exhausted. Thus function f should\n  accept 2 arguments, index and item. Returns a stateful transducer when\n  no collection is provided.", kw_added, "1.2", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_map_DASH_indexed)
 		}, false)
 	}
 	// map?
@@ -16166,7 +16201,7 @@ func LoadNS() {
 		aotDirectFn274 = tmp1
 		var_clojure_DOT_core_map_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_map_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(169), kw_column, int(2), kw_end_DASH_line, int(173), kw_end_DASH_column, int(5), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x implements IPersistentMap", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(169), kw_column, int(2), kw_end_DASH_line, int(173), kw_end_DASH_column, int(5), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x implements IPersistentMap", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_map_QMARK_)
 		}, false)
 	}
 	// max
@@ -16357,7 +16392,7 @@ func LoadNS() {
 				}),
 				2,
 			)
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1110), kw_column, int(7), kw_end_DASH_line, int(1110), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_x), lang.NewVector(sym_x, sym_y), lang.NewVector(sym_x, sym_y, sym__AMP_, sym_more)), kw_doc, "Returns the greatest of the nums.", kw_added, "1.0", kw_inline_DASH_arities, tmp2, kw_inline, tmp3, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1110), kw_column, int(7), kw_end_DASH_line, int(1110), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_x), lang.NewVector(sym_x, sym_y), lang.NewVector(sym_x, sym_y, sym__AMP_, sym_more)), kw_doc, "Returns the greatest of the nums.", kw_added, "1.0", kw_inline_DASH_arities, tmp2, kw_inline, tmp3, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_max)
 		}, false)
 	}
 	// max-key
@@ -16498,7 +16533,7 @@ func LoadNS() {
 		aotDirectFn278 = tmp1
 		var_clojure_DOT_core_max_DASH_key = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_max_DASH_key.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4928), kw_column, int(7), kw_end_DASH_line, int(4928), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_k, sym_x), lang.NewVector(sym_k, sym_x, sym_y), lang.NewVector(sym_k, sym_x, sym_y, sym__AMP_, sym_more)), kw_doc, "Returns the x for which (k x), a number, is greatest.\n\n  If there are multiple such xs, the last one is returned.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4928), kw_column, int(7), kw_end_DASH_line, int(4928), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_k, sym_x), lang.NewVector(sym_k, sym_x, sym_y), lang.NewVector(sym_k, sym_x, sym_y, sym__AMP_, sym_more)), kw_doc, "Returns the x for which (k x), a number, is greatest.\n\n  If there are multiple such xs, the last one is returned.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_max_DASH_key)
 		}, false)
 	}
 	// max-mask-bits
@@ -16506,7 +16541,7 @@ func LoadNS() {
 		tmp0 := sym_max_DASH_mask_DASH_bits
 		var_clojure_DOT_core_max_DASH_mask_DASH_bits = ns.InternWithValue(tmp0, int64(13), true)
 		var_clojure_DOT_core_max_DASH_mask_DASH_bits.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "clojure/core.glj", kw_line, int(6456), kw_column, int(6), kw_end_DASH_line, int(6456), kw_end_DASH_column, int(28), kw_private, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6456), kw_column, int(6), kw_end_DASH_line, int(6456), kw_end_DASH_column, int(28), kw_private, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_max_DASH_mask_DASH_bits)
 		}, false)
 	}
 	// max-switch-table-size
@@ -16514,7 +16549,7 @@ func LoadNS() {
 		tmp0 := sym_max_DASH_switch_DASH_table_DASH_size
 		var_clojure_DOT_core_max_DASH_switch_DASH_table_DASH_size = ns.InternWithValue(tmp0, int64(8192), true)
 		var_clojure_DOT_core_max_DASH_switch_DASH_table_DASH_size.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "clojure/core.glj", kw_line, int(6457), kw_column, int(6), kw_end_DASH_line, int(6457), kw_end_DASH_column, int(36), kw_private, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6457), kw_column, int(6), kw_end_DASH_line, int(6457), kw_end_DASH_column, int(36), kw_private, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_max_DASH_switch_DASH_table_DASH_size)
 		}, false)
 	}
 	// maybe-min-hash
@@ -16791,7 +16826,7 @@ func LoadNS() {
 		aotDirectFn280 = tmp1
 		var_clojure_DOT_core_maybe_DASH_min_DASH_hash = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_maybe_DASH_min_DASH_hash.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6459), kw_column, int(8), kw_end_DASH_line, int(6459), kw_end_DASH_column, int(21), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_hashes)), kw_doc, "takes a collection of hashes and returns [shift mask] or nil if none found", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6459), kw_column, int(8), kw_end_DASH_line, int(6459), kw_end_DASH_column, int(21), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_hashes)), kw_doc, "takes a collection of hashes and returns [shift mask] or nil if none found", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_maybe_DASH_min_DASH_hash)
 		}, false)
 	}
 	// memoize
@@ -16862,7 +16897,7 @@ func LoadNS() {
 		aotDirectFn281 = tmp1
 		var_clojure_DOT_core_memoize = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_memoize.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6192), kw_column, int(7), kw_end_DASH_line, int(6192), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_f)), kw_doc, "Returns a memoized version of a referentially transparent function. The\n  memoized version of the function keeps a cache of the mapping from arguments\n  to results and, when calls with the same arguments are repeated often, has\n  higher performance at the expense of higher memory use.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6192), kw_column, int(7), kw_end_DASH_line, int(6192), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_f)), kw_doc, "Returns a memoized version of a referentially transparent function. The\n  memoized version of the function keeps a cache of the mapping from arguments\n  to results and, when calls with the same arguments are repeated often, has\n  higher performance at the expense of higher memory use.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_memoize)
 		}, false)
 	}
 	// merge
@@ -16915,7 +16950,7 @@ func LoadNS() {
 		aotDirectFn282 = tmp1
 		var_clojure_DOT_core_merge = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_merge.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3050), kw_column, int(7), kw_end_DASH_line, int(3050), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_maps)), kw_doc, "Returns a map that consists of the rest of the maps conj-ed onto\n  the first.  If a key occurs in more than one map, the mapping from\n  the latter (left-to-right) will be the mapping in the result.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3050), kw_column, int(7), kw_end_DASH_line, int(3050), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_maps)), kw_doc, "Returns a map that consists of the rest of the maps conj-ed onto\n  the first.  If a key occurs in more than one map, the mapping from\n  the latter (left-to-right) will be the mapping in the result.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_merge)
 		}, false)
 	}
 	// merge-hash-collisions
@@ -17101,7 +17136,7 @@ func LoadNS() {
 		aotDirectFn283 = tmp1
 		var_clojure_DOT_core_merge_DASH_hash_DASH_collisions = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_merge_DASH_hash_DASH_collisions.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6502), kw_column, int(8), kw_end_DASH_line, int(6502), kw_end_DASH_column, int(28), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_expr_DASH_sym, sym_default, sym_tests, sym_thens)), kw_doc, "Takes a case expression, default expression, and a sequence of test constants\n  and a corresponding sequence of then expressions. Returns a tuple of\n  [tests thens skip-check-set] where no tests have the same hash. Each set of\n  input test constants with the same hash is replaced with a single test\n  constant (the case int), and their respective thens are combined into:\n  (condp = expr\n    test-1 then-1\n    ...\n    test-n then-n\n    default).\n  The skip-check is a set of case ints for which post-switch equivalence\n  checking must not be done (the cases holding the above condp thens).", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6502), kw_column, int(8), kw_end_DASH_line, int(6502), kw_end_DASH_column, int(28), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_expr_DASH_sym, sym_default, sym_tests, sym_thens)), kw_doc, "Takes a case expression, default expression, and a sequence of test constants\n  and a corresponding sequence of then expressions. Returns a tuple of\n  [tests thens skip-check-set] where no tests have the same hash. Each set of\n  input test constants with the same hash is replaced with a single test\n  constant (the case int), and their respective thens are combined into:\n  (condp = expr\n    test-1 then-1\n    ...\n    test-n then-n\n    default).\n  The skip-check is a set of case ints for which post-switch equivalence\n  checking must not be done (the cases holding the above condp thens).", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_merge_DASH_hash_DASH_collisions)
 		}, false)
 	}
 	// merge-with
@@ -17200,7 +17235,7 @@ func LoadNS() {
 		aotDirectFn284 = tmp1
 		var_clojure_DOT_core_merge_DASH_with = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_merge_DASH_with.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3060), kw_column, int(7), kw_end_DASH_line, int(3060), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_f, sym__AMP_, sym_maps)), kw_doc, "Returns a map that consists of the rest of the maps conj-ed onto\n  the first.  If a key occurs in more than one map, the mapping(s)\n  from the latter (left-to-right) will be combined with the mapping in\n  the result by calling (f val-in-result val-in-latter).", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3060), kw_column, int(7), kw_end_DASH_line, int(3060), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_f, sym__AMP_, sym_maps)), kw_doc, "Returns a map that consists of the rest of the maps conj-ed onto\n  the first.  If a key occurs in more than one map, the mapping(s)\n  from the latter (left-to-right) will be combined with the mapping in\n  the result by calling (f val-in-result val-in-latter).", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_merge_DASH_with)
 		}, false)
 	}
 	// meta
@@ -17237,7 +17272,7 @@ func LoadNS() {
 		aotDirectFn285 = tmp1
 		var_clojure_DOT_core_meta = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_meta.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(204), kw_column, int(2), kw_end_DASH_line, int(208), kw_end_DASH_column, int(5), kw_arglists, lang.NewList(lang.NewVector(sym_obj)), kw_doc, "Returns the metadata of obj, returns nil if there is no metadata.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(204), kw_column, int(2), kw_end_DASH_line, int(208), kw_end_DASH_column, int(5), kw_arglists, lang.NewList(lang.NewVector(sym_obj)), kw_doc, "Returns the metadata of obj, returns nil if there is no metadata.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_meta)
 		}, false)
 	}
 	// methods
@@ -17253,7 +17288,7 @@ func LoadNS() {
 		aotDirectFn286 = tmp1
 		var_clojure_DOT_core_methods = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_methods.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1805), kw_column, int(7), kw_end_DASH_line, int(1805), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_multifn)), kw_doc, "Given a multimethod, returns a map of dispatch values -> dispatch fns", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1805), kw_column, int(7), kw_end_DASH_line, int(1805), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_multifn)), kw_doc, "Given a multimethod, returns a map of dispatch values -> dispatch fns", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_methods)
 		}, false)
 	}
 	// min
@@ -17444,7 +17479,7 @@ func LoadNS() {
 				}),
 				2,
 			)
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1120), kw_column, int(7), kw_end_DASH_line, int(1120), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_x), lang.NewVector(sym_x, sym_y), lang.NewVector(sym_x, sym_y, sym__AMP_, sym_more)), kw_doc, "Returns the least of the nums.", kw_added, "1.0", kw_inline_DASH_arities, tmp2, kw_inline, tmp3, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1120), kw_column, int(7), kw_end_DASH_line, int(1120), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_x), lang.NewVector(sym_x, sym_y), lang.NewVector(sym_x, sym_y, sym__AMP_, sym_more)), kw_doc, "Returns the least of the nums.", kw_added, "1.0", kw_inline_DASH_arities, tmp2, kw_inline, tmp3, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_min)
 		}, false)
 	}
 	// min-key
@@ -17585,7 +17620,7 @@ func LoadNS() {
 		aotDirectFn288 = tmp1
 		var_clojure_DOT_core_min_DASH_key = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_min_DASH_key.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4948), kw_column, int(7), kw_end_DASH_line, int(4948), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_k, sym_x), lang.NewVector(sym_k, sym_x, sym_y), lang.NewVector(sym_k, sym_x, sym_y, sym__AMP_, sym_more)), kw_doc, "Returns the x for which (k x), a number, is least.\n\n  If there are multiple such xs, the last one is returned.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4948), kw_column, int(7), kw_end_DASH_line, int(4948), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_k, sym_x), lang.NewVector(sym_k, sym_x, sym_y), lang.NewVector(sym_k, sym_x, sym_y, sym__AMP_, sym_more)), kw_doc, "Returns the x for which (k x), a number, is least.\n\n  If there are multiple such xs, the last one is returned.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_min_DASH_key)
 		}, false)
 	}
 	// mix-collection-hash
@@ -17597,7 +17632,7 @@ func LoadNS() {
 			_ = v2
 			v3 := p1
 			_ = v3
-			tmp4, ok := pkgmap5.LookupHostMember("clojure.lang.Murmur3", "mixCollHash")
+			tmp4, ok := aotHostMember19.Lookup()
 			if !ok {
 				panic(lang.NewIllegalArgumentError("unable to resolve host form: clojure.lang.Murmur3.mixCollHash"))
 			}
@@ -17607,7 +17642,7 @@ func LoadNS() {
 		aotDirectFn289 = tmp1
 		var_clojure_DOT_core_mix_DASH_collection_DASH_hash = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_mix_DASH_collection_DASH_hash.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5114), kw_column, int(7), kw_end_DASH_line, int(5114), kw_end_DASH_column, int(25), kw_arglists, lang.NewList(lang.NewVector(sym_hash_DASH_basis, sym_count)), kw_doc, "Mix final collection hash for ordered or unordered collections.\n   hash-basis is the combined collection hash, count is the number\n   of elements included in the basis. Note this is the hash code\n   consistent with =, different from .hashCode.\n   See http://clojure.org/data_structures#hash for full algorithms.", kw_added, "1.6", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5114), kw_column, int(7), kw_end_DASH_line, int(5114), kw_end_DASH_column, int(25), kw_arglists, lang.NewList(lang.NewVector(sym_hash_DASH_basis, sym_count)), kw_doc, "Mix final collection hash for ordered or unordered collections.\n   hash-basis is the combined collection hash, count is the number\n   of elements included in the basis. Note this is the hash code\n   consistent with =, different from .hashCode.\n   See http://clojure.org/data_structures#hash for full algorithms.", kw_added, "1.6", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_mix_DASH_collection_DASH_hash)
 		}, false)
 	}
 	// mk-bound-fn
@@ -17640,7 +17675,7 @@ func LoadNS() {
 		aotDirectFn290 = tmp1
 		var_clojure_DOT_core_mk_DASH_bound_DASH_fn = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_mk_DASH_bound_DASH_fn.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5042), kw_column, int(7), kw_end_DASH_line, int(5042), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_sc, sym_test, sym_key)), kw_private, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5042), kw_column, int(7), kw_end_DASH_line, int(5042), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_sc, sym_test, sym_key)), kw_private, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_mk_DASH_bound_DASH_fn)
 		}, false)
 	}
 	// mod
@@ -17689,7 +17724,7 @@ func LoadNS() {
 		aotDirectFn291 = tmp1
 		var_clojure_DOT_core_mod = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_mod.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3561), kw_column, int(7), kw_end_DASH_line, int(3561), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_num, sym_div)), kw_doc, "Modulus of num and div. Truncates toward negative infinity.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3561), kw_column, int(7), kw_end_DASH_line, int(3561), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_num, sym_div)), kw_doc, "Modulus of num and div. Truncates toward negative infinity.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_mod)
 		}, false)
 	}
 	// name
@@ -17713,7 +17748,7 @@ func LoadNS() {
 		var_clojure_DOT_core_name = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_name.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp2 := reflect.TypeOf("")
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1589), kw_column, int(7), kw_end_DASH_line, int(1589), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns the name String of a string, symbol or keyword.", kw_tag, tmp2, kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1589), kw_column, int(7), kw_end_DASH_line, int(1589), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns the name String of a string, symbol or keyword.", kw_tag, tmp2, kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_name)
 		}, false)
 	}
 	// namespace
@@ -17748,7 +17783,7 @@ func LoadNS() {
 		var_clojure_DOT_core_namespace = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_namespace.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp2 := reflect.TypeOf("")
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1597), kw_column, int(7), kw_end_DASH_line, int(1597), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns the namespace String of a symbol or keyword, or nil if not present.", kw_tag, tmp2, kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1597), kw_column, int(7), kw_end_DASH_line, int(1597), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns the namespace String of a symbol or keyword, or nil if not present.", kw_tag, tmp2, kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_namespace)
 		}, false)
 	}
 	// nary-inline
@@ -17921,7 +17956,7 @@ func LoadNS() {
 		aotDirectFn294 = tmp1
 		var_clojure_DOT_core_nary_DASH_inline = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_nary_DASH_inline.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(950), kw_column, int(7), kw_end_DASH_line, int(950), kw_end_DASH_column, int(27), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_op), lang.NewVector(sym_op, sym_unchecked_DASH_op)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(950), kw_column, int(7), kw_end_DASH_line, int(950), kw_end_DASH_column, int(27), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_op), lang.NewVector(sym_op, sym_unchecked_DASH_op)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_nary_DASH_inline)
 		}, false)
 	}
 	// nat-int?
@@ -17952,7 +17987,7 @@ func LoadNS() {
 		aotDirectFn295 = tmp1
 		var_clojure_DOT_core_nat_DASH_int_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_nat_DASH_int_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1419), kw_column, int(7), kw_end_DASH_line, int(1419), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x is a non-negative fixed precision integer", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1419), kw_column, int(7), kw_end_DASH_line, int(1419), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x is a non-negative fixed precision integer", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_nat_DASH_int_QMARK_)
 		}, false)
 	}
 	// neg-int?
@@ -17982,7 +18017,7 @@ func LoadNS() {
 		aotDirectFn296 = tmp1
 		var_clojure_DOT_core_neg_DASH_int_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_neg_DASH_int_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1413), kw_column, int(7), kw_end_DASH_line, int(1413), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x is a negative fixed precision integer", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1413), kw_column, int(7), kw_end_DASH_line, int(1413), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x is a negative fixed precision integer", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_neg_DASH_int_QMARK_)
 		}, false)
 	}
 	// neg?
@@ -18023,7 +18058,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1261), kw_column, int(7), kw_end_DASH_line, int(1261), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_num)), kw_doc, "Returns true if num is less than zero, else false", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1261), kw_column, int(7), kw_end_DASH_line, int(1261), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_num)), kw_doc, "Returns true if num is less than zero, else false", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_neg_QMARK_)
 		}, false)
 	}
 	// next
@@ -18045,7 +18080,7 @@ func LoadNS() {
 		var_clojure_DOT_core_next = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_next.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp2 := reflect.TypeOf((*lang.ISeq)(nil)).Elem()
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(57), kw_column, int(2), kw_end_DASH_line, int(63), kw_end_DASH_column, int(5), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_tag, tmp2, kw_doc, "Returns a seq of the items after the first. Calls seq on its\n  argument.  If there are no more items, returns nil.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(57), kw_column, int(2), kw_end_DASH_line, int(63), kw_end_DASH_column, int(5), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_tag, tmp2, kw_doc, "Returns a seq of the items after the first. Calls seq on its\n  argument.  If there are no more items, returns nil.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_next)
 		}, false)
 	}
 	// nfirst
@@ -18067,7 +18102,7 @@ func LoadNS() {
 		aotDirectFn300 = tmp1
 		var_clojure_DOT_core_nfirst = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_nfirst.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(107), kw_column, int(2), kw_end_DASH_line, int(111), kw_end_DASH_column, int(7), kw_doc, "Same as (next (first x))", kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(107), kw_column, int(2), kw_end_DASH_line, int(111), kw_end_DASH_column, int(7), kw_doc, "Same as (next (first x))", kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_nfirst)
 		}, false)
 	}
 	// nil?
@@ -18097,7 +18132,7 @@ func LoadNS() {
 				v4 = tmp3
 				_ = v4
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(437), kw_column, int(7), kw_end_DASH_line, int(437), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns true if x is nil, false otherwise.", kw_tag, tmp2, kw_added, "1.0", kw_static, true, kw_inline, tmp3, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(437), kw_column, int(7), kw_end_DASH_line, int(437), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns true if x is nil, false otherwise.", kw_tag, tmp2, kw_added, "1.0", kw_static, true, kw_inline, tmp3, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_nil_QMARK_)
 		}, false)
 	}
 	// nnext
@@ -18119,7 +18154,7 @@ func LoadNS() {
 		aotDirectFn302 = tmp1
 		var_clojure_DOT_core_nnext = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_nnext.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(121), kw_column, int(2), kw_end_DASH_line, int(125), kw_end_DASH_column, int(6), kw_doc, "Same as (next (next x))", kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(121), kw_column, int(2), kw_end_DASH_line, int(125), kw_end_DASH_column, int(6), kw_doc, "Same as (next (next x))", kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_nnext)
 		}, false)
 	}
 	// normalize-slurp-opts
@@ -18146,7 +18181,7 @@ func LoadNS() {
 		aotDirectFn303 = tmp1
 		var_clojure_DOT_core_normalize_DASH_slurp_DASH_opts = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_normalize_DASH_slurp_DASH_opts.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6831), kw_column, int(8), kw_end_DASH_line, int(6831), kw_end_DASH_column, int(27), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_opts)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6831), kw_column, int(8), kw_end_DASH_line, int(6831), kw_end_DASH_column, int(27), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_opts)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_normalize_DASH_slurp_DASH_opts)
 		}, false)
 	}
 	// not
@@ -18168,7 +18203,7 @@ func LoadNS() {
 		var_clojure_DOT_core_not = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_not.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp2 := reflect.TypeOf(false)
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(525), kw_column, int(7), kw_end_DASH_line, int(525), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns true if x is logical false, false otherwise.", kw_tag, tmp2, kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(525), kw_column, int(7), kw_end_DASH_line, int(525), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns true if x is logical false, false otherwise.", kw_tag, tmp2, kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_not)
 		}, false)
 	}
 	// not-any?
@@ -18232,7 +18267,7 @@ func LoadNS() {
 		var_clojure_DOT_core_not_DASH_any_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_not_DASH_any_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp2 := reflect.TypeOf(false)
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2692), kw_column, int(2), kw_end_DASH_line, int(2697), kw_end_DASH_column, int(9), kw_tag, tmp2, kw_doc, "Returns false if (pred x) is logical true for any x in coll,\n  else true.", kw_arglists, lang.NewList(lang.NewVector(sym_pred, sym_coll)), kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2692), kw_column, int(2), kw_end_DASH_line, int(2697), kw_end_DASH_column, int(9), kw_tag, tmp2, kw_doc, "Returns false if (pred x) is logical true for any x in coll,\n  else true.", kw_arglists, lang.NewList(lang.NewVector(sym_pred, sym_coll)), kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_not_DASH_any_QMARK_)
 		}, false)
 	}
 	// not-empty
@@ -18253,7 +18288,7 @@ func LoadNS() {
 		aotDirectFn306 = tmp1
 		var_clojure_DOT_core_not_DASH_empty = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_not_DASH_empty.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5387), kw_column, int(7), kw_end_DASH_line, int(5387), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "If coll is empty, returns nil, else coll", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5387), kw_column, int(7), kw_end_DASH_line, int(5387), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "If coll is empty, returns nil, else coll", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_not_DASH_empty)
 		}, false)
 	}
 	// not-every?
@@ -18317,7 +18352,7 @@ func LoadNS() {
 		var_clojure_DOT_core_not_DASH_every_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_not_DASH_every_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp2 := reflect.TypeOf(false)
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2673), kw_column, int(2), kw_end_DASH_line, int(2678), kw_end_DASH_column, int(11), kw_tag, tmp2, kw_doc, "Returns false if (pred x) is logical true for every x in\n  coll, else true.", kw_arglists, lang.NewList(lang.NewVector(sym_pred, sym_coll)), kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2673), kw_column, int(2), kw_end_DASH_line, int(2678), kw_end_DASH_column, int(11), kw_tag, tmp2, kw_doc, "Returns false if (pred x) is logical true for every x in\n  coll, else true.", kw_arglists, lang.NewList(lang.NewVector(sym_pred, sym_coll)), kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_not_DASH_every_QMARK_)
 		}, false)
 	}
 	// ns
@@ -18686,7 +18721,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_ns = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_ns.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5618), kw_column, int(11), kw_end_DASH_line, int(5618), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_name, sym_docstring_QMARK_, sym_attr_DASH_map_QMARK_, sym_references_STAR_)), kw_doc, "Sets *ns* to the namespace named by name (unevaluated), creating it\n  if needed.  references can be zero or more of: (:refer-clojure ...)\n  (:require ...) (:use ...) (:import ...) (:load ...) (:gen-class)\n  with the syntax of refer-clojure/require/use/import/load/gen-class\n  respectively, except the arguments are unevaluated and need not be\n  quoted. (:gen-class ...), when supplied, defaults to :name\n  corresponding to the ns name, :main true, :impl-ns same as ns, and\n  :init-impl-ns true. All options of gen-class are\n  supported. The :gen-class directive is ignored when not\n  compiling. If :gen-class is not supplied, when compiled only an\n  nsname__init.class will be generated. If :refer-clojure is not used, a\n  default (refer 'clojure.core) is used.  Use of ns is preferred to\n  individual calls to in-ns/require/use/import:\n\n  (ns foo.bar\n    (:refer-clojure :exclude [ancestors printf])\n    (:require (clojure.contrib sql combinatorics))\n    (:use (my.lib this that))\n    (:import (java.util Date Timer Random)\n             (java.sql Connection Statement)))", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5618), kw_column, int(11), kw_end_DASH_line, int(5618), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_name, sym_docstring_QMARK_, sym_attr_DASH_map_QMARK_, sym_references_STAR_)), kw_doc, "Sets *ns* to the namespace named by name (unevaluated), creating it\n  if needed.  references can be zero or more of: (:refer-clojure ...)\n  (:require ...) (:use ...) (:import ...) (:load ...) (:gen-class)\n  with the syntax of refer-clojure/require/use/import/load/gen-class\n  respectively, except the arguments are unevaluated and need not be\n  quoted. (:gen-class ...), when supplied, defaults to :name\n  corresponding to the ns name, :main true, :impl-ns same as ns, and\n  :init-impl-ns true. All options of gen-class are\n  supported. The :gen-class directive is ignored when not\n  compiling. If :gen-class is not supplied, when compiled only an\n  nsname__init.class will be generated. If :refer-clojure is not used, a\n  default (refer 'clojure.core) is used.  Use of ns is preferred to\n  individual calls to in-ns/require/use/import:\n\n  (ns foo.bar\n    (:refer-clojure :exclude [ancestors printf])\n    (:require (clojure.contrib sql combinatorics))\n    (:use (my.lib this that))\n    (:import (java.util Date Timer Random)\n             (java.sql Connection Statement)))", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_ns, kw_macro, true)
 		}, true)
 	}
 	// ns-aliases
@@ -18713,7 +18748,7 @@ func LoadNS() {
 		aotDirectFn309 = tmp1
 		var_clojure_DOT_core_ns_DASH_aliases = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_ns_DASH_aliases.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4207), kw_column, int(7), kw_end_DASH_line, int(4207), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_ns)), kw_doc, "Returns a map of the aliases for the namespace.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4207), kw_column, int(7), kw_end_DASH_line, int(4207), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_ns)), kw_doc, "Returns a map of the aliases for the namespace.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_ns_DASH_aliases)
 		}, false)
 	}
 	// ns-map
@@ -18740,7 +18775,7 @@ func LoadNS() {
 		aotDirectFn312 = tmp1
 		var_clojure_DOT_core_ns_DASH_map = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_ns_DASH_map.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4104), kw_column, int(7), kw_end_DASH_line, int(4104), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_ns)), kw_doc, "Returns a map of all the mappings for the namespace.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4104), kw_column, int(7), kw_end_DASH_line, int(4104), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_ns)), kw_doc, "Returns a map of all the mappings for the namespace.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_ns_DASH_map)
 		}, false)
 	}
 	// ns-name
@@ -18767,7 +18802,7 @@ func LoadNS() {
 		aotDirectFn313 = tmp1
 		var_clojure_DOT_core_ns_DASH_name = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_ns_DASH_name.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4097), kw_column, int(7), kw_end_DASH_line, int(4097), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_ns)), kw_doc, "Returns the name of the namespace, a symbol.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4097), kw_column, int(7), kw_end_DASH_line, int(4097), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_ns)), kw_doc, "Returns the name of the namespace, a symbol.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_ns_DASH_name)
 		}, false)
 	}
 	// ns-resolve
@@ -18815,7 +18850,7 @@ func LoadNS() {
 		aotDirectFn316 = tmp1
 		var_clojure_DOT_core_ns_DASH_resolve = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_ns_DASH_resolve.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4292), kw_column, int(7), kw_end_DASH_line, int(4292), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_ns, sym_sym), lang.NewVector(sym_ns, sym_env, sym_sym)), kw_doc, "Returns the var or Class to which a symbol will be resolved in the\n  namespace (unless found in the environment), else nil.  Note that\n  if the symbol is fully qualified, the var/Class to which it resolves\n  need not be present in the namespace.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4292), kw_column, int(7), kw_end_DASH_line, int(4292), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_ns, sym_sym), lang.NewVector(sym_ns, sym_env, sym_sym)), kw_doc, "Returns the var or Class to which a symbol will be resolved in the\n  namespace (unless found in the environment), else nil.  Note that\n  if the symbol is fully qualified, the var/Class to which it resolves\n  need not be present in the namespace.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_ns_DASH_resolve)
 		}, false)
 	}
 	// ns-unalias
@@ -18838,7 +18873,7 @@ func LoadNS() {
 		aotDirectFn317 = tmp1
 		var_clojure_DOT_core_ns_DASH_unalias = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_ns_DASH_unalias.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4214), kw_column, int(7), kw_end_DASH_line, int(4214), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_ns, sym_sym)), kw_doc, "Removes the alias for the symbol from the namespace.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4214), kw_column, int(7), kw_end_DASH_line, int(4214), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_ns, sym_sym)), kw_doc, "Removes the alias for the symbol from the namespace.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_ns_DASH_unalias)
 		}, false)
 	}
 	// ns-unmap
@@ -18861,7 +18896,7 @@ func LoadNS() {
 		aotDirectFn318 = tmp1
 		var_clojure_DOT_core_ns_DASH_unmap = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_ns_DASH_unmap.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4111), kw_column, int(7), kw_end_DASH_line, int(4111), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_ns, sym_sym)), kw_doc, "Removes the mappings for the symbol from the namespace.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4111), kw_column, int(7), kw_end_DASH_line, int(4111), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_ns, sym_sym)), kw_doc, "Removes the mappings for the symbol from the namespace.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_ns_DASH_unmap)
 		}, false)
 	}
 	// nth
@@ -18937,7 +18972,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(884), kw_column, int(7), kw_end_DASH_line, int(884), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_coll, sym_index), lang.NewVector(sym_coll, sym_index, sym_not_DASH_found)), kw_doc, "Returns the value at the index. get returns nil if index out of\n  bounds, nth throws an exception unless not-found is supplied.  nth\n  also works for strings, Java arrays, regex Matchers and Lists, and,\n  in O(n) time, for sequences.", kw_inline, tmp2, kw_inline_DASH_arities, lang.NewSet(int64(3), int64(2)), kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(884), kw_column, int(7), kw_end_DASH_line, int(884), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_coll, sym_index), lang.NewVector(sym_coll, sym_index, sym_not_DASH_found)), kw_doc, "Returns the value at the index. get returns nil if index out of\n  bounds, nth throws an exception unless not-found is supplied.  nth\n  also works for strings, Java arrays, regex Matchers and Lists, and,\n  in O(n) time, for sequences.", kw_inline, tmp2, kw_inline_DASH_arities, lang.NewSet(int64(3), int64(2)), kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_nth)
 		}, false)
 	}
 	// nthnext
@@ -18960,7 +18995,7 @@ func LoadNS() {
 					if lang.IsTruthy(tmp9) {
 						tmp8 = v3
 					} else {
-						tmp10, ok := pkgmap5.LookupHostMember("Math", "ceil")
+						tmp10, ok := aotHostMember20.Lookup()
 						if !ok {
 							panic(lang.NewIllegalArgumentError("unable to resolve host form: Math.ceil"))
 						}
@@ -19022,7 +19057,7 @@ func LoadNS() {
 		aotDirectFn320 = tmp1
 		var_clojure_DOT_core_nthnext = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_nthnext.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3157), kw_column, int(7), kw_end_DASH_line, int(3157), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_coll, sym_n)), kw_doc, "Returns the nth next of coll, (seq coll) when n is 0.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3157), kw_column, int(7), kw_end_DASH_line, int(3157), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_coll, sym_n)), kw_doc, "Returns the nth next of coll, (seq coll) when n is 0.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_nthnext)
 		}, false)
 	}
 	// nthrest
@@ -19048,7 +19083,7 @@ func LoadNS() {
 						if lang.IsTruthy(tmp10) {
 							tmp9 = v3
 						} else {
-							tmp11, ok := pkgmap5.LookupHostMember("Math", "ceil")
+							tmp11, ok := aotHostMember21.Lookup()
 							if !ok {
 								panic(lang.NewIllegalArgumentError("unable to resolve host form: Math.ceil"))
 							}
@@ -19134,7 +19169,7 @@ func LoadNS() {
 		aotDirectFn321 = tmp1
 		var_clojure_DOT_core_nthrest = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_nthrest.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3171), kw_column, int(7), kw_end_DASH_line, int(3171), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_coll, sym_n)), kw_doc, "Returns the nth rest of coll, coll when n is 0.", kw_added, "1.3", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3171), kw_column, int(7), kw_end_DASH_line, int(3171), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_coll, sym_n)), kw_doc, "Returns the nth rest of coll, coll when n is 0.", kw_added, "1.3", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_nthrest)
 		}, false)
 	}
 	// num
@@ -19175,7 +19210,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3468), kw_column, int(7), kw_end_DASH_line, int(3468), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Coerce to Number", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3468), kw_column, int(7), kw_end_DASH_line, int(3468), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Coerce to Number", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_num)
 		}, false)
 	}
 	// number?
@@ -19191,7 +19226,7 @@ func LoadNS() {
 		aotDirectFn323 = tmp1
 		var_clojure_DOT_core_number_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_number_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3554), kw_column, int(7), kw_end_DASH_line, int(3554), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns true if x is a Number", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3554), kw_column, int(7), kw_end_DASH_line, int(3554), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns true if x is a Number", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_number_QMARK_)
 		}, false)
 	}
 	// numerator
@@ -19208,7 +19243,7 @@ func LoadNS() {
 		var_clojure_DOT_core_numerator = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_numerator.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp2 := reflect.TypeOf((*big6.Int)(nil))
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3577), kw_column, int(7), kw_end_DASH_line, int(3577), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_r)), kw_doc, "Returns the numerator part of a Ratio.", kw_tag, tmp2, kw_added, "1.2", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3577), kw_column, int(7), kw_end_DASH_line, int(3577), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_r)), kw_doc, "Returns the numerator part of a Ratio.", kw_tag, tmp2, kw_added, "1.2", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_numerator)
 		}, false)
 	}
 	// object-array
@@ -19245,7 +19280,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5264), kw_column, int(7), kw_end_DASH_line, int(5264), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_size_DASH_or_DASH_seq)), kw_doc, "Creates an array of objects", kw_inline, tmp2, kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_added, "1.2", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5264), kw_column, int(7), kw_end_DASH_line, int(5264), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_size_DASH_or_DASH_seq)), kw_doc, "Creates an array of objects", kw_inline, tmp2, kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_added, "1.2", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_object_DASH_array)
 		}, false)
 	}
 	// odd?
@@ -19262,7 +19297,7 @@ func LoadNS() {
 		aotDirectFn326 = tmp1
 		var_clojure_DOT_core_odd_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_odd_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1396), kw_column, int(7), kw_end_DASH_line, int(1396), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_n)), kw_doc, "Returns true if n is odd, throws an exception if n is not an integer", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1396), kw_column, int(7), kw_end_DASH_line, int(1396), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_n)), kw_doc, "Returns true if n is odd, throws an exception if n is not an integer", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_odd_QMARK_)
 		}, false)
 	}
 	// parents
@@ -19315,7 +19350,7 @@ func LoadNS() {
 		aotDirectFn327 = tmp1
 		var_clojure_DOT_core_parents = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_parents.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5435), kw_column, int(7), kw_end_DASH_line, int(5435), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_tag), lang.NewVector(sym_h, sym_tag)), kw_doc, "Returns the immediate parents of tag, either via a Java type\n  inheritance relationship or a relationship established via derive. h\n  must be a hierarchy obtained from make-hierarchy, if not supplied\n  defaults to the global hierarchy", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5435), kw_column, int(7), kw_end_DASH_line, int(5435), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_tag), lang.NewVector(sym_h, sym_tag)), kw_doc, "Returns the immediate parents of tag, either via a Java type\n  inheritance relationship or a relationship established via derive. h\n  must be a hierarchy obtained from make-hierarchy, if not supplied\n  defaults to the global hierarchy", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_parents)
 		}, false)
 	}
 	// parse-boolean
@@ -19364,7 +19399,7 @@ func LoadNS() {
 		aotDirectFn328 = tmp1
 		var_clojure_DOT_core_parse_DASH_boolean = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_parse_DASH_boolean.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7735), kw_column, int(7), kw_end_DASH_line, int(7735), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_s)), kw_doc, "Parse strings \"true\" or \"false\" and return a boolean, or nil if invalid", kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7735), kw_column, int(7), kw_end_DASH_line, int(7735), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_s)), kw_doc, "Parse strings \"true\" or \"false\" and return a boolean, or nil if invalid", kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_parse_DASH_boolean)
 		}, false)
 	}
 	// parse-double
@@ -19403,7 +19438,7 @@ func LoadNS() {
 		aotDirectFn329 = tmp1
 		var_clojure_DOT_core_parse_DASH_double = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_parse_DASH_double.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7711), kw_column, int(7), kw_end_DASH_line, int(7711), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_s)), kw_doc, "Parse string with floating point components and return a Double value,\n  or nil if parse fails.\n\n  Grammar: https://docs.oracle.com/javase/8/docs/api/java/lang/Double.html#valueOf-java.lang.String-", kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7711), kw_column, int(7), kw_end_DASH_line, int(7711), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_s)), kw_doc, "Parse string with floating point components and return a Double value,\n  or nil if parse fails.\n\n  Grammar: https://docs.oracle.com/javase/8/docs/api/java/lang/Double.html#valueOf-java.lang.String-", kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_parse_DASH_double)
 		}, false)
 	}
 	// parse-long
@@ -19442,7 +19477,7 @@ func LoadNS() {
 		aotDirectFn331 = tmp1
 		var_clojure_DOT_core_parse_DASH_long = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_parse_DASH_long.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7702), kw_column, int(7), kw_end_DASH_line, int(7702), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_s)), kw_doc, "Parse string of decimal digits with optional leading -/+ and return a\n  Long value, or nil if parse fails", kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7702), kw_column, int(7), kw_end_DASH_line, int(7702), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_s)), kw_doc, "Parse string of decimal digits with optional leading -/+ and return a\n  Long value, or nil if parse fails", kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_parse_DASH_long)
 		}, false)
 	}
 	// parse-uuid
@@ -19506,7 +19541,7 @@ func LoadNS() {
 		aotDirectFn332 = tmp1
 		var_clojure_DOT_core_parse_DASH_uuid = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_parse_DASH_uuid.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7722), kw_column, int(7), kw_end_DASH_line, int(7722), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_s)), kw_doc, "Parse a string representing a UUID and return a java.util.UUID instance,\n  or nil if parse fails.\n\n  Grammar: https://docs.oracle.com/javase/8/docs/api/java/util/UUID.html#toString--", kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7722), kw_column, int(7), kw_end_DASH_line, int(7722), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_s)), kw_doc, "Parse a string representing a UUID and return a java.util.UUID instance,\n  or nil if parse fails.\n\n  Grammar: https://docs.oracle.com/javase/8/docs/api/java/util/UUID.html#toString--", kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_parse_DASH_uuid)
 		}, false)
 	}
 	// parsing-err
@@ -19541,7 +19576,7 @@ func LoadNS() {
 		aotDirectFn333 = tmp1
 		var_clojure_DOT_core_parsing_DASH_err = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_parsing_DASH_err.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7697), kw_column, int(8), kw_end_DASH_line, int(7697), kw_end_DASH_column, int(18), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_val)), kw_doc, "Construct message for parsing for non-string parsing error", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7697), kw_column, int(8), kw_end_DASH_line, int(7697), kw_end_DASH_column, int(18), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_val)), kw_doc, "Construct message for parsing for non-string parsing error", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_parsing_DASH_err)
 		}, false)
 	}
 	// partial
@@ -19755,7 +19790,7 @@ func LoadNS() {
 		aotDirectFn334 = tmp1
 		var_clojure_DOT_core_partial = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_partial.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2602), kw_column, int(7), kw_end_DASH_line, int(2602), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_f), lang.NewVector(sym_f, sym_arg1), lang.NewVector(sym_f, sym_arg1, sym_arg2), lang.NewVector(sym_f, sym_arg1, sym_arg2, sym_arg3), lang.NewVector(sym_f, sym_arg1, sym_arg2, sym_arg3, sym__AMP_, sym_more)), kw_doc, "Takes a function f and fewer than the normal arguments to f, and\n  returns a fn that takes a variable number of additional args. When\n  called, the returned function calls f with args + additional args.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2602), kw_column, int(7), kw_end_DASH_line, int(2602), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_f), lang.NewVector(sym_f, sym_arg1), lang.NewVector(sym_f, sym_arg1, sym_arg2), lang.NewVector(sym_f, sym_arg1, sym_arg2, sym_arg3), lang.NewVector(sym_f, sym_arg1, sym_arg2, sym_arg3, sym__AMP_, sym_more)), kw_doc, "Takes a function f and fewer than the normal arguments to f, and\n  returns a fn that takes a variable number of additional args. When\n  called, the returned function calls f with args + additional args.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_partial)
 		}, false)
 	}
 	// partition
@@ -19895,7 +19930,7 @@ func LoadNS() {
 		aotDirectFn335 = tmp1
 		var_clojure_DOT_core_partition = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_partition.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3187), kw_column, int(7), kw_end_DASH_line, int(3187), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_n, sym_coll), lang.NewVector(sym_n, sym_step, sym_coll), lang.NewVector(sym_n, sym_step, sym_pad, sym_coll)), kw_doc, "Returns a lazy sequence of lists of n items each, at offsets step\n  apart. If step is not supplied, defaults to n, i.e. the partitions\n  do not overlap. If a pad collection is supplied, use its elements as\n  necessary to complete last partition upto n items. In case there are\n  not enough padding elements, return a partition with less than n items.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3187), kw_column, int(7), kw_end_DASH_line, int(3187), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_n, sym_coll), lang.NewVector(sym_n, sym_step, sym_coll), lang.NewVector(sym_n, sym_step, sym_pad, sym_coll)), kw_doc, "Returns a lazy sequence of lists of n items each, at offsets step\n  apart. If step is not supplied, defaults to n, i.e. the partitions\n  do not overlap. If a pad collection is supplied, use its elements as\n  necessary to complete last partition upto n items. In case there are\n  not enough padding elements, return a partition with less than n items.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_partition)
 		}, false)
 	}
 	// partition-all
@@ -20125,7 +20160,7 @@ func LoadNS() {
 		aotDirectFn336 = tmp1
 		var_clojure_DOT_core_partition_DASH_all = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_partition_DASH_all.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7079), kw_column, int(7), kw_end_DASH_line, int(7079), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_n), lang.NewVector(sym_n, sym_coll), lang.NewVector(sym_n, sym_step, sym_coll)), kw_doc, "Returns a lazy sequence of lists like partition, but may include\n  partitions with fewer than n items at the end.  Returns a stateful\n  transducer when no collection is provided.", kw_added, "1.2", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7079), kw_column, int(7), kw_end_DASH_line, int(7079), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_n), lang.NewVector(sym_n, sym_coll), lang.NewVector(sym_n, sym_step, sym_coll)), kw_doc, "Returns a lazy sequence of lists like partition, but may include\n  partitions with fewer than n items at the end.  Returns a stateful\n  transducer when no collection is provided.", kw_added, "1.2", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_partition_DASH_all)
 		}, false)
 	}
 	// partition-by
@@ -20408,7 +20443,7 @@ func LoadNS() {
 		aotDirectFn337 = tmp1
 		var_clojure_DOT_core_partition_DASH_by = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_partition_DASH_by.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6999), kw_column, int(7), kw_end_DASH_line, int(6999), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_f), lang.NewVector(sym_f, sym_coll)), kw_doc, "Applies f to each value in coll, splitting it each time f returns a\n   new value.  Returns a lazy seq of partitions.  Returns a stateful\n   transducer when no collection is provided.", kw_added, "1.2", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6999), kw_column, int(7), kw_end_DASH_line, int(6999), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_f), lang.NewVector(sym_f, sym_coll)), kw_doc, "Applies f to each value in coll, splitting it each time f returns a\n   new value.  Returns a lazy seq of partitions.  Returns a stateful\n   transducer when no collection is provided.", kw_added, "1.2", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_partition_DASH_by)
 		}, false)
 	}
 	// partitionv
@@ -20549,7 +20584,7 @@ func LoadNS() {
 		aotDirectFn338 = tmp1
 		var_clojure_DOT_core_partitionv = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_partitionv.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7119), kw_column, int(7), kw_end_DASH_line, int(7119), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_n, sym_coll), lang.NewVector(sym_n, sym_step, sym_coll), lang.NewVector(sym_n, sym_step, sym_pad, sym_coll)), kw_doc, "Returns a lazy sequence of vectors of n items each, at offsets step\n  apart. If step is not supplied, defaults to n, i.e. the partitions\n  do not overlap. If a pad collection is supplied, use its elements as\n  necessary to complete last partition upto n items. In case there are\n  not enough padding elements, return a partition with less than n items.", kw_added, "1.12", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7119), kw_column, int(7), kw_end_DASH_line, int(7119), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_n, sym_coll), lang.NewVector(sym_n, sym_step, sym_coll), lang.NewVector(sym_n, sym_step, sym_pad, sym_coll)), kw_doc, "Returns a lazy sequence of vectors of n items each, at offsets step\n  apart. If step is not supplied, defaults to n, i.e. the partitions\n  do not overlap. If a pad collection is supplied, use its elements as\n  necessary to complete last partition upto n items. In case there are\n  not enough padding elements, return a partition with less than n items.", kw_added, "1.12", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_partitionv)
 		}, false)
 	}
 	// partitionv-all
@@ -20628,7 +20663,7 @@ func LoadNS() {
 		aotDirectFn339 = tmp1
 		var_clojure_DOT_core_partitionv_DASH_all = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_partitionv_DASH_all.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7142), kw_column, int(7), kw_end_DASH_line, int(7142), kw_end_DASH_column, int(20), kw_arglists, lang.NewList(lang.NewVector(sym_n), lang.NewVector(sym_n, sym_coll), lang.NewVector(sym_n, sym_step, sym_coll)), kw_doc, "Returns a lazy sequence of vector partitions, but may include\n  partitions with fewer than n items at the end.\n  Returns a stateful transducer when no collection is provided.", kw_added, "1.12", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7142), kw_column, int(7), kw_end_DASH_line, int(7142), kw_end_DASH_column, int(20), kw_arglists, lang.NewList(lang.NewVector(sym_n), lang.NewVector(sym_n, sym_coll), lang.NewVector(sym_n, sym_step, sym_coll)), kw_doc, "Returns a lazy sequence of vector partitions, but may include\n  partitions with fewer than n items at the end.\n  Returns a stateful transducer when no collection is provided.", kw_added, "1.12", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_partitionv_DASH_all)
 		}, false)
 	}
 	// pcalls
@@ -20659,7 +20694,7 @@ func LoadNS() {
 		aotDirectFn340 = tmp1
 		var_clojure_DOT_core_pcalls = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_pcalls.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6913), kw_column, int(7), kw_end_DASH_line, int(6913), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_fns)), kw_doc, "Executes the no-arg fns in parallel, returning a lazy sequence of\n  their values", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6913), kw_column, int(7), kw_end_DASH_line, int(6913), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_fns)), kw_doc, "Executes the no-arg fns in parallel, returning a lazy sequence of\n  their values", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_pcalls)
 		}, false)
 	}
 	// peek
@@ -20675,7 +20710,7 @@ func LoadNS() {
 		aotDirectFn341 = tmp1
 		var_clojure_DOT_core_peek = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_peek.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1459), kw_column, int(7), kw_end_DASH_line, int(1459), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "For a list or queue, same as first, for a vector, same as, but much\n  more efficient than, last. If the collection is empty, returns nil.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1459), kw_column, int(7), kw_end_DASH_line, int(1459), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "For a list or queue, same as first, for a vector, same as, but much\n  more efficient than, last. If the collection is empty, returns nil.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_peek)
 		}, false)
 	}
 	// persistent!
@@ -20693,7 +20728,7 @@ func LoadNS() {
 		aotDirectFn342 = tmp1
 		var_clojure_DOT_core_persistent_BANG_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_persistent_BANG_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3330), kw_column, int(7), kw_end_DASH_line, int(3330), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Returns a new, persistent version of the transient collection, in\n  constant time. The transient collection cannot be used after this\n  call, any such use will throw an exception.", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3330), kw_column, int(7), kw_end_DASH_line, int(3330), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Returns a new, persistent version of the transient collection, in\n  constant time. The transient collection cannot be used after this\n  call, any such use will throw an exception.", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_persistent_BANG_)
 		}, false)
 	}
 	// pop
@@ -20709,7 +20744,7 @@ func LoadNS() {
 		aotDirectFn344 = tmp1
 		var_clojure_DOT_core_pop = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_pop.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1466), kw_column, int(7), kw_end_DASH_line, int(1466), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "For a list or queue, returns a new list/queue without the first\n  item, for a vector, returns a new vector without the last item. If\n  the collection is empty, throws an exception.  Note - not the same\n  as next/butlast.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1466), kw_column, int(7), kw_end_DASH_line, int(1466), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "For a list or queue, returns a new list/queue without the first\n  item, for a vector, returns a new vector without the last item. If\n  the collection is empty, throws an exception.  Note - not the same\n  as next/butlast.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_pop)
 		}, false)
 	}
 	// pop!
@@ -20743,7 +20778,7 @@ func LoadNS() {
 		aotDirectFn345 = tmp1
 		var_clojure_DOT_core_pop_BANG_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_pop_BANG_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3381), kw_column, int(7), kw_end_DASH_line, int(3381), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Removes the last item from a transient vector. If\n  the collection is empty, throws an exception. Returns coll", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3381), kw_column, int(7), kw_end_DASH_line, int(3381), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Removes the last item from a transient vector. If\n  the collection is empty, throws an exception. Returns coll", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_pop_BANG_)
 		}, false)
 	}
 	// pop-thread-bindings
@@ -20757,7 +20792,7 @@ func LoadNS() {
 		aotDirectFn346 = tmp1
 		var_clojure_DOT_core_pop_DASH_thread_DASH_bindings = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_pop_DASH_thread_DASH_bindings.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1925), kw_column, int(7), kw_end_DASH_line, int(1925), kw_end_DASH_column, int(25), kw_arglists, lang.NewList(lang.NewVector()), kw_doc, "Pop one set of bindings pushed with push-binding before. It is an error to\n  pop bindings without pushing before.", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1925), kw_column, int(7), kw_end_DASH_line, int(1925), kw_end_DASH_column, int(25), kw_arglists, lang.NewList(lang.NewVector()), kw_doc, "Pop one set of bindings pushed with push-binding before. It is an error to\n  pop bindings without pushing before.", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_pop_DASH_thread_DASH_bindings)
 		}, false)
 	}
 	// pos-int?
@@ -20787,7 +20822,7 @@ func LoadNS() {
 		aotDirectFn347 = tmp1
 		var_clojure_DOT_core_pos_DASH_int_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_pos_DASH_int_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1407), kw_column, int(7), kw_end_DASH_line, int(1407), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x is a positive fixed precision integer", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1407), kw_column, int(7), kw_end_DASH_line, int(1407), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x is a positive fixed precision integer", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_pos_DASH_int_QMARK_)
 		}, false)
 	}
 	// pos?
@@ -20828,7 +20863,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1254), kw_column, int(7), kw_end_DASH_line, int(1254), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_num)), kw_doc, "Returns true if num is greater than zero, else false", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1254), kw_column, int(7), kw_end_DASH_line, int(1254), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_num)), kw_doc, "Returns true if num is greater than zero, else false", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_pos_QMARK_)
 		}, false)
 	}
 	// prefer-method
@@ -20848,7 +20883,7 @@ func LoadNS() {
 		aotDirectFn351 = tmp1
 		var_clojure_DOT_core_prefer_DASH_method = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_prefer_DASH_method.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1797), kw_column, int(7), kw_end_DASH_line, int(1797), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_multifn, sym_dispatch_DASH_val_DASH_x, sym_dispatch_DASH_val_DASH_y)), kw_doc, "Causes the multimethod to prefer matches of dispatch-val-x over dispatch-val-y\n   when there is a conflict", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1797), kw_column, int(7), kw_end_DASH_line, int(1797), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_multifn, sym_dispatch_DASH_val_DASH_x, sym_dispatch_DASH_val_DASH_y)), kw_doc, "Causes the multimethod to prefer matches of dispatch-val-x over dispatch-val-y\n   when there is a conflict", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_prefer_DASH_method)
 		}, false)
 	}
 	// prefers
@@ -20874,7 +20909,7 @@ func LoadNS() {
 		aotDirectFn352 = tmp1
 		var_clojure_DOT_core_prefers = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_prefers.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1818), kw_column, int(7), kw_end_DASH_line, int(1818), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_multifn)), kw_doc, "Given a multimethod, returns a map of preferred value -> set of other values", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1818), kw_column, int(7), kw_end_DASH_line, int(1818), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_multifn)), kw_doc, "Given a multimethod, returns a map of preferred value -> set of other values", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_prefers)
 		}, false)
 	}
 	// prep-hashes
@@ -21043,7 +21078,7 @@ func LoadNS() {
 		aotDirectFn353 = tmp1
 		var_clojure_DOT_core_prep_DASH_hashes = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_prep_DASH_hashes.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6538), kw_column, int(8), kw_end_DASH_line, int(6538), kw_end_DASH_column, int(18), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_expr_DASH_sym, sym_default, sym_tests, sym_thens)), kw_doc, "Takes a sequence of test constants and a corresponding sequence of then\n  expressions. Returns a tuple of [shift mask case-map switch-type skip-check]\n  where case-map is a map of int case values to [test then] tuples, switch-type\n  is either :sparse or :compact, and skip-check is a set of case ints for which\n  post-switch equivalence checking must not be done (occurs with hash\n  collisions).", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6538), kw_column, int(8), kw_end_DASH_line, int(6538), kw_end_DASH_column, int(18), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_expr_DASH_sym, sym_default, sym_tests, sym_thens)), kw_doc, "Takes a sequence of test constants and a corresponding sequence of then\n  expressions. Returns a tuple of [shift mask case-map switch-type skip-check]\n  where case-map is a map of int case values to [test then] tuples, switch-type\n  is either :sparse or :compact, and skip-check is a set of case ints for which\n  post-switch equivalence checking must not be done (occurs with hash\n  collisions).", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_prep_DASH_hashes)
 		}, false)
 	}
 	// prependss
@@ -21069,7 +21104,7 @@ func LoadNS() {
 		aotDirectFn355 = tmp1
 		var_clojure_DOT_core_prependss = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_prependss.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5719), kw_column, int(8), kw_end_DASH_line, int(5719), kw_end_DASH_column, int(16), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_coll)), kw_doc, "Prepends a symbol or a seq to coll", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5719), kw_column, int(8), kw_end_DASH_line, int(5719), kw_end_DASH_column, int(16), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_coll)), kw_doc, "Prepends a symbol or a seq to coll", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_prependss)
 		}, false)
 	}
 	// preserving-reduced
@@ -21108,7 +21143,7 @@ func LoadNS() {
 		aotDirectFn356 = tmp1
 		var_clojure_DOT_core_preserving_DASH_reduced = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_preserving_DASH_reduced.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7495), kw_column, int(7), kw_end_DASH_line, int(7495), kw_end_DASH_column, int(34), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_rf)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7495), kw_column, int(7), kw_end_DASH_line, int(7495), kw_end_DASH_column, int(34), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_rf)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_preserving_DASH_reduced)
 		}, false)
 	}
 	// print-ctor
@@ -21138,7 +21173,7 @@ func LoadNS() {
 		aotDirectFn358 = tmp1
 		var_clojure_DOT_core_print_DASH_ctor = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_print_DASH_ctor.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "clojure/core_print.glj", kw_line, int(95), kw_column, int(7), kw_end_DASH_line, int(95), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_o, sym_print_DASH_args, sym_w)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core_print.glj", kw_line, int(95), kw_column, int(7), kw_end_DASH_line, int(95), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_o, sym_print_DASH_args, sym_w)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_print_DASH_ctor)
 		}, false)
 	}
 	// print-initialized
@@ -21146,7 +21181,7 @@ func LoadNS() {
 		tmp0 := sym_print_DASH_initialized
 		var_clojure_DOT_core_print_DASH_initialized = ns.InternWithValue(tmp0, true, true)
 		var_clojure_DOT_core_print_DASH_initialized.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "clojure/core_print.glj", kw_line, int(520), kw_column, int(6), kw_end_DASH_line, int(520), kw_end_DASH_column, int(39), kw_private, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core_print.glj", kw_line, int(520), kw_column, int(6), kw_end_DASH_line, int(520), kw_end_DASH_column, int(39), kw_private, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_print_DASH_initialized)
 		}, false)
 	}
 	// print-map
@@ -21166,7 +21201,7 @@ func LoadNS() {
 		aotDirectFn359 = tmp1
 		var_clojure_DOT_core_print_DASH_map = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_print_DASH_map.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core_print.glj", kw_line, int(252), kw_column, int(8), kw_end_DASH_line, int(252), kw_end_DASH_column, int(16), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_m, sym_print_DASH_one, sym_w)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core_print.glj", kw_line, int(252), kw_column, int(8), kw_end_DASH_line, int(252), kw_end_DASH_column, int(16), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_m, sym_print_DASH_one, sym_w)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_print_DASH_map)
 		}, false)
 	}
 	// print-meta
@@ -21281,7 +21316,7 @@ func LoadNS() {
 		aotDirectFn360 = tmp1
 		var_clojure_DOT_core_print_DASH_meta = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_print_DASH_meta.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core_print.glj", kw_line, int(70), kw_column, int(8), kw_end_DASH_line, int(70), kw_end_DASH_column, int(17), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_o, sym_w)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core_print.glj", kw_line, int(70), kw_column, int(8), kw_end_DASH_line, int(70), kw_end_DASH_column, int(17), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_o, sym_w)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_print_DASH_meta)
 		}, false)
 	}
 	// print-object
@@ -21300,7 +21335,7 @@ func LoadNS() {
 		aotDirectFn361 = tmp1
 		var_clojure_DOT_core_print_DASH_object = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_print_DASH_object.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core_print.glj", kw_line, int(115), kw_column, int(8), kw_end_DASH_line, int(115), kw_end_DASH_column, int(19), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_o, sym_w)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core_print.glj", kw_line, int(115), kw_column, int(8), kw_end_DASH_line, int(115), kw_end_DASH_column, int(19), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_o, sym_w)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_print_DASH_object)
 		}, false)
 	}
 	// print-prefix-map
@@ -21351,7 +21386,7 @@ func LoadNS() {
 		aotDirectFn362 = tmp1
 		var_clojure_DOT_core_print_DASH_prefix_DASH_map = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_print_DASH_prefix_DASH_map.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core_print.glj", kw_line, int(243), kw_column, int(8), kw_end_DASH_line, int(243), kw_end_DASH_column, int(23), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_prefix, sym_kvs, sym_print_DASH_one, sym_w)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core_print.glj", kw_line, int(243), kw_column, int(8), kw_end_DASH_line, int(243), kw_end_DASH_column, int(23), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_prefix, sym_kvs, sym_print_DASH_one, sym_w)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_print_DASH_prefix_DASH_map)
 		}, false)
 	}
 	// print-sequential
@@ -21661,7 +21696,7 @@ func LoadNS() {
 		aotDirectFn363 = tmp1
 		var_clojure_DOT_core_print_DASH_sequential = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_print_DASH_sequential.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core_print.glj", kw_line, int(46), kw_column, int(8), kw_end_DASH_line, int(46), kw_end_DASH_column, int(23), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_begin, sym_print_DASH_one, sym_sep, sym_end, sym_sequence, sym_w)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core_print.glj", kw_line, int(46), kw_column, int(8), kw_end_DASH_line, int(46), kw_end_DASH_column, int(23), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_begin, sym_print_DASH_one, sym_sep, sym_end, sym_sequence, sym_w)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_print_DASH_sequential)
 		}, false)
 	}
 	// print-simple
@@ -21682,7 +21717,7 @@ func LoadNS() {
 		aotDirectFn364 = tmp1
 		var_clojure_DOT_core_print_DASH_simple = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_print_DASH_simple.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "clojure/core_print.glj", kw_line, int(81), kw_column, int(7), kw_end_DASH_line, int(81), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_o, sym_w)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core_print.glj", kw_line, int(81), kw_column, int(7), kw_end_DASH_line, int(81), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_o, sym_w)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_print_DASH_simple)
 		}, false)
 	}
 	// printf
@@ -21710,7 +21745,7 @@ func LoadNS() {
 		aotDirectFn368 = tmp1
 		var_clojure_DOT_core_printf = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_printf.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5601), kw_column, int(7), kw_end_DASH_line, int(5601), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_fmt, sym__AMP_, sym_args)), kw_doc, "Prints formatted output, as per format", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5601), kw_column, int(7), kw_end_DASH_line, int(5601), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_fmt, sym__AMP_, sym_args)), kw_doc, "Prints formatted output, as per format", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_printf)
 		}, false)
 	}
 	// protocol?
@@ -21735,7 +21770,7 @@ func LoadNS() {
 		aotDirectFn374 = tmp1
 		var_clojure_DOT_core_protocol_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_protocol_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core_deftype.glj", kw_line, int(114), kw_column, int(8), kw_end_DASH_line, int(114), kw_end_DASH_column, int(16), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_maybe_DASH_p)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core_deftype.glj", kw_line, int(114), kw_column, int(8), kw_end_DASH_line, int(114), kw_end_DASH_column, int(16), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_maybe_DASH_p)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_protocol_QMARK_)
 		}, false)
 	}
 	// push-thread-bindings
@@ -21751,7 +21786,7 @@ func LoadNS() {
 		aotDirectFn375 = tmp1
 		var_clojure_DOT_core_push_DASH_thread_DASH_bindings = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_push_DASH_thread_DASH_bindings.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1907), kw_column, int(7), kw_end_DASH_line, int(1907), kw_end_DASH_column, int(26), kw_arglists, lang.NewList(lang.NewVector(sym_bindings)), kw_doc, "WARNING: This is a low-level function. Prefer high-level macros like\n  binding where ever possible.\n\n  Takes a map of Var/value pairs. Binds each Var to the associated value for\n  the current thread. Each call *MUST* be accompanied by a matching call to\n  pop-thread-bindings wrapped in a try-finally!\n\n      (push-thread-bindings bindings)\n      (try\n        ...\n        (finally\n          (pop-thread-bindings)))", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1907), kw_column, int(7), kw_end_DASH_line, int(1907), kw_end_DASH_column, int(26), kw_arglists, lang.NewList(lang.NewVector(sym_bindings)), kw_doc, "WARNING: This is a low-level function. Prefer high-level macros like\n  binding where ever possible.\n\n  Takes a map of Var/value pairs. Binds each Var to the associated value for\n  the current thread. Each call *MUST* be accompanied by a matching call to\n  pop-thread-bindings wrapped in a try-finally!\n\n      (push-thread-bindings bindings)\n      (try\n        ...\n        (finally\n          (pop-thread-bindings)))", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_push_DASH_thread_DASH_bindings)
 		}, false)
 	}
 	// pvalues
@@ -21790,7 +21825,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_pvalues = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_pvalues.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6920), kw_column, int(11), kw_end_DASH_line, int(6920), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_exprs)), kw_doc, "Returns a lazy sequence of the values of the exprs, which are\n  evaluated in parallel", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6920), kw_column, int(11), kw_end_DASH_line, int(6920), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_exprs)), kw_doc, "Returns a lazy sequence of the values of the exprs, which are\n  evaluated in parallel", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_pvalues, kw_macro, true)
 		}, true)
 	}
 	// qualified-ident?
@@ -21834,7 +21869,7 @@ func LoadNS() {
 		aotDirectFn376 = tmp1
 		var_clojure_DOT_core_qualified_DASH_ident_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_qualified_DASH_ident_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1626), kw_column, int(7), kw_end_DASH_line, int(1626), kw_end_DASH_column, int(22), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x is a symbol or keyword with a namespace", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1626), kw_column, int(7), kw_end_DASH_line, int(1626), kw_end_DASH_column, int(22), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x is a symbol or keyword with a namespace", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_qualified_DASH_ident_QMARK_)
 		}, false)
 	}
 	// qualified-keyword?
@@ -21878,7 +21913,7 @@ func LoadNS() {
 		aotDirectFn377 = tmp1
 		var_clojure_DOT_core_qualified_DASH_keyword_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_qualified_DASH_keyword_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1646), kw_column, int(7), kw_end_DASH_line, int(1646), kw_end_DASH_column, int(24), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x is a keyword with a namespace", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1646), kw_column, int(7), kw_end_DASH_line, int(1646), kw_end_DASH_column, int(24), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x is a keyword with a namespace", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_qualified_DASH_keyword_QMARK_)
 		}, false)
 	}
 	// qualified-symbol?
@@ -21922,7 +21957,7 @@ func LoadNS() {
 		aotDirectFn378 = tmp1
 		var_clojure_DOT_core_qualified_DASH_symbol_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_qualified_DASH_symbol_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1636), kw_column, int(7), kw_end_DASH_line, int(1636), kw_end_DASH_column, int(23), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x is a symbol with a namespace", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1636), kw_column, int(7), kw_end_DASH_line, int(1636), kw_end_DASH_column, int(23), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x is a symbol with a namespace", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_qualified_DASH_symbol_QMARK_)
 		}, false)
 	}
 	// quot
@@ -21981,7 +22016,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1268), kw_column, int(7), kw_end_DASH_line, int(1268), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_num, sym_div)), kw_doc, "quot[ient] of dividing numerator by denominator.", kw_added, "1.0", kw_static, true, kw_inline, tmp2, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1268), kw_column, int(7), kw_end_DASH_line, int(1268), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_num, sym_div)), kw_doc, "quot[ient] of dividing numerator by denominator.", kw_added, "1.0", kw_static, true, kw_inline, tmp2, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_quot)
 		}, false)
 	}
 	// rand
@@ -22011,7 +22046,7 @@ func LoadNS() {
 		aotDirectFn380 = tmp1
 		var_clojure_DOT_core_rand = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_rand.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4848), kw_column, int(7), kw_end_DASH_line, int(4848), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym_n)), kw_doc, "Returns a random floating point number between 0 (inclusive) and\n  n (default 1) (exclusive).", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4848), kw_column, int(7), kw_end_DASH_line, int(4848), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym_n)), kw_doc, "Returns a random floating point number between 0 (inclusive) and\n  n (default 1) (exclusive).", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_rand)
 		}, false)
 	}
 	// rand-int
@@ -22028,7 +22063,7 @@ func LoadNS() {
 		aotDirectFn381 = tmp1
 		var_clojure_DOT_core_rand_DASH_int = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_rand_DASH_int.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4856), kw_column, int(7), kw_end_DASH_line, int(4856), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_n)), kw_doc, "Returns a random integer between 0 (inclusive) and n (exclusive).", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4856), kw_column, int(7), kw_end_DASH_line, int(4856), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_n)), kw_doc, "Returns a random integer between 0 (inclusive) and n (exclusive).", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_rand_DASH_int)
 		}, false)
 	}
 	// rand-nth
@@ -22046,7 +22081,7 @@ func LoadNS() {
 		aotDirectFn382 = tmp1
 		var_clojure_DOT_core_rand_DASH_nth = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_rand_DASH_nth.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7070), kw_column, int(7), kw_end_DASH_line, int(7070), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Return a random element of the (sequential) collection. Will have\n  the same performance characteristics as nth for the given\n  collection.", kw_added, "1.2", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7070), kw_column, int(7), kw_end_DASH_line, int(7070), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Return a random element of the (sequential) collection. Will have\n  the same performance characteristics as nth for the given\n  collection.", kw_added, "1.2", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_rand_DASH_nth)
 		}, false)
 	}
 	// random-sample
@@ -22095,7 +22130,7 @@ func LoadNS() {
 		aotDirectFn383 = tmp1
 		var_clojure_DOT_core_random_DASH_sample = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_random_DASH_sample.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7556), kw_column, int(7), kw_end_DASH_line, int(7556), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_prob), lang.NewVector(sym_prob, sym_coll)), kw_doc, "Returns items from coll with random probability of prob (0.0 -\n  1.0).  Returns a transducer when no collection is provided.", kw_added, "1.7", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7556), kw_column, int(7), kw_end_DASH_line, int(7556), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_prob), lang.NewVector(sym_prob, sym_coll)), kw_doc, "Returns items from coll with random probability of prob (0.0 -\n  1.0).  Returns a transducer when no collection is provided.", kw_added, "1.7", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_random_DASH_sample)
 		}, false)
 	}
 	// random-uuid
@@ -22132,7 +22167,7 @@ func LoadNS() {
 		aotDirectFn384 = tmp1
 		var_clojure_DOT_core_random_DASH_uuid = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_random_DASH_uuid.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6703), kw_column, int(7), kw_end_DASH_line, int(6703), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector()), kw_doc, "Returns a pseudo-randomly generated java.util.UUID instance (i.e. type 4).\n\n  See: https://docs.oracle.com/javase/8/docs/api/java/util/UUID.html#randomUUID--", kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6703), kw_column, int(7), kw_end_DASH_line, int(6703), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector()), kw_doc, "Returns a pseudo-randomly generated java.util.UUID instance (i.e. type 4).\n\n  See: https://docs.oracle.com/javase/8/docs/api/java/util/UUID.html#randomUUID--", kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_random_DASH_uuid)
 		}, false)
 	}
 	// ratio?
@@ -22148,7 +22183,7 @@ func LoadNS() {
 		aotDirectFn386 = tmp1
 		var_clojure_DOT_core_ratio_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_ratio_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3571), kw_column, int(7), kw_end_DASH_line, int(3571), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_n)), kw_doc, "Returns true if n is a Ratio", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3571), kw_column, int(7), kw_end_DASH_line, int(3571), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_n)), kw_doc, "Returns true if n is a Ratio", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_ratio_QMARK_)
 		}, false)
 	}
 	// rational?
@@ -22192,7 +22227,7 @@ func LoadNS() {
 		aotDirectFn387 = tmp1
 		var_clojure_DOT_core_rational_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_rational_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3607), kw_column, int(7), kw_end_DASH_line, int(3607), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_n)), kw_doc, "Returns true if n is a rational number", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3607), kw_column, int(7), kw_end_DASH_line, int(3607), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_n)), kw_doc, "Returns true if n is a rational number", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_rational_QMARK_)
 		}, false)
 	}
 	// rationalize
@@ -22208,7 +22243,7 @@ func LoadNS() {
 		aotDirectFn388 = tmp1
 		var_clojure_DOT_core_rationalize = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_rationalize.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1289), kw_column, int(7), kw_end_DASH_line, int(1289), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_num)), kw_doc, "returns the rational value of num", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1289), kw_column, int(7), kw_end_DASH_line, int(1289), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_num)), kw_doc, "returns the rational value of num", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_rationalize)
 		}, false)
 	}
 	// re-find
@@ -22255,7 +22290,7 @@ func LoadNS() {
 		aotDirectFn389 = tmp1
 		var_clojure_DOT_core_re_DASH_find = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_re_DASH_find.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4835), kw_column, int(7), kw_end_DASH_line, int(4835), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_m), lang.NewVector(sym_re, sym_s)), kw_doc, "Returns the next regex match, if any, of string to pattern, using\n  java.util.regex.Matcher.find().  Uses re-groups to return the\n  groups.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4835), kw_column, int(7), kw_end_DASH_line, int(4835), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_m), lang.NewVector(sym_re, sym_s)), kw_doc, "Returns the next regex match, if any, of string to pattern, using\n  java.util.regex.Matcher.find().  Uses re-groups to return the\n  groups.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_re_DASH_find)
 		}, false)
 	}
 	// re-groups
@@ -22313,7 +22348,7 @@ func LoadNS() {
 		aotDirectFn390 = tmp1
 		var_clojure_DOT_core_re_DASH_groups = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_re_DASH_groups.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4795), kw_column, int(7), kw_end_DASH_line, int(4795), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_m)), kw_doc, "Returns the groups from the most recent match/find. If there are no\n  nested groups, returns a string of the entire match. If there are\n  nested groups, returns a vector of the groups, the first element\n  being the entire match.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4795), kw_column, int(7), kw_end_DASH_line, int(4795), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_m)), kw_doc, "Returns the groups from the most recent match/find. If there are no\n  nested groups, returns a string of the entire match. If there are\n  nested groups, returns a vector of the groups, the first element\n  being the entire match.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_re_DASH_groups)
 		}, false)
 	}
 	// re-matcher
@@ -22332,7 +22367,7 @@ func LoadNS() {
 		var_clojure_DOT_core_re_DASH_matcher = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_re_DASH_matcher.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp2 := reflect.TypeOf((*lang.RegexpMatcher)(nil))
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4786), kw_column, int(7), kw_end_DASH_line, int(4786), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_re, sym_s)), kw_doc, "Returns an instance of java.util.regex.Matcher, for use, e.g. in\n  re-find.", kw_tag, tmp2, kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4786), kw_column, int(7), kw_end_DASH_line, int(4786), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_re, sym_s)), kw_doc, "Returns an instance of java.util.regex.Matcher, for use, e.g. in\n  re-find.", kw_tag, tmp2, kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_re_DASH_matcher)
 		}, false)
 	}
 	// re-matches
@@ -22368,7 +22403,7 @@ func LoadNS() {
 		aotDirectFn392 = tmp1
 		var_clojure_DOT_core_re_DASH_matches = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_re_DASH_matches.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4823), kw_column, int(7), kw_end_DASH_line, int(4823), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_re, sym_s)), kw_doc, "Returns the match, if any, of string to pattern, using\n  java.util.regex.Matcher.matches().  Uses re-groups to return the\n  groups.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4823), kw_column, int(7), kw_end_DASH_line, int(4823), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_re, sym_s)), kw_doc, "Returns the match, if any, of string to pattern, using\n  java.util.regex.Matcher.matches().  Uses re-groups to return the\n  groups.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_re_DASH_matches)
 		}, false)
 	}
 	// re-pattern
@@ -22392,7 +22427,7 @@ func LoadNS() {
 		var_clojure_DOT_core_re_DASH_pattern = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_re_DASH_pattern.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp2 := reflect.TypeOf((*regexp14.Regexp)(nil))
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4776), kw_column, int(7), kw_end_DASH_line, int(4776), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_s)), kw_doc, "Returns an instance of java.util.regex.Pattern, for use, e.g. in\n  re-matcher.", kw_tag, tmp2, kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4776), kw_column, int(7), kw_end_DASH_line, int(4776), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_s)), kw_doc, "Returns an instance of java.util.regex.Pattern, for use, e.g. in\n  re-matcher.", kw_tag, tmp2, kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_re_DASH_pattern)
 		}, false)
 	}
 	// re-seq
@@ -22445,7 +22480,7 @@ func LoadNS() {
 		aotDirectFn394 = tmp1
 		var_clojure_DOT_core_re_DASH_seq = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_re_DASH_seq.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4811), kw_column, int(7), kw_end_DASH_line, int(4811), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_re, sym_s)), kw_doc, "Returns a lazy sequence of successive matches of pattern in string,\n  using java.util.regex.Matcher.find(), each such match processed with\n  re-groups.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4811), kw_column, int(7), kw_end_DASH_line, int(4811), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_re, sym_s)), kw_doc, "Returns a lazy sequence of successive matches of pattern in string,\n  using java.util.regex.Matcher.find(), each such match processed with\n  re-groups.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_re_DASH_seq)
 		}, false)
 	}
 	// read
@@ -22469,7 +22504,7 @@ func LoadNS() {
 		aotDirectFn395 = tmp1
 		var_clojure_DOT_core_read = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_read.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3757), kw_column, int(7), kw_end_DASH_line, int(3757), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_args)), kw_doc, "Reads the next object from stream, which must be an instance of\n  java.io.PushbackReader or some derivee.  stream defaults to the\n  current value of *in*.\n\n  Opts is a persistent map with valid keys:\n    :read-cond - :allow to process reader conditionals, or\n                 :preserve to keep all branches\n    :features - persistent set of feature keywords for reader conditionals\n    :eof - on eof, return value unless :eofthrow, then throw.\n           if not specified, will throw\n\n  Note that read can execute code (controlled by *read-eval*),\n  and as such should be used only with trusted sources.\n\n  For data structure interop use clojure.edn/read", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3757), kw_column, int(7), kw_end_DASH_line, int(3757), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_args)), kw_doc, "Reads the next object from stream, which must be an instance of\n  java.io.PushbackReader or some derivee.  stream defaults to the\n  current value of *in*.\n\n  Opts is a persistent map with valid keys:\n    :read-cond - :allow to process reader conditionals, or\n                 :preserve to keep all branches\n    :features - persistent set of feature keywords for reader conditionals\n    :eof - on eof, return value unless :eofthrow, then throw.\n           if not specified, will throw\n\n  Note that read can execute code (controlled by *read-eval*),\n  and as such should be used only with trusted sources.\n\n  For data structure interop use clojure.edn/read", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_read)
 		}, false)
 	}
 	// read-string
@@ -22502,7 +22537,7 @@ func LoadNS() {
 		aotDirectFn398 = tmp1
 		var_clojure_DOT_core_read_DASH_string = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_read_DASH_string.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3763), kw_column, int(7), kw_end_DASH_line, int(3763), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_s), lang.NewVector(sym_opts, sym_s)), kw_doc, "Reads one object from the string s. Optionally include reader\n  options, as specified in read.\n\n  Note that read-string can execute code (controlled by *read-eval*),\n  and as such should be used only with trusted sources.\n\n  For data structure interop use clojure.edn/read-string", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3763), kw_column, int(7), kw_end_DASH_line, int(3763), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_s), lang.NewVector(sym_opts, sym_s)), kw_doc, "Reads one object from the string s. Optionally include reader\n  options, as specified in read.\n\n  Note that read-string can execute code (controlled by *read-eval*),\n  and as such should be used only with trusted sources.\n\n  For data structure interop use clojure.edn/read-string", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_read_DASH_string)
 		}, false)
 	}
 	// read+string
@@ -22526,7 +22561,7 @@ func LoadNS() {
 		aotDirectFn396 = tmp1
 		var_clojure_DOT_core_read_PLUS_string = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_read_PLUS_string.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3759), kw_column, int(7), kw_end_DASH_line, int(3759), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_args)), kw_doc, "Like read, and taking the same args. stream must be a LineNumberingPushbackReader.\n  Returns a vector containing the object read and the (whitespace-trimmed) string read.", kw_added, "1.10", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3759), kw_column, int(7), kw_end_DASH_line, int(3759), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_args)), kw_doc, "Like read, and taking the same args. stream must be a LineNumberingPushbackReader.\n  Returns a vector containing the object read and the (whitespace-trimmed) string read.", kw_added, "1.10", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_read_PLUS_string)
 		}, false)
 	}
 	// reader-conditional
@@ -22544,7 +22579,7 @@ func LoadNS() {
 		aotDirectFn399 = tmp1
 		var_clojure_DOT_core_reader_DASH_conditional = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_reader_DASH_conditional.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7590), kw_column, int(7), kw_end_DASH_line, int(7590), kw_end_DASH_column, int(24), kw_arglists, lang.NewList(lang.NewVector(sym_form, sym_splicing_QMARK_)), kw_doc, "Construct a data representation of a reader conditional.\n  If true, splicing? indicates read-cond-splicing.", kw_added, "1.7", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7590), kw_column, int(7), kw_end_DASH_line, int(7590), kw_end_DASH_column, int(24), kw_arglists, lang.NewList(lang.NewVector(sym_form, sym_splicing_QMARK_)), kw_doc, "Construct a data representation of a reader conditional.\n  If true, splicing? indicates read-cond-splicing.", kw_added, "1.7", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_reader_DASH_conditional)
 		}, false)
 	}
 	// reader-conditional?
@@ -22559,7 +22594,7 @@ func LoadNS() {
 		aotDirectFn400 = tmp1
 		var_clojure_DOT_core_reader_DASH_conditional_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_reader_DASH_conditional_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7588), kw_column, int(7), kw_end_DASH_line, int(7588), kw_end_DASH_column, int(25), kw_arglists, lang.NewList(lang.NewVector(sym_value)), kw_doc, "Return true if the value is the data representation of a reader conditional", kw_added, "1.7", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7588), kw_column, int(7), kw_end_DASH_line, int(7588), kw_end_DASH_column, int(25), kw_arglists, lang.NewList(lang.NewVector(sym_value)), kw_doc, "Return true if the value is the data representation of a reader conditional", kw_added, "1.7", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_reader_DASH_conditional_QMARK_)
 		}, false)
 	}
 	// realized?
@@ -22575,7 +22610,7 @@ func LoadNS() {
 		aotDirectFn401 = tmp1
 		var_clojure_DOT_core_realized_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_realized_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7416), kw_column, int(7), kw_end_DASH_line, int(7416), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns true if a value has been produced for a promise, delay, future or lazy sequence.", kw_added, "1.3", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7416), kw_column, int(7), kw_end_DASH_line, int(7416), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns true if a value has been produced for a promise, delay, future or lazy sequence.", kw_added, "1.3", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_realized_QMARK_)
 		}, false)
 	}
 	// reduce1
@@ -22672,7 +22707,7 @@ func LoadNS() {
 		aotDirectFn404 = tmp1
 		var_clojure_DOT_core_reduce1 = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_reduce1.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(925), kw_column, int(7), kw_end_DASH_line, int(926), kw_end_DASH_column, int(9), kw_static, true, kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_f, sym_coll), lang.NewVector(sym_f, sym_val, sym_coll)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(925), kw_column, int(7), kw_end_DASH_line, int(926), kw_end_DASH_column, int(9), kw_static, true, kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_f, sym_coll), lang.NewVector(sym_f, sym_val, sym_coll)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_reduce1)
 		}, false)
 	}
 	// reduced
@@ -22688,7 +22723,7 @@ func LoadNS() {
 		aotDirectFn405 = tmp1
 		var_clojure_DOT_core_reduced = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_reduced.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2838), kw_column, int(7), kw_end_DASH_line, int(2838), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Wraps x in a way such that a reduce will terminate with the value x", kw_added, "1.5", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2838), kw_column, int(7), kw_end_DASH_line, int(2838), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Wraps x in a way such that a reduce will terminate with the value x", kw_added, "1.5", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_reduced)
 		}, false)
 	}
 	// reduced?
@@ -22721,7 +22756,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2844), kw_column, int(7), kw_end_DASH_line, int(2844), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns true if x is the result of a call to reduced", kw_inline, tmp2, kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_added, "1.5", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2844), kw_column, int(7), kw_end_DASH_line, int(2844), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns true if x is the result of a call to reduced", kw_inline, tmp2, kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_added, "1.5", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_reduced_QMARK_)
 		}, false)
 	}
 	// reductions
@@ -22828,7 +22863,7 @@ func LoadNS() {
 		aotDirectFn407 = tmp1
 		var_clojure_DOT_core_reductions = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_reductions.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7053), kw_column, int(7), kw_end_DASH_line, int(7053), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_f, sym_coll), lang.NewVector(sym_f, sym_init, sym_coll)), kw_doc, "Returns a lazy seq of the intermediate values of the reduction (as\n  per reduce) of coll by f, starting with init.", kw_added, "1.2", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7053), kw_column, int(7), kw_end_DASH_line, int(7053), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_f, sym_coll), lang.NewVector(sym_f, sym_init, sym_coll)), kw_doc, "Returns a lazy seq of the intermediate values of the reduction (as\n  per reduce) of coll by f, starting with init.", kw_added, "1.2", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_reductions)
 		}, false)
 	}
 	// ref
@@ -22899,7 +22934,7 @@ func LoadNS() {
 		aotDirectFn408 = tmp1
 		var_clojure_DOT_core_ref = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_ref.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2256), kw_column, int(7), kw_end_DASH_line, int(2256), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_x), lang.NewVector(sym_x, sym__AMP_, sym_options)), kw_doc, "Creates and returns a Ref with an initial value of x and zero or\n  more options (in any order):\n\n  :meta metadata-map\n\n  :validator validate-fn\n\n  :min-history (default 0)\n  :max-history (default 10)\n\n  If metadata-map is supplied, it will become the metadata on the\n  ref. validate-fn must be nil or a side-effect-free fn of one\n  argument, which will be passed the intended new state on any state\n  change. If the new state is unacceptable, the validate-fn should\n  return false or throw an exception. validate-fn will be called on\n  transaction commit, when all refs have their final values.\n\n  Normally refs accumulate history dynamically as needed to deal with\n  read demands. If you know in advance you will need history you can\n  set :min-history to ensure it will be available when first needed (instead\n  of after a read fault). History is limited, and the limit can be set\n  with :max-history.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2256), kw_column, int(7), kw_end_DASH_line, int(2256), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_x), lang.NewVector(sym_x, sym__AMP_, sym_options)), kw_doc, "Creates and returns a Ref with an initial value of x and zero or\n  more options (in any order):\n\n  :meta metadata-map\n\n  :validator validate-fn\n\n  :min-history (default 0)\n  :max-history (default 10)\n\n  If metadata-map is supplied, it will become the metadata on the\n  ref. validate-fn must be nil or a side-effect-free fn of one\n  argument, which will be passed the intended new state on any state\n  change. If the new state is unacceptable, the validate-fn should\n  return false or throw an exception. validate-fn will be called on\n  transaction commit, when all refs have their final values.\n\n  Normally refs accumulate history dynamically as needed to deal with\n  read demands. If you know in advance you will need history you can\n  set :min-history to ensure it will be available when first needed (instead\n  of after a read fault). History is limited, and the limit can be set\n  with :max-history.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_ref)
 		}, false)
 	}
 	// ref-history-count
@@ -22925,7 +22960,7 @@ func LoadNS() {
 		aotDirectFn409 = tmp1
 		var_clojure_DOT_core_ref_DASH_history_DASH_count = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_ref_DASH_history_DASH_count.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2451), kw_column, int(7), kw_end_DASH_line, int(2451), kw_end_DASH_column, int(23), kw_arglists, lang.NewList(lang.NewVector(sym_ref)), kw_doc, "Returns the history count of a ref", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2451), kw_column, int(7), kw_end_DASH_line, int(2451), kw_end_DASH_column, int(23), kw_arglists, lang.NewList(lang.NewVector(sym_ref)), kw_doc, "Returns the history count of a ref", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_ref_DASH_history_DASH_count)
 		}, false)
 	}
 	// ref-max-history
@@ -22972,7 +23007,7 @@ func LoadNS() {
 		aotDirectFn410 = tmp1
 		var_clojure_DOT_core_ref_DASH_max_DASH_history = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_ref_DASH_max_DASH_history.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2467), kw_column, int(7), kw_end_DASH_line, int(2467), kw_end_DASH_column, int(21), kw_arglists, lang.NewList(lang.NewVector(sym_ref), lang.NewVector(sym_ref, sym_n)), kw_doc, "Gets the max-history of a ref, or sets it and returns the ref", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2467), kw_column, int(7), kw_end_DASH_line, int(2467), kw_end_DASH_column, int(21), kw_arglists, lang.NewList(lang.NewVector(sym_ref), lang.NewVector(sym_ref, sym_n)), kw_doc, "Gets the max-history of a ref, or sets it and returns the ref", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_ref_DASH_max_DASH_history)
 		}, false)
 	}
 	// ref-min-history
@@ -23019,7 +23054,7 @@ func LoadNS() {
 		aotDirectFn411 = tmp1
 		var_clojure_DOT_core_ref_DASH_min_DASH_history = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_ref_DASH_min_DASH_history.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2458), kw_column, int(7), kw_end_DASH_line, int(2458), kw_end_DASH_column, int(21), kw_arglists, lang.NewList(lang.NewVector(sym_ref), lang.NewVector(sym_ref, sym_n)), kw_doc, "Gets the min-history of a ref, or sets it and returns the ref", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2458), kw_column, int(7), kw_end_DASH_line, int(2458), kw_end_DASH_column, int(21), kw_arglists, lang.NewList(lang.NewVector(sym_ref), lang.NewVector(sym_ref, sym_n)), kw_doc, "Gets the min-history of a ref, or sets it and returns the ref", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_ref_DASH_min_DASH_history)
 		}, false)
 	}
 	// ref-set
@@ -23037,7 +23072,7 @@ func LoadNS() {
 		aotDirectFn412 = tmp1
 		var_clojure_DOT_core_ref_DASH_set = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_ref_DASH_set.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2443), kw_column, int(7), kw_end_DASH_line, int(2443), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_ref, sym_val)), kw_doc, "Must be called in a transaction. Sets the value of ref.\n  Returns val.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2443), kw_column, int(7), kw_end_DASH_line, int(2443), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_ref, sym_val)), kw_doc, "Must be called in a transaction. Sets the value of ref.\n  Returns val.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_ref_DASH_set)
 		}, false)
 	}
 	// refer
@@ -23391,7 +23426,7 @@ func LoadNS() {
 		aotDirectFn413 = tmp1
 		var_clojure_DOT_core_refer = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_refer.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4150), kw_column, int(7), kw_end_DASH_line, int(4150), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_ns_DASH_sym, sym__AMP_, sym_filters)), kw_doc, "refers to all public vars of ns, subject to filters.\n  filters can include at most one each of:\n\n  :exclude list-of-symbols\n  :only list-of-symbols\n  :rename map-of-fromsymbol-tosymbol\n\n  For each public interned var in the namespace named by the symbol,\n  adds a mapping from the name of the var to the var to the current\n  namespace.  Throws an exception if name is already mapped to\n  something else in the current namespace. Filters can be used to\n  select a subset, via inclusion or exclusion, or to provide a mapping\n  to a symbol different from the var's name, in order to prevent\n  clashes. Use :use in the ns macro in preference to calling this directly.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4150), kw_column, int(7), kw_end_DASH_line, int(4150), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_ns_DASH_sym, sym__AMP_, sym_filters)), kw_doc, "refers to all public vars of ns, subject to filters.\n  filters can include at most one each of:\n\n  :exclude list-of-symbols\n  :only list-of-symbols\n  :rename map-of-fromsymbol-tosymbol\n\n  For each public interned var in the namespace named by the symbol,\n  adds a mapping from the name of the var to the var to the current\n  namespace.  Throws an exception if name is already mapped to\n  something else in the current namespace. Filters can be used to\n  select a subset, via inclusion or exclusion, or to provide a mapping\n  to a symbol different from the var's name, in order to prevent\n  clashes. Use :use in the ns macro in preference to calling this directly.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_refer)
 		}, false)
 	}
 	// refer-clojure
@@ -23429,7 +23464,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_refer_DASH_clojure = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_refer_DASH_clojure.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5676), kw_column, int(11), kw_end_DASH_line, int(5676), kw_end_DASH_column, int(23), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_filters)), kw_doc, "Same as (refer 'clojure.core <filters>)", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5676), kw_column, int(11), kw_end_DASH_line, int(5676), kw_end_DASH_column, int(23), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_filters)), kw_doc, "Same as (refer 'clojure.core <filters>)", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_refer_DASH_clojure, kw_macro, true)
 		}, true)
 	}
 	// release-pending-sends
@@ -23437,7 +23472,7 @@ func LoadNS() {
 		tmp0 := sym_release_DASH_pending_DASH_sends
 		var tmp1 lang.FnFunc0
 		tmp1 = lang.FnFunc0(func() any {
-			tmp2, ok := pkgmap5.LookupHostMember("clojure.lang.Agent", "releasePendingSends")
+			tmp2, ok := aotHostMember22.Lookup()
 			if !ok {
 				panic(lang.NewIllegalArgumentError("unable to resolve host form: clojure.lang.Agent.releasePendingSends"))
 			}
@@ -23447,7 +23482,7 @@ func LoadNS() {
 		aotDirectFn414 = tmp1
 		var_clojure_DOT_core_release_DASH_pending_DASH_sends = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_release_DASH_pending_DASH_sends.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2127), kw_column, int(7), kw_end_DASH_line, int(2127), kw_end_DASH_column, int(27), kw_arglists, lang.NewList(lang.NewVector()), kw_doc, "Normally, actions sent directly or indirectly during another action\n  are held until the action completes (changes the agent's\n  state). This function can be used to dispatch any pending sent\n  actions immediately. This has no impact on actions sent during a\n  transaction, which are still held until commit. If no action is\n  occurring, does nothing. Returns the number of actions dispatched.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2127), kw_column, int(7), kw_end_DASH_line, int(2127), kw_end_DASH_column, int(27), kw_arglists, lang.NewList(lang.NewVector()), kw_doc, "Normally, actions sent directly or indirectly during another action\n  are held until the action completes (changes the agent's\n  state). This function can be used to dispatch any pending sent\n  actions immediately. This has no impact on actions sent during a\n  transaction, which are still held until commit. If no action is\n  occurring, does nothing. Returns the number of actions dispatched.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_release_DASH_pending_DASH_sends)
 		}, false)
 	}
 	// rem
@@ -23555,7 +23590,7 @@ func LoadNS() {
 		aotDirectFn415 = tmp1
 		var_clojure_DOT_core_rem = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_rem.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1276), kw_column, int(7), kw_end_DASH_line, int(1276), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_num, sym_div)), kw_doc, "remainder of dividing numerator by denominator.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1276), kw_column, int(7), kw_end_DASH_line, int(1276), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_num, sym_div)), kw_doc, "remainder of dividing numerator by denominator.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_rem)
 		}, false)
 	}
 	// remove
@@ -23590,7 +23625,7 @@ func LoadNS() {
 		aotDirectFn416 = tmp1
 		var_clojure_DOT_core_remove = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_remove.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2828), kw_column, int(7), kw_end_DASH_line, int(2828), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_pred), lang.NewVector(sym_pred, sym_coll)), kw_doc, "Returns a lazy sequence of the items in coll for which\n  (pred item) returns logical false. pred must be free of side-effects.\n  Returns a transducer when no collection is provided.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2828), kw_column, int(7), kw_end_DASH_line, int(2828), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_pred), lang.NewVector(sym_pred, sym_coll)), kw_doc, "Returns a lazy sequence of the items in coll for which\n  (pred item) returns logical false. pred must be free of side-effects.\n  Returns a transducer when no collection is provided.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_remove)
 		}, false)
 	}
 	// remove-all-methods
@@ -23616,7 +23651,7 @@ func LoadNS() {
 		aotDirectFn417 = tmp1
 		var_clojure_DOT_core_remove_DASH_all_DASH_methods = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_remove_DASH_all_DASH_methods.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1783), kw_column, int(7), kw_end_DASH_line, int(1783), kw_end_DASH_column, int(24), kw_arglists, lang.NewList(lang.NewVector(sym_multifn)), kw_doc, "Removes all of the methods of multimethod.", kw_added, "1.2", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1783), kw_column, int(7), kw_end_DASH_line, int(1783), kw_end_DASH_column, int(24), kw_arglists, lang.NewList(lang.NewVector(sym_multifn)), kw_doc, "Removes all of the methods of multimethod.", kw_added, "1.2", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_remove_DASH_all_DASH_methods)
 		}, false)
 	}
 	// remove-method
@@ -23638,7 +23673,7 @@ func LoadNS() {
 		aotDirectFn418 = tmp1
 		var_clojure_DOT_core_remove_DASH_method = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_remove_DASH_method.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1790), kw_column, int(7), kw_end_DASH_line, int(1790), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_multifn, sym_dispatch_DASH_val)), kw_doc, "Removes the method of multimethod associated with dispatch-value.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1790), kw_column, int(7), kw_end_DASH_line, int(1790), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_multifn, sym_dispatch_DASH_val)), kw_doc, "Removes the method of multimethod associated with dispatch-value.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_remove_DASH_method)
 		}, false)
 	}
 	// remove-ns
@@ -23654,7 +23689,7 @@ func LoadNS() {
 		aotDirectFn419 = tmp1
 		var_clojure_DOT_core_remove_DASH_ns = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_remove_DASH_ns.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4073), kw_column, int(7), kw_end_DASH_line, int(4073), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_sym)), kw_doc, "Removes the namespace named by the symbol. Use with caution.\n  Cannot be used to remove the clojure namespace.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4073), kw_column, int(7), kw_end_DASH_line, int(4073), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_sym)), kw_doc, "Removes the namespace named by the symbol. Use with caution.\n  Cannot be used to remove the clojure namespace.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_remove_DASH_ns)
 		}, false)
 	}
 	// remove-watch
@@ -23676,7 +23711,7 @@ func LoadNS() {
 		aotDirectFn421 = tmp1
 		var_clojure_DOT_core_remove_DASH_watch = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_remove_DASH_watch.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2156), kw_column, int(7), kw_end_DASH_line, int(2156), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_reference, sym_key)), kw_doc, "Removes a watch (set by add-watch) from a reference", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2156), kw_column, int(7), kw_end_DASH_line, int(2156), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_reference, sym_key)), kw_doc, "Removes a watch (set by add-watch) from a reference", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_remove_DASH_watch)
 		}, false)
 	}
 	// repeat
@@ -23709,7 +23744,7 @@ func LoadNS() {
 		aotDirectFn422 = tmp1
 		var_clojure_DOT_core_repeat = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_repeat.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3007), kw_column, int(7), kw_end_DASH_line, int(3007), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_x), lang.NewVector(sym_n, sym_x)), kw_doc, "Returns a lazy (infinite!, or length n if supplied) sequence of xs.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3007), kw_column, int(7), kw_end_DASH_line, int(3007), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_x), lang.NewVector(sym_n, sym_x)), kw_doc, "Returns a lazy (infinite!, or length n if supplied) sequence of xs.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_repeat)
 		}, false)
 	}
 	// repeatedly
@@ -23750,7 +23785,7 @@ func LoadNS() {
 		aotDirectFn423 = tmp1
 		var_clojure_DOT_core_repeatedly = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_repeatedly.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5082), kw_column, int(7), kw_end_DASH_line, int(5082), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_f), lang.NewVector(sym_n, sym_f)), kw_doc, "Takes a function of no args, presumably with side effects, and\n  returns an infinite (or length n if supplied) lazy sequence of calls\n  to it", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5082), kw_column, int(7), kw_end_DASH_line, int(5082), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_f), lang.NewVector(sym_n, sym_f)), kw_doc, "Takes a function of no args, presumably with side effects, and\n  returns an infinite (or length n if supplied) lazy sequence of calls\n  to it", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_repeatedly)
 		}, false)
 	}
 	// replace
@@ -23882,7 +23917,7 @@ func LoadNS() {
 		aotDirectFn424 = tmp1
 		var_clojure_DOT_core_replace = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_replace.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4997), kw_column, int(7), kw_end_DASH_line, int(4997), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_smap), lang.NewVector(sym_smap, sym_coll)), kw_doc, "Given a map of replacement pairs and a vector/collection, returns a\n  vector/seq with any elements = a key in smap replaced with the\n  corresponding val in smap.  Returns a transducer when no collection\n  is provided.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4997), kw_column, int(7), kw_end_DASH_line, int(4997), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_smap), lang.NewVector(sym_smap, sym_coll)), kw_doc, "Given a map of replacement pairs and a vector/collection, returns a\n  vector/seq with any elements = a key in smap replaced with the\n  corresponding val in smap.  Returns a transducer when no collection\n  is provided.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_replace)
 		}, false)
 	}
 	// replicate
@@ -23901,7 +23936,7 @@ func LoadNS() {
 		aotDirectFn425 = tmp1
 		var_clojure_DOT_core_replicate = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_replicate.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3014), kw_column, int(7), kw_end_DASH_line, int(3014), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_n, sym_x)), kw_doc, "DEPRECATED: Use 'repeat' instead.\n   Returns a lazy seq of n xs.", kw_added, "1.0", kw_deprecated, "1.3", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3014), kw_column, int(7), kw_end_DASH_line, int(3014), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_n, sym_x)), kw_doc, "DEPRECATED: Use 'repeat' instead.\n   Returns a lazy seq of n xs.", kw_added, "1.0", kw_deprecated, "1.3", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_replicate)
 		}, false)
 	}
 	// requiring-resolve
@@ -23944,7 +23979,7 @@ func LoadNS() {
 		aotDirectFn427 = tmp1
 		var_clojure_DOT_core_requiring_DASH_resolve = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_requiring_DASH_resolve.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5923), kw_column, int(7), kw_end_DASH_line, int(5923), kw_end_DASH_column, int(23), kw_arglists, lang.NewList(lang.NewVector(sym_sym)), kw_doc, "Resolves namespace-qualified sym per 'resolve'. If initial resolve\nfails, attempts to require sym's namespace and retries.", kw_added, "1.10", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5923), kw_column, int(7), kw_end_DASH_line, int(5923), kw_end_DASH_column, int(23), kw_arglists, lang.NewList(lang.NewVector(sym_sym)), kw_doc, "Resolves namespace-qualified sym per 'resolve'. If initial resolve\nfails, attempts to require sym's namespace and retries.", kw_added, "1.10", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_requiring_DASH_resolve)
 		}, false)
 	}
 	// reset!
@@ -23962,7 +23997,7 @@ func LoadNS() {
 		aotDirectFn428 = tmp1
 		var_clojure_DOT_core_reset_BANG_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_reset_BANG_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2364), kw_column, int(7), kw_end_DASH_line, int(2364), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_atom, sym_newval)), kw_doc, "Sets the value of atom to newval without regard for the\n  current value. Returns newval.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2364), kw_column, int(7), kw_end_DASH_line, int(2364), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_atom, sym_newval)), kw_doc, "Sets the value of atom to newval without regard for the\n  current value. Returns newval.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_reset_BANG_)
 		}, false)
 	}
 	// reset-meta!
@@ -23984,7 +24019,7 @@ func LoadNS() {
 		aotDirectFn429 = tmp1
 		var_clojure_DOT_core_reset_DASH_meta_BANG_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_reset_DASH_meta_BANG_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2404), kw_column, int(7), kw_end_DASH_line, int(2404), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_iref, sym_metadata_DASH_map)), kw_doc, "Atomically resets the metadata for a namespace/var/ref/agent/atom", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2404), kw_column, int(7), kw_end_DASH_line, int(2404), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_iref, sym_metadata_DASH_map)), kw_doc, "Atomically resets the metadata for a namespace/var/ref/agent/atom", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_reset_DASH_meta_BANG_)
 		}, false)
 	}
 	// reset-vals!
@@ -24006,7 +24041,7 @@ func LoadNS() {
 		aotDirectFn430 = tmp1
 		var_clojure_DOT_core_reset_DASH_vals_BANG_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_reset_DASH_vals_BANG_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2371), kw_column, int(7), kw_end_DASH_line, int(2371), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_atom, sym_newval)), kw_doc, "Sets the value of atom to newval. Returns [old new], the value of the\n   atom before and after the reset.", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2371), kw_column, int(7), kw_end_DASH_line, int(2371), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_atom, sym_newval)), kw_doc, "Sets the value of atom to newval. Returns [old new], the value of the\n   atom before and after the reset.", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_reset_DASH_vals_BANG_)
 		}, false)
 	}
 	// resolve
@@ -24041,7 +24076,7 @@ func LoadNS() {
 		aotDirectFn431 = tmp1
 		var_clojure_DOT_core_resolve = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_resolve.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4305), kw_column, int(7), kw_end_DASH_line, int(4305), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_sym), lang.NewVector(sym_env, sym_sym)), kw_doc, "same as (ns-resolve *ns* symbol) or (ns-resolve *ns* &env symbol)", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4305), kw_column, int(7), kw_end_DASH_line, int(4305), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_sym), lang.NewVector(sym_env, sym_sym)), kw_doc, "same as (ns-resolve *ns* symbol) or (ns-resolve *ns* &env symbol)", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_resolve)
 		}, false)
 	}
 	// rest
@@ -24063,7 +24098,7 @@ func LoadNS() {
 		var_clojure_DOT_core_rest = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_rest.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp2 := reflect.TypeOf((*lang.ISeq)(nil)).Elem()
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(66), kw_column, int(2), kw_end_DASH_line, int(72), kw_end_DASH_column, int(5), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_tag, tmp2, kw_doc, "Returns a possibly empty seq of the items after the first. Calls seq on its\n  argument.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(66), kw_column, int(2), kw_end_DASH_line, int(72), kw_end_DASH_column, int(5), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_tag, tmp2, kw_doc, "Returns a possibly empty seq of the items after the first. Calls seq on its\n  argument.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_rest)
 		}, false)
 	}
 	// restart-agent
@@ -24111,7 +24146,7 @@ func LoadNS() {
 		aotDirectFn433 = tmp1
 		var_clojure_DOT_core_restart_DASH_agent = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_restart_DASH_agent.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2171), kw_column, int(7), kw_end_DASH_line, int(2171), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_a, sym_new_DASH_state, sym__AMP_, sym_options)), kw_doc, "When an agent is failed, changes the agent state to new-state and\n  then un-fails the agent so that sends are allowed again.  If\n  a :clear-actions true option is given, any actions queued on the\n  agent that were being held while it was failed will be discarded,\n  otherwise those held actions will proceed.  The new-state must pass\n  the validator if any, or restart will throw an exception and the\n  agent will remain failed with its old state and error.  Watchers, if\n  any, will NOT be notified of the new state.  Throws an exception if\n  the agent is not failed.", kw_added, "1.2", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2171), kw_column, int(7), kw_end_DASH_line, int(2171), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_a, sym_new_DASH_state, sym__AMP_, sym_options)), kw_doc, "When an agent is failed, changes the agent state to new-state and\n  then un-fails the agent so that sends are allowed again.  If\n  a :clear-actions true option is given, any actions queued on the\n  agent that were being held while it was failed will be discarded,\n  otherwise those held actions will proceed.  The new-state must pass\n  the validator if any, or restart will throw an exception and the\n  agent will remain failed with its old state and error.  Watchers, if\n  any, will NOT be notified of the new state.  Throws an exception if\n  the agent is not failed.", kw_added, "1.2", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_restart_DASH_agent)
 		}, false)
 	}
 	// reverse
@@ -24128,7 +24163,7 @@ func LoadNS() {
 		aotDirectFn435 = tmp1
 		var_clojure_DOT_core_reverse = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_reverse.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(942), kw_column, int(7), kw_end_DASH_line, int(942), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Returns a seq of the items in coll in reverse order. Not lazy.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(942), kw_column, int(7), kw_end_DASH_line, int(942), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Returns a seq of the items in coll in reverse order. Not lazy.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_reverse)
 		}, false)
 	}
 	// reversible?
@@ -24144,7 +24179,7 @@ func LoadNS() {
 		aotDirectFn436 = tmp1
 		var_clojure_DOT_core_reversible_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_reversible_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6112), kw_column, int(7), kw_end_DASH_line, int(6112), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Returns true if coll implements Reversible", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6112), kw_column, int(7), kw_end_DASH_line, int(6112), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Returns true if coll implements Reversible", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_reversible_QMARK_)
 		}, false)
 	}
 	// root-directory
@@ -24169,7 +24204,7 @@ func LoadNS() {
 		aotDirectFn437 = tmp1
 		var_clojure_DOT_core_root_DASH_directory = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_root_DASH_directory.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5733), kw_column, int(8), kw_end_DASH_line, int(5733), kw_end_DASH_column, int(21), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_lib)), kw_doc, "Returns the root resource path for a lib", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5733), kw_column, int(8), kw_end_DASH_line, int(5733), kw_end_DASH_column, int(21), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_lib)), kw_doc, "Returns the root resource path for a lib", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_root_DASH_directory)
 		}, false)
 	}
 	// root-resource
@@ -24189,7 +24224,7 @@ func LoadNS() {
 		var_clojure_DOT_core_root_DASH_resource = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_root_DASH_resource.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp2 := reflect.TypeOf("")
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5726), kw_column, int(8), kw_end_DASH_line, int(5726), kw_end_DASH_column, int(20), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_lib)), kw_doc, "Returns the root directory path for a lib", kw_tag, tmp2, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5726), kw_column, int(8), kw_end_DASH_line, int(5726), kw_end_DASH_column, int(20), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_lib)), kw_doc, "Returns the root directory path for a lib", kw_tag, tmp2, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_root_DASH_resource)
 		}, false)
 	}
 	// rseq
@@ -24209,7 +24244,7 @@ func LoadNS() {
 		aotDirectFn439 = tmp1
 		var_clojure_DOT_core_rseq = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_rseq.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1581), kw_column, int(7), kw_end_DASH_line, int(1581), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_rev)), kw_doc, "Returns, in constant time, a seq of the items in rev (which\n  can be a vector or sorted-map), in reverse order. If rev is empty returns nil", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1581), kw_column, int(7), kw_end_DASH_line, int(1581), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_rev)), kw_doc, "Returns, in constant time, a seq of the items in rev (which\n  can be a vector or sorted-map), in reverse order. If rev is empty returns nil", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_rseq)
 		}, false)
 	}
 	// run!
@@ -24237,7 +24272,7 @@ func LoadNS() {
 		aotDirectFn441 = tmp1
 		var_clojure_DOT_core_run_BANG_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_run_BANG_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7565), kw_column, int(7), kw_end_DASH_line, int(7565), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_proc, sym_coll)), kw_doc, "Runs the supplied procedure (via reduce), for purposes of side\n  effects, on successive items in the collection. Returns nil", kw_added, "1.7", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7565), kw_column, int(7), kw_end_DASH_line, int(7565), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_proc, sym_coll)), kw_doc, "Runs the supplied procedure (via reduce), for purposes of side\n  effects, on successive items in the collection. Returns nil", kw_added, "1.7", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_run_BANG_)
 		}, false)
 	}
 	// second
@@ -24259,7 +24294,7 @@ func LoadNS() {
 		aotDirectFn442 = tmp1
 		var_clojure_DOT_core_second = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_second.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(93), kw_column, int(2), kw_end_DASH_line, int(97), kw_end_DASH_column, int(7), kw_doc, "Same as (first (next x))", kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(93), kw_column, int(2), kw_end_DASH_line, int(97), kw_end_DASH_column, int(7), kw_doc, "Same as (first (next x))", kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_second)
 		}, false)
 	}
 	// select-keys
@@ -24319,7 +24354,7 @@ func LoadNS() {
 		aotDirectFn443 = tmp1
 		var_clojure_DOT_core_select_DASH_keys = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_select_DASH_keys.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1540), kw_column, int(7), kw_end_DASH_line, int(1540), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_map, sym_keyseq)), kw_doc, "Returns a map containing only those entries in map whose key is in keys", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1540), kw_column, int(7), kw_end_DASH_line, int(1540), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_map, sym_keyseq)), kw_doc, "Returns a map containing only those entries in map whose key is in keys", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_select_DASH_keys)
 		}, false)
 	}
 	// send-via
@@ -24370,7 +24405,7 @@ func LoadNS() {
 		aotDirectFn446 = tmp1
 		var_clojure_DOT_core_send_DASH_via = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_send_DASH_via.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2095), kw_column, int(7), kw_end_DASH_line, int(2095), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_executor, sym_a, sym_f, sym__AMP_, sym_args)), kw_doc, "Dispatch an action to an agent. Returns the agent immediately.\n  Subsequently, in a thread supplied by executor, the state of the agent\n  will be set to the value of:\n\n  (apply action-fn state-of-agent args)", kw_added, "1.5", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2095), kw_column, int(7), kw_end_DASH_line, int(2095), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_executor, sym_a, sym_f, sym__AMP_, sym_args)), kw_doc, "Dispatch an action to an agent. Returns the agent immediately.\n  Subsequently, in a thread supplied by executor, the state of the agent\n  will be set to the value of:\n\n  (apply action-fn state-of-agent args)", kw_added, "1.5", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_send_DASH_via)
 		}, false)
 	}
 	// seq
@@ -24392,7 +24427,7 @@ func LoadNS() {
 		var_clojure_DOT_core_seq = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_seq.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp2 := reflect.TypeOf((*lang.ISeq)(nil)).Elem()
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(128), kw_column, int(2), kw_end_DASH_line, int(138), kw_end_DASH_column, int(4), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Returns a seq on the collection. If the collection is\n    empty, returns nil.  (seq nil) returns nil. seq also works on\n    Strings, native Java arrays (of reference types) and any objects\n    that implement Iterable. Note that seqs cache values, thus seq\n    should not be used on any Iterable whose iterator repeatedly\n    returns the same mutable object.", kw_tag, tmp2, kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(128), kw_column, int(2), kw_end_DASH_line, int(138), kw_end_DASH_column, int(4), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Returns a seq on the collection. If the collection is\n    empty, returns nil.  (seq nil) returns nil. seq also works on\n    Strings, native Java arrays (of reference types) and any objects\n    that implement Iterable. Note that seqs cache values, thus seq\n    should not be used on any Iterable whose iterator repeatedly\n    returns the same mutable object.", kw_tag, tmp2, kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_seq)
 		}, false)
 	}
 	// seq-to-map-for-destructuring
@@ -24425,7 +24460,7 @@ func LoadNS() {
 		aotDirectFn448 = tmp1
 		var_clojure_DOT_core_seq_DASH_to_DASH_map_DASH_for_DASH_destructuring = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_seq_DASH_to_DASH_map_DASH_for_DASH_destructuring.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4324), kw_column, int(7), kw_end_DASH_line, int(4324), kw_end_DASH_column, int(34), kw_arglists, lang.NewList(lang.NewVector(sym_s)), kw_doc, "Builds a map from a seq as described in\n  https://clojure.org/reference/special_forms#keyword-arguments", kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4324), kw_column, int(7), kw_end_DASH_line, int(4324), kw_end_DASH_column, int(34), kw_arglists, lang.NewList(lang.NewVector(sym_s)), kw_doc, "Builds a map from a seq as described in\n  https://clojure.org/reference/special_forms#keyword-arguments", kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_seq_DASH_to_DASH_map_DASH_for_DASH_destructuring)
 		}, false)
 	}
 	// seq?
@@ -24446,7 +24481,7 @@ func LoadNS() {
 		aotDirectFn449 = tmp1
 		var_clojure_DOT_core_seq_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_seq_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(148), kw_column, int(2), kw_end_DASH_line, int(152), kw_end_DASH_column, int(5), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x implements ISeq", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(148), kw_column, int(2), kw_end_DASH_line, int(152), kw_end_DASH_column, int(5), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x implements ISeq", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_seq_QMARK_)
 		}, false)
 	}
 	// seqable?
@@ -24462,7 +24497,7 @@ func LoadNS() {
 		aotDirectFn450 = tmp1
 		var_clojure_DOT_core_seqable_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_seqable_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6059), kw_column, int(7), kw_end_DASH_line, int(6059), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if the seq function is supported for x", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6059), kw_column, int(7), kw_end_DASH_line, int(6059), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if the seq function is supported for x", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_seqable_QMARK_)
 		}, false)
 	}
 	// seque
@@ -24486,7 +24521,7 @@ func LoadNS() {
 		aotDirectFn451 = tmp1
 		var_clojure_DOT_core_seque = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_seque.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5334), kw_column, int(7), kw_end_DASH_line, int(5334), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_args)), kw_doc, "Creates a queued seq on another (presumably lazy) seq s. The queued\n  seq will produce a concrete seq in the background, and can get up to\n  n items ahead of the consumer. n-or-q can be an integer n buffer\n  size, or an instance of java.util.concurrent BlockingQueue. Note\n  that reading from a seque can block if the reader gets ahead of the\n  producer.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5334), kw_column, int(7), kw_end_DASH_line, int(5334), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_args)), kw_doc, "Creates a queued seq on another (presumably lazy) seq s. The queued\n  seq will produce a concrete seq in the background, and can get up to\n  n items ahead of the consumer. n-or-q can be an integer n buffer\n  size, or an instance of java.util.concurrent BlockingQueue. Note\n  that reading from a seque can block if the reader gets ahead of the\n  producer.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_seque)
 		}, false)
 	}
 	// sequence
@@ -24527,15 +24562,15 @@ func LoadNS() {
 			var tmp4 any
 			{ // let
 				// let binding "or__0__auto__"
-				tmp5, ok := pkgmap5.LookupHostMember("clojure.lang.RT", "chunkIteratorSeq")
+				tmp5, ok := aotHostMember25.Lookup()
 				if !ok {
 					panic(lang.NewIllegalArgumentError("unable to resolve host form: clojure.lang.RT.chunkIteratorSeq"))
 				}
-				tmp6, ok := pkgmap5.LookupHostMember("clojure.lang.TransformerIterator", "create")
+				tmp6, ok := aotHostMember26.Lookup()
 				if !ok {
 					panic(lang.NewIllegalArgumentError("unable to resolve host form: clojure.lang.TransformerIterator.create"))
 				}
-				tmp7, ok := pkgmap5.LookupHostMember("clojure.lang.RT", "iter")
+				tmp7, ok := aotHostMember27.Lookup()
 				if !ok {
 					panic(lang.NewIllegalArgumentError("unable to resolve host form: clojure.lang.RT.iter"))
 				}
@@ -24570,11 +24605,11 @@ func LoadNS() {
 				var tmp5 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp6, ok := pkgmap5.LookupHostMember("clojure.lang.RT", "chunkIteratorSeq")
+					tmp6, ok := aotHostMember28.Lookup()
 					if !ok {
 						panic(lang.NewIllegalArgumentError("unable to resolve host form: clojure.lang.RT.chunkIteratorSeq"))
 					}
-					tmp7, ok := pkgmap5.LookupHostMember("clojure.lang.TransformerIterator", "createMulti")
+					tmp7, ok := aotHostMember29.Lookup()
 					if !ok {
 						panic(lang.NewIllegalArgumentError("unable to resolve host form: clojure.lang.TransformerIterator.createMulti"))
 					}
@@ -24582,7 +24617,7 @@ func LoadNS() {
 					tmp8 = lang.FnFunc1(func(p0 any) any {
 						v9 := p0
 						_ = v9
-						tmp10, ok := pkgmap5.LookupHostMember("clojure.lang.RT", "iter")
+						tmp10, ok := aotHostMember30.Lookup()
 						if !ok {
 							panic(lang.NewIllegalArgumentError("unable to resolve host form: clojure.lang.RT.iter"))
 						}
@@ -24610,7 +24645,7 @@ func LoadNS() {
 		aotDirectFn452 = tmp1
 		var_clojure_DOT_core_sequence = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_sequence.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2635), kw_column, int(7), kw_end_DASH_line, int(2635), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_coll), lang.NewVector(sym_xform, sym_coll), lang.NewVector(sym_xform, sym_coll, sym__AMP_, sym_colls)), kw_doc, "Coerces coll to a (possibly empty) sequence, if it is not already\n  one. Will not force a lazy seq. (sequence nil) yields (), When a\n  transducer is supplied, returns a lazy sequence of applications of\n  the transform to the items in coll(s), i.e. to the set of first\n  items of each coll, followed by the set of second\n  items in each coll, until any one of the colls is exhausted.  Any\n  remaining items in other colls are ignored. The transform should accept\n  number-of-colls arguments", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2635), kw_column, int(7), kw_end_DASH_line, int(2635), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_coll), lang.NewVector(sym_xform, sym_coll), lang.NewVector(sym_xform, sym_coll, sym__AMP_, sym_colls)), kw_doc, "Coerces coll to a (possibly empty) sequence, if it is not already\n  one. Will not force a lazy seq. (sequence nil) yields (), When a\n  transducer is supplied, returns a lazy sequence of applications of\n  the transform to the items in coll(s), i.e. to the set of first\n  items of each coll, followed by the set of second\n  items in each coll, until any one of the colls is exhausted.  Any\n  remaining items in other colls are ignored. The transform should accept\n  number-of-colls arguments", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_sequence)
 		}, false)
 	}
 	// sequential?
@@ -24626,7 +24661,7 @@ func LoadNS() {
 		aotDirectFn453 = tmp1
 		var_clojure_DOT_core_sequential_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_sequential_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6084), kw_column, int(7), kw_end_DASH_line, int(6084), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Returns true if coll implements Sequential", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6084), kw_column, int(7), kw_end_DASH_line, int(6084), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Returns true if coll implements Sequential", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_sequential_QMARK_)
 		}, false)
 	}
 	// set
@@ -24664,7 +24699,7 @@ func LoadNS() {
 		aotDirectFn455 = tmp1
 		var_clojure_DOT_core_set = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_set.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4038), kw_column, int(7), kw_end_DASH_line, int(4038), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Returns a set of the distinct elements of coll.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4038), kw_column, int(7), kw_end_DASH_line, int(4038), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Returns a set of the distinct elements of coll.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_set)
 		}, false)
 	}
 	// set-agent-send-executor!
@@ -24679,7 +24714,7 @@ func LoadNS() {
 		aotDirectFn456 = tmp1
 		var_clojure_DOT_core_set_DASH_agent_DASH_send_DASH_executor_BANG_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_set_DASH_agent_DASH_send_DASH_executor_BANG_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2083), kw_column, int(7), kw_end_DASH_line, int(2083), kw_end_DASH_column, int(30), kw_arglists, lang.NewList(lang.NewVector(sym_executor)), kw_doc, "Sets the ExecutorService to be used by send", kw_added, "1.5", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2083), kw_column, int(7), kw_end_DASH_line, int(2083), kw_end_DASH_column, int(30), kw_arglists, lang.NewList(lang.NewVector(sym_executor)), kw_doc, "Sets the ExecutorService to be used by send", kw_added, "1.5", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_set_DASH_agent_DASH_send_DASH_executor_BANG_)
 		}, false)
 	}
 	// set-agent-send-off-executor!
@@ -24694,7 +24729,7 @@ func LoadNS() {
 		aotDirectFn457 = tmp1
 		var_clojure_DOT_core_set_DASH_agent_DASH_send_DASH_off_DASH_executor_BANG_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_set_DASH_agent_DASH_send_DASH_off_DASH_executor_BANG_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2089), kw_column, int(7), kw_end_DASH_line, int(2089), kw_end_DASH_column, int(34), kw_arglists, lang.NewList(lang.NewVector(sym_executor)), kw_doc, "Sets the ExecutorService to be used by send-off", kw_added, "1.5", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2089), kw_column, int(7), kw_end_DASH_line, int(2089), kw_end_DASH_column, int(34), kw_arglists, lang.NewList(lang.NewVector(sym_executor)), kw_doc, "Sets the ExecutorService to be used by send-off", kw_added, "1.5", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_set_DASH_agent_DASH_send_DASH_off_DASH_executor_BANG_)
 		}, false)
 	}
 	// set-error-handler!
@@ -24716,7 +24751,7 @@ func LoadNS() {
 		aotDirectFn458 = tmp1
 		var_clojure_DOT_core_set_DASH_error_DASH_handler_BANG_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_set_DASH_error_DASH_handler_BANG_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2188), kw_column, int(7), kw_end_DASH_line, int(2188), kw_end_DASH_column, int(24), kw_arglists, lang.NewList(lang.NewVector(sym_a, sym_handler_DASH_fn)), kw_doc, "Sets the error-handler of agent a to handler-fn.  If an action\n  being run by the agent throws an exception or doesn't pass the\n  validator fn, handler-fn will be called with two arguments: the\n  agent and the exception.", kw_added, "1.2", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2188), kw_column, int(7), kw_end_DASH_line, int(2188), kw_end_DASH_column, int(24), kw_arglists, lang.NewList(lang.NewVector(sym_a, sym_handler_DASH_fn)), kw_doc, "Sets the error-handler of agent a to handler-fn.  If an action\n  being run by the agent throws an exception or doesn't pass the\n  validator fn, handler-fn will be called with two arguments: the\n  agent and the exception.", kw_added, "1.2", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_set_DASH_error_DASH_handler_BANG_)
 		}, false)
 	}
 	// set-error-mode!
@@ -24738,7 +24773,7 @@ func LoadNS() {
 		aotDirectFn459 = tmp1
 		var_clojure_DOT_core_set_DASH_error_DASH_mode_BANG_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_set_DASH_error_DASH_mode_BANG_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2206), kw_column, int(7), kw_end_DASH_line, int(2206), kw_end_DASH_column, int(21), kw_arglists, lang.NewList(lang.NewVector(sym_a, sym_mode_DASH_keyword)), kw_doc, "Sets the error-mode of agent a to mode-keyword, which must be\n  either :fail or :continue.  If an action being run by the agent\n  throws an exception or doesn't pass the validator fn, an\n  error-handler may be called (see set-error-handler!), after which,\n  if the mode is :continue, the agent will continue as if neither the\n  action that caused the error nor the error itself ever happened.\n\n  If the mode is :fail, the agent will become failed and will stop\n  accepting new 'send' and 'send-off' actions, and any previously\n  queued actions will be held until a 'restart-agent'.  Deref will\n  still work, returning the state of the agent before the error.", kw_added, "1.2", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2206), kw_column, int(7), kw_end_DASH_line, int(2206), kw_end_DASH_column, int(21), kw_arglists, lang.NewList(lang.NewVector(sym_a, sym_mode_DASH_keyword)), kw_doc, "Sets the error-mode of agent a to mode-keyword, which must be\n  either :fail or :continue.  If an action being run by the agent\n  throws an exception or doesn't pass the validator fn, an\n  error-handler may be called (see set-error-handler!), after which,\n  if the mode is :continue, the agent will continue as if neither the\n  action that caused the error nor the error itself ever happened.\n\n  If the mode is :fail, the agent will become failed and will stop\n  accepting new 'send' and 'send-off' actions, and any previously\n  queued actions will be held until a 'restart-agent'.  Deref will\n  still work, returning the state of the agent before the error.", kw_added, "1.2", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_set_DASH_error_DASH_mode_BANG_)
 		}, false)
 	}
 	// set-validator!
@@ -24760,7 +24795,7 @@ func LoadNS() {
 		aotDirectFn460 = tmp1
 		var_clojure_DOT_core_set_DASH_validator_BANG_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_set_DASH_validator_BANG_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2377), kw_column, int(7), kw_end_DASH_line, int(2377), kw_end_DASH_column, int(20), kw_arglists, lang.NewList(lang.NewVector(sym_iref, sym_validator_DASH_fn)), kw_doc, "Sets the validator-fn for a var/ref/agent/atom. validator-fn must be nil or a\n  side-effect-free fn of one argument, which will be passed the intended\n  new state on any state change. If the new state is unacceptable, the\n  validator-fn should return false or throw an exception. If the current state (root\n  value if var) is not acceptable to the new validator, an exception\n  will be thrown and the validator will not be changed.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2377), kw_column, int(7), kw_end_DASH_line, int(2377), kw_end_DASH_column, int(20), kw_arglists, lang.NewList(lang.NewVector(sym_iref, sym_validator_DASH_fn)), kw_doc, "Sets the validator-fn for a var/ref/agent/atom. validator-fn must be nil or a\n  side-effect-free fn of one argument, which will be passed the intended\n  new state on any state change. If the new state is unacceptable, the\n  validator-fn should return false or throw an exception. If the current state (root\n  value if var) is not acceptable to the new validator, an exception\n  will be thrown and the validator will not be changed.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_set_DASH_validator_BANG_)
 		}, false)
 	}
 	// set?
@@ -24776,7 +24811,7 @@ func LoadNS() {
 		aotDirectFn461 = tmp1
 		var_clojure_DOT_core_set_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_set_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4032), kw_column, int(7), kw_end_DASH_line, int(4032), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns true if x implements IPersistentSet", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4032), kw_column, int(7), kw_end_DASH_line, int(4032), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns true if x implements IPersistentSet", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_set_QMARK_)
 		}, false)
 	}
 	// setup-reference
@@ -24826,7 +24861,7 @@ func LoadNS() {
 		aotDirectFn462 = tmp1
 		var_clojure_DOT_core_setup_DASH_reference = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_setup_DASH_reference.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2039), kw_column, int(7), kw_end_DASH_line, int(2040), kw_end_DASH_column, int(17), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_r, sym_options)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2039), kw_column, int(7), kw_end_DASH_line, int(2040), kw_end_DASH_column, int(17), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_r, sym_options)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_setup_DASH_reference)
 		}, false)
 	}
 	// shift-mask
@@ -24847,7 +24882,7 @@ func LoadNS() {
 		aotDirectFn463 = tmp1
 		var_clojure_DOT_core_shift_DASH_mask = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_shift_DASH_mask.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6453), kw_column, int(8), kw_end_DASH_line, int(6453), kw_end_DASH_column, int(17), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_shift, sym_mask, sym_x)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6453), kw_column, int(8), kw_end_DASH_line, int(6453), kw_end_DASH_column, int(17), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_shift, sym_mask, sym_x)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_shift_DASH_mask)
 		}, false)
 	}
 	// short
@@ -24895,7 +24930,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3493), kw_column, int(7), kw_end_DASH_line, int(3493), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Coerce to short", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3493), kw_column, int(7), kw_end_DASH_line, int(3493), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Coerce to short", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_short)
 		}, false)
 	}
 	// short-array
@@ -24963,7 +24998,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5248), kw_column, int(7), kw_end_DASH_line, int(5248), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_size_DASH_or_DASH_seq), lang.NewVector(sym_size, sym_init_DASH_val_DASH_or_DASH_seq)), kw_doc, "Creates an array of shorts", kw_inline, tmp2, kw_inline_DASH_arities, lang.NewSet(int64(1), int64(2)), kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5248), kw_column, int(7), kw_end_DASH_line, int(5248), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_size_DASH_or_DASH_seq), lang.NewVector(sym_size, sym_init_DASH_val_DASH_or_DASH_seq)), kw_doc, "Creates an array of shorts", kw_inline, tmp2, kw_inline_DASH_arities, lang.NewSet(int64(1), int64(2)), kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_short_DASH_array)
 		}, false)
 	}
 	// shorts
@@ -25000,7 +25035,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5302), kw_column, int(12), kw_end_DASH_line, int(5302), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_xs)), kw_doc, "Casts to shorts[]", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_inline, tmp2)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5302), kw_column, int(12), kw_end_DASH_line, int(5302), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_xs)), kw_doc, "Casts to shorts[]", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_shorts, kw_inline, tmp2)
 		}, false)
 	}
 	// shutdown-agents
@@ -25014,7 +25049,7 @@ func LoadNS() {
 		aotDirectFn468 = tmp1
 		var_clojure_DOT_core_shutdown_DASH_agents = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_shutdown_DASH_agents.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2248), kw_column, int(7), kw_end_DASH_line, int(2248), kw_end_DASH_column, int(21), kw_arglists, lang.NewList(lang.NewVector()), kw_doc, "Initiates a shutdown of the thread pools that back the agent\n  system. Running actions will complete, but no new actions will be\n  accepted", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2248), kw_column, int(7), kw_end_DASH_line, int(2248), kw_end_DASH_column, int(21), kw_arglists, lang.NewList(lang.NewVector()), kw_doc, "Initiates a shutdown of the thread pools that back the agent\n  system. Running actions will complete, but no new actions will be\n  accepted", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_shutdown_DASH_agents)
 		}, false)
 	}
 	// sigs
@@ -25209,7 +25244,7 @@ func LoadNS() {
 		aotDirectFn469 = tmp1
 		var_clojure_DOT_core_sigs = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_sigs.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "clojure/core.glj", kw_line, int(225), kw_column, int(2), kw_end_DASH_line, int(226), kw_end_DASH_column, int(5), kw_private, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(225), kw_column, int(2), kw_end_DASH_line, int(226), kw_end_DASH_column, int(5), kw_private, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_sigs)
 		}, false)
 	}
 	// simple-ident?
@@ -25240,7 +25275,7 @@ func LoadNS() {
 		aotDirectFn470 = tmp1
 		var_clojure_DOT_core_simple_DASH_ident_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_simple_DASH_ident_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1621), kw_column, int(7), kw_end_DASH_line, int(1621), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x is a symbol or keyword without a namespace", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1621), kw_column, int(7), kw_end_DASH_line, int(1621), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x is a symbol or keyword without a namespace", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_simple_DASH_ident_QMARK_)
 		}, false)
 	}
 	// simple-keyword?
@@ -25271,7 +25306,7 @@ func LoadNS() {
 		aotDirectFn471 = tmp1
 		var_clojure_DOT_core_simple_DASH_keyword_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_simple_DASH_keyword_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1641), kw_column, int(7), kw_end_DASH_line, int(1641), kw_end_DASH_column, int(21), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x is a keyword without a namespace", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1641), kw_column, int(7), kw_end_DASH_line, int(1641), kw_end_DASH_column, int(21), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x is a keyword without a namespace", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_simple_DASH_keyword_QMARK_)
 		}, false)
 	}
 	// simple-symbol?
@@ -25302,7 +25337,7 @@ func LoadNS() {
 		aotDirectFn472 = tmp1
 		var_clojure_DOT_core_simple_DASH_symbol_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_simple_DASH_symbol_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1631), kw_column, int(7), kw_end_DASH_line, int(1631), kw_end_DASH_column, int(20), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x is a symbol without a namespace", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1631), kw_column, int(7), kw_end_DASH_line, int(1631), kw_end_DASH_column, int(20), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x is a symbol without a namespace", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_simple_DASH_symbol_QMARK_)
 		}, false)
 	}
 	// some
@@ -25360,7 +25395,7 @@ func LoadNS() {
 		aotDirectFn474 = tmp1
 		var_clojure_DOT_core_some = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_some.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2680), kw_column, int(7), kw_end_DASH_line, int(2680), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_pred, sym_coll)), kw_doc, "Returns the first logical true value of (pred x) for any x in coll,\n  else nil.  One common idiom is to use a set as pred, for example\n  this will return :fred if :fred is in the sequence, otherwise nil:\n  (some #{:fred} coll)", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2680), kw_column, int(7), kw_end_DASH_line, int(2680), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_pred, sym_coll)), kw_doc, "Returns the first logical true value of (pred x) for any x in coll,\n  else nil.  One common idiom is to use a set as pred, for example\n  this will return :fred if :fred is in the sequence, otherwise nil:\n  (some #{:fred} coll)", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_some)
 		}, false)
 	}
 	// some-fn
@@ -26174,7 +26209,7 @@ func LoadNS() {
 		aotDirectFn475 = tmp1
 		var_clojure_DOT_core_some_DASH_fn = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_some_DASH_fn.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7319), kw_column, int(7), kw_end_DASH_line, int(7319), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_p), lang.NewVector(sym_p1, sym_p2), lang.NewVector(sym_p1, sym_p2, sym_p3), lang.NewVector(sym_p1, sym_p2, sym_p3, sym__AMP_, sym_ps)), kw_doc, "Takes a set of predicates and returns a function f that returns the first logical true value\n  returned by one of its composing predicates against any of its arguments, else it returns\n  logical false. Note that f is short-circuiting in that it will stop execution on the first\n  argument that triggers a logical true result against the original predicates.", kw_added, "1.3", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7319), kw_column, int(7), kw_end_DASH_line, int(7319), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_p), lang.NewVector(sym_p1, sym_p2), lang.NewVector(sym_p1, sym_p2, sym_p3), lang.NewVector(sym_p1, sym_p2, sym_p3, sym__AMP_, sym_ps)), kw_doc, "Takes a set of predicates and returns a function f that returns the first logical true value\n  returned by one of its composing predicates against any of its arguments, else it returns\n  logical false. Note that f is short-circuiting in that it will stop execution on the first\n  argument that triggers a logical true result against the original predicates.", kw_added, "1.3", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_some_DASH_fn)
 		}, false)
 	}
 	// some?
@@ -26192,7 +26227,7 @@ func LoadNS() {
 		var_clojure_DOT_core_some_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_some_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp2 := reflect.TypeOf(false)
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(532), kw_column, int(7), kw_end_DASH_line, int(532), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns true if x is not nil, false otherwise.", kw_tag, tmp2, kw_added, "1.6", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(532), kw_column, int(7), kw_end_DASH_line, int(532), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns true if x is not nil, false otherwise.", kw_tag, tmp2, kw_added, "1.6", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_some_QMARK_)
 		}, false)
 	}
 	// sorted-map
@@ -26216,7 +26251,7 @@ func LoadNS() {
 		aotDirectFn479 = tmp1
 		var_clojure_DOT_core_sorted_DASH_map = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_sorted_DASH_map.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(399), kw_column, int(7), kw_end_DASH_line, int(399), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_keyvals)), kw_doc, "keyval => key val\n  Returns a new sorted map with supplied mappings.  If any keys are\n  equal, they are handled as if by repeated uses of assoc.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(399), kw_column, int(7), kw_end_DASH_line, int(399), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_keyvals)), kw_doc, "keyval => key val\n  Returns a new sorted map with supplied mappings.  If any keys are\n  equal, they are handled as if by repeated uses of assoc.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_sorted_DASH_map)
 		}, false)
 	}
 	// sorted-map-by
@@ -26242,7 +26277,7 @@ func LoadNS() {
 		aotDirectFn480 = tmp1
 		var_clojure_DOT_core_sorted_DASH_map_DASH_by = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_sorted_DASH_map_DASH_by.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(408), kw_column, int(7), kw_end_DASH_line, int(408), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_comparator, sym__AMP_, sym_keyvals)), kw_doc, "keyval => key val\n  Returns a new sorted map with supplied mappings, using the supplied\n  comparator.  If any keys are equal, they are handled as if by\n  repeated uses of assoc.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(408), kw_column, int(7), kw_end_DASH_line, int(408), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_comparator, sym__AMP_, sym_keyvals)), kw_doc, "keyval => key val\n  Returns a new sorted map with supplied mappings, using the supplied\n  comparator.  If any keys are equal, they are handled as if by\n  repeated uses of assoc.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_sorted_DASH_map_DASH_by)
 		}, false)
 	}
 	// sorted-set
@@ -26266,7 +26301,7 @@ func LoadNS() {
 		aotDirectFn481 = tmp1
 		var_clojure_DOT_core_sorted_DASH_set = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_sorted_DASH_set.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(418), kw_column, int(7), kw_end_DASH_line, int(418), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_keys)), kw_doc, "Returns a new sorted set with supplied keys.  Any equal keys are\n  handled as if by repeated uses of conj.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(418), kw_column, int(7), kw_end_DASH_line, int(418), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_keys)), kw_doc, "Returns a new sorted set with supplied keys.  Any equal keys are\n  handled as if by repeated uses of conj.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_sorted_DASH_set)
 		}, false)
 	}
 	// sorted-set-by
@@ -26292,7 +26327,7 @@ func LoadNS() {
 		aotDirectFn482 = tmp1
 		var_clojure_DOT_core_sorted_DASH_set_DASH_by = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_sorted_DASH_set_DASH_by.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(426), kw_column, int(7), kw_end_DASH_line, int(426), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_comparator, sym__AMP_, sym_keys)), kw_doc, "Returns a new sorted set with supplied keys, using the supplied\n  comparator.  Any equal keys are handled as if by repeated uses of\n  conj.", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(426), kw_column, int(7), kw_end_DASH_line, int(426), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_comparator, sym__AMP_, sym_keys)), kw_doc, "Returns a new sorted set with supplied keys, using the supplied\n  comparator.  Any equal keys are handled as if by repeated uses of\n  conj.", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_sorted_DASH_set_DASH_by)
 		}, false)
 	}
 	// sorted?
@@ -26308,7 +26343,7 @@ func LoadNS() {
 		aotDirectFn483 = tmp1
 		var_clojure_DOT_core_sorted_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_sorted_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6090), kw_column, int(7), kw_end_DASH_line, int(6090), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Returns true if coll implements Sorted", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6090), kw_column, int(7), kw_end_DASH_line, int(6090), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Returns true if coll implements Sorted", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_sorted_QMARK_)
 		}, false)
 	}
 	// special-symbol?
@@ -26325,7 +26360,7 @@ func LoadNS() {
 		aotDirectFn484 = tmp1
 		var_clojure_DOT_core_special_DASH_symbol_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_special_DASH_symbol_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4905), kw_column, int(7), kw_end_DASH_line, int(4905), kw_end_DASH_column, int(21), kw_arglists, lang.NewList(lang.NewVector(sym_s)), kw_doc, "Returns true if s names a special form", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4905), kw_column, int(7), kw_end_DASH_line, int(4905), kw_end_DASH_column, int(21), kw_arglists, lang.NewList(lang.NewVector(sym_s)), kw_doc, "Returns true if s names a special form", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_special_DASH_symbol_QMARK_)
 		}, false)
 	}
 	// spit
@@ -26348,7 +26383,7 @@ func LoadNS() {
 				var tmp5 any
 				{ // let
 					// let binding "w"
-					tmp6, ok := pkgmap5.LookupHostMember("gio", "writer")
+					tmp6, ok := aotHostMember31.Lookup()
 					if !ok {
 						panic(lang.NewIllegalArgumentError("unable to resolve host form: gio.writer"))
 					}
@@ -26384,7 +26419,7 @@ func LoadNS() {
 		aotDirectFn485 = tmp1
 		var_clojure_DOT_core_spit = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_spit.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6851), kw_column, int(7), kw_end_DASH_line, int(6851), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_f, sym_content, sym__AMP_, sym_options)), kw_doc, "Opposite of slurp.  Opens f with writer, writes content, then\n  closes f. Options passed to clojure.java.io/writer.", kw_added, "1.2", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6851), kw_column, int(7), kw_end_DASH_line, int(6851), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_f, sym_content, sym__AMP_, sym_options)), kw_doc, "Opposite of slurp.  Opens f with writer, writes content, then\n  closes f. Options passed to clojure.java.io/writer.", kw_added, "1.2", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_spit)
 		}, false)
 	}
 	// split-at
@@ -26404,7 +26439,7 @@ func LoadNS() {
 		aotDirectFn486 = tmp1
 		var_clojure_DOT_core_split_DASH_at = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_split_DASH_at.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2993), kw_column, int(7), kw_end_DASH_line, int(2993), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_n, sym_coll)), kw_doc, "Returns a vector of [(take n coll) (drop n coll)]", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2993), kw_column, int(7), kw_end_DASH_line, int(2993), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_n, sym_coll)), kw_doc, "Returns a vector of [(take n coll) (drop n coll)]", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_split_DASH_at)
 		}, false)
 	}
 	// split-with
@@ -26424,7 +26459,7 @@ func LoadNS() {
 		aotDirectFn487 = tmp1
 		var_clojure_DOT_core_split_DASH_with = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_split_DASH_with.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3000), kw_column, int(7), kw_end_DASH_line, int(3000), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_pred, sym_coll)), kw_doc, "Returns a vector of [(take-while pred coll) (drop-while pred coll)]", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3000), kw_column, int(7), kw_end_DASH_line, int(3000), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_pred, sym_coll)), kw_doc, "Returns a vector of [(take-while pred coll) (drop-while pred coll)]", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_split_DASH_with)
 		}, false)
 	}
 	// splitv-at
@@ -26445,7 +26480,7 @@ func LoadNS() {
 		aotDirectFn488 = tmp1
 		var_clojure_DOT_core_splitv_DASH_at = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_splitv_DASH_at.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7113), kw_column, int(7), kw_end_DASH_line, int(7113), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_n, sym_coll)), kw_doc, "Returns a vector of [(into [] (take n) coll) (drop n coll)]", kw_added, "1.12", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7113), kw_column, int(7), kw_end_DASH_line, int(7113), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_n, sym_coll)), kw_doc, "Returns a vector of [(into [] (take n) coll) (drop n coll)]", kw_added, "1.12", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_splitv_DASH_at)
 		}, false)
 	}
 	// spread
@@ -26480,7 +26515,7 @@ func LoadNS() {
 		aotDirectFn489 = tmp1
 		var_clojure_DOT_core_spread = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_spread.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(634), kw_column, int(7), kw_end_DASH_line, int(634), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_arglist)), kw_private, true, kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(634), kw_column, int(7), kw_end_DASH_line, int(634), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_arglist)), kw_private, true, kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_spread)
 		}, false)
 	}
 	// str
@@ -26555,7 +26590,7 @@ func LoadNS() {
 		var_clojure_DOT_core_str = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_str.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp2 := reflect.TypeOf("")
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(545), kw_column, int(7), kw_end_DASH_line, int(545), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym_x), lang.NewVector(sym_x, sym__AMP_, sym_ys)), kw_doc, "With no args, returns the empty string. With one arg x, returns\n  x.toString().  (str nil) returns the empty string. With more than\n  one arg, returns the concatenation of the str values of the args.", kw_tag, tmp2, kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(545), kw_column, int(7), kw_end_DASH_line, int(545), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym_x), lang.NewVector(sym_x, sym__AMP_, sym_ys)), kw_doc, "With no args, returns the empty string. With one arg x, returns\n  x.toString().  (str nil) returns the empty string. With more than\n  one arg, returns the concatenation of the str values of the args.", kw_tag, tmp2, kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_str)
 		}, false)
 	}
 	// stream-into!
@@ -26620,7 +26655,7 @@ func LoadNS() {
 		aotDirectFn491 = tmp1
 		var_clojure_DOT_core_stream_DASH_into_BANG_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_stream_DASH_into_BANG_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6665), kw_column, int(7), kw_end_DASH_line, int(6665), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_to, sym_stream), lang.NewVector(sym_to, sym_xform, sym_stream)), kw_doc, "Returns a new coll consisting of coll with all of the items of the\n  stream conjoined. This is a terminal operation on the stream.", kw_added, "1.12", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6665), kw_column, int(7), kw_end_DASH_line, int(6665), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_to, sym_stream), lang.NewVector(sym_to, sym_xform, sym_stream)), kw_doc, "Returns a new coll consisting of coll with all of the items of the\n  stream conjoined. This is a terminal operation on the stream.", kw_added, "1.12", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_stream_DASH_into_BANG_)
 		}, false)
 	}
 	// stream-reduce!
@@ -26632,7 +26667,7 @@ func LoadNS() {
 			_ = v2
 			v3 := p1
 			_ = v3
-			tmp4, ok := pkgmap5.LookupHostMember("clojure.core.protocols", "iterator-reduce!")
+			tmp4, ok := aotHostMember32.Lookup()
 			if !ok {
 				panic(lang.NewIllegalArgumentError("unable to resolve host form: clojure.core.protocols.iterator-reduce!"))
 			}
@@ -26657,7 +26692,7 @@ func LoadNS() {
 			_ = v3
 			v4 := p2
 			_ = v4
-			tmp5, ok := pkgmap5.LookupHostMember("clojure.core.protocols", "iterator-reduce!")
+			tmp5, ok := aotHostMember33.Lookup()
 			if !ok {
 				panic(lang.NewIllegalArgumentError("unable to resolve host form: clojure.core.protocols.iterator-reduce!"))
 			}
@@ -26687,7 +26722,7 @@ func LoadNS() {
 		aotDirectFn492 = tmp1
 		var_clojure_DOT_core_stream_DASH_reduce_BANG_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_stream_DASH_reduce_BANG_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6639), kw_column, int(7), kw_end_DASH_line, int(6639), kw_end_DASH_column, int(20), kw_arglists, lang.NewList(lang.NewVector(sym_f, sym_s), lang.NewVector(sym_f, sym_init, sym_s)), kw_doc, "Works like reduce but takes a java.util.stream.BaseStream as its source.\n  Honors 'reduced', is a terminal operation on the stream", kw_added, "1.12", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6639), kw_column, int(7), kw_end_DASH_line, int(6639), kw_end_DASH_column, int(20), kw_arglists, lang.NewList(lang.NewVector(sym_f, sym_s), lang.NewVector(sym_f, sym_init, sym_s)), kw_doc, "Works like reduce but takes a java.util.stream.BaseStream as its source.\n  Honors 'reduced', is a terminal operation on the stream", kw_added, "1.12", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_stream_DASH_reduce_BANG_)
 		}, false)
 	}
 	// stream-seq!
@@ -26714,7 +26749,7 @@ func LoadNS() {
 		aotDirectFn493 = tmp1
 		var_clojure_DOT_core_stream_DASH_seq_BANG_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_stream_DASH_seq_BANG_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6648), kw_column, int(7), kw_end_DASH_line, int(6648), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_stream)), kw_doc, "Takes a java.util.stream.BaseStream instance s and returns a seq of its\n  contents. This is a terminal operation on the stream.", kw_added, "1.12", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6648), kw_column, int(7), kw_end_DASH_line, int(6648), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_stream)), kw_doc, "Takes a java.util.stream.BaseStream instance s and returns a seq of its\n  contents. This is a terminal operation on the stream.", kw_added, "1.12", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_stream_DASH_seq_BANG_)
 		}, false)
 	}
 	// stream-transduce!
@@ -26768,7 +26803,7 @@ func LoadNS() {
 		aotDirectFn494 = tmp1
 		var_clojure_DOT_core_stream_DASH_transduce_BANG_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_stream_DASH_transduce_BANG_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6655), kw_column, int(7), kw_end_DASH_line, int(6655), kw_end_DASH_column, int(23), kw_arglists, lang.NewList(lang.NewVector(sym_xform, sym_f, sym_stream), lang.NewVector(sym_xform, sym_f, sym_init, sym_stream)), kw_doc, "Works like transduce but takes a java.util.stream.BaseStream as its source.\n  This is a terminal operation on the stream.", kw_added, "1.12", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6655), kw_column, int(7), kw_end_DASH_line, int(6655), kw_end_DASH_column, int(23), kw_arglists, lang.NewList(lang.NewVector(sym_xform, sym_f, sym_stream), lang.NewVector(sym_xform, sym_f, sym_init, sym_stream)), kw_doc, "Works like transduce but takes a java.util.stream.BaseStream as its source.\n  This is a terminal operation on the stream.", kw_added, "1.12", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_stream_DASH_transduce_BANG_)
 		}, false)
 	}
 	// string?
@@ -26789,7 +26824,7 @@ func LoadNS() {
 		aotDirectFn495 = tmp1
 		var_clojure_DOT_core_string_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_string_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(162), kw_column, int(2), kw_end_DASH_line, int(166), kw_end_DASH_column, int(8), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x is a String", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(162), kw_column, int(2), kw_end_DASH_line, int(166), kw_end_DASH_column, int(8), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x is a String", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_string_QMARK_)
 		}, false)
 	}
 	// strip-ns
@@ -26815,7 +26850,7 @@ func LoadNS() {
 		aotDirectFn496 = tmp1
 		var_clojure_DOT_core_strip_DASH_ns = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_strip_DASH_ns.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core_print.glj", kw_line, int(255), kw_column, int(8), kw_end_DASH_line, int(255), kw_end_DASH_column, int(15), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_named)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core_print.glj", kw_line, int(255), kw_column, int(8), kw_end_DASH_line, int(255), kw_end_DASH_column, int(15), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_named)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_strip_DASH_ns)
 		}, false)
 	}
 	// struct
@@ -26841,7 +26876,7 @@ func LoadNS() {
 		aotDirectFn497 = tmp1
 		var_clojure_DOT_core_struct = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_struct.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4003), kw_column, int(7), kw_end_DASH_line, int(4003), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_s, sym__AMP_, sym_vals)), kw_doc, "Returns a new structmap instance with the keys of the\n  structure-basis. vals must be supplied for basis keys in order -\n  where values are not supplied they will default to nil.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4003), kw_column, int(7), kw_end_DASH_line, int(4003), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_s, sym__AMP_, sym_vals)), kw_doc, "Returns a new structmap instance with the keys of the\n  structure-basis. vals must be supplied for basis keys in order -\n  where values are not supplied they will default to nil.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_struct)
 		}, false)
 	}
 	// struct-map
@@ -26867,7 +26902,7 @@ func LoadNS() {
 		aotDirectFn498 = tmp1
 		var_clojure_DOT_core_struct_DASH_map = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_struct_DASH_map.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3993), kw_column, int(7), kw_end_DASH_line, int(3993), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_s, sym__AMP_, sym_inits)), kw_doc, "Returns a new structmap instance with the keys of the\n  structure-basis. keyvals may contain all, some or none of the basis\n  keys - where values are not supplied they will default to nil.\n  keyvals can also contain keys not in the basis.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3993), kw_column, int(7), kw_end_DASH_line, int(3993), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_s, sym__AMP_, sym_inits)), kw_doc, "Returns a new structmap instance with the keys of the\n  structure-basis. keyvals may contain all, some or none of the basis\n  keys - where values are not supplied they will default to nil.\n  keyvals can also contain keys not in the basis.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_struct_DASH_map)
 		}, false)
 	}
 	// subs
@@ -26904,7 +26939,7 @@ func LoadNS() {
 		aotDirectFn499 = tmp1
 		var_clojure_DOT_core_subs = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_subs.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4918), kw_column, int(7), kw_end_DASH_line, int(4918), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_s, sym_start), lang.NewVector(sym_s, sym_start, sym_end)), kw_doc, "Returns the substring of s beginning at start inclusive, and ending\n  at end (defaults to length of string), exclusive.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4918), kw_column, int(7), kw_end_DASH_line, int(4918), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_s, sym_start), lang.NewVector(sym_s, sym_start, sym_end)), kw_doc, "Returns the substring of s beginning at start inclusive, and ending\n  at end (defaults to length of string), exclusive.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_subs)
 		}, false)
 	}
 	// subvec
@@ -26942,7 +26977,7 @@ func LoadNS() {
 		aotDirectFn501 = tmp1
 		var_clojure_DOT_core_subvec = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_subvec.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3776), kw_column, int(7), kw_end_DASH_line, int(3776), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_v, sym_start), lang.NewVector(sym_v, sym_start, sym_end)), kw_doc, "Returns a persistent vector of the items in vector from\n  start (inclusive) to end (exclusive).  If end is not supplied,\n  defaults to (count vector). This operation is O(1) and very fast, as\n  the resulting vector shares structure with the original and no\n  trimming is done.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3776), kw_column, int(7), kw_end_DASH_line, int(3776), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_v, sym_start), lang.NewVector(sym_v, sym_start, sym_end)), kw_doc, "Returns a persistent vector of the items in vector from\n  start (inclusive) to end (exclusive).  If end is not supplied,\n  defaults to (count vector). This operation is O(1) and very fast, as\n  the resulting vector shares structure with the original and no\n  trimming is done.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_subvec)
 		}, false)
 	}
 	// supers
@@ -26999,7 +27034,7 @@ func LoadNS() {
 		aotDirectFn502 = tmp1
 		var_clojure_DOT_core_supers = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_supers.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5403), kw_column, int(7), kw_end_DASH_line, int(5403), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_class)), kw_doc, "Returns the immediate and indirect superclasses and interfaces of c, if any", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5403), kw_column, int(7), kw_end_DASH_line, int(5403), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_class)), kw_doc, "Returns the immediate and indirect superclasses and interfaces of c, if any", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_supers)
 		}, false)
 	}
 	// swap!
@@ -27031,7 +27066,7 @@ func LoadNS() {
 		aotDirectFn503 = tmp1
 		var_clojure_DOT_core_swap_BANG_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_swap_BANG_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2339), kw_column, int(7), kw_end_DASH_line, int(2339), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_atom, sym_f, sym__AMP_, sym_args)), kw_doc, "Atomically swaps the value of atom to be:\n  (apply f current-value-of-atom args). Note that f may be called\n  multiple times, and thus should be free of side effects.  Returns\n  the value that was swapped in.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2339), kw_column, int(7), kw_end_DASH_line, int(2339), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_atom, sym_f, sym__AMP_, sym_args)), kw_doc, "Atomically swaps the value of atom to be:\n  (apply f current-value-of-atom args). Note that f may be called\n  multiple times, and thus should be free of side effects.  Returns\n  the value that was swapped in.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_swap_BANG_)
 		}, false)
 	}
 	// swap-vals!
@@ -27063,7 +27098,7 @@ func LoadNS() {
 		aotDirectFn504 = tmp1
 		var_clojure_DOT_core_swap_DASH_vals_BANG_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_swap_DASH_vals_BANG_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2348), kw_column, int(7), kw_end_DASH_line, int(2348), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_atom, sym_f, sym__AMP_, sym_args)), kw_doc, "Atomically swaps the value of atom to be:\n  (apply f current-value-of-atom args). Note that f may be called\n  multiple times, and thus should be free of side effects.\n  Returns [old new], the value of the atom before and after the swap.", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2348), kw_column, int(7), kw_end_DASH_line, int(2348), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_atom, sym_f, sym__AMP_, sym_args)), kw_doc, "Atomically swaps the value of atom to be:\n  (apply f current-value-of-atom args). Note that f may be called\n  multiple times, and thus should be free of side effects.\n  Returns [old new], the value of the atom before and after the swap.", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_swap_DASH_vals_BANG_)
 		}, false)
 	}
 	// symbol
@@ -27128,7 +27163,7 @@ func LoadNS() {
 		var_clojure_DOT_core_symbol = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_symbol.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp2 := reflect.TypeOf((*lang.Symbol)(nil))
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(586), kw_column, int(7), kw_end_DASH_line, int(586), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_name), lang.NewVector(sym_ns, sym_name)), kw_doc, "Returns a Symbol with the given namespace and name. Arity-1 works\n  on strings, keywords, and vars.", kw_tag, tmp2, kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(586), kw_column, int(7), kw_end_DASH_line, int(586), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_name), lang.NewVector(sym_ns, sym_name)), kw_doc, "Returns a Symbol with the given namespace and name. Arity-1 works\n  on strings, keywords, and vars.", kw_tag, tmp2, kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_symbol)
 		}, false)
 	}
 	// symbol?
@@ -27144,7 +27179,7 @@ func LoadNS() {
 		aotDirectFn506 = tmp1
 		var_clojure_DOT_core_symbol_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_symbol_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(559), kw_column, int(7), kw_end_DASH_line, int(559), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x is a Symbol", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(559), kw_column, int(7), kw_end_DASH_line, int(559), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x is a Symbol", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_symbol_QMARK_)
 		}, false)
 	}
 	// system-newline
@@ -27153,7 +27188,7 @@ func LoadNS() {
 		var_clojure_DOT_core_system_DASH_newline = ns.InternWithValue(tmp0, "\n", true)
 		var_clojure_DOT_core_system_DASH_newline.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp1 := reflect.TypeOf("")
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3710), kw_column, int(6), kw_end_DASH_line, int(3710), kw_end_DASH_column, int(40), kw_tag, tmp1, kw_private, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3710), kw_column, int(6), kw_end_DASH_line, int(3710), kw_end_DASH_column, int(40), kw_tag, tmp1, kw_private, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_system_DASH_newline)
 		}, false)
 	}
 	// tagged-literal
@@ -27165,7 +27200,7 @@ func LoadNS() {
 			_ = v2
 			v3 := p1
 			_ = v3
-			tmp4, ok := pkgmap5.LookupHostMember("clojure.lang.TaggedLiteral", "create")
+			tmp4, ok := aotHostMember34.Lookup()
 			if !ok {
 				panic(lang.NewIllegalArgumentError("unable to resolve host form: clojure.lang.TaggedLiteral.create"))
 			}
@@ -27175,7 +27210,7 @@ func LoadNS() {
 		aotDirectFn507 = tmp1
 		var_clojure_DOT_core_tagged_DASH_literal = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_tagged_DASH_literal.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7581), kw_column, int(7), kw_end_DASH_line, int(7581), kw_end_DASH_column, int(20), kw_arglists, lang.NewList(lang.NewVector(sym_tag, sym_form)), kw_doc, "Construct a data representation of a tagged literal from a\n  tag symbol and a form.", kw_added, "1.7", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7581), kw_column, int(7), kw_end_DASH_line, int(7581), kw_end_DASH_column, int(20), kw_arglists, lang.NewList(lang.NewVector(sym_tag, sym_form)), kw_doc, "Construct a data representation of a tagged literal from a\n  tag symbol and a form.", kw_added, "1.7", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_tagged_DASH_literal)
 		}, false)
 	}
 	// tagged-literal?
@@ -27191,7 +27226,7 @@ func LoadNS() {
 		aotDirectFn508 = tmp1
 		var_clojure_DOT_core_tagged_DASH_literal_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_tagged_DASH_literal_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7575), kw_column, int(7), kw_end_DASH_line, int(7575), kw_end_DASH_column, int(21), kw_arglists, lang.NewList(lang.NewVector(sym_value)), kw_doc, "Return true if the value is the data representation of a tagged literal", kw_added, "1.7", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7575), kw_column, int(7), kw_end_DASH_line, int(7575), kw_end_DASH_column, int(21), kw_arglists, lang.NewList(lang.NewVector(sym_value)), kw_doc, "Return true if the value is the data representation of a tagged literal", kw_added, "1.7", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_tagged_DASH_literal_QMARK_)
 		}, false)
 	}
 	// take
@@ -27330,7 +27365,7 @@ func LoadNS() {
 		aotDirectFn509 = tmp1
 		var_clojure_DOT_core_take = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_take.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2863), kw_column, int(7), kw_end_DASH_line, int(2863), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_n), lang.NewVector(sym_n, sym_coll)), kw_doc, "Returns a lazy sequence of the first n items in coll, or all items if\n  there are fewer than n.  Returns a stateful transducer when\n  no collection is provided.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2863), kw_column, int(7), kw_end_DASH_line, int(2863), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_n), lang.NewVector(sym_n, sym_coll)), kw_doc, "Returns a lazy sequence of the first n items in coll, or all items if\n  there are fewer than n.  Returns a stateful transducer when\n  no collection is provided.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_take)
 		}, false)
 	}
 	// take-last
@@ -27375,7 +27410,7 @@ func LoadNS() {
 		aotDirectFn510 = tmp1
 		var_clojure_DOT_core_take_DASH_last = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_take_DASH_last.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2949), kw_column, int(7), kw_end_DASH_line, int(2949), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_n, sym_coll)), kw_doc, "Returns a seq of the last n items in coll.  Depending on the type\n  of coll may be no better than linear time.  For vectors, see also subvec.", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2949), kw_column, int(7), kw_end_DASH_line, int(2949), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_n, sym_coll)), kw_doc, "Returns a seq of the last n items in coll.  Depending on the type\n  of coll may be no better than linear time.  For vectors, see also subvec.", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_take_DASH_last)
 		}, false)
 	}
 	// take-nth
@@ -27492,7 +27527,7 @@ func LoadNS() {
 		aotDirectFn511 = tmp1
 		var_clojure_DOT_core_take_DASH_nth = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_take_DASH_nth.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4221), kw_column, int(7), kw_end_DASH_line, int(4221), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_n), lang.NewVector(sym_n, sym_coll)), kw_doc, "Returns a lazy seq of every nth item in coll.  Returns a stateful\n  transducer when no collection is provided.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4221), kw_column, int(7), kw_end_DASH_line, int(4221), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_n), lang.NewVector(sym_n, sym_coll)), kw_doc, "Returns a lazy seq of every nth item in coll.  Returns a stateful\n  transducer when no collection is provided.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_take_DASH_nth)
 		}, false)
 	}
 	// take-while
@@ -27598,7 +27633,7 @@ func LoadNS() {
 		aotDirectFn512 = tmp1
 		var_clojure_DOT_core_take_DASH_while = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_take_DASH_while.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2890), kw_column, int(7), kw_end_DASH_line, int(2890), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_pred), lang.NewVector(sym_pred, sym_coll)), kw_doc, "Returns a lazy sequence of successive items from coll while\n  (pred item) returns logical true. pred must be free of side-effects.\n  Returns a transducer when no collection is provided.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2890), kw_column, int(7), kw_end_DASH_line, int(2890), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_pred), lang.NewVector(sym_pred, sym_coll)), kw_doc, "Returns a lazy sequence of successive items from coll while\n  (pred item) returns logical true. pred must be free of side-effects.\n  Returns a transducer when no collection is provided.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_take_DASH_while)
 		}, false)
 	}
 	// tapset
@@ -27607,7 +27642,7 @@ func LoadNS() {
 		tmp1 := lang.NewAtom(lang.NewSet())
 		var_clojure_DOT_core_tapset = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_tapset.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "clojure/core.glj", kw_line, int(7658), kw_column, int(10), kw_end_DASH_line, int(7658), kw_end_DASH_column, int(25), kw_private, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7658), kw_column, int(10), kw_end_DASH_line, int(7658), kw_end_DASH_column, int(25), kw_private, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_tapset)
 		}, false)
 	}
 	// test
@@ -27639,7 +27674,7 @@ func LoadNS() {
 		aotDirectFn513 = tmp1
 		var_clojure_DOT_core_test = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_test.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4766), kw_column, int(7), kw_end_DASH_line, int(4766), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_v)), kw_doc, "test [v] finds fn at key :test in var metadata and calls it,\n  presuming failure will throw exception", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4766), kw_column, int(7), kw_end_DASH_line, int(4766), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_v)), kw_doc, "test [v] finds fn at key :test in var metadata and calls it,\n  presuming failure will throw exception", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_test)
 		}, false)
 	}
 	// the-ns
@@ -27677,7 +27712,7 @@ func LoadNS() {
 		aotDirectFn514 = tmp1
 		var_clojure_DOT_core_the_DASH_ns = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_the_DASH_ns.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4086), kw_column, int(7), kw_end_DASH_line, int(4086), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "If passed a namespace, returns it. Else, when passed a symbol,\n  returns the namespace named by it, throwing an exception if not\n  found.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4086), kw_column, int(7), kw_end_DASH_line, int(4086), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "If passed a namespace, returns it. Else, when passed a symbol,\n  returns the namespace named by it, throwing an exception if not\n  found.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_the_DASH_ns)
 		}, false)
 	}
 	// thread-bound?
@@ -27718,7 +27753,7 @@ func LoadNS() {
 		aotDirectFn515 = tmp1
 		var_clojure_DOT_core_thread_DASH_bound_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_thread_DASH_bound_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5370), kw_column, int(7), kw_end_DASH_line, int(5370), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_vars)), kw_doc, "Returns true if all of the vars provided as arguments have thread-local bindings.\n   Implies that set!'ing the provided vars will succeed.  Returns true if no vars are provided.", kw_added, "1.2", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5370), kw_column, int(7), kw_end_DASH_line, int(5370), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_vars)), kw_doc, "Returns true if all of the vars provided as arguments have thread-local bindings.\n   Implies that set!'ing the provided vars will succeed.  Returns true if no vars are provided.", kw_added, "1.2", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_thread_DASH_bound_QMARK_)
 		}, false)
 	}
 	// throw-if
@@ -27753,7 +27788,7 @@ func LoadNS() {
 		aotDirectFn516 = tmp1
 		var_clojure_DOT_core_throw_DASH_if = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_throw_DASH_if.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5708), kw_column, int(8), kw_end_DASH_line, int(5708), kw_end_DASH_column, int(15), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_pred, sym_fmt, sym__AMP_, sym_args)), kw_doc, "Throws a CompilerException with a message if pred is true", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5708), kw_column, int(8), kw_end_DASH_line, int(5708), kw_end_DASH_column, int(15), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_pred, sym_fmt, sym__AMP_, sym_args)), kw_doc, "Throws a CompilerException with a message if pred is true", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_throw_DASH_if)
 		}, false)
 	}
 	// to-array
@@ -27769,7 +27804,7 @@ func LoadNS() {
 		aotDirectFn517 = tmp1
 		var_clojure_DOT_core_to_DASH_array = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_to_DASH_array.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(339), kw_column, int(7), kw_end_DASH_line, int(339), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Returns an array of Objects containing the contents of coll, which\n  can be any Collection.  Maps to java.util.Collection.toArray().", kw_tag, "[Ljava.lang.Object;", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(339), kw_column, int(7), kw_end_DASH_line, int(339), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Returns an array of Objects containing the contents of coll, which\n  can be any Collection.  Maps to java.util.Collection.toArray().", kw_tag, "[Ljava.lang.Object;", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_to_DASH_array)
 		}, false)
 	}
 	// to-array-2d
@@ -27833,7 +27868,7 @@ func LoadNS() {
 		aotDirectFn518 = tmp1
 		var_clojure_DOT_core_to_DASH_array_DASH_2d = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_to_DASH_array_DASH_2d.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3944), kw_column, int(7), kw_end_DASH_line, int(3944), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Returns a (potentially-ragged) 2-dimensional array of Objects\n  containing the contents of coll, which can be any Collection of any\n  Collection.", kw_tag, "[[Ljava.lang.Object;", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3944), kw_column, int(7), kw_end_DASH_line, int(3944), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Returns a (potentially-ragged) 2-dimensional array of Objects\n  containing the contents of coll, which can be any Collection of any\n  Collection.", kw_tag, "[[Ljava.lang.Object;", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_to_DASH_array_DASH_2d)
 		}, false)
 	}
 	// trampoline
@@ -27887,7 +27922,7 @@ func LoadNS() {
 		aotDirectFn519 = tmp1
 		var_clojure_DOT_core_trampoline = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_trampoline.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6148), kw_column, int(7), kw_end_DASH_line, int(6148), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_f), lang.NewVector(sym_f, sym__AMP_, sym_args)), kw_doc, "trampoline can be used to convert algorithms requiring mutual\n  recursion without stack consumption. Calls f with supplied args, if\n  any. If f returns a fn, calls that fn with no arguments, and\n  continues to repeat, until the return value is not a fn, then\n  returns that non-fn value. Note that if you want to return a fn as a\n  final value, you must wrap it in some data structure and unpack it\n  after trampoline returns.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6148), kw_column, int(7), kw_end_DASH_line, int(6148), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_f), lang.NewVector(sym_f, sym__AMP_, sym_args)), kw_doc, "trampoline can be used to convert algorithms requiring mutual\n  recursion without stack consumption. Calls f with supplied args, if\n  any. If f returns a fn, calls that fn with no arguments, and\n  continues to repeat, until the return value is not a fn, then\n  returns that non-fn value. Note that if you want to return a fn as a\n  final value, you must wrap it in some data structure and unpack it\n  after trampoline returns.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_trampoline)
 		}, false)
 	}
 	// transient
@@ -27905,7 +27940,7 @@ func LoadNS() {
 		aotDirectFn521 = tmp1
 		var_clojure_DOT_core_transient = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_transient.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3315), kw_column, int(7), kw_end_DASH_line, int(3315), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Returns a new, transient version of the collection, in constant time.\n\n  Transients support a parallel set of 'changing' operations, with similar names\n  followed by ! - assoc!, conj! etc. These do the same things as their persistent\n  counterparts except the return values are themselves transient.\n\n  Note in particular that transients are not designed to be bashed in-place. You\n  must capture and use the return value in the next call. In this way, they support\n  the same code structure as the functional persistent code they replace.", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3315), kw_column, int(7), kw_end_DASH_line, int(3315), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Returns a new, transient version of the collection, in constant time.\n\n  Transients support a parallel set of 'changing' operations, with similar names\n  followed by ! - assoc!, conj! etc. These do the same things as their persistent\n  counterparts except the return values are themselves transient.\n\n  Note in particular that transients are not designed to be bashed in-place. You\n  must capture and use the return value in the next call. In this way, they support\n  the same code structure as the functional persistent code they replace.", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_transient)
 		}, false)
 	}
 	// tree-seq
@@ -27957,7 +27992,7 @@ func LoadNS() {
 		aotDirectFn522 = tmp1
 		var_clojure_DOT_core_tree_DASH_seq = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_tree_DASH_seq.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4868), kw_column, int(7), kw_end_DASH_line, int(4868), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_branch_QMARK_, sym_children, sym_root)), kw_doc, "Returns a lazy sequence of the nodes in a tree, via a depth-first walk.\n   branch? must be a fn of one arg that returns true if passed a node\n   that can have children (but may not).  children must be a fn of one\n   arg that returns a sequence of the children. Will only be called on\n   nodes for which branch? returns true. Root is the root node of the\n  tree.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4868), kw_column, int(7), kw_end_DASH_line, int(4868), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_branch_QMARK_, sym_children, sym_root)), kw_doc, "Returns a lazy sequence of the nodes in a tree, via a depth-first walk.\n   branch? must be a fn of one arg that returns true if passed a node\n   that can have children (but may not).  children must be a fn of one\n   arg that returns a sequence of the children. Will only be called on\n   nodes for which branch? returns true. Root is the root node of the\n  tree.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_tree_DASH_seq)
 		}, false)
 	}
 	// true?
@@ -27974,7 +28009,7 @@ func LoadNS() {
 		var_clojure_DOT_core_true_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_true_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp2 := reflect.TypeOf(false)
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(513), kw_column, int(7), kw_end_DASH_line, int(513), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns true if x is the value true, false otherwise.", kw_tag, tmp2, kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(513), kw_column, int(7), kw_end_DASH_line, int(513), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns true if x is the value true, false otherwise.", kw_tag, tmp2, kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_true_QMARK_)
 		}, false)
 	}
 	// type
@@ -28005,7 +28040,7 @@ func LoadNS() {
 		aotDirectFn524 = tmp1
 		var_clojure_DOT_core_type = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_type.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3461), kw_column, int(7), kw_end_DASH_line, int(3461), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns the :type metadata of x, or its Class if none", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3461), kw_column, int(7), kw_end_DASH_line, int(3461), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns the :type metadata of x, or its Class if none", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_type)
 		}, false)
 	}
 	// unchecked-add
@@ -28064,7 +28099,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1205), kw_column, int(7), kw_end_DASH_line, int(1205), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_y)), kw_doc, "Returns the sum of x and y, both long.\n  Note - uses a primitive operator subject to overflow.", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1205), kw_column, int(7), kw_end_DASH_line, int(1205), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_y)), kw_doc, "Returns the sum of x and y, both long.\n  Note - uses a primitive operator subject to overflow.", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_unchecked_DASH_add)
 		}, false)
 	}
 	// unchecked-add-int
@@ -28111,7 +28146,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1198), kw_column, int(7), kw_end_DASH_line, int(1198), kw_end_DASH_column, int(23), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_y)), kw_doc, "Returns the sum of x and y, both int.\n  Note - uses a primitive operator subject to overflow.", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1198), kw_column, int(7), kw_end_DASH_line, int(1198), kw_end_DASH_column, int(23), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_y)), kw_doc, "Returns the sum of x and y, both int.\n  Note - uses a primitive operator subject to overflow.", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_unchecked_DASH_add_DASH_int)
 		}, false)
 	}
 	// unchecked-byte
@@ -28152,7 +28187,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3511), kw_column, int(7), kw_end_DASH_line, int(3511), kw_end_DASH_column, int(20), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Coerce to byte. Subject to rounding or truncation.", kw_inline, tmp2, kw_added, "1.3", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3511), kw_column, int(7), kw_end_DASH_line, int(3511), kw_end_DASH_column, int(20), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Coerce to byte. Subject to rounding or truncation.", kw_inline, tmp2, kw_added, "1.3", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_unchecked_DASH_byte)
 		}, false)
 	}
 	// unchecked-char
@@ -28193,7 +28228,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3523), kw_column, int(7), kw_end_DASH_line, int(3523), kw_end_DASH_column, int(20), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Coerce to char. Subject to rounding or truncation.", kw_inline, tmp2, kw_added, "1.3", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3523), kw_column, int(7), kw_end_DASH_line, int(3523), kw_end_DASH_column, int(20), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Coerce to char. Subject to rounding or truncation.", kw_inline, tmp2, kw_added, "1.3", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_unchecked_DASH_char)
 		}, false)
 	}
 	// unchecked-dec
@@ -28245,7 +28280,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1177), kw_column, int(7), kw_end_DASH_line, int(1177), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns a number one less than x, a long.\n  Note - uses a primitive operator subject to overflow.", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1177), kw_column, int(7), kw_end_DASH_line, int(1177), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns a number one less than x, a long.\n  Note - uses a primitive operator subject to overflow.", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_unchecked_DASH_dec)
 		}, false)
 	}
 	// unchecked-dec-int
@@ -28286,7 +28321,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1170), kw_column, int(7), kw_end_DASH_line, int(1170), kw_end_DASH_column, int(23), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns a number one less than x, an int.\n  Note - uses a primitive operator subject to overflow.", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1170), kw_column, int(7), kw_end_DASH_line, int(1170), kw_end_DASH_column, int(23), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns a number one less than x, an int.\n  Note - uses a primitive operator subject to overflow.", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_unchecked_DASH_dec_DASH_int)
 		}, false)
 	}
 	// unchecked-divide-int
@@ -28333,7 +28368,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1240), kw_column, int(7), kw_end_DASH_line, int(1240), kw_end_DASH_column, int(26), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_y)), kw_doc, "Returns the division of x by y, both int.\n  Note - uses a primitive operator subject to truncation.", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1240), kw_column, int(7), kw_end_DASH_line, int(1240), kw_end_DASH_column, int(26), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_y)), kw_doc, "Returns the division of x by y, both int.\n  Note - uses a primitive operator subject to truncation.", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_unchecked_DASH_divide_DASH_int)
 		}, false)
 	}
 	// unchecked-double
@@ -28374,7 +28409,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3547), kw_column, int(7), kw_end_DASH_line, int(3547), kw_end_DASH_column, int(22), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Coerce to double. Subject to rounding.", kw_inline, tmp2, kw_added, "1.3", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3547), kw_column, int(7), kw_end_DASH_line, int(3547), kw_end_DASH_column, int(22), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Coerce to double. Subject to rounding.", kw_inline, tmp2, kw_added, "1.3", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_unchecked_DASH_double)
 		}, false)
 	}
 	// unchecked-float
@@ -28415,7 +28450,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3541), kw_column, int(7), kw_end_DASH_line, int(3541), kw_end_DASH_column, int(21), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Coerce to float. Subject to rounding.", kw_inline, tmp2, kw_added, "1.3", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3541), kw_column, int(7), kw_end_DASH_line, int(3541), kw_end_DASH_column, int(21), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Coerce to float. Subject to rounding.", kw_inline, tmp2, kw_added, "1.3", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_unchecked_DASH_float)
 		}, false)
 	}
 	// unchecked-inc
@@ -28467,7 +28502,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1163), kw_column, int(7), kw_end_DASH_line, int(1163), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns a number one greater than x, a long.\n  Note - uses a primitive operator subject to overflow.", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1163), kw_column, int(7), kw_end_DASH_line, int(1163), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns a number one greater than x, a long.\n  Note - uses a primitive operator subject to overflow.", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_unchecked_DASH_inc)
 		}, false)
 	}
 	// unchecked-inc-int
@@ -28508,7 +28543,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1156), kw_column, int(7), kw_end_DASH_line, int(1156), kw_end_DASH_column, int(23), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns a number one greater than x, an int.\n  Note - uses a primitive operator subject to overflow.", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1156), kw_column, int(7), kw_end_DASH_line, int(1156), kw_end_DASH_column, int(23), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns a number one greater than x, an int.\n  Note - uses a primitive operator subject to overflow.", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_unchecked_DASH_inc_DASH_int)
 		}, false)
 	}
 	// unchecked-int
@@ -28549,7 +28584,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3529), kw_column, int(7), kw_end_DASH_line, int(3529), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Coerce to int. Subject to rounding or truncation.", kw_inline, tmp2, kw_added, "1.3", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3529), kw_column, int(7), kw_end_DASH_line, int(3529), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Coerce to int. Subject to rounding or truncation.", kw_inline, tmp2, kw_added, "1.3", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_unchecked_DASH_int)
 		}, false)
 	}
 	// unchecked-long
@@ -28590,7 +28625,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3535), kw_column, int(7), kw_end_DASH_line, int(3535), kw_end_DASH_column, int(20), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Coerce to long. Subject to rounding or truncation.", kw_inline, tmp2, kw_added, "1.3", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3535), kw_column, int(7), kw_end_DASH_line, int(3535), kw_end_DASH_column, int(20), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Coerce to long. Subject to rounding or truncation.", kw_inline, tmp2, kw_added, "1.3", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_unchecked_DASH_long)
 		}, false)
 	}
 	// unchecked-multiply
@@ -28649,7 +28684,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1233), kw_column, int(7), kw_end_DASH_line, int(1233), kw_end_DASH_column, int(24), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_y)), kw_doc, "Returns the product of x and y, both long.\n  Note - uses a primitive operator subject to overflow.", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1233), kw_column, int(7), kw_end_DASH_line, int(1233), kw_end_DASH_column, int(24), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_y)), kw_doc, "Returns the product of x and y, both long.\n  Note - uses a primitive operator subject to overflow.", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_unchecked_DASH_multiply)
 		}, false)
 	}
 	// unchecked-multiply-int
@@ -28696,7 +28731,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1226), kw_column, int(7), kw_end_DASH_line, int(1226), kw_end_DASH_column, int(28), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_y)), kw_doc, "Returns the product of x and y, both int.\n  Note - uses a primitive operator subject to overflow.", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1226), kw_column, int(7), kw_end_DASH_line, int(1226), kw_end_DASH_column, int(28), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_y)), kw_doc, "Returns the product of x and y, both int.\n  Note - uses a primitive operator subject to overflow.", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_unchecked_DASH_multiply_DASH_int)
 		}, false)
 	}
 	// unchecked-negate
@@ -28737,7 +28772,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1191), kw_column, int(7), kw_end_DASH_line, int(1191), kw_end_DASH_column, int(22), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns the negation of x, a long.\n  Note - uses a primitive operator subject to overflow.", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1191), kw_column, int(7), kw_end_DASH_line, int(1191), kw_end_DASH_column, int(22), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns the negation of x, a long.\n  Note - uses a primitive operator subject to overflow.", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_unchecked_DASH_negate)
 		}, false)
 	}
 	// unchecked-negate-int
@@ -28778,7 +28813,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1184), kw_column, int(7), kw_end_DASH_line, int(1184), kw_end_DASH_column, int(26), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns the negation of x, an int.\n  Note - uses a primitive operator subject to overflow.", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1184), kw_column, int(7), kw_end_DASH_line, int(1184), kw_end_DASH_column, int(26), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns the negation of x, an int.\n  Note - uses a primitive operator subject to overflow.", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_unchecked_DASH_negate_DASH_int)
 		}, false)
 	}
 	// unchecked-remainder-int
@@ -28825,7 +28860,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1247), kw_column, int(7), kw_end_DASH_line, int(1247), kw_end_DASH_column, int(29), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_y)), kw_doc, "Returns the remainder of division of x by y, both int.\n  Note - uses a primitive operator subject to truncation.", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1247), kw_column, int(7), kw_end_DASH_line, int(1247), kw_end_DASH_column, int(29), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_y)), kw_doc, "Returns the remainder of division of x by y, both int.\n  Note - uses a primitive operator subject to truncation.", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_unchecked_DASH_remainder_DASH_int)
 		}, false)
 	}
 	// unchecked-short
@@ -28866,7 +28901,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3517), kw_column, int(7), kw_end_DASH_line, int(3517), kw_end_DASH_column, int(21), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Coerce to short. Subject to rounding or truncation.", kw_inline, tmp2, kw_added, "1.3", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3517), kw_column, int(7), kw_end_DASH_line, int(3517), kw_end_DASH_column, int(21), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Coerce to short. Subject to rounding or truncation.", kw_inline, tmp2, kw_added, "1.3", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_unchecked_DASH_short)
 		}, false)
 	}
 	// unchecked-subtract
@@ -28925,7 +28960,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1219), kw_column, int(7), kw_end_DASH_line, int(1219), kw_end_DASH_column, int(24), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_y)), kw_doc, "Returns the difference of x and y, both long.\n  Note - uses a primitive operator subject to overflow.", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1219), kw_column, int(7), kw_end_DASH_line, int(1219), kw_end_DASH_column, int(24), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_y)), kw_doc, "Returns the difference of x and y, both long.\n  Note - uses a primitive operator subject to overflow.", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_unchecked_DASH_subtract)
 		}, false)
 	}
 	// unchecked-subtract-int
@@ -28972,7 +29007,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1212), kw_column, int(7), kw_end_DASH_line, int(1212), kw_end_DASH_column, int(28), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_y)), kw_doc, "Returns the difference of x and y, both int.\n  Note - uses a primitive operator subject to overflow.", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1212), kw_column, int(7), kw_end_DASH_line, int(1212), kw_end_DASH_column, int(28), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_y)), kw_doc, "Returns the difference of x and y, both int.\n  Note - uses a primitive operator subject to overflow.", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_unchecked_DASH_subtract_DASH_int)
 		}, false)
 	}
 	// underive
@@ -29082,7 +29117,7 @@ func LoadNS() {
 		aotDirectFn546 = tmp1
 		var_clojure_DOT_core_underive = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_underive.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5519), kw_column, int(7), kw_end_DASH_line, int(5519), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_tag, sym_parent), lang.NewVector(sym_h, sym_tag, sym_parent)), kw_doc, "Removes a parent/child relationship between parent and\n  tag. h must be a hierarchy obtained from make-hierarchy, if not\n  supplied defaults to, and modifies, the global hierarchy.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5519), kw_column, int(7), kw_end_DASH_line, int(5519), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_tag, sym_parent), lang.NewVector(sym_h, sym_tag, sym_parent)), kw_doc, "Removes a parent/child relationship between parent and\n  tag. h must be a hierarchy obtained from make-hierarchy, if not\n  supplied defaults to, and modifies, the global hierarchy.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_underive)
 		}, false)
 	}
 	// unquote
@@ -29090,7 +29125,7 @@ func LoadNS() {
 		tmp0 := sym_unquote
 		var_clojure_DOT_core_unquote = ns.Intern(tmp0)
 		var_clojure_DOT_core_unquote.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "clojure/core.glj", kw_line, int(13), kw_column, int(6), kw_end_DASH_line, int(13), kw_end_DASH_column, int(12), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMap(kw_file, "clojure/core.glj", kw_line, int(13), kw_column, int(6), kw_end_DASH_line, int(13), kw_end_DASH_column, int(12), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_unquote)
 		}, false)
 	}
 	// unquote-splicing
@@ -29098,7 +29133,7 @@ func LoadNS() {
 		tmp0 := sym_unquote_DASH_splicing
 		var_clojure_DOT_core_unquote_DASH_splicing = ns.Intern(tmp0)
 		var_clojure_DOT_core_unquote_DASH_splicing.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "clojure/core.glj", kw_line, int(14), kw_column, int(6), kw_end_DASH_line, int(14), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMap(kw_file, "clojure/core.glj", kw_line, int(14), kw_column, int(6), kw_end_DASH_line, int(14), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_unquote_DASH_splicing)
 		}, false)
 	}
 	// unreduced
@@ -29121,7 +29156,7 @@ func LoadNS() {
 		aotDirectFn547 = tmp1
 		var_clojure_DOT_core_unreduced = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_unreduced.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2857), kw_column, int(7), kw_end_DASH_line, int(2857), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "If x is reduced?, returns (deref x), else returns x", kw_added, "1.7", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2857), kw_column, int(7), kw_end_DASH_line, int(2857), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "If x is reduced?, returns (deref x), else returns x", kw_added, "1.7", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_unreduced)
 		}, false)
 	}
 	// unsigned-bit-shift-right
@@ -29168,7 +29203,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1380), kw_column, int(7), kw_end_DASH_line, int(1380), kw_end_DASH_column, int(30), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_n)), kw_doc, "Bitwise shift right, without sign-extension.", kw_inline, tmp2, kw_added, "1.6", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1380), kw_column, int(7), kw_end_DASH_line, int(1380), kw_end_DASH_column, int(30), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_n)), kw_doc, "Bitwise shift right, without sign-extension.", kw_inline, tmp2, kw_added, "1.6", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_unsigned_DASH_bit_DASH_shift_DASH_right)
 		}, false)
 	}
 	// update
@@ -29272,7 +29307,7 @@ func LoadNS() {
 		aotDirectFn549 = tmp1
 		var_clojure_DOT_core_update = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_update.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6029), kw_column, int(7), kw_end_DASH_line, int(6029), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_m, sym_k, sym_f), lang.NewVector(sym_m, sym_k, sym_f, sym_x), lang.NewVector(sym_m, sym_k, sym_f, sym_x, sym_y), lang.NewVector(sym_m, sym_k, sym_f, sym_x, sym_y, sym_z), lang.NewVector(sym_m, sym_k, sym_f, sym_x, sym_y, sym_z, sym__AMP_, sym_more)), kw_doc, "'Updates' a value in an associative structure, where k is a\n  key and f is a function that will take the old value\n  and any supplied args and return the new value, and returns a new\n  structure.  If the key does not exist, nil is passed as the old value.", kw_added, "1.7", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6029), kw_column, int(7), kw_end_DASH_line, int(6029), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_m, sym_k, sym_f), lang.NewVector(sym_m, sym_k, sym_f, sym_x), lang.NewVector(sym_m, sym_k, sym_f, sym_x, sym_y), lang.NewVector(sym_m, sym_k, sym_f, sym_x, sym_y, sym_z), lang.NewVector(sym_m, sym_k, sym_f, sym_x, sym_y, sym_z, sym__AMP_, sym_more)), kw_doc, "'Updates' a value in an associative structure, where k is a\n  key and f is a function that will take the old value\n  and any supplied args and return the new value, and returns a new\n  structure.  If the key does not exist, nil is passed as the old value.", kw_added, "1.7", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_update)
 		}, false)
 	}
 	// update-in
@@ -29365,7 +29400,7 @@ func LoadNS() {
 		aotDirectFn550 = tmp1
 		var_clojure_DOT_core_update_DASH_in = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_update_DASH_in.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6013), kw_column, int(7), kw_end_DASH_line, int(6013), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_m, sym_ks, sym_f, sym__AMP_, sym_args)), kw_doc, "'Updates' a value in a nested associative structure, where ks is a\n  sequence of keys and f is a function that will take the old value\n  and any supplied args and return the new value, and returns a new\n  nested structure.  If any levels do not exist, hash-maps will be\n  created.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6013), kw_column, int(7), kw_end_DASH_line, int(6013), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_m, sym_ks, sym_f, sym__AMP_, sym_args)), kw_doc, "'Updates' a value in a nested associative structure, where ks is a\n  sequence of keys and f is a function that will take the old value\n  and any supplied args and return the new value, and returns a new\n  nested structure.  If any levels do not exist, hash-maps will be\n  created.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_update_DASH_in)
 		}, false)
 	}
 	// update-keys
@@ -29406,7 +29441,7 @@ func LoadNS() {
 		aotDirectFn551 = tmp1
 		var_clojure_DOT_core_update_DASH_keys = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_update_DASH_keys.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7682), kw_column, int(7), kw_end_DASH_line, int(7682), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_m, sym_f)), kw_doc, "m f => {(f k) v ...}\n\n  Given a map m and a function f of 1-argument, returns a new map whose\n  keys are the result of applying f to the keys of m, mapped to the\n  corresponding values of m.\n  f must return a unique key for each key of m, else the behavior is undefined.", kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7682), kw_column, int(7), kw_end_DASH_line, int(7682), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_m, sym_f)), kw_doc, "m f => {(f k) v ...}\n\n  Given a map m and a function f of 1-argument, returns a new map whose\n  keys are the result of applying f to the keys of m, mapped to the\n  corresponding values of m.\n  f must return a unique key for each key of m, else the behavior is undefined.", kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_update_DASH_keys)
 		}, false)
 	}
 	// update-vals
@@ -29448,7 +29483,7 @@ func LoadNS() {
 		aotDirectFn552 = tmp1
 		var_clojure_DOT_core_update_DASH_vals = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_update_DASH_vals.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7666), kw_column, int(7), kw_end_DASH_line, int(7666), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_m, sym_f)), kw_doc, "m f => {k (f v) ...}\n\n  Given a map m and a function f of 1-argument, returns a new map where the keys of m\n  are mapped to result of applying f to the corresponding values of m.", kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7666), kw_column, int(7), kw_end_DASH_line, int(7666), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_m, sym_f)), kw_doc, "m f => {k (f v) ...}\n\n  Given a map m and a function f of 1-argument, returns a new map where the keys of m\n  are mapped to result of applying f to the corresponding values of m.", kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_update_DASH_vals)
 		}, false)
 	}
 	// uri?
@@ -29464,7 +29499,7 @@ func LoadNS() {
 		aotDirectFn553 = tmp1
 		var_clojure_DOT_core_uri_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_uri_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7653), kw_column, int(7), kw_end_DASH_line, int(7653), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x is a java.net.URI", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7653), kw_column, int(7), kw_end_DASH_line, int(7653), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x is a java.net.URI", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_uri_QMARK_)
 		}, false)
 	}
 	// uuid?
@@ -29480,7 +29515,7 @@ func LoadNS() {
 		aotDirectFn555 = tmp1
 		var_clojure_DOT_core_uuid_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_uuid_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6698), kw_column, int(7), kw_end_DASH_line, int(6698), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x is a java.util.UUID", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6698), kw_column, int(7), kw_end_DASH_line, int(6698), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x is a java.util.UUID", kw_added, "1.9", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_uuid_QMARK_)
 		}, false)
 	}
 	// val
@@ -29496,7 +29531,7 @@ func LoadNS() {
 		aotDirectFn556 = tmp1
 		var_clojure_DOT_core_val = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_val.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1574), kw_column, int(7), kw_end_DASH_line, int(1574), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_e)), kw_doc, "Returns the value in the map entry.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1574), kw_column, int(7), kw_end_DASH_line, int(1574), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_e)), kw_doc, "Returns the value in the map entry.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_val)
 		}, false)
 	}
 	// vals
@@ -29512,7 +29547,7 @@ func LoadNS() {
 		aotDirectFn557 = tmp1
 		var_clojure_DOT_core_vals = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_vals.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1561), kw_column, int(7), kw_end_DASH_line, int(1561), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_map)), kw_doc, "Returns a sequence of the map's values, in the same order as (seq map).", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1561), kw_column, int(7), kw_end_DASH_line, int(1561), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_map)), kw_doc, "Returns a sequence of the map's values, in the same order as (seq map).", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_vals)
 		}, false)
 	}
 	// var-get
@@ -29528,7 +29563,7 @@ func LoadNS() {
 		aotDirectFn558 = tmp1
 		var_clojure_DOT_core_var_DASH_get = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_var_DASH_get.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4260), kw_column, int(7), kw_end_DASH_line, int(4260), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Gets the value in the var object", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4260), kw_column, int(7), kw_end_DASH_line, int(4260), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Gets the value in the var object", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_var_DASH_get)
 		}, false)
 	}
 	// var-set
@@ -29546,7 +29581,7 @@ func LoadNS() {
 		aotDirectFn559 = tmp1
 		var_clojure_DOT_core_var_DASH_set = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_var_DASH_set.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4266), kw_column, int(7), kw_end_DASH_line, int(4266), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_val)), kw_doc, "Sets the value in the var object to val. The var must be\n thread-locally bound.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4266), kw_column, int(7), kw_end_DASH_line, int(4266), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_val)), kw_doc, "Sets the value in the var object to val. The var must be\n thread-locally bound.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_var_DASH_set)
 		}, false)
 	}
 	// var?
@@ -29562,7 +29597,7 @@ func LoadNS() {
 		aotDirectFn560 = tmp1
 		var_clojure_DOT_core_var_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_var_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4912), kw_column, int(7), kw_end_DASH_line, int(4912), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_v)), kw_doc, "Returns true if v is of type clojure.lang.Var", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4912), kw_column, int(7), kw_end_DASH_line, int(4912), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_v)), kw_doc, "Returns true if v is of type clojure.lang.Var", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_var_QMARK_)
 		}, false)
 	}
 	// vary-meta
@@ -29592,7 +29627,7 @@ func LoadNS() {
 		aotDirectFn561 = tmp1
 		var_clojure_DOT_core_vary_DASH_meta = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_vary_DASH_meta.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(670), kw_column, int(7), kw_end_DASH_line, int(670), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_obj, sym_f, sym__AMP_, sym_args)), kw_doc, "Returns an object of the same type and value as obj, with\n  (apply f (meta obj) args) as its metadata.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(670), kw_column, int(7), kw_end_DASH_line, int(670), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_obj, sym_f, sym__AMP_, sym_args)), kw_doc, "Returns an object of the same type and value as obj, with\n  (apply f (meta obj) args) as its metadata.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_vary_DASH_meta)
 		}, false)
 	}
 	// vec
@@ -29624,7 +29659,7 @@ func LoadNS() {
 		aotDirectFn562 = tmp1
 		var_clojure_DOT_core_vec = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_vec.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(368), kw_column, int(7), kw_end_DASH_line, int(368), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Creates a new vector containing the contents of coll. Java arrays\n  will be aliased and should not be modified.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(368), kw_column, int(7), kw_end_DASH_line, int(368), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Creates a new vector containing the contents of coll. Java arrays\n  will be aliased and should not be modified.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_vec)
 		}, false)
 	}
 	// vector
@@ -29739,7 +29774,7 @@ func LoadNS() {
 		aotDirectFn563 = tmp1
 		var_clojure_DOT_core_vector = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_vector.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(354), kw_column, int(7), kw_end_DASH_line, int(354), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym_a), lang.NewVector(sym_a, sym_b), lang.NewVector(sym_a, sym_b, sym_c), lang.NewVector(sym_a, sym_b, sym_c, sym_d), lang.NewVector(sym_a, sym_b, sym_c, sym_d, sym_e), lang.NewVector(sym_a, sym_b, sym_c, sym_d, sym_e, sym_f), lang.NewVector(sym_a, sym_b, sym_c, sym_d, sym_e, sym_f, sym__AMP_, sym_args)), kw_doc, "Creates a new vector containing the args.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(354), kw_column, int(7), kw_end_DASH_line, int(354), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym_a), lang.NewVector(sym_a, sym_b), lang.NewVector(sym_a, sym_b, sym_c), lang.NewVector(sym_a, sym_b, sym_c, sym_d), lang.NewVector(sym_a, sym_b, sym_c, sym_d, sym_e), lang.NewVector(sym_a, sym_b, sym_c, sym_d, sym_e, sym_f), lang.NewVector(sym_a, sym_b, sym_c, sym_d, sym_e, sym_f, sym__AMP_, sym_args)), kw_doc, "Creates a new vector containing the args.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_vector)
 		}, false)
 	}
 	// vector?
@@ -29760,7 +29795,7 @@ func LoadNS() {
 		aotDirectFn564 = tmp1
 		var_clojure_DOT_core_vector_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_vector_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(176), kw_column, int(2), kw_end_DASH_line, int(180), kw_end_DASH_column, int(8), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x implements IPersistentVector", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(176), kw_column, int(2), kw_end_DASH_line, int(180), kw_end_DASH_column, int(8), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Return true if x implements IPersistentVector", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_vector_QMARK_)
 		}, false)
 	}
 	// volatile!
@@ -29777,7 +29812,7 @@ func LoadNS() {
 		var_clojure_DOT_core_volatile_BANG_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_volatile_BANG_.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp2 := reflect.TypeOf((*lang.Volatile)(nil)).Elem()
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2513), kw_column, int(7), kw_end_DASH_line, int(2513), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_val)), kw_doc, "Creates and returns a Volatile with an initial value of val.", kw_added, "1.7", kw_tag, tmp2, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2513), kw_column, int(7), kw_end_DASH_line, int(2513), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_val)), kw_doc, "Creates and returns a Volatile with an initial value of val.", kw_added, "1.7", kw_tag, tmp2, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_volatile_BANG_)
 		}, false)
 	}
 	// volatile?
@@ -29793,7 +29828,7 @@ func LoadNS() {
 		aotDirectFn566 = tmp1
 		var_clojure_DOT_core_volatile_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_volatile_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2536), kw_column, int(7), kw_end_DASH_line, int(2536), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns true if x is a volatile.", kw_added, "1.7", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2536), kw_column, int(7), kw_end_DASH_line, int(2536), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns true if x is a volatile.", kw_added, "1.7", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_volatile_QMARK_)
 		}, false)
 	}
 	// vreset!
@@ -29811,7 +29846,7 @@ func LoadNS() {
 		aotDirectFn567 = tmp1
 		var_clojure_DOT_core_vreset_BANG_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_vreset_BANG_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2520), kw_column, int(7), kw_end_DASH_line, int(2520), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_vol, sym_newval)), kw_doc, "Sets the value of volatile to newval without regard for the\n   current value. Returns newval.", kw_added, "1.7", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2520), kw_column, int(7), kw_end_DASH_line, int(2520), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_vol, sym_newval)), kw_doc, "Sets the value of volatile to newval without regard for the\n   current value. Returns newval.", kw_added, "1.7", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_vreset_BANG_)
 		}, false)
 	}
 	// vswap!
@@ -29869,7 +29904,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_vswap_BANG_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_vswap_BANG_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2527), kw_column, int(11), kw_end_DASH_line, int(2527), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_vol, sym_f, sym__AMP_, sym_args)), kw_doc, "Non-atomically swaps the value of the volatile as if:\n   (apply f current-value-of-vol args). Returns the value that\n   was swapped in.", kw_added, "1.7", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2527), kw_column, int(11), kw_end_DASH_line, int(2527), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_vol, sym_f, sym__AMP_, sym_args)), kw_doc, "Non-atomically swaps the value of the volatile as if:\n   (apply f current-value-of-vol args). Returns the value that\n   was swapped in.", kw_added, "1.7", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_vswap_BANG_, kw_macro, true)
 		}, true)
 	}
 	// when
@@ -29900,7 +29935,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_when = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_when.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(494), kw_column, int(11), kw_end_DASH_line, int(494), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_test, sym__AMP_, sym_body)), kw_doc, "Evaluates test. If logical true, evaluates body in an implicit do.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(494), kw_column, int(11), kw_end_DASH_line, int(494), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_test, sym__AMP_, sym_body)), kw_doc, "Evaluates test. If logical true, evaluates body in an implicit do.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_when, kw_macro, true)
 		}, true)
 	}
 	// when-first
@@ -30012,7 +30047,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_when_DASH_first = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_when_DASH_first.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4556), kw_column, int(11), kw_end_DASH_line, int(4556), kw_end_DASH_column, int(20), kw_arglists, lang.NewList(lang.NewVector(sym_bindings, sym__AMP_, sym_body)), kw_doc, "bindings => x xs\n\n  Roughly the same as (when (seq xs) (let [x (first xs)] body)) but xs is evaluated only once", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4556), kw_column, int(11), kw_end_DASH_line, int(4556), kw_end_DASH_column, int(20), kw_arglists, lang.NewList(lang.NewVector(sym_bindings, sym__AMP_, sym_body)), kw_doc, "bindings => x xs\n\n  Roughly the same as (when (seq xs) (let [x (first xs)] body)) but xs is evaluated only once", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_when_DASH_first, kw_macro, true)
 		}, true)
 	}
 	// when-let
@@ -30117,7 +30152,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_when_DASH_let = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_when_DASH_let.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1855), kw_column, int(11), kw_end_DASH_line, int(1855), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_bindings, sym__AMP_, sym_body)), kw_doc, "bindings => binding-form test\n\n  When test is true, evaluates body with binding-form bound to the value of test", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1855), kw_column, int(11), kw_end_DASH_line, int(1855), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_bindings, sym__AMP_, sym_body)), kw_doc, "bindings => binding-form test\n\n  When test is true, evaluates body with binding-form bound to the value of test", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_when_DASH_let, kw_macro, true)
 		}, true)
 	}
 	// when-not
@@ -30148,7 +30183,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_when_DASH_not = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_when_DASH_not.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(500), kw_column, int(11), kw_end_DASH_line, int(500), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_test, sym__AMP_, sym_body)), kw_doc, "Evaluates test. If logical false, evaluates body in an implicit do.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(500), kw_column, int(11), kw_end_DASH_line, int(500), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_test, sym__AMP_, sym_body)), kw_doc, "Evaluates test. If logical false, evaluates body in an implicit do.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_when_DASH_not, kw_macro, true)
 		}, true)
 	}
 	// when-some
@@ -30261,7 +30296,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_when_DASH_some = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_when_DASH_some.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1890), kw_column, int(11), kw_end_DASH_line, int(1890), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_bindings, sym__AMP_, sym_body)), kw_doc, "bindings => binding-form test\n\n   When test is not nil, evaluates body with binding-form bound to the\n   value of test", kw_added, "1.6", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1890), kw_column, int(11), kw_end_DASH_line, int(1890), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_bindings, sym__AMP_, sym_body)), kw_doc, "bindings => binding-form test\n\n   When test is not nil, evaluates body with binding-form bound to the\n   value of test", kw_added, "1.6", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_when_DASH_some, kw_macro, true)
 		}, true)
 	}
 	// while
@@ -30313,7 +30348,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_while = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_while.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6182), kw_column, int(11), kw_end_DASH_line, int(6182), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_test, sym__AMP_, sym_body)), kw_doc, "Repeatedly executes body while test expression is true. Presumes\n  some side-effect will cause test to become false/nil. Returns nil", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6182), kw_column, int(11), kw_end_DASH_line, int(6182), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_test, sym__AMP_, sym_body)), kw_doc, "Repeatedly executes body while test expression is true. Presumes\n  some side-effect will cause test to become false/nil. Returns nil", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_while, kw_macro, true)
 		}, true)
 	}
 	// with-bindings
@@ -30359,7 +30394,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_with_DASH_bindings = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_with_DASH_bindings.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1980), kw_column, int(11), kw_end_DASH_line, int(1980), kw_end_DASH_column, int(23), kw_arglists, lang.NewList(lang.NewVector(sym_binding_DASH_map, sym__AMP_, sym_body)), kw_doc, "Takes a map of Var/value pairs. Installs for the given Vars the associated\n  values as thread-local bindings. Then executes body. Pops the installed\n  bindings after body was evaluated. Returns the value of body.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1980), kw_column, int(11), kw_end_DASH_line, int(1980), kw_end_DASH_column, int(23), kw_arglists, lang.NewList(lang.NewVector(sym_binding_DASH_map, sym__AMP_, sym_body)), kw_doc, "Takes a map of Var/value pairs. Installs for the given Vars the associated\n  values as thread-local bindings. Then executes body. Pops the installed\n  bindings after body was evaluated. Returns the value of body.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_with_DASH_bindings, kw_macro, true)
 		}, true)
 	}
 	// with-bindings*
@@ -30397,7 +30432,7 @@ func LoadNS() {
 		aotDirectFn568 = tmp1
 		var_clojure_DOT_core_with_DASH_bindings_STAR_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_with_DASH_bindings_STAR_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1967), kw_column, int(7), kw_end_DASH_line, int(1967), kw_end_DASH_column, int(20), kw_arglists, lang.NewList(lang.NewVector(sym_binding_DASH_map, sym_f, sym__AMP_, sym_args)), kw_doc, "Takes a map of Var/value pairs. Installs for the given Vars the associated\n  values as thread-local bindings. Then calls f with the supplied arguments.\n  Pops the installed bindings after f returned. Returns whatever f returns.", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1967), kw_column, int(7), kw_end_DASH_line, int(1967), kw_end_DASH_column, int(20), kw_arglists, lang.NewList(lang.NewVector(sym_binding_DASH_map, sym_f, sym__AMP_, sym_args)), kw_doc, "Takes a map of Var/value pairs. Installs for the given Vars the associated\n  values as thread-local bindings. Then calls f with the supplied arguments.\n  Pops the installed bindings after f returned. Returns whatever f returns.", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_with_DASH_bindings_STAR_)
 		}, false)
 	}
 	// with-in-str
@@ -30429,7 +30464,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_with_DASH_in_DASH_str = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_with_DASH_in_DASH_str.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4683), kw_column, int(11), kw_end_DASH_line, int(4683), kw_end_DASH_column, int(21), kw_arglists, lang.NewList(lang.NewVector(sym_s, sym__AMP_, sym_body)), kw_doc, "Evaluates body in a context in which *in* is bound to a fresh\n  StringReader initialized with the string s.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4683), kw_column, int(11), kw_end_DASH_line, int(4683), kw_end_DASH_column, int(21), kw_arglists, lang.NewList(lang.NewVector(sym_s, sym__AMP_, sym_body)), kw_doc, "Evaluates body in a context in which *in* is bound to a fresh\n  StringReader initialized with the string s.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_with_DASH_in_DASH_str, kw_macro, true)
 		}, true)
 	}
 	// with-loading-context
@@ -30501,7 +30536,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_with_DASH_loading_DASH_context = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_with_DASH_loading_DASH_context.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5610), kw_column, int(11), kw_end_DASH_line, int(5610), kw_end_DASH_column, int(30), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_body)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5610), kw_column, int(11), kw_end_DASH_line, int(5610), kw_end_DASH_column, int(30), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_body)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_with_DASH_loading_DASH_context, kw_macro, true)
 		}, true)
 	}
 	// with-local-vars
@@ -30599,7 +30634,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_with_DASH_local_DASH_vars = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_with_DASH_local_DASH_vars.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4273), kw_column, int(11), kw_end_DASH_line, int(4273), kw_end_DASH_column, int(25), kw_arglists, lang.NewList(lang.NewVector(sym_name_DASH_vals_DASH_vec, sym__AMP_, sym_body)), kw_doc, "varbinding=> symbol init-expr\n\n  Executes the exprs in a context in which the symbols are bound to\n  vars with per-thread bindings to the init-exprs.  The symbols refer\n  to the var objects themselves, and must be accessed with var-get and\n  var-set", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4273), kw_column, int(11), kw_end_DASH_line, int(4273), kw_end_DASH_column, int(25), kw_arglists, lang.NewList(lang.NewVector(sym_name_DASH_vals_DASH_vec, sym__AMP_, sym_body)), kw_doc, "varbinding=> symbol init-expr\n\n  Executes the exprs in a context in which the symbols are bound to\n  vars with per-thread bindings to the init-exprs.  The symbols refer\n  to the var objects themselves, and must be accessed with var-get and\n  var-set", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_with_DASH_local_DASH_vars, kw_macro, true)
 		}, true)
 	}
 	// with-meta
@@ -30622,7 +30657,7 @@ func LoadNS() {
 		aotDirectFn569 = tmp1
 		var_clojure_DOT_core_with_DASH_meta = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_with_DASH_meta.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(213), kw_column, int(2), kw_end_DASH_line, int(218), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_obj, sym_m)), kw_doc, "Returns an object of the same type and value as obj, with\n    map m as its metadata.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(213), kw_column, int(2), kw_end_DASH_line, int(218), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_obj, sym_m)), kw_doc, "Returns an object of the same type and value as obj, with\n    map m as its metadata.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_with_DASH_meta)
 		}, false)
 	}
 	// with-open
@@ -30737,7 +30772,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_with_DASH_open = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_with_DASH_open.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3789), kw_column, int(11), kw_end_DASH_line, int(3789), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_bindings, sym__AMP_, sym_body)), kw_doc, "bindings => [name init ...]\n\n  Evaluates body in a try expression with names bound to the values\n  of the inits, and a finally clause that calls (.close name) on each\n  name in reverse order.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3789), kw_column, int(11), kw_end_DASH_line, int(3789), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_bindings, sym__AMP_, sym_body)), kw_doc, "bindings => [name init ...]\n\n  Evaluates body in a try expression with names bound to the values\n  of the inits, and a finally clause that calls (.close name) on each\n  name in reverse order.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_with_DASH_open, kw_macro, true)
 		}, true)
 	}
 	// with-out-str
@@ -30807,7 +30842,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_with_DASH_out_DASH_str = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_with_DASH_out_DASH_str.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4672), kw_column, int(11), kw_end_DASH_line, int(4672), kw_end_DASH_column, int(22), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_body)), kw_doc, "Evaluates exprs in a context in which *out* is bound to a fresh\n  StringWriter.  Returns the string created by any nested printing\n  calls.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4672), kw_column, int(11), kw_end_DASH_line, int(4672), kw_end_DASH_column, int(22), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_body)), kw_doc, "Evaluates exprs in a context in which *out* is bound to a fresh\n  StringWriter.  Returns the string created by any nested printing\n  calls.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_with_DASH_out_DASH_str, kw_macro, true)
 		}, true)
 	}
 	// with-precision
@@ -30895,7 +30930,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_with_DASH_precision = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_with_DASH_precision.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5025), kw_column, int(11), kw_end_DASH_line, int(5025), kw_end_DASH_column, int(24), kw_arglists, lang.NewList(lang.NewVector(sym_precision, sym__AMP_, sym_exprs)), kw_doc, "Sets the precision and rounding mode to be used for BigDecimal operations.\n\n  Usage: (with-precision 10 (/ 1M 3))\n  or:    (with-precision 10 :rounding HALF_DOWN (/ 1M 3))\n\n  The rounding mode is one of CEILING, FLOOR, HALF_UP, HALF_DOWN,\n  HALF_EVEN, UP, DOWN and UNNECESSARY; it defaults to HALF_UP.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5025), kw_column, int(11), kw_end_DASH_line, int(5025), kw_end_DASH_column, int(24), kw_arglists, lang.NewList(lang.NewVector(sym_precision, sym__AMP_, sym_exprs)), kw_doc, "Sets the precision and rounding mode to be used for BigDecimal operations.\n\n  Usage: (with-precision 10 (/ 1M 3))\n  or:    (with-precision 10 :rounding HALF_DOWN (/ 1M 3))\n\n  The rounding mode is one of CEILING, FLOOR, HALF_UP, HALF_DOWN,\n  HALF_EVEN, UP, DOWN and UNNECESSARY; it defaults to HALF_UP.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_with_DASH_precision, kw_macro, true)
 		}, true)
 	}
 	// with-redefs
@@ -30954,7 +30989,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_with_DASH_redefs = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_with_DASH_redefs.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7401), kw_column, int(11), kw_end_DASH_line, int(7401), kw_end_DASH_column, int(21), kw_arglists, lang.NewList(lang.NewVector(sym_bindings, sym__AMP_, sym_body)), kw_doc, "binding => var-symbol temp-value-expr\n\n  Temporarily redefines Vars while executing the body.  The\n  temp-value-exprs will be evaluated and each resulting value will\n  replace in parallel the root value of its Var.  After the body is\n  executed, the root values of all the Vars will be set back to their\n  old values.  These temporary changes will be visible in all threads.\n  Useful for mocking out functions during testing.", kw_added, "1.3", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7401), kw_column, int(11), kw_end_DASH_line, int(7401), kw_end_DASH_column, int(21), kw_arglists, lang.NewList(lang.NewVector(sym_bindings, sym__AMP_, sym_body)), kw_doc, "binding => var-symbol temp-value-expr\n\n  Temporarily redefines Vars while executing the body.  The\n  temp-value-exprs will be evaluated and each resulting value will\n  replace in parallel the root value of its Var.  After the body is\n  executed, the root values of all the Vars will be set back to their\n  old values.  These temporary changes will be visible in all threads.\n  Useful for mocking out functions during testing.", kw_added, "1.3", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_with_DASH_redefs, kw_macro, true)
 		}, true)
 	}
 	// with-redefs-fn
@@ -31155,7 +31190,7 @@ func LoadNS() {
 		aotDirectFn570 = tmp1
 		var_clojure_DOT_core_with_DASH_redefs_DASH_fn = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_with_DASH_redefs_DASH_fn.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7381), kw_column, int(7), kw_end_DASH_line, int(7381), kw_end_DASH_column, int(20), kw_arglists, lang.NewList(lang.NewVector(sym_binding_DASH_map, sym_func)), kw_doc, "Temporarily redefines Vars during a call to func.  Each val of\n  binding-map will replace the root value of its key which must be\n  a Var.  After func is called with no args, the root values of all\n  the Vars will be set back to their old values.  These temporary\n  changes will be visible in all threads.  Useful for mocking out\n  functions during testing.", kw_added, "1.3", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7381), kw_column, int(7), kw_end_DASH_line, int(7381), kw_end_DASH_column, int(20), kw_arglists, lang.NewList(lang.NewVector(sym_binding_DASH_map, sym_func)), kw_doc, "Temporarily redefines Vars during a call to func.  Each val of\n  binding-map will replace the root value of its key which must be\n  a Var.  After func is called with no args, the root values of all\n  the Vars will be set back to their old values.  These temporary\n  changes will be visible in all threads.  Useful for mocking out\n  functions during testing.", kw_added, "1.3", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_with_DASH_redefs_DASH_fn)
 		}, false)
 	}
 	// xml-seq
@@ -31175,7 +31210,7 @@ func LoadNS() {
 		aotDirectFn571 = tmp1
 		var_clojure_DOT_core_xml_DASH_seq = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_xml_DASH_seq.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4895), kw_column, int(7), kw_end_DASH_line, int(4895), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_root)), kw_doc, "A tree seq on the xml elements as per xml/parse", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4895), kw_column, int(7), kw_end_DASH_line, int(4895), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_root)), kw_doc, "A tree seq on the xml elements as per xml/parse", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_xml_DASH_seq)
 		}, false)
 	}
 	// zero?
@@ -31216,7 +31251,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(862), kw_column, int(7), kw_end_DASH_line, int(862), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_num)), kw_doc, "Returns true if num is zero, else false", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(862), kw_column, int(7), kw_end_DASH_line, int(862), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_num)), kw_doc, "Returns true if num is zero, else false", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_zero_QMARK_)
 		}, false)
 	}
 	// zipmap
@@ -31283,7 +31318,7 @@ func LoadNS() {
 		aotDirectFn573 = tmp1
 		var_clojure_DOT_core_zipmap = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_zipmap.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6438), kw_column, int(7), kw_end_DASH_line, int(6438), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_keys, sym_vals)), kw_doc, "Returns a map with the keys mapped to the corresponding vals.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6438), kw_column, int(7), kw_end_DASH_line, int(6438), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_keys, sym_vals)), kw_doc, "Returns a map with the keys mapped to the corresponding vals.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_zipmap)
 		}, false)
 	}
 	// NaN?
@@ -31316,7 +31351,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7746), kw_column, int(7), kw_end_DASH_line, int(7746), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_num)), kw_doc, "Returns true if num is NaN, else false", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7746), kw_column, int(7), kw_end_DASH_line, int(7746), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_num)), kw_doc, "Returns true if num is NaN, else false", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_NaN_QMARK_)
 		}, false)
 	}
 	// -
@@ -31508,7 +31543,7 @@ func LoadNS() {
 				tmp5 := lang.Numbers.Gt(v4, int64(0))
 				return tmp5
 			})
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1038), kw_column, int(7), kw_end_DASH_line, int(1038), kw_end_DASH_column, int(7), kw_arglists, lang.NewList(lang.NewVector(sym_x), lang.NewVector(sym_x, sym_y), lang.NewVector(sym_x, sym_y, sym__AMP_, sym_more)), kw_doc, "If no ys are supplied, returns the negation of x, else subtracts\n  the ys from x and returns the result. Does not auto-promote\n  longs, will throw on overflow. See also: -'", kw_inline, tmp2, kw_inline_DASH_arities, tmp3, kw_added, "1.2", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1038), kw_column, int(7), kw_end_DASH_line, int(1038), kw_end_DASH_column, int(7), kw_arglists, lang.NewList(lang.NewVector(sym_x), lang.NewVector(sym_x, sym_y), lang.NewVector(sym_x, sym_y, sym__AMP_, sym_more)), kw_doc, "If no ys are supplied, returns the negation of x, else subtracts\n  the ys from x and returns the result. Does not auto-promote\n  longs, will throw on overflow. See also: -'", kw_inline, tmp2, kw_inline_DASH_arities, tmp3, kw_added, "1.2", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__DASH_)
 		}, false)
 	}
 	// ->
@@ -31590,7 +31625,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core__DASH__GT_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core__DASH__GT_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1671), kw_column, int(11), kw_end_DASH_line, int(1671), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym__AMP_, sym_forms)), kw_doc, "Threads the expr through the forms. Inserts x as the\n  second item in the first form, making a list of it if it is not a\n  list already. If there are more forms, inserts the first form as the\n  second item in second form, etc.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1671), kw_column, int(11), kw_end_DASH_line, int(1671), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym__AMP_, sym_forms)), kw_doc, "Threads the expr through the forms. Inserts x as the\n  second item in the first form, making a list of it if it is not a\n  list already. If there are more forms, inserts the first form as the\n  second item in second form, etc.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__DASH__GT_, kw_macro, true)
 		}, true)
 	}
 	// ->>
@@ -31672,7 +31707,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core__DASH__GT__GT_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core__DASH__GT__GT_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1687), kw_column, int(11), kw_end_DASH_line, int(1687), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym__AMP_, sym_forms)), kw_doc, "Threads the expr through the forms. Inserts x as the\n  last item in the first form, making a list of it if it is not a\n  list already. If there are more forms, inserts the first form as the\n  last item in second form, etc.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1687), kw_column, int(11), kw_end_DASH_line, int(1687), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym__AMP_, sym_forms)), kw_doc, "Threads the expr through the forms. Inserts x as the\n  last item in the first form, making a list of it if it is not a\n  list already. If there are more forms, inserts the first form as the\n  last item in second form, etc.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__DASH__GT__GT_, kw_macro, true)
 		}, true)
 	}
 	// -'
@@ -31864,7 +31899,7 @@ func LoadNS() {
 				tmp5 := lang.Numbers.Gt(v4, int64(0))
 				return tmp5
 			})
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1026), kw_column, int(7), kw_end_DASH_line, int(1026), kw_end_DASH_column, int(8), kw_arglists, lang.NewList(lang.NewVector(sym_x), lang.NewVector(sym_x, sym_y), lang.NewVector(sym_x, sym_y, sym__AMP_, sym_more)), kw_doc, "If no ys are supplied, returns the negation of x, else subtracts\n  the ys from x and returns the result. Supports arbitrary precision.\n  See also: -", kw_inline, tmp2, kw_inline_DASH_arities, tmp3, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1026), kw_column, int(7), kw_end_DASH_line, int(1026), kw_end_DASH_column, int(8), kw_arglists, lang.NewList(lang.NewVector(sym_x), lang.NewVector(sym_x, sym_y), lang.NewVector(sym_x, sym_y, sym__AMP_, sym_more)), kw_doc, "If no ys are supplied, returns the negation of x, else subtracts\n  the ys from x and returns the result. Supports arbitrary precision.\n  See also: -", kw_inline, tmp2, kw_inline_DASH_arities, tmp3, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__DASH__TICK_)
 		}, false)
 	}
 	// ..
@@ -31926,7 +31961,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core__DOT__DOT_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core__DOT__DOT_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1653), kw_column, int(11), kw_end_DASH_line, int(1653), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_form), lang.NewVector(sym_x, sym_form, sym__AMP_, sym_more)), kw_doc, "form => fieldName-symbol or (instanceMethodName-symbol args*)\n\n  Expands into a member access (.) of the first member on the first\n  argument, followed by the next member on the result, etc. For\n  instance:\n\n  (.. System (getProperties) (get \"os.name\"))\n\n  expands to:\n\n  (. (. System (getProperties)) (get \"os.name\"))\n\n  but is easier to write, read, and understand.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1653), kw_column, int(11), kw_end_DASH_line, int(1653), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_form), lang.NewVector(sym_x, sym_form, sym__AMP_, sym_more)), kw_doc, "form => fieldName-symbol or (instanceMethodName-symbol args*)\n\n  Expands into a member access (.) of the first member on the first\n  argument, followed by the next member on the result, etc. For\n  instance:\n\n  (.. System (getProperties) (get \"os.name\"))\n\n  expands to:\n\n  (. (. System (getProperties)) (get \"os.name\"))\n\n  but is easier to write, read, and understand.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__DOT__DOT_, kw_macro, true)
 		}, true)
 	}
 	// =
@@ -32016,7 +32051,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(778), kw_column, int(7), kw_end_DASH_line, int(778), kw_end_DASH_column, int(7), kw_arglists, lang.NewList(lang.NewVector(sym_x), lang.NewVector(sym_x, sym_y), lang.NewVector(sym_x, sym_y, sym__AMP_, sym_more)), kw_doc, "Equality. Returns true if x equals y, false if not. Same as\n  Java x.equals(y) except it also works for nil, and compares\n  numbers and collections in a type-independent manner.  Clojure's immutable data\n  structures define equals() (and thus =) as a value, not an identity,\n  comparison.", kw_inline, tmp2, kw_inline_DASH_arities, lang.NewSet(int64(2)), kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(778), kw_column, int(7), kw_end_DASH_line, int(778), kw_end_DASH_column, int(7), kw_arglists, lang.NewList(lang.NewVector(sym_x), lang.NewVector(sym_x, sym_y), lang.NewVector(sym_x, sym_y, sym__AMP_, sym_more)), kw_doc, "Equality. Returns true if x equals y, false if not. Same as\n  Java x.equals(y) except it also works for nil, and compares\n  numbers and collections in a type-independent manner.  Clojure's immutable data\n  structures define equals() (and thus =) as a value, not an identity,\n  comparison.", kw_inline, tmp2, kw_inline_DASH_arities, lang.NewSet(int64(2)), kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__EQ_)
 		}, false)
 	}
 	// ==
@@ -32110,7 +32145,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1095), kw_column, int(7), kw_end_DASH_line, int(1095), kw_end_DASH_column, int(8), kw_arglists, lang.NewList(lang.NewVector(sym_x), lang.NewVector(sym_x, sym_y), lang.NewVector(sym_x, sym_y, sym__AMP_, sym_more)), kw_doc, "Returns non-nil if nums all have the equivalent\n  value (type-independent), otherwise false", kw_inline, tmp2, kw_inline_DASH_arities, lang.NewSet(int64(2)), kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1095), kw_column, int(7), kw_end_DASH_line, int(1095), kw_end_DASH_column, int(8), kw_arglists, lang.NewList(lang.NewVector(sym_x), lang.NewVector(sym_x, sym_y), lang.NewVector(sym_x, sym_y, sym__AMP_, sym_more)), kw_doc, "Returns non-nil if nums all have the equivalent\n  value (type-independent), otherwise false", kw_inline, tmp2, kw_inline_DASH_arities, lang.NewSet(int64(2)), kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__EQ__EQ_)
 		}, false)
 	}
 	// >
@@ -32204,7 +32239,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1065), kw_column, int(7), kw_end_DASH_line, int(1065), kw_end_DASH_column, int(7), kw_arglists, lang.NewList(lang.NewVector(sym_x), lang.NewVector(sym_x, sym_y), lang.NewVector(sym_x, sym_y, sym__AMP_, sym_more)), kw_doc, "Returns non-nil if nums are in monotonically decreasing order,\n  otherwise false.", kw_inline, tmp2, kw_inline_DASH_arities, lang.NewSet(int64(2)), kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1065), kw_column, int(7), kw_end_DASH_line, int(1065), kw_end_DASH_column, int(7), kw_arglists, lang.NewList(lang.NewVector(sym_x), lang.NewVector(sym_x, sym_y), lang.NewVector(sym_x, sym_y, sym__AMP_, sym_more)), kw_doc, "Returns non-nil if nums are in monotonically decreasing order,\n  otherwise false.", kw_inline, tmp2, kw_inline_DASH_arities, lang.NewSet(int64(2)), kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__GT_)
 		}, false)
 	}
 	// >=
@@ -32298,7 +32333,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1080), kw_column, int(7), kw_end_DASH_line, int(1080), kw_end_DASH_column, int(8), kw_arglists, lang.NewList(lang.NewVector(sym_x), lang.NewVector(sym_x, sym_y), lang.NewVector(sym_x, sym_y, sym__AMP_, sym_more)), kw_doc, "Returns non-nil if nums are in monotonically non-increasing order,\n  otherwise false.", kw_inline, tmp2, kw_inline_DASH_arities, lang.NewSet(int64(2)), kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1080), kw_column, int(7), kw_end_DASH_line, int(1080), kw_end_DASH_column, int(8), kw_arglists, lang.NewList(lang.NewVector(sym_x), lang.NewVector(sym_x, sym_y), lang.NewVector(sym_x, sym_y, sym__AMP_, sym_more)), kw_doc, "Returns non-nil if nums are in monotonically non-increasing order,\n  otherwise false.", kw_inline, tmp2, kw_inline_DASH_arities, lang.NewSet(int64(2)), kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__GT__EQ_)
 		}, false)
 	}
 	// <
@@ -32392,7 +32427,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(895), kw_column, int(7), kw_end_DASH_line, int(895), kw_end_DASH_column, int(7), kw_arglists, lang.NewList(lang.NewVector(sym_x), lang.NewVector(sym_x, sym_y), lang.NewVector(sym_x, sym_y, sym__AMP_, sym_more)), kw_doc, "Returns non-nil if nums are in monotonically increasing order,\n  otherwise false.", kw_inline, tmp2, kw_inline_DASH_arities, lang.NewSet(int64(2)), kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(895), kw_column, int(7), kw_end_DASH_line, int(895), kw_end_DASH_column, int(7), kw_arglists, lang.NewList(lang.NewVector(sym_x), lang.NewVector(sym_x, sym_y), lang.NewVector(sym_x, sym_y, sym__AMP_, sym_more)), kw_doc, "Returns non-nil if nums are in monotonically increasing order,\n  otherwise false.", kw_inline, tmp2, kw_inline_DASH_arities, lang.NewSet(int64(2)), kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__LT_)
 		}, false)
 	}
 	// <=
@@ -32486,7 +32521,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1050), kw_column, int(7), kw_end_DASH_line, int(1050), kw_end_DASH_column, int(8), kw_arglists, lang.NewList(lang.NewVector(sym_x), lang.NewVector(sym_x, sym_y), lang.NewVector(sym_x, sym_y, sym__AMP_, sym_more)), kw_doc, "Returns non-nil if nums are in monotonically non-decreasing order,\n  otherwise false.", kw_inline, tmp2, kw_inline_DASH_arities, lang.NewSet(int64(2)), kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1050), kw_column, int(7), kw_end_DASH_line, int(1050), kw_end_DASH_column, int(8), kw_arglists, lang.NewList(lang.NewVector(sym_x), lang.NewVector(sym_x, sym_y), lang.NewVector(sym_x, sym_y, sym__AMP_, sym_more)), kw_doc, "Returns non-nil if nums are in monotonically non-decreasing order,\n  otherwise false.", kw_inline, tmp2, kw_inline_DASH_arities, lang.NewSet(int64(2)), kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__LT__EQ_)
 		}, false)
 	}
 	// +
@@ -32681,7 +32716,7 @@ func LoadNS() {
 				tmp5 := lang.Numbers.Gt(v4, int64(1))
 				return tmp5
 			})
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(979), kw_column, int(7), kw_end_DASH_line, int(979), kw_end_DASH_column, int(7), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym_x), lang.NewVector(sym_x, sym_y), lang.NewVector(sym_x, sym_y, sym__AMP_, sym_more)), kw_doc, "Returns the sum of nums. (+) returns 0. Does not auto-promote\n  longs, will throw on overflow. See also: +'", kw_inline, tmp2, kw_inline_DASH_arities, tmp3, kw_added, "1.2", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(979), kw_column, int(7), kw_end_DASH_line, int(979), kw_end_DASH_column, int(7), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym_x), lang.NewVector(sym_x, sym_y), lang.NewVector(sym_x, sym_y, sym__AMP_, sym_more)), kw_doc, "Returns the sum of nums. (+) returns 0. Does not auto-promote\n  longs, will throw on overflow. See also: +'", kw_inline, tmp2, kw_inline_DASH_arities, tmp3, kw_added, "1.2", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__PLUS_)
 		}, false)
 	}
 	// +'
@@ -32876,7 +32911,7 @@ func LoadNS() {
 				tmp5 := lang.Numbers.Gt(v4, int64(1))
 				return tmp5
 			})
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(967), kw_column, int(7), kw_end_DASH_line, int(967), kw_end_DASH_column, int(8), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym_x), lang.NewVector(sym_x, sym_y), lang.NewVector(sym_x, sym_y, sym__AMP_, sym_more)), kw_doc, "Returns the sum of nums. (+') returns 0. Supports arbitrary precision.\n  See also: +", kw_inline, tmp2, kw_inline_DASH_arities, tmp3, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(967), kw_column, int(7), kw_end_DASH_line, int(967), kw_end_DASH_column, int(8), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym_x), lang.NewVector(sym_x, sym_y), lang.NewVector(sym_x, sym_y, sym__AMP_, sym_more)), kw_doc, "Returns the sum of nums. (+') returns 0. Supports arbitrary precision.\n  See also: +", kw_inline, tmp2, kw_inline_DASH_arities, tmp3, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__PLUS__TICK_)
 		}, false)
 	}
 	// /
@@ -33068,7 +33103,7 @@ func LoadNS() {
 				tmp5 := lang.Numbers.Gt(v4, int64(1))
 				return tmp5
 			})
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1015), kw_column, int(7), kw_end_DASH_line, int(1015), kw_end_DASH_column, int(7), kw_arglists, lang.NewList(lang.NewVector(sym_x), lang.NewVector(sym_x, sym_y), lang.NewVector(sym_x, sym_y, sym__AMP_, sym_more)), kw_doc, "If no denominators are supplied, returns 1/numerator,\n  else returns numerator divided by all of the denominators.", kw_inline, tmp2, kw_inline_DASH_arities, tmp3, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1015), kw_column, int(7), kw_end_DASH_line, int(1015), kw_end_DASH_column, int(7), kw_arglists, lang.NewList(lang.NewVector(sym_x), lang.NewVector(sym_x, sym_y), lang.NewVector(sym_x, sym_y, sym__AMP_, sym_more)), kw_doc, "If no denominators are supplied, returns 1/numerator,\n  else returns numerator divided by all of the denominators.", kw_inline, tmp2, kw_inline_DASH_arities, tmp3, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__SLASH_)
 		}, false)
 	}
 	// *
@@ -33263,7 +33298,7 @@ func LoadNS() {
 				tmp5 := lang.Numbers.Gt(v4, int64(1))
 				return tmp5
 			})
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1003), kw_column, int(7), kw_end_DASH_line, int(1003), kw_end_DASH_column, int(7), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym_x), lang.NewVector(sym_x, sym_y), lang.NewVector(sym_x, sym_y, sym__AMP_, sym_more)), kw_doc, "Returns the product of nums. (*) returns 1. Does not auto-promote\n  longs, will throw on overflow. See also: *'", kw_inline, tmp2, kw_inline_DASH_arities, tmp3, kw_added, "1.2", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1003), kw_column, int(7), kw_end_DASH_line, int(1003), kw_end_DASH_column, int(7), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym_x), lang.NewVector(sym_x, sym_y), lang.NewVector(sym_x, sym_y, sym__AMP_, sym_more)), kw_doc, "Returns the product of nums. (*) returns 1. Does not auto-promote\n  longs, will throw on overflow. See also: *'", kw_inline, tmp2, kw_inline_DASH_arities, tmp3, kw_added, "1.2", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__STAR_)
 		}, false)
 	}
 	// *'
@@ -33458,7 +33493,7 @@ func LoadNS() {
 				tmp5 := lang.Numbers.Gt(v4, int64(1))
 				return tmp5
 			})
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(991), kw_column, int(7), kw_end_DASH_line, int(991), kw_end_DASH_column, int(8), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym_x), lang.NewVector(sym_x, sym_y), lang.NewVector(sym_x, sym_y, sym__AMP_, sym_more)), kw_doc, "Returns the product of nums. (*') returns 1. Supports arbitrary precision.\n  See also: *", kw_inline, tmp2, kw_inline_DASH_arities, tmp3, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(991), kw_column, int(7), kw_end_DASH_line, int(991), kw_end_DASH_column, int(8), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym_x), lang.NewVector(sym_x, sym_y), lang.NewVector(sym_x, sym_y, sym__AMP_, sym_more)), kw_doc, "Returns the product of nums. (*') returns 1. Supports arbitrary precision.\n  See also: *", kw_inline, tmp2, kw_inline_DASH_arities, tmp3, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym__STAR__TICK_)
 		}, false)
 	}
 	// abs
@@ -33491,7 +33526,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1130), kw_column, int(7), kw_end_DASH_line, int(1130), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "Returns the absolute value of a.\n  If a is Long/MIN_VALUE => Long/MIN_VALUE\n  If a is a double and zero => +0.0\n  If a is a double and ##Inf or ##-Inf => ##Inf\n  If a is a double and ##NaN => ##NaN", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1130), kw_column, int(7), kw_end_DASH_line, int(1130), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "Returns the absolute value of a.\n  If a is Long/MIN_VALUE => Long/MIN_VALUE\n  If a is a double and zero => +0.0\n  If a is a double and ##Inf or ##-Inf => ##Inf\n  If a is a double and ##NaN => ##NaN", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_abs)
 		}, false)
 	}
 	// aclone
@@ -33532,7 +33567,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3861), kw_column, int(7), kw_end_DASH_line, int(3861), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_array)), kw_doc, "Returns a clone of the Java array. Works on arrays of known\n  types.", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3861), kw_column, int(7), kw_end_DASH_line, int(3861), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_array)), kw_doc, "Returns a clone of the Java array. Works on arrays of known\n  types.", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_aclone)
 		}, false)
 	}
 	// add-doc-and-meta
@@ -33580,7 +33615,7 @@ func LoadNS() {
 		})
 		var_clojure_DOT_core_add_DASH_doc_DASH_and_DASH_meta = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_add_DASH_doc_DASH_and_DASH_meta.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6255), kw_column, int(11), kw_end_DASH_line, int(6255), kw_end_DASH_column, int(26), kw_arglists, lang.NewList(lang.NewVector(sym_name, sym_docstring, sym_meta)), kw_private, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6255), kw_column, int(11), kw_end_DASH_line, int(6255), kw_end_DASH_column, int(26), kw_arglists, lang.NewList(lang.NewVector(sym_name, sym_docstring, sym_meta)), kw_private, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_add_DASH_doc_DASH_and_DASH_meta, kw_macro, true)
 		}, true)
 	}
 	// agent
@@ -33661,7 +33696,7 @@ func LoadNS() {
 		aotDirectFn23 = tmp1
 		var_clojure_DOT_core_agent = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_agent.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2048), kw_column, int(7), kw_end_DASH_line, int(2048), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_state, sym__AMP_, sym_options)), kw_doc, "Creates and returns an agent with an initial value of state and\n  zero or more options (in any order):\n\n  :meta metadata-map\n\n  :validator validate-fn\n\n  :error-handler handler-fn\n\n  :error-mode mode-keyword\n\n  If metadata-map is supplied, it will become the metadata on the\n  agent. validate-fn must be nil or a side-effect-free fn of one\n  argument, which will be passed the intended new state on any state\n  change. If the new state is unacceptable, the validate-fn should\n  return false or throw an exception.  handler-fn is called if an\n  action throws an exception or if validate-fn rejects a new state --\n  see set-error-handler! for details.  The mode-keyword may be either\n  :continue (the default if an error-handler is given) or :fail (the\n  default if no error-handler is given) -- see set-error-mode! for\n  details.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2048), kw_column, int(7), kw_end_DASH_line, int(2048), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_state, sym__AMP_, sym_options)), kw_doc, "Creates and returns an agent with an initial value of state and\n  zero or more options (in any order):\n\n  :meta metadata-map\n\n  :validator validate-fn\n\n  :error-handler handler-fn\n\n  :error-mode mode-keyword\n\n  If metadata-map is supplied, it will become the metadata on the\n  agent. validate-fn must be nil or a side-effect-free fn of one\n  argument, which will be passed the intended new state on any state\n  change. If the new state is unacceptable, the validate-fn should\n  return false or throw an exception.  handler-fn is called if an\n  action throws an exception or if validate-fn rejects a new state --\n  see set-error-handler! for details.  The mode-keyword may be either\n  :continue (the default if an error-handler is given) or :fail (the\n  default if no error-handler is given) -- see set-error-mode! for\n  details.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_agent)
 		}, false)
 	}
 	// agent-errors
@@ -33698,7 +33733,7 @@ func LoadNS() {
 		aotDirectFn25 = tmp1
 		var_clojure_DOT_core_agent_DASH_errors = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_agent_DASH_errors.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2230), kw_column, int(7), kw_end_DASH_line, int(2230), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "DEPRECATED: Use 'agent-error' instead.\n  Returns a sequence of the exceptions thrown during asynchronous\n  actions of the agent.", kw_added, "1.0", kw_deprecated, "1.2", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2230), kw_column, int(7), kw_end_DASH_line, int(2230), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_a)), kw_doc, "DEPRECATED: Use 'agent-error' instead.\n  Returns a sequence of the exceptions thrown during asynchronous\n  actions of the agent.", kw_added, "1.0", kw_deprecated, "1.2", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_agent_DASH_errors)
 		}, false)
 	}
 	// aget
@@ -33771,7 +33806,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3868), kw_column, int(7), kw_end_DASH_line, int(3868), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_array, sym_idx), lang.NewVector(sym_array, sym_idx, sym__AMP_, sym_idxs)), kw_doc, "Returns the value at the index/indices. Works on Java arrays of all\n  types.", kw_inline, tmp2, kw_inline_DASH_arities, lang.NewSet(int64(2)), kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3868), kw_column, int(7), kw_end_DASH_line, int(3868), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_array, sym_idx), lang.NewVector(sym_array, sym_idx, sym__AMP_, sym_idxs)), kw_doc, "Returns the value at the index/indices. Works on Java arrays of all\n  types.", kw_inline, tmp2, kw_inline_DASH_arities, lang.NewSet(int64(2)), kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_aget)
 		}, false)
 	}
 	// alength
@@ -33812,7 +33847,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3854), kw_column, int(7), kw_end_DASH_line, int(3854), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_array)), kw_doc, "Returns the length of the Java array. Works on arrays of all\n  types.", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3854), kw_column, int(7), kw_end_DASH_line, int(3854), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_array)), kw_doc, "Returns the length of the Java array. Works on arrays of all\n  types.", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_alength)
 		}, false)
 	}
 	// amap
@@ -33936,7 +33971,7 @@ func LoadNS() {
 		})
 		var_clojure_DOT_core_amap = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_amap.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5188), kw_column, int(11), kw_end_DASH_line, int(5188), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_a, sym_idx, sym_ret, sym_expr)), kw_doc, "Maps an expression across an array a, using an index named idx, and\n  return value named ret, initialized to a clone of a, then setting\n  each element of ret to the evaluation of expr, returning the new\n  array ret.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5188), kw_column, int(11), kw_end_DASH_line, int(5188), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_a, sym_idx, sym_ret, sym_expr)), kw_doc, "Maps an expression across an array a, using an index named idx, and\n  return value named ret, initialized to a clone of a, then setting\n  each element of ret to the evaluation of expr, returning the new\n  array ret.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_amap, kw_macro, true)
 		}, true)
 	}
 	// ancestors
@@ -34007,7 +34042,7 @@ func LoadNS() {
 		aotDirectFn33 = tmp1
 		var_clojure_DOT_core_ancestors = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_ancestors.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5448), kw_column, int(7), kw_end_DASH_line, int(5448), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_tag), lang.NewVector(sym_h, sym_tag)), kw_doc, "Returns the immediate and indirect parents of tag, either via a Java type\n  inheritance relationship or a relationship established via derive. h\n  must be a hierarchy obtained from make-hierarchy, if not supplied\n  defaults to the global hierarchy", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5448), kw_column, int(7), kw_end_DASH_line, int(5448), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_tag), lang.NewVector(sym_h, sym_tag)), kw_doc, "Returns the immediate and indirect parents of tag, either via a Java type\n  inheritance relationship or a relationship established via derive. h\n  must be a hierarchy obtained from make-hierarchy, if not supplied\n  defaults to the global hierarchy", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_ancestors)
 		}, false)
 	}
 	// and
@@ -34079,7 +34114,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_and = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_and.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(837), kw_column, int(11), kw_end_DASH_line, int(837), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym_x), lang.NewVector(sym_x, sym__AMP_, sym_next)), kw_doc, "Evaluates exprs one at a time, from left to right. If a form\n  returns logical false (nil or false), and returns that value and\n  doesn't evaluate any of the other expressions, otherwise it returns\n  the value of the last expr. (and) returns true.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(837), kw_column, int(11), kw_end_DASH_line, int(837), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym_x), lang.NewVector(sym_x, sym__AMP_, sym_next)), kw_doc, "Evaluates exprs one at a time, from left to right. If a form\n  returns logical false (nil or false), and returns that value and\n  doesn't evaluate any of the other expressions, otherwise it returns\n  the value of the last expr. (and) returns true.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_and, kw_macro, true)
 		}, true)
 	}
 	// areduce
@@ -34183,7 +34218,7 @@ func LoadNS() {
 		})
 		var_clojure_DOT_core_areduce = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_areduce.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5204), kw_column, int(11), kw_end_DASH_line, int(5204), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_a, sym_idx, sym_ret, sym_init, sym_expr)), kw_doc, "Reduces an expression across an array a, using an index named idx,\n  and return value named ret, initialized to init, setting ret to the\n  evaluation of expr at each step, returning ret.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5204), kw_column, int(11), kw_end_DASH_line, int(5204), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_a, sym_idx, sym_ret, sym_init, sym_expr)), kw_doc, "Reduces an expression across an array a, using an index named idx,\n  and return value named ret, initialized to init, setting ret to the\n  evaluation of expr at each step, returning ret.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_areduce, kw_macro, true)
 		}, true)
 	}
 	// as->
@@ -34240,7 +34275,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_as_DASH__GT_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_as_DASH__GT_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7455), kw_column, int(11), kw_end_DASH_line, int(7455), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_expr, sym_name, sym__AMP_, sym_forms)), kw_doc, "Binds name to expr, evaluates the first form in the lexical context\n  of that binding, then binds name to that result, repeating for each\n  successive form, returning the result of the last form.", kw_added, "1.5", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7455), kw_column, int(11), kw_end_DASH_line, int(7455), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_expr, sym_name, sym__AMP_, sym_forms)), kw_doc, "Binds name to expr, evaluates the first form in the lexical context\n  of that binding, then binds name to that result, repeating for each\n  successive form, returning the result of the last form.", kw_added, "1.5", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_as_DASH__GT_, kw_macro, true)
 		}, true)
 	}
 	// aset
@@ -34322,7 +34357,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3879), kw_column, int(7), kw_end_DASH_line, int(3879), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_array, sym_idx, sym_val), lang.NewVector(sym_array, sym_idx, sym_idx2, sym__AMP_, sym_idxv)), kw_doc, "Sets the value at the index/indices. Works on Java arrays of\n  reference types. Returns val.", kw_inline, tmp2, kw_inline_DASH_arities, lang.NewSet(int64(3)), kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3879), kw_column, int(7), kw_end_DASH_line, int(3879), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_array, sym_idx, sym_val), lang.NewVector(sym_array, sym_idx, sym_idx2, sym__AMP_, sym_idxv)), kw_doc, "Sets the value at the index/indices. Works on Java arrays of\n  reference types. Returns val.", kw_inline, tmp2, kw_inline_DASH_arities, lang.NewSet(int64(3)), kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_aset)
 		}, false)
 	}
 	// assert
@@ -34458,7 +34493,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_assert = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_assert.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4750), kw_column, int(11), kw_end_DASH_line, int(4750), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_x), lang.NewVector(sym_x, sym_message)), kw_doc, "Evaluates expression x and throws an AssertionError with optional\n  message if x does not evaluate to logical true.\n\n  Assertion checks are omitted from compiled code if '*assert*' is\n  false.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4750), kw_column, int(11), kw_end_DASH_line, int(4750), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_x), lang.NewVector(sym_x, sym_message)), kw_doc, "Evaluates expression x and throws an AssertionError with optional\n  message if x does not evaluate to logical true.\n\n  Assertion checks are omitted from compiled code if '*assert*' is\n  false.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_assert, kw_macro, true)
 		}, true)
 	}
 	// assert-args
@@ -34564,7 +34599,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_assert_DASH_args = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_assert_DASH_args.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1826), kw_column, int(11), kw_end_DASH_line, int(1826), kw_end_DASH_column, int(38), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_pairs)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1826), kw_column, int(11), kw_end_DASH_line, int(1826), kw_end_DASH_column, int(38), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_pairs)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_assert_DASH_args, kw_macro, true)
 		}, true)
 	}
 	// binding
@@ -34710,7 +34745,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_binding = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_binding.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1941), kw_column, int(11), kw_end_DASH_line, int(1941), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_bindings, sym__AMP_, sym_body)), kw_doc, "binding => var-symbol init-expr\n\n  Creates new bindings for the (already-existing) vars, with the\n  supplied initial values, executes the exprs in an implicit do, then\n  re-establishes the bindings that existed before.  The new bindings\n  are made in parallel (unlike let); all init-exprs are evaluated\n  before the vars are bound to their new values.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1941), kw_column, int(11), kw_end_DASH_line, int(1941), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_bindings, sym__AMP_, sym_body)), kw_doc, "binding => var-symbol init-expr\n\n  Creates new bindings for the (already-existing) vars, with the\n  supplied initial values, executes the exprs in an implicit do, then\n  re-establishes the bindings that existed before.  The new bindings\n  are made in parallel (unlike let); all init-exprs are evaluated\n  before the vars are bound to their new values.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_binding, kw_macro, true)
 		}, true)
 	}
 	// bit-and
@@ -34896,7 +34931,7 @@ func LoadNS() {
 				tmp5 := lang.Numbers.Gt(v4, int64(1))
 				return tmp5
 			})
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1305), kw_column, int(7), kw_end_DASH_line, int(1305), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_y), lang.NewVector(sym_x, sym_y, sym__AMP_, sym_more)), kw_doc, "Bitwise and", kw_inline, tmp2, kw_inline_DASH_arities, tmp3, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1305), kw_column, int(7), kw_end_DASH_line, int(1305), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_y), lang.NewVector(sym_x, sym_y, sym__AMP_, sym_more)), kw_doc, "Bitwise and", kw_inline, tmp2, kw_inline_DASH_arities, tmp3, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_bit_DASH_and)
 		}, false)
 	}
 	// bit-and-not
@@ -35082,7 +35117,7 @@ func LoadNS() {
 				tmp5 := lang.Numbers.Gt(v4, int64(1))
 				return tmp5
 			})
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1332), kw_column, int(7), kw_end_DASH_line, int(1332), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_y), lang.NewVector(sym_x, sym_y, sym__AMP_, sym_more)), kw_doc, "Bitwise and with complement", kw_inline, tmp2, kw_inline_DASH_arities, tmp3, kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1332), kw_column, int(7), kw_end_DASH_line, int(1332), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_y), lang.NewVector(sym_x, sym_y, sym__AMP_, sym_more)), kw_doc, "Bitwise and with complement", kw_inline, tmp2, kw_inline_DASH_arities, tmp3, kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_bit_DASH_and_DASH_not)
 		}, false)
 	}
 	// bit-not
@@ -35123,7 +35158,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1298), kw_column, int(7), kw_end_DASH_line, int(1298), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Bitwise complement", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1298), kw_column, int(7), kw_end_DASH_line, int(1298), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Bitwise complement", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_bit_DASH_not)
 		}, false)
 	}
 	// bit-or
@@ -35309,7 +35344,7 @@ func LoadNS() {
 				tmp5 := lang.Numbers.Gt(v4, int64(1))
 				return tmp5
 			})
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1314), kw_column, int(7), kw_end_DASH_line, int(1314), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_y), lang.NewVector(sym_x, sym_y, sym__AMP_, sym_more)), kw_doc, "Bitwise or", kw_inline, tmp2, kw_inline_DASH_arities, tmp3, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1314), kw_column, int(7), kw_end_DASH_line, int(1314), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_y), lang.NewVector(sym_x, sym_y, sym__AMP_, sym_more)), kw_doc, "Bitwise or", kw_inline, tmp2, kw_inline_DASH_arities, tmp3, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_bit_DASH_or)
 		}, false)
 	}
 	// bit-shift-left
@@ -35356,7 +35391,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1368), kw_column, int(7), kw_end_DASH_line, int(1368), kw_end_DASH_column, int(20), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_n)), kw_doc, "Bitwise shift left", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1368), kw_column, int(7), kw_end_DASH_line, int(1368), kw_end_DASH_column, int(20), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_n)), kw_doc, "Bitwise shift left", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_bit_DASH_shift_DASH_left)
 		}, false)
 	}
 	// bit-shift-right
@@ -35403,7 +35438,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1374), kw_column, int(7), kw_end_DASH_line, int(1374), kw_end_DASH_column, int(21), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_n)), kw_doc, "Bitwise shift right", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1374), kw_column, int(7), kw_end_DASH_line, int(1374), kw_end_DASH_column, int(21), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_n)), kw_doc, "Bitwise shift right", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_bit_DASH_shift_DASH_right)
 		}, false)
 	}
 	// bit-xor
@@ -35589,7 +35624,7 @@ func LoadNS() {
 				tmp5 := lang.Numbers.Gt(v4, int64(1))
 				return tmp5
 			})
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1323), kw_column, int(7), kw_end_DASH_line, int(1323), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_y), lang.NewVector(sym_x, sym_y, sym__AMP_, sym_more)), kw_doc, "Bitwise exclusive or", kw_inline, tmp2, kw_inline_DASH_arities, tmp3, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1323), kw_column, int(7), kw_end_DASH_line, int(1323), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_y), lang.NewVector(sym_x, sym_y, sym__AMP_, sym_more)), kw_doc, "Bitwise exclusive or", kw_inline, tmp2, kw_inline_DASH_arities, tmp3, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_bit_DASH_xor)
 		}, false)
 	}
 	// boolean
@@ -35630,7 +35665,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1609), kw_column, int(7), kw_end_DASH_line, int(1609), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Coerce to boolean", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1609), kw_column, int(7), kw_end_DASH_line, int(1609), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Coerce to boolean", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_boolean)
 		}, false)
 	}
 	// boolean-array
@@ -35698,7 +35733,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5224), kw_column, int(7), kw_end_DASH_line, int(5224), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_size_DASH_or_DASH_seq), lang.NewVector(sym_size, sym_init_DASH_val_DASH_or_DASH_seq)), kw_doc, "Creates an array of booleans", kw_inline, tmp2, kw_inline_DASH_arities, lang.NewSet(int64(1), int64(2)), kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5224), kw_column, int(7), kw_end_DASH_line, int(5224), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_size_DASH_or_DASH_seq), lang.NewVector(sym_size, sym_init_DASH_val_DASH_or_DASH_seq)), kw_doc, "Creates an array of booleans", kw_inline, tmp2, kw_inline_DASH_arities, lang.NewSet(int64(1), int64(2)), kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_boolean_DASH_array)
 		}, false)
 	}
 	// booleans
@@ -35735,7 +35770,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5287), kw_column, int(12), kw_end_DASH_line, int(5287), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_xs)), kw_doc, "Casts to boolean[]", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_inline, tmp2)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5287), kw_column, int(12), kw_end_DASH_line, int(5287), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_xs)), kw_doc, "Casts to boolean[]", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_booleans, kw_inline, tmp2)
 		}, false)
 	}
 	// bound-fn
@@ -35771,7 +35806,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_bound_DASH_fn = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_bound_DASH_fn.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2000), kw_column, int(11), kw_end_DASH_line, int(2000), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_fntail)), kw_doc, "Returns a function defined by the given fntail, which will install the\n  same bindings in effect as in the thread at the time bound-fn was called.\n  This may be used to define a helper function which runs on a different\n  thread, but needs the same bindings in place.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2000), kw_column, int(11), kw_end_DASH_line, int(2000), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_fntail)), kw_doc, "Returns a function defined by the given fntail, which will install the\n  same bindings in effect as in the thread at the time bound-fn was called.\n  This may be used to define a helper function which runs on a different\n  thread, but needs the same bindings in place.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_bound_DASH_fn, kw_macro, true)
 		}, true)
 	}
 	// bound-fn*
@@ -35810,7 +35845,7 @@ func LoadNS() {
 		aotDirectFn75 = tmp1
 		var_clojure_DOT_core_bound_DASH_fn_STAR_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_bound_DASH_fn_STAR_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1988), kw_column, int(7), kw_end_DASH_line, int(1988), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_f)), kw_doc, "Returns a function, which will install the same bindings in effect as in\n  the thread at the time bound-fn* was called and then call f with any given\n  arguments. This may be used to define a helper function which runs on a\n  different thread, but needs the same bindings in place.", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1988), kw_column, int(7), kw_end_DASH_line, int(1988), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_f)), kw_doc, "Returns a function, which will install the same bindings in effect as in\n  the thread at the time bound-fn* was called and then call f with any given\n  arguments. This may be used to define a helper function which runs on a\n  different thread, but needs the same bindings in place.", kw_added, "1.1", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_bound_DASH_fn_STAR_)
 		}, false)
 	}
 	// byte
@@ -35858,7 +35893,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3499), kw_column, int(7), kw_end_DASH_line, int(3499), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Coerce to byte", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3499), kw_column, int(7), kw_end_DASH_line, int(3499), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Coerce to byte", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_byte)
 		}, false)
 	}
 	// byte-array
@@ -35926,7 +35961,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5232), kw_column, int(7), kw_end_DASH_line, int(5232), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_size_DASH_or_DASH_seq), lang.NewVector(sym_size, sym_init_DASH_val_DASH_or_DASH_seq)), kw_doc, "Creates an array of bytes", kw_inline, tmp2, kw_inline_DASH_arities, lang.NewSet(int64(1), int64(2)), kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5232), kw_column, int(7), kw_end_DASH_line, int(5232), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_size_DASH_or_DASH_seq), lang.NewVector(sym_size, sym_init_DASH_val_DASH_or_DASH_seq)), kw_doc, "Creates an array of bytes", kw_inline, tmp2, kw_inline_DASH_arities, lang.NewSet(int64(1), int64(2)), kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_byte_DASH_array)
 		}, false)
 	}
 	// bytes
@@ -35963,7 +35998,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5292), kw_column, int(12), kw_end_DASH_line, int(5292), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_xs)), kw_doc, "Casts to bytes[]", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_inline, tmp2)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5292), kw_column, int(12), kw_end_DASH_line, int(5292), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_xs)), kw_doc, "Casts to bytes[]", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_bytes, kw_inline, tmp2)
 		}, false)
 	}
 	// case
@@ -36407,7 +36442,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_case = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_case.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6567), kw_column, int(11), kw_end_DASH_line, int(6567), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_e, sym__AMP_, sym_clauses)), kw_doc, "Takes an expression, and a set of clauses.\n\n  Each clause can take the form of either:\n\n  test-constant result-expr\n\n  (test-constant1 ... test-constantN)  result-expr\n\n  The test-constants are not evaluated. They must be compile-time\n  literals, and need not be quoted.  If the expression is equal to a\n  test-constant, the corresponding result-expr is returned. A single\n  default expression can follow the clauses, and its value will be\n  returned if no clause matches. If no default expression is provided\n  and no clause matches, an IllegalArgumentException is thrown.\n\n  Unlike cond and condp, case does a constant-time dispatch, the\n  clauses are not considered sequentially.  All manner of constant\n  expressions are acceptable in case, including numbers, strings,\n  symbols, keywords, and (Clojure) composites thereof. Note that since\n  lists are used to group multiple constants that map to the same\n  expression, a vector can be used to match a list if needed. The\n  test-constants need not be all of the same type.", kw_added, "1.2", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6567), kw_column, int(11), kw_end_DASH_line, int(6567), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_e, sym__AMP_, sym_clauses)), kw_doc, "Takes an expression, and a set of clauses.\n\n  Each clause can take the form of either:\n\n  test-constant result-expr\n\n  (test-constant1 ... test-constantN)  result-expr\n\n  The test-constants are not evaluated. They must be compile-time\n  literals, and need not be quoted.  If the expression is equal to a\n  test-constant, the corresponding result-expr is returned. A single\n  default expression can follow the clauses, and its value will be\n  returned if no clause matches. If no default expression is provided\n  and no clause matches, an IllegalArgumentException is thrown.\n\n  Unlike cond and condp, case does a constant-time dispatch, the\n  clauses are not considered sequentially.  All manner of constant\n  expressions are acceptable in case, including numbers, strings,\n  symbols, keywords, and (Clojure) composites thereof. Note that since\n  lists are used to group multiple constants that map to the same\n  expression, a vector can be used to match a list if needed. The\n  test-constants need not be all of the same type.", kw_added, "1.2", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_case, kw_macro, true)
 		}, true)
 	}
 	// case-map
@@ -36435,7 +36470,7 @@ func LoadNS() {
 		aotDirectFn83 = tmp1
 		var_clojure_DOT_core_case_DASH_map = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_case_DASH_map.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6469), kw_column, int(8), kw_end_DASH_line, int(6469), kw_end_DASH_column, int(15), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_case_DASH_f, sym_test_DASH_f, sym_tests, sym_thens)), kw_doc, "Transforms a sequence of test constants and a corresponding sequence of then\n  expressions into a sorted map to be consumed by case*. The form of the map\n  entries are {(case-f test) [(test-f test) then]}.", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6469), kw_column, int(8), kw_end_DASH_line, int(6469), kw_end_DASH_column, int(15), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_case_DASH_f, sym_test_DASH_f, sym_tests, sym_thens)), kw_doc, "Transforms a sequence of test constants and a corresponding sequence of then\n  expressions into a sorted map to be consumed by case*. The form of the map\n  entries are {(case-f test) [(test-f test) then]}.", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_case_DASH_map)
 		}, false)
 	}
 	// char
@@ -36483,7 +36518,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3505), kw_column, int(7), kw_end_DASH_line, int(3505), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Coerce to char", kw_inline, tmp2, kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3505), kw_column, int(7), kw_end_DASH_line, int(3505), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Coerce to char", kw_inline, tmp2, kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_char)
 		}, false)
 	}
 	// char-array
@@ -36551,7 +36586,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5240), kw_column, int(7), kw_end_DASH_line, int(5240), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_size_DASH_or_DASH_seq), lang.NewVector(sym_size, sym_init_DASH_val_DASH_or_DASH_seq)), kw_doc, "Creates an array of chars", kw_inline, tmp2, kw_inline_DASH_arities, lang.NewSet(int64(1), int64(2)), kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5240), kw_column, int(7), kw_end_DASH_line, int(5240), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_size_DASH_or_DASH_seq), lang.NewVector(sym_size, sym_init_DASH_val_DASH_or_DASH_seq)), kw_doc, "Creates an array of chars", kw_inline, tmp2, kw_inline_DASH_arities, lang.NewSet(int64(1), int64(2)), kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_char_DASH_array)
 		}, false)
 	}
 	// chars
@@ -36588,7 +36623,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5297), kw_column, int(12), kw_end_DASH_line, int(5297), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_xs)), kw_doc, "Casts to chars[]", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_inline, tmp2)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5297), kw_column, int(12), kw_end_DASH_line, int(5297), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_xs)), kw_doc, "Casts to chars[]", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_chars, kw_inline, tmp2)
 		}, false)
 	}
 	// check-cyclic-dependency
@@ -36643,7 +36678,7 @@ func LoadNS() {
 		aotDirectFn90 = tmp1
 		var_clojure_DOT_core_check_DASH_cyclic_DASH_dependency = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_check_DASH_cyclic_DASH_dependency.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5836), kw_column, int(8), kw_end_DASH_line, int(5836), kw_end_DASH_column, int(30), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_path)), kw_doc, "Detects and rejects non-trivial cyclic load dependencies. The\n  exception message shows the dependency chain with the cycle\n  highlighted. Ignores the trivial case of a file attempting to load\n  itself because that can occur when a gen-class'd class loads its\n  implementation.", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5836), kw_column, int(8), kw_end_DASH_line, int(5836), kw_end_DASH_column, int(30), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_path)), kw_doc, "Detects and rejects non-trivial cyclic load dependencies. The\n  exception message shows the dependency chain with the cycle\n  highlighted. Ignores the trivial case of a file attempting to load\n  itself because that can occur when a gen-class'd class loads its\n  implementation.", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_check_DASH_cyclic_DASH_dependency)
 		}, false)
 	}
 	// check-valid-options
@@ -36692,7 +36727,7 @@ func LoadNS() {
 		aotDirectFn91 = tmp1
 		var_clojure_DOT_core_check_DASH_valid_DASH_options = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_check_DASH_valid_DASH_options.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1705), kw_column, int(7), kw_end_DASH_line, int(1705), kw_end_DASH_column, int(35), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_options, sym__AMP_, sym_valid_DASH_keys)), kw_doc, "Throws an exception if the given option map contains keys not listed\n  as valid, else returns nil.", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1705), kw_column, int(7), kw_end_DASH_line, int(1705), kw_end_DASH_column, int(35), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_options, sym__AMP_, sym_valid_DASH_keys)), kw_doc, "Throws an exception if the given option map contains keys not listed\n  as valid, else returns nil.", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_check_DASH_valid_DASH_options)
 		}, false)
 	}
 	// comp
@@ -36788,7 +36823,7 @@ func LoadNS() {
 		aotDirectFn105 = tmp1
 		var_clojure_DOT_core_comp = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_comp.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2545), kw_column, int(7), kw_end_DASH_line, int(2545), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym_f), lang.NewVector(sym_f, sym_g), lang.NewVector(sym_f, sym_g, sym__AMP_, sym_fs)), kw_doc, "Takes a set of functions and returns a fn that is the composition\n  of those fns.  The returned fn takes a variable number of args,\n  applies the rightmost of fns to the args, the next\n  fn (right-to-left) to the result, etc.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2545), kw_column, int(7), kw_end_DASH_line, int(2545), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym_f), lang.NewVector(sym_f, sym_g), lang.NewVector(sym_f, sym_g, sym__AMP_, sym_fs)), kw_doc, "Takes a set of functions and returns a fn that is the composition\n  of those fns.  The returned fn takes a variable number of args,\n  applies the rightmost of fns to the args, the next\n  fn (right-to-left) to the result, etc.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_comp)
 		}, false)
 	}
 	// compare
@@ -36831,7 +36866,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(826), kw_column, int(7), kw_end_DASH_line, int(826), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_y)), kw_doc, "Comparator. Returns a negative number, zero, or a positive number\n  when x is logically 'less than', 'equal to', or 'greater than'\n  y. Same as Java x.compareTo(y) except it also works for nil, and\n  compares numbers and collections in a type-independent manner. x\n  must implement Comparable", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(826), kw_column, int(7), kw_end_DASH_line, int(826), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_y)), kw_doc, "Comparator. Returns a negative number, zero, or a positive number\n  when x is logically 'less than', 'equal to', or 'greater than'\n  y. Same as Java x.compareTo(y) except it also works for nil, and\n  compares numbers and collections in a type-independent manner. x\n  must implement Comparable", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_compare)
 		}, false)
 	}
 	// completing
@@ -36889,7 +36924,7 @@ func LoadNS() {
 		aotDirectFn111 = tmp1
 		var_clojure_DOT_core_completing = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_completing.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6750), kw_column, int(7), kw_end_DASH_line, int(6750), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_f), lang.NewVector(sym_f, sym_cf)), kw_doc, "Takes a reducing function f of 2 args and returns a fn suitable for\n  transduce by adding an arity-1 signature that calls cf (default -\n  identity) on the result argument.", kw_added, "1.7", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6750), kw_column, int(7), kw_end_DASH_line, int(6750), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_f), lang.NewVector(sym_f, sym_cf)), kw_doc, "Takes a reducing function f of 2 args and returns a fn suitable for\n  transduce by adding an arity-1 signature that calls cf (default -\n  identity) on the result argument.", kw_added, "1.7", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_completing)
 		}, false)
 	}
 	// cond
@@ -36935,7 +36970,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_cond = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_cond.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(571), kw_column, int(11), kw_end_DASH_line, int(571), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_clauses)), kw_doc, "Takes a set of test/expr pairs. It evaluates each test one at a\n  time.  If a test returns logical true, cond evaluates and returns\n  the value of the corresponding expr and doesn't evaluate any of the\n  other tests or exprs. (cond) returns nil.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(571), kw_column, int(11), kw_end_DASH_line, int(571), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_clauses)), kw_doc, "Takes a set of test/expr pairs. It evaluates each test one at a\n  time.  If a test returns logical true, cond evaluates and returns\n  the value of the corresponding expr and doesn't evaluate any of the\n  other tests or exprs. (cond) returns nil.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_cond, kw_macro, true)
 		}, true)
 	}
 	// cond->
@@ -37042,7 +37077,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_cond_DASH__GT_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_cond_DASH__GT_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7421), kw_column, int(11), kw_end_DASH_line, int(7421), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_expr, sym__AMP_, sym_clauses)), kw_doc, "Takes an expression and a set of test/form pairs. Threads expr (via ->)\n  through each form for which the corresponding test\n  expression is true. Note that, unlike cond branching, cond-> threading does\n  not short circuit after the first true test expression.", kw_added, "1.5", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7421), kw_column, int(11), kw_end_DASH_line, int(7421), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_expr, sym__AMP_, sym_clauses)), kw_doc, "Takes an expression and a set of test/form pairs. Threads expr (via ->)\n  through each form for which the corresponding test\n  expression is true. Note that, unlike cond branching, cond-> threading does\n  not short circuit after the first true test expression.", kw_added, "1.5", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_cond_DASH__GT_, kw_macro, true)
 		}, true)
 	}
 	// cond->>
@@ -37149,7 +37184,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_cond_DASH__GT__GT_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_cond_DASH__GT__GT_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7438), kw_column, int(11), kw_end_DASH_line, int(7438), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_expr, sym__AMP_, sym_clauses)), kw_doc, "Takes an expression and a set of test/form pairs. Threads expr (via ->>)\n  through each form for which the corresponding test expression\n  is true.  Note that, unlike cond branching, cond->> threading does not short circuit\n  after the first true test expression.", kw_added, "1.5", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7438), kw_column, int(11), kw_end_DASH_line, int(7438), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_expr, sym__AMP_, sym_clauses)), kw_doc, "Takes an expression and a set of test/form pairs. Threads expr (via ->>)\n  through each form for which the corresponding test expression\n  is true.  Note that, unlike cond branching, cond->> threading does not short circuit\n  after the first true test expression.", kw_added, "1.5", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_cond_DASH__GT__GT_, kw_macro, true)
 		}, true)
 	}
 	// condp
@@ -37366,7 +37401,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_condp = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_condp.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6208), kw_column, int(11), kw_end_DASH_line, int(6208), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_pred, sym_expr, sym__AMP_, sym_clauses)), kw_doc, "Takes a binary predicate, an expression, and a set of clauses.\n  Each clause can take the form of either:\n\n  test-expr result-expr\n\n  test-expr :>> result-fn\n\n  Note :>> is an ordinary keyword.\n\n  For each clause, (pred test-expr expr) is evaluated. If it returns\n  logical true, the clause is a match. If a binary clause matches, the\n  result-expr is returned, if a ternary clause matches, its result-fn,\n  which must be a unary function, is called with the result of the\n  predicate as its argument, the result of that call being the return\n  value of condp. A single default expression can follow the clauses,\n  and its value will be returned if no clause matches. If no default\n  expression is provided and no clause matches, an\n  IllegalArgumentException is thrown.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6208), kw_column, int(11), kw_end_DASH_line, int(6208), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_pred, sym_expr, sym__AMP_, sym_clauses)), kw_doc, "Takes a binary predicate, an expression, and a set of clauses.\n  Each clause can take the form of either:\n\n  test-expr result-expr\n\n  test-expr :>> result-fn\n\n  Note :>> is an ordinary keyword.\n\n  For each clause, (pred test-expr expr) is evaluated. If it returns\n  logical true, the clause is a match. If a binary clause matches, the\n  result-expr is returned, if a ternary clause matches, its result-fn,\n  which must be a unary function, is called with the result of the\n  predicate as its argument, the result of that call being the return\n  value of condp. A single default expression can follow the clauses,\n  and its value will be returned if no clause matches. If no default\n  expression is provided and no clause matches, an\n  IllegalArgumentException is thrown.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_condp, kw_macro, true)
 		}, true)
 	}
 	// count
@@ -37407,7 +37442,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(869), kw_column, int(7), kw_end_DASH_line, int(869), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Returns the number of items in the collection. (count nil) returns\n  0.  Also works on strings, arrays, and Java Collections and Maps", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(869), kw_column, int(7), kw_end_DASH_line, int(869), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_coll)), kw_doc, "Returns the number of items in the collection. (count nil) returns\n  0.  Also works on strings, arrays, and Java Collections and Maps", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_count)
 		}, false)
 	}
 	// dec
@@ -37469,7 +37504,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1149), kw_column, int(7), kw_end_DASH_line, int(1149), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns a number one less than num. Does not auto-promote\n  longs, will throw on overflow. See also: dec'", kw_inline, tmp2, kw_added, "1.2", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1149), kw_column, int(7), kw_end_DASH_line, int(1149), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns a number one less than num. Does not auto-promote\n  longs, will throw on overflow. See also: dec'", kw_inline, tmp2, kw_added, "1.2", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_dec)
 		}, false)
 	}
 	// dec'
@@ -37510,7 +37545,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1142), kw_column, int(7), kw_end_DASH_line, int(1142), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns a number one less than num. Supports arbitrary precision.\n  See also: dec", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1142), kw_column, int(7), kw_end_DASH_line, int(1142), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns a number one less than num. Supports arbitrary precision.\n  See also: dec", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_dec_TICK_)
 		}, false)
 	}
 	// declare
@@ -37551,7 +37586,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_declare = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_declare.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2764), kw_column, int(11), kw_end_DASH_line, int(2764), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_names)), kw_doc, "defs the supplied var names with no bindings, useful for making forward declarations.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2764), kw_column, int(11), kw_end_DASH_line, int(2764), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_names)), kw_doc, "defs the supplied var names with no bindings, useful for making forward declarations.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_declare, kw_macro, true)
 		}, true)
 	}
 	// def-aset
@@ -37711,7 +37746,7 @@ func LoadNS() {
 		})
 		var_clojure_DOT_core_def_DASH_aset = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_def_DASH_aset.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3892), kw_column, int(3), kw_end_DASH_line, int(3893), kw_end_DASH_column, int(10), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_name, sym_method, sym_coerce)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3892), kw_column, int(3), kw_end_DASH_line, int(3893), kw_end_DASH_column, int(10), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_name, sym_method, sym_coerce)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_def_DASH_aset, kw_macro, true)
 		}, true)
 	}
 	// definline
@@ -37824,7 +37859,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_definline = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_definline.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5168), kw_column, int(11), kw_end_DASH_line, int(5168), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_name, sym__AMP_, sym_decl)), kw_doc, "Experimental - like defmacro, except defines a named function whose\n  body is the expansion, calls to which may be expanded inline as if\n  it were a macro. Cannot be used with variadic (&) args.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5168), kw_column, int(11), kw_end_DASH_line, int(5168), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_name, sym__AMP_, sym_decl)), kw_doc, "Experimental - like defmacro, except defines a named function whose\n  body is the expansion, calls to which may be expanded inline as if\n  it were a macro. Cannot be used with variadic (&) args.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_definline, kw_macro, true)
 		}, true)
 	}
 	// defmacro
@@ -38063,7 +38098,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_defmacro = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_defmacro.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(447), kw_column, int(2), kw_end_DASH_line, int(453), kw_end_DASH_column, int(9), kw_doc, "Like defn, but the resulting function name is declared as a\n  macro and will be used as a macro by the compiler when it is\n  called.", kw_arglists, lang.NewList(lang.NewVector(sym_name, sym_doc_DASH_string_QMARK_, sym_attr_DASH_map_QMARK_, lang.NewVector(sym_params_STAR_), sym_body), lang.NewVector(sym_name, sym_doc_DASH_string_QMARK_, sym_attr_DASH_map_QMARK_, lang.NewList(lang.NewVector(sym_params_STAR_), sym_body), sym__PLUS_, sym_attr_DASH_map_QMARK_)), kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(447), kw_column, int(2), kw_end_DASH_line, int(453), kw_end_DASH_column, int(9), kw_doc, "Like defn, but the resulting function name is declared as a\n  macro and will be used as a macro by the compiler when it is\n  called.", kw_arglists, lang.NewList(lang.NewVector(sym_name, sym_doc_DASH_string_QMARK_, sym_attr_DASH_map_QMARK_, lang.NewVector(sym_params_STAR_), sym_body), lang.NewVector(sym_name, sym_doc_DASH_string_QMARK_, sym_attr_DASH_map_QMARK_, lang.NewList(lang.NewVector(sym_params_STAR_), sym_body), sym__PLUS_, sym_attr_DASH_map_QMARK_)), kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_defmacro, kw_macro, true)
 		}, true)
 	}
 	// defmethod
@@ -38110,7 +38145,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_defmethod = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_defmethod.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1777), kw_column, int(11), kw_end_DASH_line, int(1777), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_multifn, sym_dispatch_DASH_val, sym__AMP_, sym_fn_DASH_tail)), kw_doc, "Creates and installs a new method of multimethod associated with dispatch-value. ", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1777), kw_column, int(11), kw_end_DASH_line, int(1777), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_multifn, sym_dispatch_DASH_val, sym__AMP_, sym_fn_DASH_tail)), kw_doc, "Creates and installs a new method of multimethod associated with dispatch-value. ", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_defmethod, kw_macro, true)
 		}, true)
 	}
 	// defmulti
@@ -38332,7 +38367,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_defmulti = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_defmulti.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1719), kw_column, int(11), kw_end_DASH_line, int(1719), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_name, sym_docstring_QMARK_, sym_attr_DASH_map_QMARK_, sym_dispatch_DASH_fn, sym__AMP_, sym_options)), kw_doc, "Creates a new multimethod with the associated dispatch function.\n  The docstring and attr-map are optional.\n\n  Options are key-value pairs and may be one of:\n\n  :default\n\n  The default dispatch value, defaults to :default\n\n  :hierarchy\n\n  The value used for hierarchical dispatch (e.g. ::square is-a ::shape)\n\n  Hierarchies are type-like relationships that do not depend upon type\n  inheritance. By default Clojure's multimethods dispatch off of a\n  global hierarchy map.  However, a hierarchy relationship can be\n  created with the derive function used to augment the root ancestor\n  created with make-hierarchy.\n\n  Multimethods expect the value of the hierarchy option to be supplied as\n  a reference type e.g. a var (i.e. via the Var-quote dispatch macro #'\n  or the var special form).", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1719), kw_column, int(11), kw_end_DASH_line, int(1719), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_name, sym_docstring_QMARK_, sym_attr_DASH_map_QMARK_, sym_dispatch_DASH_fn, sym__AMP_, sym_options)), kw_doc, "Creates a new multimethod with the associated dispatch function.\n  The docstring and attr-map are optional.\n\n  Options are key-value pairs and may be one of:\n\n  :default\n\n  The default dispatch value, defaults to :default\n\n  :hierarchy\n\n  The value used for hierarchical dispatch (e.g. ::square is-a ::shape)\n\n  Hierarchies are type-like relationships that do not depend upon type\n  inheritance. By default Clojure's multimethods dispatch off of a\n  global hierarchy map.  However, a hierarchy relationship can be\n  created with the derive function used to augment the root ancestor\n  created with make-hierarchy.\n\n  Multimethods expect the value of the hierarchy option to be supplied as\n  a reference type e.g. a var (i.e. via the Var-quote dispatch macro #'\n  or the var special form).", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_defmulti, kw_macro, true)
 		}, true)
 	}
 	// defn
@@ -38538,7 +38573,7 @@ func LoadNS() {
 		}
 		var_clojure_DOT_core_defn = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_defn.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(286), kw_column, int(2), kw_end_DASH_line, int(293), kw_end_DASH_column, int(5), kw_doc, "Same as (def name (fn [params* ] exprs*)) or (def\n    name (fn ([params* ] exprs*)+)) with any doc-string or attrs added\n    to the var metadata. prepost-map defines a map with optional keys\n    :pre and :post that contain collections of pre or post conditions.", kw_arglists, lang.NewList(lang.NewVector(sym_name, sym_doc_DASH_string_QMARK_, sym_attr_DASH_map_QMARK_, lang.NewVector(sym_params_STAR_), sym_prepost_DASH_map_QMARK_, sym_body), lang.NewVector(sym_name, sym_doc_DASH_string_QMARK_, sym_attr_DASH_map_QMARK_, lang.NewList(lang.NewVector(sym_params_STAR_), sym_prepost_DASH_map_QMARK_, sym_body), sym__PLUS_, sym_attr_DASH_map_QMARK_)), kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(286), kw_column, int(2), kw_end_DASH_line, int(293), kw_end_DASH_column, int(5), kw_doc, "Same as (def name (fn [params* ] exprs*)) or (def\n    name (fn ([params* ] exprs*)+)) with any doc-string or attrs added\n    to the var metadata. prepost-map defines a map with optional keys\n    :pre and :post that contain collections of pre or post conditions.", kw_arglists, lang.NewList(lang.NewVector(sym_name, sym_doc_DASH_string_QMARK_, sym_attr_DASH_map_QMARK_, lang.NewVector(sym_params_STAR_), sym_prepost_DASH_map_QMARK_, sym_body), lang.NewVector(sym_name, sym_doc_DASH_string_QMARK_, sym_attr_DASH_map_QMARK_, lang.NewList(lang.NewVector(sym_params_STAR_), sym_prepost_DASH_map_QMARK_, sym_body), sym__PLUS_, sym_attr_DASH_map_QMARK_)), kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_defn, kw_macro, true)
 		}, true)
 	}
 	// defonce
@@ -38602,7 +38637,7 @@ func LoadNS() {
 		})
 		var_clojure_DOT_core_defonce = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_defonce.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5682), kw_column, int(11), kw_end_DASH_line, int(5682), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_name, sym_expr)), kw_doc, "defs name to have the root value of the expr iff the named var has no root value,\n  else expr is unevaluated", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5682), kw_column, int(11), kw_end_DASH_line, int(5682), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_name, sym_expr)), kw_doc, "defs name to have the root value of the expr iff the named var has no root value,\n  else expr is unevaluated", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_defonce, kw_macro, true)
 		}, true)
 	}
 	// defprotocol
@@ -38918,7 +38953,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_defprotocol = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_defprotocol.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core_deftype.glj", kw_line, int(28), kw_column, int(11), kw_end_DASH_line, int(28), kw_end_DASH_column, int(21), kw_arglists, lang.NewList(lang.NewVector(sym_name, sym__AMP_, sym_opts_PLUS_sigs)), kw_doc, "A protocol is a named set of named methods and their signatures:\n  (defprotocol AProtocolName\n\n    ;optional doc string\n    \"A doc string for AProtocol abstraction\"\n\n   ;options\n   :extend-via-metadata true\n\n  ;method signatures\n    (bar [this a b] \"bar docs\")\n    (baz [this a] [this a b] [this a b c] \"baz docs\"))\n\n  No implementations are provided. Docs can be specified for the\n  protocol overall and for each method. The above yields a set of\n  polymorphic functions and a protocol object. All are\n  namespace-qualified by the ns enclosing the definition The resulting\n  functions dispatch on the type of their first argument, which is\n  required and corresponds to the implicit target object ('this' in \n  Java parlance). defprotocol is dynamic, has no special compile-time \n  effect, and defines no new types or classes. Implementations of \n  the protocol methods can be provided using extend.\n\n  When :extend-via-metadata is true, values can extend protocols by\n  adding metadata where keys are fully-qualified protocol function\n  symbols and values are function implementations. Protocol\n  implementations are checked first for direct definitions (defrecord,\n  deftype, reify), then metadata definitions, then external\n  extensions (extend, extend-type, extend-protocol)\n\n  defprotocol will automatically generate a corresponding interface,\n  with the same name as the protocol, i.e. given a protocol:\n  my.ns/Protocol, an interface: my.ns.Protocol. The interface will\n  have methods corresponding to the protocol functions, and the\n  protocol will automatically work with instances of the interface.\n\n  Note that you should not use this interface with deftype or\n  reify, as they support the protocol directly:\n\n  (defprotocol P \n    (foo [this]) \n    (bar-me [this] [this y]))\n\n  (deftype Foo [a b c] \n   P\n    (foo [this] a)\n    (bar-me [this] b)\n    (bar-me [this y] (+ c y)))\n  \n  (bar-me (Foo. 1 2 3) 42)\n  => 45\n\n  (foo \n    (let [x 42]\n      (reify P \n        (foo [this] 17)\n        (bar-me [this] x)\n        (bar-me [this y] x))))\n  => 17", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core_deftype.glj", kw_line, int(28), kw_column, int(11), kw_end_DASH_line, int(28), kw_end_DASH_column, int(21), kw_arglists, lang.NewList(lang.NewVector(sym_name, sym__AMP_, sym_opts_PLUS_sigs)), kw_doc, "A protocol is a named set of named methods and their signatures:\n  (defprotocol AProtocolName\n\n    ;optional doc string\n    \"A doc string for AProtocol abstraction\"\n\n   ;options\n   :extend-via-metadata true\n\n  ;method signatures\n    (bar [this a b] \"bar docs\")\n    (baz [this a] [this a b] [this a b c] \"baz docs\"))\n\n  No implementations are provided. Docs can be specified for the\n  protocol overall and for each method. The above yields a set of\n  polymorphic functions and a protocol object. All are\n  namespace-qualified by the ns enclosing the definition The resulting\n  functions dispatch on the type of their first argument, which is\n  required and corresponds to the implicit target object ('this' in \n  Java parlance). defprotocol is dynamic, has no special compile-time \n  effect, and defines no new types or classes. Implementations of \n  the protocol methods can be provided using extend.\n\n  When :extend-via-metadata is true, values can extend protocols by\n  adding metadata where keys are fully-qualified protocol function\n  symbols and values are function implementations. Protocol\n  implementations are checked first for direct definitions (defrecord,\n  deftype, reify), then metadata definitions, then external\n  extensions (extend, extend-type, extend-protocol)\n\n  defprotocol will automatically generate a corresponding interface,\n  with the same name as the protocol, i.e. given a protocol:\n  my.ns/Protocol, an interface: my.ns.Protocol. The interface will\n  have methods corresponding to the protocol functions, and the\n  protocol will automatically work with instances of the interface.\n\n  Note that you should not use this interface with deftype or\n  reify, as they support the protocol directly:\n\n  (defprotocol P \n    (foo [this]) \n    (bar-me [this] [this y]))\n\n  (deftype Foo [a b c] \n   P\n    (foo [this] a)\n    (bar-me [this] b)\n    (bar-me [this y] (+ c y)))\n  \n  (bar-me (Foo. 1 2 3) 42)\n  => 45\n\n  (foo \n    (let [x 42]\n      (reify P \n        (foo [this] 17)\n        (bar-me [this] x)\n        (bar-me [this y] x))))\n  => 17", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_defprotocol, kw_macro, true)
 		}, true)
 	}
 	// defstruct
@@ -38958,7 +38993,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_defstruct = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_defstruct.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3986), kw_column, int(11), kw_end_DASH_line, int(3986), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_name, sym__AMP_, sym_keys)), kw_doc, "Same as (def name (create-struct keys...))", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3986), kw_column, int(11), kw_end_DASH_line, int(3986), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_name, sym__AMP_, sym_keys)), kw_doc, "Same as (def name (create-struct keys...))", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_defstruct, kw_macro, true)
 		}, true)
 	}
 	// delay
@@ -38987,7 +39022,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_delay = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_delay.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(741), kw_column, int(11), kw_end_DASH_line, int(741), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_body)), kw_doc, "Takes a body of expressions and yields a Delay object that will\n  invoke the body only the first time it is forced (with force or deref/@), and\n  will cache the result and return it on all subsequent force\n  calls. See also - realized?", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(741), kw_column, int(11), kw_end_DASH_line, int(741), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_body)), kw_doc, "Takes a body of expressions and yields a Delay object that will\n  invoke the body only the first time it is forced (with force or deref/@), and\n  will cache the result and return it on all subsequent force\n  calls. See also - realized?", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_delay, kw_macro, true)
 		}, true)
 	}
 	// descendants
@@ -39031,7 +39066,7 @@ func LoadNS() {
 		aotDirectFn136 = tmp1
 		var_clojure_DOT_core_descendants = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_descendants.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5464), kw_column, int(7), kw_end_DASH_line, int(5464), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_tag), lang.NewVector(sym_h, sym_tag)), kw_doc, "Returns the immediate and indirect children of tag, through a\n  relationship established via derive. h must be a hierarchy obtained\n  from make-hierarchy, if not supplied defaults to the global\n  hierarchy. Note: does not work on Java type inheritance\n  relationships.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5464), kw_column, int(7), kw_end_DASH_line, int(5464), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_tag), lang.NewVector(sym_h, sym_tag)), kw_doc, "Returns the immediate and indirect children of tag, through a\n  relationship established via derive. h must be a hierarchy obtained\n  from make-hierarchy, if not supplied defaults to the global\n  hierarchy. Note: does not work on Java type inheritance\n  relationships.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_descendants)
 		}, false)
 	}
 	// destructure
@@ -39617,7 +39652,7 @@ func LoadNS() {
 		aotDirectFn137 = tmp1
 		var_clojure_DOT_core_destructure = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_destructure.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "clojure/core.glj", kw_line, int(4334), kw_column, int(7), kw_end_DASH_line, int(4334), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_bindings)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4334), kw_column, int(7), kw_end_DASH_line, int(4334), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_bindings)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_destructure)
 		}, false)
 	}
 	// doseq
@@ -40102,7 +40137,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_doseq = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_doseq.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3219), kw_column, int(11), kw_end_DASH_line, int(3219), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_seq_DASH_exprs, sym__AMP_, sym_body)), kw_doc, "Repeatedly executes body (presumably for side-effects) with\n  bindings and filtering as provided by \"for\".  Does not retain\n  the head of the sequence. Returns nil.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3219), kw_column, int(11), kw_end_DASH_line, int(3219), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_seq_DASH_exprs, sym__AMP_, sym_body)), kw_doc, "Repeatedly executes body (presumably for side-effects) with\n  bindings and filtering as provided by \"for\".  Does not retain\n  the head of the sequence. Returns nil.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_doseq, kw_macro, true)
 		}, true)
 	}
 	// dosync
@@ -40134,7 +40169,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_dosync = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_dosync.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5015), kw_column, int(11), kw_end_DASH_line, int(5015), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_exprs)), kw_doc, "Runs the exprs (in an implicit do) in a transaction that encompasses\n  exprs and any nested calls.  Starts a transaction if none is already\n  running on this thread. Any uncaught exception will abort the\n  transaction and flow out of dosync. The exprs may be run more than\n  once, but any effects on Refs will be atomic.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5015), kw_column, int(11), kw_end_DASH_line, int(5015), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_exprs)), kw_doc, "Runs the exprs (in an implicit do) in a transaction that encompasses\n  exprs and any nested calls.  Starts a transaction if none is already\n  running on this thread. Any uncaught exception will abort the\n  transaction and flow out of dosync. The exprs may be run more than\n  once, but any effects on Refs will be atomic.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_dosync, kw_macro, true)
 		}, true)
 	}
 	// dotimes
@@ -40267,7 +40302,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_dotimes = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_dotimes.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3286), kw_column, int(11), kw_end_DASH_line, int(3286), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_bindings, sym__AMP_, sym_body)), kw_doc, "bindings => name n\n\n  Repeatedly executes body (presumably for side-effects) with name\n  bound to integers from 0 through n-1.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3286), kw_column, int(11), kw_end_DASH_line, int(3286), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_bindings, sym__AMP_, sym_body)), kw_doc, "bindings => name n\n\n  Repeatedly executes body (presumably for side-effects) with name\n  bound to integers from 0 through n-1.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_dotimes, kw_macro, true)
 		}, true)
 	}
 	// doto
@@ -40349,7 +40384,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_doto = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_doto.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3810), kw_column, int(11), kw_end_DASH_line, int(3810), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym__AMP_, sym_forms)), kw_doc, "Evaluates x then calls all of the methods and functions with the\n  value of x supplied at the front of the given arguments.  The forms\n  are evaluated in order.  Returns x.\n\n  (doto (new java.util.HashMap) (.put \"a\" 1) (.put \"b\" 2))", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3810), kw_column, int(11), kw_end_DASH_line, int(3810), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym__AMP_, sym_forms)), kw_doc, "Evaluates x then calls all of the methods and functions with the\n  value of x supplied at the front of the given arguments.  The forms\n  are evaluated in order.  Returns x.\n\n  (doto (new java.util.HashMap) (.put \"a\" 1) (.put \"b\" 2))", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_doto, kw_macro, true)
 		}, true)
 	}
 	// double
@@ -40390,7 +40425,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3487), kw_column, int(7), kw_end_DASH_line, int(3487), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Coerce to double", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3487), kw_column, int(7), kw_end_DASH_line, int(3487), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Coerce to double", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_double)
 		}, false)
 	}
 	// double-array
@@ -40458,7 +40493,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5256), kw_column, int(7), kw_end_DASH_line, int(5256), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_size_DASH_or_DASH_seq), lang.NewVector(sym_size, sym_init_DASH_val_DASH_or_DASH_seq)), kw_doc, "Creates an array of doubles", kw_inline, tmp2, kw_inline_DASH_arities, lang.NewSet(int64(1), int64(2)), kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5256), kw_column, int(7), kw_end_DASH_line, int(5256), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_size_DASH_or_DASH_seq), lang.NewVector(sym_size, sym_init_DASH_val_DASH_or_DASH_seq)), kw_doc, "Creates an array of doubles", kw_inline, tmp2, kw_inline_DASH_arities, lang.NewSet(int64(1), int64(2)), kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_double_DASH_array)
 		}, false)
 	}
 	// doubles
@@ -40495,7 +40530,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5317), kw_column, int(12), kw_end_DASH_line, int(5317), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_xs)), kw_doc, "Casts to double[]", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_inline, tmp2)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5317), kw_column, int(12), kw_end_DASH_line, int(5317), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym_xs)), kw_doc, "Casts to double[]", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_doubles, kw_inline, tmp2)
 		}, false)
 	}
 	// emit-extend-protocol
@@ -40554,7 +40589,7 @@ func LoadNS() {
 		aotDirectFn154 = tmp1
 		var_clojure_DOT_core_emit_DASH_extend_DASH_protocol = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_emit_DASH_extend_DASH_protocol.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core_deftype.glj", kw_line, int(208), kw_column, int(8), kw_end_DASH_line, int(208), kw_end_DASH_column, int(27), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_p, sym_specs)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core_deftype.glj", kw_line, int(208), kw_column, int(8), kw_end_DASH_line, int(208), kw_end_DASH_column, int(27), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_p, sym_specs)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_emit_DASH_extend_DASH_protocol)
 		}, false)
 	}
 	// emit-hinted-impl
@@ -40693,7 +40728,7 @@ func LoadNS() {
 		aotDirectFn156 = tmp1
 		var_clojure_DOT_core_emit_DASH_hinted_DASH_impl = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_emit_DASH_hinted_DASH_impl.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core_deftype.glj", kw_line, int(166), kw_column, int(8), kw_end_DASH_line, int(166), kw_end_DASH_column, int(23), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_c, lang.NewVector(sym_p, sym_fs))), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core_deftype.glj", kw_line, int(166), kw_column, int(8), kw_end_DASH_line, int(166), kw_end_DASH_column, int(23), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_c, lang.NewVector(sym_p, sym_fs))), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_emit_DASH_hinted_DASH_impl)
 		}, false)
 	}
 	// fits-table?
@@ -40717,7 +40752,7 @@ func LoadNS() {
 		aotDirectFn184 = tmp1
 		var_clojure_DOT_core_fits_DASH_table_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_fits_DASH_table_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6480), kw_column, int(8), kw_end_DASH_line, int(6480), kw_end_DASH_column, int(18), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_ints)), kw_doc, "Returns true if the collection of ints can fit within the\n  max-table-switch-size, false otherwise.", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6480), kw_column, int(8), kw_end_DASH_line, int(6480), kw_end_DASH_column, int(18), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_ints)), kw_doc, "Returns true if the collection of ints can fit within the\n  max-table-switch-size, false otherwise.", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_fits_DASH_table_QMARK_)
 		}, false)
 	}
 	// flatten
@@ -40739,7 +40774,7 @@ func LoadNS() {
 		aotDirectFn185 = tmp1
 		var_clojure_DOT_core_flatten = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_flatten.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6975), kw_column, int(7), kw_end_DASH_line, int(6975), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Takes any nested combination of sequential things (lists, vectors,\n  etc.) and returns their contents as a single, flat lazy sequence.\n  (flatten nil) returns an empty sequence.", kw_added, "1.2", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6975), kw_column, int(7), kw_end_DASH_line, int(6975), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Takes any nested combination of sequential things (lists, vectors,\n  etc.) and returns their contents as a single, flat lazy sequence.\n  (flatten nil) returns an empty sequence.", kw_added, "1.2", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_flatten)
 		}, false)
 	}
 	// float
@@ -40787,7 +40822,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3481), kw_column, int(7), kw_end_DASH_line, int(3481), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Coerce to float", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3481), kw_column, int(7), kw_end_DASH_line, int(3481), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Coerce to float", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_float)
 		}, false)
 	}
 	// float-array
@@ -40855,7 +40890,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5216), kw_column, int(7), kw_end_DASH_line, int(5216), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_size_DASH_or_DASH_seq), lang.NewVector(sym_size, sym_init_DASH_val_DASH_or_DASH_seq)), kw_doc, "Creates an array of floats", kw_inline, tmp2, kw_inline_DASH_arities, lang.NewSet(int64(1), int64(2)), kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5216), kw_column, int(7), kw_end_DASH_line, int(5216), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_size_DASH_or_DASH_seq), lang.NewVector(sym_size, sym_init_DASH_val_DASH_or_DASH_seq)), kw_doc, "Creates an array of floats", kw_inline, tmp2, kw_inline_DASH_arities, lang.NewSet(int64(1), int64(2)), kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_float_DASH_array)
 		}, false)
 	}
 	// floats
@@ -40892,7 +40927,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5307), kw_column, int(12), kw_end_DASH_line, int(5307), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_xs)), kw_doc, "Casts to float[]", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_inline, tmp2)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5307), kw_column, int(12), kw_end_DASH_line, int(5307), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_xs)), kw_doc, "Casts to float[]", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_floats, kw_inline, tmp2)
 		}, false)
 	}
 	// fn
@@ -41193,7 +41228,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_fn = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_fn.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4467), kw_column, int(11), kw_end_DASH_line, int(4467), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_sigs)), kw_doc, "params => positional-params*, or positional-params* & rest-param\n  positional-param => binding-form\n  rest-param => binding-form\n  binding-form => name, or destructuring-form\n\n  Defines a function.\n\n  See https://clojure.org/reference/special_forms#fn for more information", kw_added, "1.0", kw_special_DASH_form, true, kw_forms, lang.NewVector(lang.NewList(sym_fn, sym_name_QMARK_, lang.NewVector(sym_params_STAR_), sym_exprs_STAR_), lang.NewList(sym_fn, sym_name_QMARK_, lang.NewList(lang.NewVector(sym_params_STAR_), sym_exprs_STAR_), sym__PLUS_)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4467), kw_column, int(11), kw_end_DASH_line, int(4467), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_sigs)), kw_doc, "params => positional-params*, or positional-params* & rest-param\n  positional-param => binding-form\n  rest-param => binding-form\n  binding-form => name, or destructuring-form\n\n  Defines a function.\n\n  See https://clojure.org/reference/special_forms#fn for more information", kw_added, "1.0", kw_special_DASH_form, true, kw_forms, lang.NewVector(lang.NewList(sym_fn, sym_name_QMARK_, lang.NewVector(sym_params_STAR_), sym_exprs_STAR_), lang.NewList(sym_fn, sym_name_QMARK_, lang.NewList(lang.NewVector(sym_params_STAR_), sym_exprs_STAR_), sym__PLUS_)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_fn, kw_macro, true)
 		}, true)
 	}
 	// for
@@ -42136,7 +42171,7 @@ func LoadNS() {
 		})
 		var_clojure_DOT_core_for = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_for.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4580), kw_column, int(11), kw_end_DASH_line, int(4580), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_seq_DASH_exprs, sym_body_DASH_expr)), kw_doc, "List comprehension. Takes a vector of one or more\n   binding-form/collection-expr pairs, each followed by zero or more\n   modifiers, and yields a lazy sequence of evaluations of expr.\n   Collections are iterated in a nested fashion, rightmost fastest,\n   and nested coll-exprs can refer to bindings created in prior\n   binding-forms.  Supported modifiers are: :let [binding-form expr ...],\n   :while test, :when test.\n\n  (take 100 (for [x (range 100000000) y (range 1000000) :while (< y x)] [x y]))", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4580), kw_column, int(11), kw_end_DASH_line, int(4580), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_seq_DASH_exprs, sym_body_DASH_expr)), kw_doc, "List comprehension. Takes a vector of one or more\n   binding-form/collection-expr pairs, each followed by zero or more\n   modifiers, and yields a lazy sequence of evaluations of expr.\n   Collections are iterated in a nested fashion, rightmost fastest,\n   and nested coll-exprs can refer to bindings created in prior\n   binding-forms.  Supported modifiers are: :let [binding-form expr ...],\n   :while test, :when test.\n\n  (take 100 (for [x (range 100000000) y (range 1000000) :while (< y x)] [x y]))", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_for, kw_macro, true)
 		}, true)
 	}
 	// future
@@ -42178,7 +42213,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_future = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_future.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6866), kw_column, int(11), kw_end_DASH_line, int(6866), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_body)), kw_doc, "Takes a body of expressions and yields a future object that will\n  invoke the body in another thread, and will cache the result and\n  return it on all subsequent calls to deref/@. If the computation has\n  not yet finished, calls to deref/@ will block, unless the variant of\n  deref with timeout is used. See also - realized?.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6866), kw_column, int(11), kw_end_DASH_line, int(6866), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_body)), kw_doc, "Takes a body of expressions and yields a future object that will\n  invoke the body in another thread, and will cache the result and\n  return it on all subsequent calls to deref/@. If the computation has\n  not yet finished, calls to deref/@ will block, unless the variant of\n  deref with timeout is used. See also - realized?.", kw_added, "1.1", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_future, kw_macro, true)
 		}, true)
 	}
 	// get
@@ -42254,7 +42289,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1493), kw_column, int(7), kw_end_DASH_line, int(1493), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_map, sym_key), lang.NewVector(sym_map, sym_key, sym_not_DASH_found)), kw_doc, "Returns the value mapped to key, not-found or nil if key not present\n  in associative collection, set, string, array, or ILookup instance.", kw_inline, tmp2, kw_inline_DASH_arities, lang.NewSet(int64(3), int64(2)), kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1493), kw_column, int(7), kw_end_DASH_line, int(1493), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_map, sym_key), lang.NewVector(sym_map, sym_key, sym_not_DASH_found)), kw_doc, "Returns the value mapped to key, not-found or nil if key not present\n  in associative collection, set, string, array, or ILookup instance.", kw_inline, tmp2, kw_inline_DASH_arities, lang.NewSet(int64(3), int64(2)), kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_get)
 		}, false)
 	}
 	// get-in
@@ -42350,7 +42385,7 @@ func LoadNS() {
 		aotDirectFn204 = tmp1
 		var_clojure_DOT_core_get_DASH_in = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_get_DASH_in.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5983), kw_column, int(7), kw_end_DASH_line, int(5983), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_m, sym_ks), lang.NewVector(sym_m, sym_ks, sym_not_DASH_found)), kw_doc, "Returns the value in a nested associative structure,\n  where ks is a sequence of keys. Returns nil if the key\n  is not present, or the not-found value if supplied.", kw_added, "1.2", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5983), kw_column, int(7), kw_end_DASH_line, int(5983), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_m, sym_ks), lang.NewVector(sym_m, sym_ks, sym_not_DASH_found)), kw_doc, "Returns the value in a nested associative structure,\n  where ks is a sequence of keys. Returns nil if the key\n  is not present, or the not-found value if supplied.", kw_added, "1.2", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_get_DASH_in)
 		}, false)
 	}
 	// identical?
@@ -42393,7 +42428,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(770), kw_column, int(7), kw_end_DASH_line, int(770), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_y)), kw_doc, "Tests if 2 arguments are the same object", kw_inline, tmp2, kw_inline_DASH_arities, lang.NewSet(int64(2)), kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(770), kw_column, int(7), kw_end_DASH_line, int(770), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_y)), kw_doc, "Tests if 2 arguments are the same object", kw_inline, tmp2, kw_inline_DASH_arities, lang.NewSet(int64(2)), kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_identical_QMARK_)
 		}, false)
 	}
 	// if-let
@@ -42539,7 +42574,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_if_DASH_let = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_if_DASH_let.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1835), kw_column, int(11), kw_end_DASH_line, int(1835), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_bindings, sym_then), lang.NewVector(sym_bindings, sym_then, sym_else, sym__AMP_, sym_oldform)), kw_doc, "bindings => binding-form test\n\n  If test is true, evaluates then with binding-form bound to the value of\n  test, if not, yields else", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1835), kw_column, int(11), kw_end_DASH_line, int(1835), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_bindings, sym_then), lang.NewVector(sym_bindings, sym_then, sym_else, sym__AMP_, sym_oldform)), kw_doc, "bindings => binding-form test\n\n  If test is true, evaluates then with binding-form bound to the value of\n  test, if not, yields else", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_if_DASH_let, kw_macro, true)
 		}, true)
 	}
 	// if-not
@@ -42604,7 +42639,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_if_DASH_not = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_if_DASH_not.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(762), kw_column, int(11), kw_end_DASH_line, int(762), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_test, sym_then), lang.NewVector(sym_test, sym_then, sym_else)), kw_doc, "Evaluates test. If logical false, evaluates and returns then expr,\n  otherwise else expr, if supplied, else nil.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(762), kw_column, int(11), kw_end_DASH_line, int(762), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_test, sym_then), lang.NewVector(sym_test, sym_then, sym_else)), kw_doc, "Evaluates test. If logical false, evaluates and returns then expr,\n  otherwise else expr, if supplied, else nil.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_if_DASH_not, kw_macro, true)
 		}, true)
 	}
 	// if-some
@@ -42756,7 +42791,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_if_DASH_some = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_if_DASH_some.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1870), kw_column, int(11), kw_end_DASH_line, int(1870), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_bindings, sym_then), lang.NewVector(sym_bindings, sym_then, sym_else, sym__AMP_, sym_oldform)), kw_doc, "bindings => binding-form test\n\n   If test is not nil, evaluates then with binding-form bound to the\n   value of test, if not, yields else", kw_added, "1.6", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(1870), kw_column, int(11), kw_end_DASH_line, int(1870), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_bindings, sym_then), lang.NewVector(sym_bindings, sym_then, sym_else, sym__AMP_, sym_oldform)), kw_doc, "bindings => binding-form test\n\n   If test is not nil, evaluates then with binding-form bound to the\n   value of test, if not, yields else", kw_added, "1.6", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_if_DASH_some, kw_macro, true)
 		}, true)
 	}
 	// import
@@ -42871,7 +42906,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_import = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_import.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3420), kw_column, int(11), kw_end_DASH_line, int(3420), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_import_DASH_symbols_DASH_or_DASH_lists)), kw_doc, "import-list => (package-symbol class-name-symbols*)\n\n  For each name in class-name-symbols, adds a mapping from name to the\n  class named by package.name to the current namespace. Use :import in the ns\n  macro in preference to calling this directly.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3420), kw_column, int(11), kw_end_DASH_line, int(3420), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_import_DASH_symbols_DASH_or_DASH_lists)), kw_doc, "import-list => (package-symbol class-name-symbols*)\n\n  For each name in class-name-symbols, adds a mapping from name to the\n  class named by package.name to the current namespace. Use :import in the ns\n  macro in preference to calling this directly.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_import, kw_macro, true)
 		}, true)
 	}
 	// inc
@@ -42933,7 +42968,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(917), kw_column, int(7), kw_end_DASH_line, int(917), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns a number one greater than num. Does not auto-promote\n  longs, will throw on overflow. See also: inc'", kw_inline, tmp2, kw_added, "1.2", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(917), kw_column, int(7), kw_end_DASH_line, int(917), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns a number one greater than num. Does not auto-promote\n  longs, will throw on overflow. See also: inc'", kw_inline, tmp2, kw_added, "1.2", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_inc)
 		}, false)
 	}
 	// inc'
@@ -42974,7 +43009,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(910), kw_column, int(7), kw_end_DASH_line, int(910), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns a number one greater than num. Supports arbitrary precision.\n  See also: inc", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(910), kw_column, int(7), kw_end_DASH_line, int(910), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Returns a number one greater than num. Supports arbitrary precision.\n  See also: inc", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_inc_TICK_)
 		}, false)
 	}
 	// infinite?
@@ -42984,7 +43019,7 @@ func LoadNS() {
 		tmp1 = lang.FnFunc1(func(p0 any) any {
 			v2 := p0
 			_ = v2
-			tmp3, ok := pkgmap5.LookupHostMember("Double", "isInfinite")
+			tmp3, ok := aotHostMember17.Lookup()
 			if !ok {
 				panic(lang.NewIllegalArgumentError("unable to resolve host form: Double.isInfinite"))
 			}
@@ -43011,7 +43046,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7755), kw_column, int(7), kw_end_DASH_line, int(7755), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_num)), kw_doc, "Returns true if num is negative or positive infinity, else false", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7755), kw_column, int(7), kw_end_DASH_line, int(7755), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_num)), kw_doc, "Returns true if num is negative or positive infinity, else false", kw_inline_DASH_arities, lang.NewSet(int64(1)), kw_inline, tmp2, kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_infinite_QMARK_)
 		}, false)
 	}
 	// int
@@ -43059,7 +43094,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(877), kw_column, int(7), kw_end_DASH_line, int(877), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Coerce to int", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(877), kw_column, int(7), kw_end_DASH_line, int(877), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_x)), kw_doc, "Coerce to int", kw_inline, tmp2, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_int)
 		}, false)
 	}
 	// int-array
@@ -43127,7 +43162,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5271), kw_column, int(7), kw_end_DASH_line, int(5271), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_size_DASH_or_DASH_seq), lang.NewVector(sym_size, sym_init_DASH_val_DASH_or_DASH_seq)), kw_doc, "Creates an array of ints", kw_inline, tmp2, kw_inline_DASH_arities, lang.NewSet(int64(1), int64(2)), kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5271), kw_column, int(7), kw_end_DASH_line, int(5271), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_size_DASH_or_DASH_seq), lang.NewVector(sym_size, sym_init_DASH_val_DASH_or_DASH_seq)), kw_doc, "Creates an array of ints", kw_inline, tmp2, kw_inline_DASH_arities, lang.NewSet(int64(1), int64(2)), kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_int_DASH_array)
 		}, false)
 	}
 	// interleave
@@ -43245,7 +43280,7 @@ func LoadNS() {
 		aotDirectFn230 = tmp1
 		var_clojure_DOT_core_interleave = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_interleave.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4242), kw_column, int(7), kw_end_DASH_line, int(4242), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym_c1), lang.NewVector(sym_c1, sym_c2), lang.NewVector(sym_c1, sym_c2, sym__AMP_, sym_colls)), kw_doc, "Returns a lazy seq of the first item in each coll, then the second etc.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4242), kw_column, int(7), kw_end_DASH_line, int(4242), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym_c1), lang.NewVector(sym_c1, sym_c2), lang.NewVector(sym_c1, sym_c2, sym__AMP_, sym_colls)), kw_doc, "Returns a lazy seq of the first item in each coll, then the second etc.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_interleave)
 		}, false)
 	}
 	// ints
@@ -43282,7 +43317,7 @@ func LoadNS() {
 				v3 = tmp2
 				_ = v3
 			}
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5312), kw_column, int(12), kw_end_DASH_line, int(5312), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_xs)), kw_doc, "Casts to int[]", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_inline, tmp2)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5312), kw_column, int(12), kw_end_DASH_line, int(5312), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_xs)), kw_doc, "Casts to int[]", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_ints, kw_inline, tmp2)
 		}, false)
 	}
 	// io!
@@ -43378,7 +43413,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_io_BANG_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_io_BANG_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2500), kw_column, int(11), kw_end_DASH_line, int(2500), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_body)), kw_doc, "If an io! block occurs in a transaction, throws an\n  IllegalStateException, else runs body in an implicit do. If the\n  first expression in body is a literal string, will use that as the\n  exception message.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2500), kw_column, int(11), kw_end_DASH_line, int(2500), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_body)), kw_doc, "If an io! block occurs in a transaction, throws an\n  IllegalStateException, else runs body in an implicit do. If the\n  first expression in body is a literal string, will use that as the\n  exception message.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_io_BANG_, kw_macro, true)
 		}, true)
 	}
 	// iteration
@@ -43458,7 +43493,7 @@ func LoadNS() {
 		aotDirectFn239 = tmp1
 		var_clojure_DOT_core_iteration = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_iteration.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7573), kw_column, int(7), kw_end_DASH_line, int(7573), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_step, sym__AMP_, lang.NewMap(kw_keys, lang.NewVector(sym_somef, sym_vf, sym_kf, sym_initk), kw_or, lang.NewMap(sym_vf, sym_identity, sym_kf, sym_identity, sym_somef, sym_some_QMARK_, sym_initk, nil)))), kw_doc, "Creates a seqable/reducible via repeated calls to step,\n  a function of some (continuation token) 'k'. The first call to step\n  will be passed initk, returning 'ret'. Iff (somef ret) is true,\n  (vf ret) will be included in the iteration, else iteration will\n  terminate and vf/kf will not be called. If (kf ret) is non-nil it\n  will be passed to the next step call, else iteration will terminate.\n\n  This can be used e.g. to consume APIs that return paginated or batched data.\n\n   step - (possibly impure) fn of 'k' -> 'ret'\n\n   :somef - fn of 'ret' -> logical true/false, default 'some?'\n   :vf - fn of 'ret' -> 'v', a value produced by the iteration, default 'identity'\n   :kf - fn of 'ret' -> 'next-k' or nil (signaling 'do not continue'), default 'identity'\n   :initk - the first value passed to step, default 'nil'\n\n  It is presumed that step with non-initk is unreproducible/non-idempotent.\n  If step with initk is unreproducible it is on the consumer to not consume twice.", kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7573), kw_column, int(7), kw_end_DASH_line, int(7573), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_step, sym__AMP_, lang.NewMap(kw_keys, lang.NewVector(sym_somef, sym_vf, sym_kf, sym_initk), kw_or, lang.NewMap(sym_vf, sym_identity, sym_kf, sym_identity, sym_somef, sym_some_QMARK_, sym_initk, nil)))), kw_doc, "Creates a seqable/reducible via repeated calls to step,\n  a function of some (continuation token) 'k'. The first call to step\n  will be passed initk, returning 'ret'. Iff (somef ret) is true,\n  (vf ret) will be included in the iteration, else iteration will\n  terminate and vf/kf will not be called. If (kf ret) is non-nil it\n  will be passed to the next step call, else iteration will terminate.\n\n  This can be used e.g. to consume APIs that return paginated or batched data.\n\n   step - (possibly impure) fn of 'k' -> 'ret'\n\n   :somef - fn of 'ret' -> logical true/false, default 'some?'\n   :vf - fn of 'ret' -> 'v', a value produced by the iteration, default 'identity'\n   :kf - fn of 'ret' -> 'next-k' or nil (signaling 'do not continue'), default 'identity'\n   :initk - the first value passed to step, default 'nil'\n\n  It is presumed that step with non-initk is unreproducible/non-idempotent.\n  If step with initk is unreproducible it is on the consumer to not consume twice.", kw_added, "1.11", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_iteration)
 		}, false)
 	}
 	// lazy-cat
@@ -43497,7 +43532,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_lazy_DASH_cat = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_lazy_DASH_cat.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4570), kw_column, int(11), kw_end_DASH_line, int(4570), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_colls)), kw_doc, "Expands to code which yields a lazy sequence of the concatenation\n  of the supplied colls.  Each coll expr is not evaluated until it is\n  needed.\n\n  (lazy-cat xs ys zs) === (concat (lazy-seq xs) (lazy-seq ys) (lazy-seq zs))", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4570), kw_column, int(11), kw_end_DASH_line, int(4570), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_colls)), kw_doc, "Expands to code which yields a lazy sequence of the concatenation\n  of the supplied colls.  Each coll expr is not evaluated until it is\n  needed.\n\n  (lazy-cat xs ys zs) === (concat (lazy-seq xs) (lazy-seq ys) (lazy-seq zs))", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_lazy_DASH_cat, kw_macro, true)
 		}, true)
 	}
 	// lazy-seq
@@ -43526,7 +43561,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_lazy_DASH_seq = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_lazy_DASH_seq.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(678), kw_column, int(11), kw_end_DASH_line, int(678), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_body)), kw_doc, "Takes a body of expressions that returns an ISeq or nil, and yields\n  a Seqable object that will invoke the body only the first time seq\n  is called, and will cache the result and return it on all subsequent\n  seq calls. See also - realized?", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(678), kw_column, int(11), kw_end_DASH_line, int(678), kw_end_DASH_column, int(18), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_body)), kw_doc, "Takes a body of expressions that returns an ISeq or nil, and yields\n  a Seqable object that will invoke the body only the first time seq\n  is called, and will cache the result and return it on all subsequent\n  seq calls. See also - realized?", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_lazy_DASH_seq, kw_macro, true)
 		}, true)
 	}
 	// let
@@ -43588,7 +43623,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_let = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_let.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4430), kw_column, int(11), kw_end_DASH_line, int(4430), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_bindings, sym__AMP_, sym_body)), kw_doc, "binding => binding-form init-expr\n  binding-form => name, or destructuring-form\n  destructuring-form => map-destructure-form, or seq-destructure-form\n\n  Evaluates the exprs in a lexical context in which the symbols in\n  the binding-forms are bound to their respective init-exprs or parts\n  therein.\n\n  See https://clojure.org/reference/special_forms#binding-forms for\n  more information about destructuring.", kw_added, "1.0", kw_special_DASH_form, true, kw_forms, lang.NewVector(lang.NewList(sym_let, lang.NewVector(sym_bindings_STAR_), sym_exprs_STAR_)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4430), kw_column, int(11), kw_end_DASH_line, int(4430), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_bindings, sym__AMP_, sym_body)), kw_doc, "binding => binding-form init-expr\n  binding-form => name, or destructuring-form\n  destructuring-form => map-destructure-form, or seq-destructure-form\n\n  Evaluates the exprs in a lexical context in which the symbols in\n  the binding-forms are bound to their respective init-exprs or parts\n  therein.\n\n  See https://clojure.org/reference/special_forms#binding-forms for\n  more information about destructuring.", kw_added, "1.0", kw_special_DASH_form, true, kw_forms, lang.NewVector(lang.NewList(sym_let, lang.NewVector(sym_bindings_STAR_), sym_exprs_STAR_)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_let, kw_macro, true)
 		}, true)
 	}
 	// letfn
@@ -43634,7 +43669,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_letfn = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_letfn.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6400), kw_column, int(11), kw_end_DASH_line, int(6400), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_fnspecs, sym__AMP_, sym_body)), kw_doc, "fnspec ==> (fname [params*] exprs) or (fname ([params*] exprs)+)\n\n  Takes a vector of function specs and a body, and generates a set of\n  bindings of functions to their names. All of the names are available\n  in all of the definitions of the functions, as well as the body.", kw_added, "1.0", kw_forms, lang.NewVector(lang.NewList(sym_letfn, lang.NewVector(sym_fnspecs_STAR_), sym_exprs_STAR_)), kw_special_DASH_form, true, kw_url, nil, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6400), kw_column, int(11), kw_end_DASH_line, int(6400), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_fnspecs, sym__AMP_, sym_body)), kw_doc, "fnspec ==> (fname [params*] exprs) or (fname ([params*] exprs)+)\n\n  Takes a vector of function specs and a body, and generates a set of\n  bindings of functions to their names. All of the names are available\n  in all of the definitions of the functions, as well as the body.", kw_added, "1.0", kw_forms, lang.NewVector(lang.NewList(sym_letfn, lang.NewVector(sym_fnspecs_STAR_), sym_exprs_STAR_)), kw_special_DASH_form, true, kw_url, nil, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_letfn, kw_macro, true)
 		}, true)
 	}
 	// load-lib
@@ -44120,7 +44155,7 @@ func LoadNS() {
 		aotDirectFn258 = tmp1
 		var_clojure_DOT_core_load_DASH_lib = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_load_DASH_lib.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5766), kw_column, int(8), kw_end_DASH_line, int(5766), kw_end_DASH_column, int(15), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_prefix, sym_lib, sym__AMP_, sym_options)), kw_doc, "Loads a lib with options", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5766), kw_column, int(8), kw_end_DASH_line, int(5766), kw_end_DASH_column, int(15), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_prefix, sym_lib, sym__AMP_, sym_options)), kw_doc, "Loads a lib with options", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_load_DASH_lib)
 		}, false)
 	}
 	// load-libs
@@ -44602,7 +44637,7 @@ func LoadNS() {
 		aotDirectFn259 = tmp1
 		var_clojure_DOT_core_load_DASH_libs = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_load_DASH_libs.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5813), kw_column, int(8), kw_end_DASH_line, int(5813), kw_end_DASH_column, int(16), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_args)), kw_doc, "Loads libs, interpreting libspecs, prefix lists, and flags for\n  forwarding to load-lib", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5813), kw_column, int(8), kw_end_DASH_line, int(5813), kw_end_DASH_column, int(16), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_args)), kw_doc, "Loads libs, interpreting libspecs, prefix lists, and flags for\n  forwarding to load-lib", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_load_DASH_libs)
 		}, false)
 	}
 	// loop
@@ -44777,7 +44812,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_loop = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_loop.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4531), kw_column, int(11), kw_end_DASH_line, int(4531), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_bindings, sym__AMP_, sym_body)), kw_doc, "Evaluates the exprs in a lexical context in which the symbols in\n  the binding-forms are bound to their respective init-exprs or parts\n  therein. Acts as a recur target.", kw_added, "1.0", kw_special_DASH_form, true, kw_forms, lang.NewVector(lang.NewList(sym_loop, lang.NewVector(sym_bindings_STAR_), sym_exprs_STAR_)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4531), kw_column, int(11), kw_end_DASH_line, int(4531), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_bindings, sym__AMP_, sym_body)), kw_doc, "Evaluates the exprs in a lexical context in which the symbols in\n  the binding-forms are bound to their respective init-exprs or parts\n  therein. Acts as a recur target.", kw_added, "1.0", kw_special_DASH_form, true, kw_forms, lang.NewVector(lang.NewList(sym_loop, lang.NewVector(sym_bindings_STAR_), sym_exprs_STAR_)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_loop, kw_macro, true)
 		}, true)
 	}
 	// map
@@ -45134,7 +45169,7 @@ func LoadNS() {
 		aotDirectFn271 = tmp1
 		var_clojure_DOT_core_map = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_map.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2715), kw_column, int(7), kw_end_DASH_line, int(2715), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_f), lang.NewVector(sym_f, sym_coll), lang.NewVector(sym_f, sym_c1, sym_c2), lang.NewVector(sym_f, sym_c1, sym_c2, sym_c3), lang.NewVector(sym_f, sym_c1, sym_c2, sym_c3, sym__AMP_, sym_colls)), kw_doc, "Returns a lazy sequence consisting of the result of applying f to\n  the set of first items of each coll, followed by applying f to the\n  set of second items in each coll, until any one of the colls is\n  exhausted.  Any remaining items in other colls are ignored. Function\n  f should accept number-of-colls arguments. Returns a transducer when\n  no collection is provided.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2715), kw_column, int(7), kw_end_DASH_line, int(2715), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_f), lang.NewVector(sym_f, sym_coll), lang.NewVector(sym_f, sym_c1, sym_c2), lang.NewVector(sym_f, sym_c1, sym_c2, sym_c3), lang.NewVector(sym_f, sym_c1, sym_c2, sym_c3, sym__AMP_, sym_colls)), kw_doc, "Returns a lazy sequence consisting of the result of applying f to\n  the set of first items of each coll, followed by applying f to the\n  set of second items in each coll, until any one of the colls is\n  exhausted.  Any remaining items in other colls are ignored. Function\n  f should accept number-of-colls arguments. Returns a transducer when\n  no collection is provided.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_map)
 		}, false)
 	}
 	// mapcat
@@ -45251,7 +45286,7 @@ func LoadNS() {
 		aotDirectFn275 = tmp1
 		var_clojure_DOT_core_mapcat = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_mapcat.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2771), kw_column, int(7), kw_end_DASH_line, int(2771), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_f), lang.NewVector(sym_f, sym__AMP_, sym_colls)), kw_doc, "Returns the result of applying concat to the result of applying map\n  to f and colls.  Thus function f should return a collection. Returns\n  a transducer when no collections are provided", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2771), kw_column, int(7), kw_end_DASH_line, int(2771), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_f), lang.NewVector(sym_f, sym__AMP_, sym_colls)), kw_doc, "Returns the result of applying concat to the result of applying map\n  to f and colls.  Thus function f should return a collection. Returns\n  a transducer when no collections are provided", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_mapcat)
 		}, false)
 	}
 	// mapv
@@ -45329,7 +45364,7 @@ func LoadNS() {
 		aotDirectFn276 = tmp1
 		var_clojure_DOT_core_mapv = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_mapv.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6800), kw_column, int(7), kw_end_DASH_line, int(6800), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_f, sym_coll), lang.NewVector(sym_f, sym_c1, sym_c2), lang.NewVector(sym_f, sym_c1, sym_c2, sym_c3), lang.NewVector(sym_f, sym_c1, sym_c2, sym_c3, sym__AMP_, sym_colls)), kw_doc, "Returns a vector consisting of the result of applying f to the\n  set of first items of each coll, followed by applying f to the set\n  of second items in each coll, until any one of the colls is\n  exhausted.  Any remaining items in other colls are ignored. Function\n  f should accept number-of-colls arguments.", kw_added, "1.4", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6800), kw_column, int(7), kw_end_DASH_line, int(6800), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_f, sym_coll), lang.NewVector(sym_f, sym_c1, sym_c2), lang.NewVector(sym_f, sym_c1, sym_c2, sym_c3), lang.NewVector(sym_f, sym_c1, sym_c2, sym_c3, sym__AMP_, sym_colls)), kw_doc, "Returns a vector consisting of the result of applying f to the\n  set of first items of each coll, followed by applying f to the set\n  of second items in each coll, until any one of the colls is\n  exhausted.  Any remaining items in other colls are ignored. Function\n  f should accept number-of-colls arguments.", kw_added, "1.4", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_mapv)
 		}, false)
 	}
 	// maybe-destructured
@@ -45427,7 +45462,7 @@ func LoadNS() {
 		aotDirectFn279 = tmp1
 		var_clojure_DOT_core_maybe_DASH_destructured = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_maybe_DASH_destructured.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4448), kw_column, int(7), kw_end_DASH_line, int(4449), kw_end_DASH_column, int(20), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_params, sym_body)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4448), kw_column, int(7), kw_end_DASH_line, int(4449), kw_end_DASH_column, int(20), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_params, sym_body)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_maybe_DASH_destructured)
 		}, false)
 	}
 	// memfn
@@ -45491,7 +45526,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_memfn = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_memfn.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3829), kw_column, int(11), kw_end_DASH_line, int(3829), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_name, sym__AMP_, sym_args)), kw_doc, "Expands into code that creates a fn that expects to be passed an\n  object and any args and calls the named instance method on the\n  object passing the args. Use when you want to treat a Java method as\n  a first-class fn. name may be type-hinted with the method receiver's\n  type in order to avoid reflective calls.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3829), kw_column, int(11), kw_end_DASH_line, int(3829), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_name, sym__AMP_, sym_args)), kw_doc, "Expands into code that creates a fn that expects to be passed an\n  object and any args and calls the named instance method on the\n  object passing the args. Use when you want to treat a Java method as\n  a first-class fn. name may be type-hinted with the method receiver's\n  type in order to avoid reflective calls.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_memfn, kw_macro, true)
 		}, true)
 	}
 	// not=
@@ -45536,7 +45571,7 @@ func LoadNS() {
 		var_clojure_DOT_core_not_EQ_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_not_EQ_.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp2 := reflect.TypeOf(false)
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(814), kw_column, int(7), kw_end_DASH_line, int(814), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_x), lang.NewVector(sym_x, sym_y), lang.NewVector(sym_x, sym_y, sym__AMP_, sym_more)), kw_doc, "Same as (not (= obj1 obj2))", kw_tag, tmp2, kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(814), kw_column, int(7), kw_end_DASH_line, int(814), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_x), lang.NewVector(sym_x, sym_y), lang.NewVector(sym_x, sym_y, sym__AMP_, sym_more)), kw_doc, "Same as (not (= obj1 obj2))", kw_tag, tmp2, kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_not_EQ_)
 		}, false)
 	}
 	// ns-imports
@@ -45557,7 +45592,7 @@ func LoadNS() {
 		aotDirectFn310 = tmp1
 		var_clojure_DOT_core_ns_DASH_imports = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_ns_DASH_imports.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4133), kw_column, int(7), kw_end_DASH_line, int(4133), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_ns)), kw_doc, "Returns a map of the import mappings for the namespace.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4133), kw_column, int(7), kw_end_DASH_line, int(4133), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_ns)), kw_doc, "Returns a map of the import mappings for the namespace.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_ns_DASH_imports)
 		}, false)
 	}
 	// ns-interns
@@ -45605,7 +45640,7 @@ func LoadNS() {
 		aotDirectFn311 = tmp1
 		var_clojure_DOT_core_ns_DASH_interns = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_ns_DASH_interns.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4140), kw_column, int(7), kw_end_DASH_line, int(4140), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_ns)), kw_doc, "Returns a map of the intern mappings for the namespace.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4140), kw_column, int(7), kw_end_DASH_line, int(4140), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_ns)), kw_doc, "Returns a map of the intern mappings for the namespace.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_ns_DASH_interns)
 		}, false)
 	}
 	// ns-publics
@@ -45667,7 +45702,7 @@ func LoadNS() {
 		aotDirectFn314 = tmp1
 		var_clojure_DOT_core_ns_DASH_publics = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_ns_DASH_publics.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4122), kw_column, int(7), kw_end_DASH_line, int(4122), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_ns)), kw_doc, "Returns a map of the public intern mappings for the namespace.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4122), kw_column, int(7), kw_end_DASH_line, int(4122), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_ns)), kw_doc, "Returns a map of the public intern mappings for the namespace.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_ns_DASH_publics)
 		}, false)
 	}
 	// ns-refers
@@ -45715,7 +45750,7 @@ func LoadNS() {
 		aotDirectFn315 = tmp1
 		var_clojure_DOT_core_ns_DASH_refers = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_ns_DASH_refers.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4187), kw_column, int(7), kw_end_DASH_line, int(4187), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_ns)), kw_doc, "Returns a map of the refer mappings for the namespace.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4187), kw_column, int(7), kw_end_DASH_line, int(4187), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_ns)), kw_doc, "Returns a map of the refer mappings for the namespace.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_ns_DASH_refers)
 		}, false)
 	}
 	// or
@@ -45787,7 +45822,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_or = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_or.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(849), kw_column, int(11), kw_end_DASH_line, int(849), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym_x), lang.NewVector(sym_x, sym__AMP_, sym_next)), kw_doc, "Evaluates exprs one at a time, from left to right. If a form\n  returns a logical true value, or returns that value and doesn't\n  evaluate any of the other expressions, otherwise it returns the\n  value of the last expression. (or) returns nil.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(849), kw_column, int(11), kw_end_DASH_line, int(849), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym_x), lang.NewVector(sym_x, sym__AMP_, sym_next)), kw_doc, "Evaluates exprs one at a time, from left to right. If a form\n  returns a logical true value, or returns that value and doesn't\n  evaluate any of the other expressions, otherwise it returns the\n  value of the last expression. (or) returns nil.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_or, kw_macro, true)
 		}, true)
 	}
 	// parse-impls
@@ -45835,7 +45870,7 @@ func LoadNS() {
 		aotDirectFn330 = tmp1
 		var_clojure_DOT_core_parse_DASH_impls = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_parse_DASH_impls.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core_deftype.glj", kw_line, int(13), kw_column, int(8), kw_end_DASH_line, int(13), kw_end_DASH_column, int(18), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_specs)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core_deftype.glj", kw_line, int(13), kw_column, int(8), kw_end_DASH_line, int(13), kw_end_DASH_column, int(18), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_specs)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_parse_DASH_impls)
 		}, false)
 	}
 	// pmap
@@ -46027,7 +46062,7 @@ func LoadNS() {
 		aotDirectFn343 = tmp1
 		var_clojure_DOT_core_pmap = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_pmap.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6888), kw_column, int(7), kw_end_DASH_line, int(6888), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_f, sym_coll), lang.NewVector(sym_f, sym_coll, sym__AMP_, sym_colls)), kw_doc, "Like map, except f is applied in parallel. Semi-lazy in that the\n  parallel computation stays ahead of the consumption, but doesn't\n  realize the entire result unless required. Only useful for\n  computationally intensive functions where the time of f dominates\n  the coordination overhead.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6888), kw_column, int(7), kw_end_DASH_line, int(6888), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_f, sym_coll), lang.NewVector(sym_f, sym_coll, sym__AMP_, sym_colls)), kw_doc, "Like map, except f is applied in parallel. Semi-lazy in that the\n  parallel computation stays ahead of the consumption, but doesn't\n  realize the entire result unless required. Only useful for\n  computationally intensive functions where the time of f dominates\n  the coordination overhead.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_pmap)
 		}, false)
 	}
 	// prep-ints
@@ -46108,7 +46143,7 @@ func LoadNS() {
 		aotDirectFn354 = tmp1
 		var_clojure_DOT_core_prep_DASH_ints = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_prep_DASH_ints.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6486), kw_column, int(8), kw_end_DASH_line, int(6486), kw_end_DASH_column, int(16), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_tests, sym_thens)), kw_doc, "Takes a sequence of int-sized test constants and a corresponding sequence of\n  then expressions. Returns a tuple of [shift mask case-map switch-type] where\n  case-map is a map of int case values to [test then] tuples, and switch-type\n  is either :sparse or :compact.", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6486), kw_column, int(8), kw_end_DASH_line, int(6486), kw_end_DASH_column, int(16), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_tests, sym_thens)), kw_doc, "Takes a sequence of int-sized test constants and a corresponding sequence of\n  then expressions. Returns a tuple of [shift mask case-map switch-type] where\n  case-map is a map of int case values to [test then] tuples, and switch-type\n  is either :sparse or :compact.", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_prep_DASH_ints)
 		}, false)
 	}
 	// range
@@ -46222,7 +46257,7 @@ func LoadNS() {
 		aotDirectFn385 = tmp1
 		var_clojure_DOT_core_range = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_range.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3028), kw_column, int(7), kw_end_DASH_line, int(3028), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym_end), lang.NewVector(sym_start, sym_end), lang.NewVector(sym_start, sym_end, sym_step)), kw_doc, "Returns a lazy seq of nums from start (inclusive) to end\n  (exclusive), by step, where start defaults to 0, step to 1, and end to\n  infinity. When step is equal to 0, returns an infinite sequence of\n  start. When start is equal to end, returns empty list.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3028), kw_column, int(7), kw_end_DASH_line, int(3028), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym_end), lang.NewVector(sym_start, sym_end), lang.NewVector(sym_start, sym_end, sym_step)), kw_doc, "Returns a lazy seq of nums from start (inclusive) to end\n  (exclusive), by step, where start defaults to 0, step to 1, and end to\n  infinity. When step is equal to 0, returns an infinite sequence of\n  start. When start is equal to end, returns empty list.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_range)
 		}, false)
 	}
 	// remove-tap
@@ -46241,7 +46276,7 @@ func LoadNS() {
 		aotDirectFn420 = tmp1
 		var_clojure_DOT_core_remove_DASH_tap = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_remove_DASH_tap.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7659), kw_column, int(7), kw_end_DASH_line, int(7659), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_f)), kw_doc, "Remove f from the tap set.", kw_added, "1.10", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7659), kw_column, int(7), kw_end_DASH_line, int(7659), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_f)), kw_doc, "Remove f from the tap set.", kw_added, "1.10", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_remove_DASH_tap)
 		}, false)
 	}
 	// require
@@ -46266,7 +46301,7 @@ func LoadNS() {
 		aotDirectFn426 = tmp1
 		var_clojure_DOT_core_require = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_require.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5851), kw_column, int(7), kw_end_DASH_line, int(5851), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_args)), kw_doc, "Loads libs, skipping any that are already loaded. Each argument is\n  either a libspec that identifies a lib, a prefix list that identifies\n  multiple libs whose names share a common prefix, or a flag that modifies\n  how all the identified libs are loaded. Use :require in the ns macro\n  in preference to calling this directly.\n\n  Libs\n\n  A 'lib' is a named set of resources in classpath whose contents define a\n  library of Clojure code. Lib names are symbols and each lib is associated\n  with a Clojure namespace and a Java package that share its name. A lib's\n  name also locates its root directory within classpath using Java's\n  package name to classpath-relative path mapping. All resources in a lib\n  should be contained in the directory structure under its root directory.\n  All definitions a lib makes should be in its associated namespace.\n\n  'require loads a lib by loading its root resource. The root resource path\n  is derived from the lib name in the following manner:\n  Consider a lib named by the symbol 'x.y.z; it has the root directory\n  <classpath>/x/y/, and its root resource is <classpath>/x/y/z.clj, or\n  <classpath>/x/y/z.cljc if <classpath>/x/y/z.clj does not exist. The\n  root resource should contain code to create the lib's\n  namespace (usually by using the ns macro) and load any additional\n  lib resources.\n\n  Libspecs\n\n  A libspec is a lib name or a vector containing a lib name followed by\n  options expressed as sequential keywords and arguments.\n\n  Recognized options:\n  :as takes a symbol as its argument and makes that symbol an alias to the\n    lib's namespace in the current namespace.\n  :as-alias takes a symbol as its argument and aliases like :as, however\n    the lib will not be loaded. If the lib has not been loaded, a new\n    empty namespace will be created (as with create-ns).\n  :refer takes a list of symbols to refer from the namespace or the :all\n    keyword to bring in all public vars.\n\n  Prefix Lists\n\n  It's common for Clojure code to depend on several libs whose names have\n  the same prefix. When specifying libs, prefix lists can be used to reduce\n  repetition. A prefix list contains the shared prefix followed by libspecs\n  with the shared prefix removed from the lib names. After removing the\n  prefix, the names that remain must not contain any periods.\n\n  Flags\n\n  A flag is a keyword.\n  Recognized flags: :reload, :reload-all, :verbose\n  :reload forces loading of all the identified libs even if they are\n    already loaded (has no effect on libspecs using :as-alias)\n  :reload-all implies :reload and also forces loading of all libs that the\n    identified libs directly or indirectly load via require or use\n    (has no effect on libspecs using :as-alias)\n  :verbose triggers printing information about each load, alias, and refer\n\n  Example:\n\n  The following would load the libraries clojure.zip and clojure.set\n  abbreviated as 's'.\n\n  (require '(clojure zip [set :as s]))", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5851), kw_column, int(7), kw_end_DASH_line, int(5851), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_args)), kw_doc, "Loads libs, skipping any that are already loaded. Each argument is\n  either a libspec that identifies a lib, a prefix list that identifies\n  multiple libs whose names share a common prefix, or a flag that modifies\n  how all the identified libs are loaded. Use :require in the ns macro\n  in preference to calling this directly.\n\n  Libs\n\n  A 'lib' is a named set of resources in classpath whose contents define a\n  library of Clojure code. Lib names are symbols and each lib is associated\n  with a Clojure namespace and a Java package that share its name. A lib's\n  name also locates its root directory within classpath using Java's\n  package name to classpath-relative path mapping. All resources in a lib\n  should be contained in the directory structure under its root directory.\n  All definitions a lib makes should be in its associated namespace.\n\n  'require loads a lib by loading its root resource. The root resource path\n  is derived from the lib name in the following manner:\n  Consider a lib named by the symbol 'x.y.z; it has the root directory\n  <classpath>/x/y/, and its root resource is <classpath>/x/y/z.clj, or\n  <classpath>/x/y/z.cljc if <classpath>/x/y/z.clj does not exist. The\n  root resource should contain code to create the lib's\n  namespace (usually by using the ns macro) and load any additional\n  lib resources.\n\n  Libspecs\n\n  A libspec is a lib name or a vector containing a lib name followed by\n  options expressed as sequential keywords and arguments.\n\n  Recognized options:\n  :as takes a symbol as its argument and makes that symbol an alias to the\n    lib's namespace in the current namespace.\n  :as-alias takes a symbol as its argument and aliases like :as, however\n    the lib will not be loaded. If the lib has not been loaded, a new\n    empty namespace will be created (as with create-ns).\n  :refer takes a list of symbols to refer from the namespace or the :all\n    keyword to bring in all public vars.\n\n  Prefix Lists\n\n  It's common for Clojure code to depend on several libs whose names have\n  the same prefix. When specifying libs, prefix lists can be used to reduce\n  repetition. A prefix list contains the shared prefix followed by libspecs\n  with the shared prefix removed from the lib names. After removing the\n  prefix, the names that remain must not contain any periods.\n\n  Flags\n\n  A flag is a keyword.\n  Recognized flags: :reload, :reload-all, :verbose\n  :reload forces loading of all the identified libs even if they are\n    already loaded (has no effect on libspecs using :as-alias)\n  :reload-all implies :reload and also forces loading of all libs that the\n    identified libs directly or indirectly load via require or use\n    (has no effect on libspecs using :as-alias)\n  :verbose triggers printing information about each load, alias, and refer\n\n  Example:\n\n  The following would load the libraries clojure.zip and clojure.set\n  abbreviated as 's'.\n\n  (require '(clojure zip [set :as s]))", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_require)
 		}, false)
 	}
 	// resultset-seq
@@ -46414,7 +46449,7 @@ func LoadNS() {
 		aotDirectFn434 = tmp1
 		var_clojure_DOT_core_resultset_DASH_seq = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_resultset_DASH_seq.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5557), kw_column, int(7), kw_end_DASH_line, int(5557), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_rs)), kw_doc, "Creates and returns a lazy sequence of structmaps corresponding to\n  the rows in the java.sql.ResultSet rs", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5557), kw_column, int(7), kw_end_DASH_line, int(5557), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_rs)), kw_doc, "Creates and returns a lazy sequence of structmaps corresponding to\n  the rows in the java.sql.ResultSet rs", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_resultset_DASH_seq)
 		}, false)
 	}
 	// rsubseq
@@ -46559,7 +46594,7 @@ func LoadNS() {
 		aotDirectFn440 = tmp1
 		var_clojure_DOT_core_rsubseq = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_rsubseq.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5065), kw_column, int(7), kw_end_DASH_line, int(5065), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_sc, sym_test, sym_key), lang.NewVector(sym_sc, sym_start_DASH_test, sym_start_DASH_key, sym_end_DASH_test, sym_end_DASH_key)), kw_doc, "sc must be a sorted collection, test(s) one of <, <=, > or\n  >=. Returns a reverse seq of those entries with keys ek for\n  which (test (.. sc comparator (compare ek key)) 0) is true", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5065), kw_column, int(7), kw_end_DASH_line, int(5065), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_sc, sym_test, sym_key), lang.NewVector(sym_sc, sym_start_DASH_test, sym_start_DASH_key, sym_end_DASH_test, sym_end_DASH_key)), kw_doc, "sc must be a sorted collection, test(s) one of <, <=, > or\n  >=. Returns a reverse seq of those entries with keys ek for\n  which (test (.. sc comparator (compare ek key)) 0) is true", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_rsubseq)
 		}, false)
 	}
 	// send
@@ -46580,7 +46615,7 @@ func LoadNS() {
 				var v4 any = rest
 				_ = v4
 				tmp5 := checkDerefVar(var_clojure_DOT_core_send_DASH_via)
-				tmp6, ok := pkgmap5.LookupHostMember("clojure.lang.Agent", "pooledExecutor")
+				tmp6, ok := aotHostMember23.Lookup()
 				if !ok {
 					panic(lang.NewIllegalArgumentError("unable to resolve host form: clojure.lang.Agent.pooledExecutor"))
 				}
@@ -46592,7 +46627,7 @@ func LoadNS() {
 		aotDirectFn444 = tmp1
 		var_clojure_DOT_core_send = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_send.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2105), kw_column, int(7), kw_end_DASH_line, int(2105), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_a, sym_f, sym__AMP_, sym_args)), kw_doc, "Dispatch an action to an agent. Returns the agent immediately.\n  Subsequently, in a thread from a thread pool, the state of the agent\n  will be set to the value of:\n\n  (apply action-fn state-of-agent args)", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2105), kw_column, int(7), kw_end_DASH_line, int(2105), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_a, sym_f, sym__AMP_, sym_args)), kw_doc, "Dispatch an action to an agent. Returns the agent immediately.\n  Subsequently, in a thread from a thread pool, the state of the agent\n  will be set to the value of:\n\n  (apply action-fn state-of-agent args)", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_send)
 		}, false)
 	}
 	// send-off
@@ -46613,7 +46648,7 @@ func LoadNS() {
 				var v4 any = rest
 				_ = v4
 				tmp5 := checkDerefVar(var_clojure_DOT_core_send_DASH_via)
-				tmp6, ok := pkgmap5.LookupHostMember("clojure.lang.Agent", "soloExecutor")
+				tmp6, ok := aotHostMember24.Lookup()
 				if !ok {
 					panic(lang.NewIllegalArgumentError("unable to resolve host form: clojure.lang.Agent.soloExecutor"))
 				}
@@ -46625,7 +46660,7 @@ func LoadNS() {
 		aotDirectFn445 = tmp1
 		var_clojure_DOT_core_send_DASH_off = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_send_DASH_off.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2116), kw_column, int(7), kw_end_DASH_line, int(2116), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_a, sym_f, sym__AMP_, sym_args)), kw_doc, "Dispatch a potentially blocking action to an agent. Returns the\n  agent immediately. Subsequently, in a separate thread, the state of\n  the agent will be set to the value of:\n\n  (apply action-fn state-of-agent args)", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2116), kw_column, int(7), kw_end_DASH_line, int(2116), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_a, sym_f, sym__AMP_, sym_args)), kw_doc, "Dispatch a potentially blocking action to an agent. Returns the\n  agent immediately. Subsequently, in a separate thread, the state of\n  the agent will be set to the value of:\n\n  (apply action-fn state-of-agent args)", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_send_DASH_off)
 		}, false)
 	}
 	// serialized-require
@@ -46656,7 +46691,7 @@ func LoadNS() {
 		aotDirectFn454 = tmp1
 		var_clojure_DOT_core_serialized_DASH_require = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_serialized_DASH_require.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5921), kw_column, int(8), kw_end_DASH_line, int(5921), kw_end_DASH_column, int(25), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_args)), kw_doc, "Like 'require', but serializes loading.\n  Interim function preferred over 'require' for known asynchronous loads.\n  Future changes may make these equivalent.", kw_added, "1.10", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5921), kw_column, int(8), kw_end_DASH_line, int(5921), kw_end_DASH_column, int(25), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_args)), kw_doc, "Like 'require', but serializes loading.\n  Interim function preferred over 'require' for known asynchronous loads.\n  Future changes may make these equivalent.", kw_added, "1.10", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_serialized_DASH_require)
 		}, false)
 	}
 	// some->
@@ -46753,7 +46788,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_some_DASH__GT_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_some_DASH__GT_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7467), kw_column, int(11), kw_end_DASH_line, int(7467), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_expr, sym__AMP_, sym_forms)), kw_doc, "When expr is not nil, threads it into the first form (via ->),\n  and when that result is not nil, through the next etc", kw_added, "1.5", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7467), kw_column, int(11), kw_end_DASH_line, int(7467), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_expr, sym__AMP_, sym_forms)), kw_doc, "When expr is not nil, threads it into the first form (via ->),\n  and when that result is not nil, through the next etc", kw_added, "1.5", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_some_DASH__GT_, kw_macro, true)
 		}, true)
 	}
 	// some->>
@@ -46850,7 +46885,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_some_DASH__GT__GT_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_some_DASH__GT__GT_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7481), kw_column, int(11), kw_end_DASH_line, int(7481), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_expr, sym__AMP_, sym_forms)), kw_doc, "When expr is not nil, threads it into the first form (via ->>),\n  and when that result is not nil, through the next etc", kw_added, "1.5", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(7481), kw_column, int(11), kw_end_DASH_line, int(7481), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_expr, sym__AMP_, sym_forms)), kw_doc, "When expr is not nil, threads it into the first form (via ->>),\n  and when that result is not nil, through the next etc", kw_added, "1.5", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_some_DASH__GT__GT_, kw_macro, true)
 		}, true)
 	}
 	// sort
@@ -46903,7 +46938,7 @@ func LoadNS() {
 		aotDirectFn477 = tmp1
 		var_clojure_DOT_core_sort = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_sort.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3095), kw_column, int(7), kw_end_DASH_line, int(3095), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_coll), lang.NewVector(sym_comp, sym_coll)), kw_doc, "Returns a sorted sequence of the items in coll. If no comparator is\n  supplied, uses compare.  comparator must implement\n  java.util.Comparator.  Guaranteed to be stable: equal elements will\n  not be reordered.  If coll is a Java array, it will be modified.  To\n  avoid this, sort a copy of the array.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3095), kw_column, int(7), kw_end_DASH_line, int(3095), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_coll), lang.NewVector(sym_comp, sym_coll)), kw_doc, "Returns a sorted sequence of the items in coll. If no comparator is\n  supplied, uses compare.  comparator must implement\n  java.util.Comparator.  Guaranteed to be stable: equal elements will\n  not be reordered.  If coll is a Java array, it will be modified.  To\n  avoid this, sort a copy of the array.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_sort)
 		}, false)
 	}
 	// sort-by
@@ -46952,7 +46987,7 @@ func LoadNS() {
 		aotDirectFn478 = tmp1
 		var_clojure_DOT_core_sort_DASH_by = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_sort_DASH_by.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3112), kw_column, int(7), kw_end_DASH_line, int(3112), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_keyfn, sym_coll), lang.NewVector(sym_keyfn, sym_comp, sym_coll)), kw_doc, "Returns a sorted sequence of the items in coll, where the sort\n  order is determined by comparing (keyfn item).  If no comparator is\n  supplied, uses compare.  comparator must implement\n  java.util.Comparator.  Guaranteed to be stable: equal elements will\n  not be reordered.  If coll is a Java array, it will be modified.  To\n  avoid this, sort a copy of the array.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3112), kw_column, int(7), kw_end_DASH_line, int(3112), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_keyfn, sym_coll), lang.NewVector(sym_keyfn, sym_comp, sym_coll)), kw_doc, "Returns a sorted sequence of the items in coll, where the sort\n  order is determined by comparing (keyfn item).  If no comparator is\n  supplied, uses compare.  comparator must implement\n  java.util.Comparator.  Guaranteed to be stable: equal elements will\n  not be reordered.  If coll is a Java array, it will be modified.  To\n  avoid this, sort a copy of the array.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_sort_DASH_by)
 		}, false)
 	}
 	// subseq
@@ -47097,7 +47132,7 @@ func LoadNS() {
 		aotDirectFn500 = tmp1
 		var_clojure_DOT_core_subseq = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_subseq.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5048), kw_column, int(7), kw_end_DASH_line, int(5048), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_sc, sym_test, sym_key), lang.NewVector(sym_sc, sym_start_DASH_test, sym_start_DASH_key, sym_end_DASH_test, sym_end_DASH_key)), kw_doc, "sc must be a sorted collection, test(s) one of <, <=, > or\n  >=. Returns a seq of those entries with keys ek for\n  which (test (.. sc comparator (compare ek key)) 0) is true", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5048), kw_column, int(7), kw_end_DASH_line, int(5048), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_sc, sym_test, sym_key), lang.NewVector(sym_sc, sym_start_DASH_test, sym_start_DASH_key, sym_end_DASH_test, sym_end_DASH_key)), kw_doc, "sc must be a sorted collection, test(s) one of <, <=, > or\n  >=. Returns a seq of those entries with keys ek for\n  which (test (.. sc comparator (compare ek key)) 0) is true", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_subseq)
 		}, false)
 	}
 	// sync
@@ -47149,7 +47184,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_sync = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_sync.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2486), kw_column, int(11), kw_end_DASH_line, int(2486), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_flags_DASH_ignored_DASH_for_DASH_now, sym__AMP_, sym_body)), kw_doc, "transaction-flags => TBD, pass nil for now\n\n  Runs the exprs (in an implicit do) in a transaction that encompasses\n  exprs and any nested calls.  Starts a transaction if none is already\n  running on this thread. Any uncaught exception will abort the\n  transaction and flow out of sync. The exprs may be run more than\n  once, but any effects on Refs will be atomic.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(2486), kw_column, int(11), kw_end_DASH_line, int(2486), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_flags_DASH_ignored_DASH_for_DASH_now, sym__AMP_, sym_body)), kw_doc, "transaction-flags => TBD, pass nil for now\n\n  Runs the exprs (in an implicit do) in a transaction that encompasses\n  exprs and any nested calls.  Starts a transaction if none is already\n  running on this thread. Any uncaught exception will abort the\n  transaction and flow out of sync. The exprs may be run more than\n  once, but any effects on Refs will be atomic.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_sync, kw_macro, true)
 		}, true)
 	}
 	// time
@@ -47247,7 +47282,7 @@ func LoadNS() {
 		})
 		var_clojure_DOT_core_time = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_time.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3842), kw_column, int(11), kw_end_DASH_line, int(3842), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_expr)), kw_doc, "Evaluates expr and prints the time it took.  Returns the value of\n expr.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3842), kw_column, int(11), kw_end_DASH_line, int(3842), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_expr)), kw_doc, "Evaluates expr and prints the time it took.  Returns the value of\n expr.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_time, kw_macro, true)
 		}, true)
 	}
 	// use
@@ -47272,7 +47307,7 @@ func LoadNS() {
 		aotDirectFn554 = tmp1
 		var_clojure_DOT_core_use = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_use.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5934), kw_column, int(7), kw_end_DASH_line, int(5934), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_args)), kw_doc, "Like 'require, but also refers to each lib's namespace using\n  clojure.core/refer. Use :use in the ns macro in preference to calling\n  this directly.\n\n  'use accepts additional options in libspecs: :exclude, :only, :rename.\n  The arguments and semantics for :exclude, :only, and :rename are the same\n  as those documented for clojure.core/refer.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(5934), kw_column, int(7), kw_end_DASH_line, int(5934), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_args)), kw_doc, "Like 'require, but also refers to each lib's namespace using\n  clojure.core/refer. Use :use in the ns macro in preference to calling\n  this directly.\n\n  'use accepts additional options in libspecs: :exclude, :only, :rename.\n  The arguments and semantics for :exclude, :only, and :rename are the same\n  as those documented for clojure.core/refer.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_use)
 		}, false)
 	}
 	// Throwable->map
@@ -47579,7 +47614,7 @@ func LoadNS() {
 		aotDirectFn17 = tmp1
 		var_clojure_DOT_core_Throwable_DASH__GT_map = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_Throwable_DASH__GT_map.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core_print.glj", kw_line, int(442), kw_column, int(7), kw_end_DASH_line, int(442), kw_end_DASH_column, int(20), kw_arglists, lang.NewList(lang.NewVector(sym_o)), kw_doc, "Constructs a data representation for a Throwable with keys:\n    :cause - root cause message\n    :phase - error phase\n    :via - cause chain, with cause keys:\n             :type - exception class symbol\n             :message - exception message\n             :data - ex-data\n             :at - top stack element\n    :trace - root cause stack elements", kw_added, "1.7", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core_print.glj", kw_line, int(442), kw_column, int(7), kw_end_DASH_line, int(442), kw_end_DASH_column, int(20), kw_arglists, lang.NewList(lang.NewVector(sym_o)), kw_doc, "Constructs a data representation for a Throwable with keys:\n    :cause - root cause message\n    :phase - error phase\n    :via - cause chain, with cause keys:\n             :type - exception class symbol\n             :message - exception message\n             :data - ex-data\n             :at - top stack element\n    :trace - root cause stack elements", kw_added, "1.7", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_Throwable_DASH__GT_map)
 		}, false)
 	}
 	// emit-extend-type
@@ -47613,7 +47648,7 @@ func LoadNS() {
 		aotDirectFn155 = tmp1
 		var_clojure_DOT_core_emit_DASH_extend_DASH_type = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_emit_DASH_extend_DASH_type.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core_deftype.glj", kw_line, int(178), kw_column, int(8), kw_end_DASH_line, int(178), kw_end_DASH_column, int(23), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_c, sym_specs)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core_deftype.glj", kw_line, int(178), kw_column, int(8), kw_end_DASH_line, int(178), kw_end_DASH_column, int(23), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_c, sym_specs)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_emit_DASH_extend_DASH_type)
 		}, false)
 	}
 	// flush
@@ -47633,7 +47668,7 @@ func LoadNS() {
 		aotDirectFn190 = tmp1
 		var_clojure_DOT_core_flush = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_flush.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3721), kw_column, int(7), kw_end_DASH_line, int(3721), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector()), kw_doc, "Flushes the output stream that is the current value of\n  *out*", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3721), kw_column, int(7), kw_end_DASH_line, int(3721), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector()), kw_doc, "Flushes the output stream that is the current value of\n  *out*", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_flush)
 		}, false)
 	}
 	// newline
@@ -47650,7 +47685,7 @@ func LoadNS() {
 		aotDirectFn298 = tmp1
 		var_clojure_DOT_core_newline = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_newline.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3713), kw_column, int(7), kw_end_DASH_line, int(3713), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector()), kw_doc, "Writes a platform-specific newline to *out*", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3713), kw_column, int(7), kw_end_DASH_line, int(3713), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector()), kw_doc, "Writes a platform-specific newline to *out*", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_newline)
 		}, false)
 	}
 	// pr
@@ -47717,7 +47752,7 @@ func LoadNS() {
 		)
 		var_clojure_DOT_core_pr = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_pr.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3693), kw_column, int(7), kw_end_DASH_line, int(3693), kw_end_DASH_column, int(8), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym_x), lang.NewVector(sym_x, sym__AMP_, sym_more)), kw_doc, "Prints the object(s) to the output stream that is the current value\n  of *out*.  Prints the object(s), separated by spaces if there is\n  more than one.  By default, pr and prn print in a way that objects\n  can be read by the reader", kw_dynamic, true, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3693), kw_column, int(7), kw_end_DASH_line, int(3693), kw_end_DASH_column, int(8), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym_x), lang.NewVector(sym_x, sym__AMP_, sym_more)), kw_doc, "Prints the object(s) to the output stream that is the current value\n  of *out*.  Prints the object(s), separated by spaces if there is\n  more than one.  By default, pr and prn print in a way that objects\n  can be read by the reader", kw_dynamic, true, kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_pr)
 		}, false)
 		var_clojure_DOT_core_pr.SetDynamic()
 	}
@@ -47771,7 +47806,7 @@ func LoadNS() {
 		var_clojure_DOT_core_pr_DASH_str = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_pr_DASH_str.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp2 := reflect.TypeOf("")
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4685), kw_column, int(7), kw_end_DASH_line, int(4685), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_xs)), kw_doc, "pr to a string, returning it", kw_tag, tmp2, kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4685), kw_column, int(7), kw_end_DASH_line, int(4685), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_xs)), kw_doc, "pr to a string, returning it", kw_tag, tmp2, kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_pr_DASH_str)
 		}, false)
 	}
 	// print
@@ -47812,7 +47847,7 @@ func LoadNS() {
 		aotDirectFn357 = tmp1
 		var_clojure_DOT_core_print = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_print.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3740), kw_column, int(7), kw_end_DASH_line, int(3740), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_more)), kw_doc, "Prints the object(s) to the output stream that is the current value\n  of *out*.  print and println produce output for human consumption.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3740), kw_column, int(7), kw_end_DASH_line, int(3740), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_more)), kw_doc, "Prints the object(s) to the output stream that is the current value\n  of *out*.  print and println produce output for human consumption.", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_print)
 		}, false)
 	}
 	// print-str
@@ -47865,7 +47900,7 @@ func LoadNS() {
 		var_clojure_DOT_core_print_DASH_str = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_print_DASH_str.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp2 := reflect.TypeOf("")
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4703), kw_column, int(7), kw_end_DASH_line, int(4703), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_xs)), kw_doc, "print to a string, returning it", kw_tag, tmp2, kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4703), kw_column, int(7), kw_end_DASH_line, int(4703), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_xs)), kw_doc, "print to a string, returning it", kw_tag, tmp2, kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_print_DASH_str)
 		}, false)
 	}
 	// prn
@@ -47900,7 +47935,7 @@ func LoadNS() {
 		aotDirectFn371 = tmp1
 		var_clojure_DOT_core_prn = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_prn.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3730), kw_column, int(7), kw_end_DASH_line, int(3730), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_more)), kw_doc, "Same as pr followed by (newline). Observes *flush-on-newline*", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3730), kw_column, int(7), kw_end_DASH_line, int(3730), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_more)), kw_doc, "Same as pr followed by (newline). Observes *flush-on-newline*", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_prn)
 		}, false)
 	}
 	// prn-str
@@ -47953,7 +47988,7 @@ func LoadNS() {
 		var_clojure_DOT_core_prn_DASH_str = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_prn_DASH_str.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp2 := reflect.TypeOf("")
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4694), kw_column, int(7), kw_end_DASH_line, int(4694), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_xs)), kw_doc, "prn to a string, returning it", kw_tag, tmp2, kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4694), kw_column, int(7), kw_end_DASH_line, int(4694), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_xs)), kw_doc, "prn to a string, returning it", kw_tag, tmp2, kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_prn_DASH_str)
 		}, false)
 	}
 	// println
@@ -47994,7 +48029,7 @@ func LoadNS() {
 		aotDirectFn369 = tmp1
 		var_clojure_DOT_core_println = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_println.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3749), kw_column, int(7), kw_end_DASH_line, int(3749), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_more)), kw_doc, "Same as print followed by (newline)", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3749), kw_column, int(7), kw_end_DASH_line, int(3749), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_more)), kw_doc, "Same as print followed by (newline)", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_println)
 		}, false)
 	}
 	// println-str
@@ -48047,7 +48082,7 @@ func LoadNS() {
 		var_clojure_DOT_core_println_DASH_str = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_println_DASH_str.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp2 := reflect.TypeOf("")
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4712), kw_column, int(7), kw_end_DASH_line, int(4712), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_xs)), kw_doc, "println to a string, returning it", kw_tag, tmp2, kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(4712), kw_column, int(7), kw_end_DASH_line, int(4712), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_xs)), kw_doc, "println to a string, returning it", kw_tag, tmp2, kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_println_DASH_str)
 		}, false)
 	}
 	// pr-on
@@ -48076,7 +48111,7 @@ func LoadNS() {
 		aotDirectFn349 = tmp1
 		var_clojure_DOT_core_pr_DASH_on = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_pr_DASH_on.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3684), kw_column, int(7), kw_end_DASH_line, int(3684), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_w)), kw_private, true, kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3684), kw_column, int(7), kw_end_DASH_line, int(3684), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_x, sym_w)), kw_private, true, kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_pr_DASH_on)
 		}, false)
 	}
 	// print-method
@@ -48943,7 +48978,7 @@ func LoadNS() {
 		tmp1.PreferMethod(tmp65, tmp66)
 		var_clojure_DOT_core_print_DASH_method = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_print_DASH_method.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "clojure/core.glj", kw_line, int(3679), kw_column, int(11), kw_end_DASH_line, int(3679), kw_end_DASH_column, int(22), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMap(kw_file, "clojure/core.glj", kw_line, int(3679), kw_column, int(11), kw_end_DASH_line, int(3679), kw_end_DASH_column, int(22), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_print_DASH_method)
 		}, false)
 	}
 	// print-tagged-object
@@ -49003,7 +49038,7 @@ func LoadNS() {
 		aotDirectFn366 = tmp1
 		var_clojure_DOT_core_print_DASH_tagged_DASH_object = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_print_DASH_tagged_DASH_object.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core_print.glj", kw_line, int(102), kw_column, int(8), kw_end_DASH_line, int(102), kw_end_DASH_column, int(26), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_o, sym_rep, sym_w)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core_print.glj", kw_line, int(102), kw_column, int(8), kw_end_DASH_line, int(102), kw_end_DASH_column, int(26), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_o, sym_rep, sym_w)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_print_DASH_tagged_DASH_object)
 		}, false)
 	}
 	// print-throwable
@@ -49462,7 +49497,7 @@ func LoadNS() {
 		aotDirectFn367 = tmp1
 		var_clojure_DOT_core_print_DASH_throwable = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_print_DASH_throwable.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core_print.glj", kw_line, int(478), kw_column, int(8), kw_end_DASH_line, int(478), kw_end_DASH_column, int(22), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_o, sym_w)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core_print.glj", kw_line, int(478), kw_column, int(8), kw_end_DASH_line, int(478), kw_end_DASH_column, int(22), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_o, sym_w)), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_print_DASH_throwable)
 		}, false)
 	}
 	// print-dup
@@ -49865,7 +49900,7 @@ func LoadNS() {
 		tmp1.PreferMethod(tmp54, tmp55)
 		var_clojure_DOT_core_print_DASH_dup = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_print_DASH_dup.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "clojure/core.glj", kw_line, int(3682), kw_column, int(11), kw_end_DASH_line, int(3682), kw_end_DASH_column, int(19), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMap(kw_file, "clojure/core.glj", kw_line, int(3682), kw_column, int(11), kw_end_DASH_line, int(3682), kw_end_DASH_column, int(19), kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_print_DASH_dup)
 		}, false)
 	}
 	// read-line
@@ -49880,7 +49915,7 @@ func LoadNS() {
 		aotDirectFn397 = tmp1
 		var_clojure_DOT_core_read_DASH_line = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_read_DASH_line.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3761), kw_column, int(7), kw_end_DASH_line, int(3761), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector()), kw_doc, "Reads the next line from stream that is the current value of *in* .", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(3761), kw_column, int(7), kw_end_DASH_line, int(3761), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector()), kw_doc, "Reads the next line from stream that is the current value of *in* .", kw_added, "1.0", kw_static, true, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_read_DASH_line)
 		}, false)
 	}
 	// reduce
@@ -49935,7 +49970,7 @@ func LoadNS() {
 		aotDirectFn402 = tmp1
 		var_clojure_DOT_core_reduce = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_reduce.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6717), kw_column, int(7), kw_end_DASH_line, int(6717), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_f, sym_coll), lang.NewVector(sym_f, sym_val, sym_coll)), kw_doc, "f should be a function of 2 arguments. If val is not supplied,\n  returns the result of applying f to the first 2 items in coll, then\n  applying f to that result and the 3rd item, etc. If coll contains no\n  items, f must accept no arguments as well, and reduce returns the\n  result of calling f with no arguments.  If coll has only 1 item, it\n  is returned and f is not called.  If val is supplied, returns the\n  result of applying f to val and the first item in coll, then\n  applying f to that result and the 2nd item, etc. If coll contains no\n  items, returns val and f is not called.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6717), kw_column, int(7), kw_end_DASH_line, int(6717), kw_end_DASH_column, int(12), kw_arglists, lang.NewList(lang.NewVector(sym_f, sym_coll), lang.NewVector(sym_f, sym_val, sym_coll)), kw_doc, "f should be a function of 2 arguments. If val is not supplied,\n  returns the result of applying f to the first 2 items in coll, then\n  applying f to that result and the 3rd item, etc. If coll contains no\n  items, f must accept no arguments as well, and reduce returns the\n  result of calling f with no arguments.  If coll has only 1 item, it\n  is returned and f is not called.  If val is supplied, returns the\n  result of applying f to val and the first item in coll, then\n  applying f to that result and the 2nd item, etc. If coll contains no\n  items, returns val and f is not called.", kw_added, "1.0", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_reduce)
 		}, false)
 	}
 	// reduce-kv
@@ -49956,7 +49991,7 @@ func LoadNS() {
 		aotDirectFn403 = tmp1
 		var_clojure_DOT_core_reduce_DASH_kv = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_reduce_DASH_kv.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6739), kw_column, int(7), kw_end_DASH_line, int(6739), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_f, sym_init, sym_coll)), kw_doc, "Reduces an associative collection. f should be a function of 3\n  arguments. Returns the result of applying f to init, the first key\n  and the first value in coll, then applying f to that result and the\n  2nd key and value, etc. If coll contains no entries, returns init\n  and f is not called. Note that reduce-kv is supported on vectors,\n  where the keys will be the ordinals.", kw_added, "1.4", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6739), kw_column, int(7), kw_end_DASH_line, int(6739), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_f, sym_init, sym_coll)), kw_doc, "Reduces an associative collection. f should be a function of 3\n  arguments. Returns the result of applying f to init, the first key\n  and the first value in coll, then applying f to that result and the\n  2nd key and value, etc. If coll contains no entries, returns init\n  and f is not called. Note that reduce-kv is supported on vectors,\n  where the keys will be the ordinals.", kw_added, "1.4", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_reduce_DASH_kv)
 		}, false)
 	}
 	// slurp
@@ -50025,7 +50060,7 @@ func LoadNS() {
 		var_clojure_DOT_core_slurp = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_slurp.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp2 := reflect.TypeOf("")
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6839), kw_column, int(7), kw_end_DASH_line, int(6839), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_f, sym__AMP_, sym_opts)), kw_doc, "Opens a reader on f and reads all its contents, returning a string.\n  See clojure.java.io/reader for a complete list of supported arguments.", kw_added, "1.0", kw_tag, tmp2, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6839), kw_column, int(7), kw_end_DASH_line, int(6839), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_f, sym__AMP_, sym_opts)), kw_doc, "Opens a reader on f and reads all its contents, returning a string.\n  See clojure.java.io/reader for a complete list of supported arguments.", kw_added, "1.0", kw_tag, tmp2, kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_slurp)
 		}, false)
 	}
 	// transduce
@@ -50088,7 +50123,7 @@ func LoadNS() {
 		aotDirectFn520 = tmp1
 		var_clojure_DOT_core_transduce = ns.InternWithValue(tmp0, tmp1, true)
 		var_clojure_DOT_core_transduce.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6762), kw_column, int(7), kw_end_DASH_line, int(6762), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_xform, sym_f, sym_coll), lang.NewVector(sym_xform, sym_f, sym_init, sym_coll)), kw_doc, "reduce with a transformation of f (xf). If init is not\n  supplied, (f) will be called to produce it. f should be a reducing\n  step function that accepts both 1 and 2 arguments, if it accepts\n  only 2 you can add the arity-1 with 'completing'. Returns the result\n  of applying (the transformed) xf to init and the first item in coll,\n  then applying xf to that result and the 2nd item, etc. If coll\n  contains no items, returns init and f is not called. Note that\n  certain transforms may inject or skip items.", kw_added, "1.7", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "clojure/core.glj", kw_line, int(6762), kw_column, int(7), kw_end_DASH_line, int(6762), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_xform, sym_f, sym_coll), lang.NewVector(sym_xform, sym_f, sym_init, sym_coll)), kw_doc, "reduce with a transformation of f (xf). If init is not\n  supplied, (f) will be called to produce it. f should be a reducing\n  step function that accepts both 1 and 2 arguments, if it accepts\n  only 2 you can add the arity-1 with 'completing'. Returns the result\n  of applying (the transformed) xf to init and the first item in coll,\n  then applying xf to that result and the 2nd item, etc. If coll\n  contains no items, returns init and f is not called. Note that\n  certain transforms may inject or skip items.", kw_added, "1.7", kw_ns, lang.FindOrCreateNamespace(sym_clojure_DOT_core), kw_name, sym_transduce)
 		}, false)
 	}
 	nativeVersionaotDirectFn0 := var_clojure_DOT_core__STAR_.RootVersion()
