@@ -378,6 +378,7 @@ func TestDataSets(t *testing.T) {
 	git(store, "commit", "-q", "-m", "Data")
 	set(filepath.Join(store, "ccc3333.yaml"), "ccc3333", "2026-01-03")
 
+	// A run that is not stored stays in the cache and is not listed.
 	cache := filepath.Join(repo, "cache")
 	set(filepath.Join(cache, "compare", "ccc3333-dirty.yaml"), "ccc3333",
 		"2026-01-04")
@@ -395,7 +396,6 @@ func TestDataSets(t *testing.T) {
 		}
 	}
 	want := []string{
-		"local~ccc3333-dirty [" + localGroup + "] own",
 		"bob~x86-box~ccc3333 [bob] own",
 		"bob~x86-box~bbb2222 [bob] own",
 		"ann~x86-box~aaa1111 [ann]",

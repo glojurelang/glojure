@@ -10,8 +10,9 @@
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
 
-// The GraalVM binaries a Glojure binary can be compared with. One of
-// these as the old side means: that binary of the new data set.
+// The GraalVM binaries. One of these on a side means: that binary of
+// the data set of the other side, compared with its Glojure binary. On
+// both sides they are two binaries of the data set last selected.
 const levels = {
   'graal-O1': 'GraalVM -O1',
   'graal-O2': 'GraalVM -O2',
@@ -33,10 +34,11 @@ function levelsOf(id) {
 const state = {
   sets: [],          // index.json
   old: '',           // baseline: a data set id or a GraalVM level
-  new: '',           // data set id
+  new: '',           // the same for the new side
+  set: '',           // the data set when both sides are levels
   threshold: 10,     // percent
   norm: 'auto',      // correct for machine speed: auto, on or off
-  graal: false,      // list the GraalVM levels as baselines
+  graal: false,      // list the GraalVM levels in the selectors
   view: 'overview',  // overview, w:<workload> or c:<category>
   filter: '',
   sort: null,        // {column, down}
@@ -123,7 +125,8 @@ async function loadEngine() {
 
 function readHash() {
   const params = new URLSearchParams(location.hash.slice(1));
-  pick(params.get('old'), params.get('new'), params.get('t'));
+  pick(params.get('old'), params.get('new'), params.get('t'),
+    params.get('set'));
   const norm = params.get('n');
   state.norm = norm === 'on' || norm === 'off' ? norm : 'auto';
   state.view = params.get('v') || 'overview';
@@ -131,10 +134,11 @@ function readHash() {
 
 // Take over the selections that are valid; a data set that is no longer
 // listed is ignored.
-function pick(old, set, threshold) {
+function pick(old, set, threshold, kept) {
   const known = id => state.sets.some(s => s.id === id);
   if (known(old) || isLevel(old)) state.old = old;
-  if (known(set)) state.new = set;
+  if (known(set) || isLevel(set)) state.new = set;
+  if (known(kept)) state.set = kept;
   const t = Number(threshold);
   if (t >= 1 && t <= 50) state.threshold = t;
 }
@@ -143,6 +147,9 @@ function writeHash(push) {
   const params = new URLSearchParams({
     old: state.old, new: state.new, t: state.threshold, v: state.view,
   });
+  if (isLevel(state.old) && isLevel(state.new)) {
+    params.set('set', state.set);
+  }
   // The choice belongs to this pair of data sets, so it is not saved.
   if (state.norm !== 'auto') params.set('n', state.norm);
   save();
@@ -160,7 +167,8 @@ function save() {
   const {old, threshold, sort, filter, graal} = state;
   try {
     localStorage.setItem('bench-state', JSON.stringify(
-      {old, new: state.new, threshold, sort, filter, graal}));
+      {old, new: state.new, set: state.set, threshold, sort, filter,
+        graal}));
   } catch {
     // The selections then last until the page is closed.
   }
@@ -174,7 +182,7 @@ function restore() {
     return;
   }
   if (!saved || typeof saved !== 'object') return;
-  pick(saved.old, saved.new, saved.threshold);
+  pick(saved.old, saved.new, saved.threshold, saved.set);
   if (typeof saved.filter === 'string') state.filter = saved.filter;
   state.graal = Boolean(saved.graal);
   const sort = saved.sort;
@@ -185,9 +193,12 @@ function restore() {
 
 // --- Controls ---------------------------------------------------------
 
-// A data set is named by its version when a tag was measured.
+// A data set is named by its version when a tag was measured. Anything
+// added to the end of its file name, like -A for a second run, is kept.
 function setName(set) {
-  return (set.version || set.commit) + (set.dirty ? '-dirty' : '');
+  const name = (set.version || set.commit) + (set.dirty ? '-dirty' : '');
+  const stem = set.id.split('~').pop().replace(/^\d{8}T\d{4}-/, '');
+  return stem.startsWith(`${name}-`) ? stem : name;
 }
 
 function setLabel(set) {
@@ -202,11 +213,20 @@ function setLabel(set) {
     (tags.length ? `  [${tags.join(', ')}]` : '');
 }
 
-// One group per user, in the order of the newest commit of each, then one
-// for the runs that are not stored. The baseline can also list the GraalVM
-// binaries, in levelGroup.
-const levelGroup = document.createElement('optgroup');
-levelGroup.label = 'GraalVM, same data set as New';
+// One group per user, in the order of the newest commit of each. Both
+// selectors can also list the GraalVM binaries, in their level group.
+const levelGroups = {
+  old: document.createElement('optgroup'),
+  new: document.createElement('optgroup'),
+};
+const sideNames = {old: 'Baseline', new: 'New'};
+
+// The data set that is shown when a side is a GraalVM level.
+function subject() {
+  if (!isLevel(state.new)) return state.new;
+  if (!isLevel(state.old)) return state.old;
+  return state.set;
+}
 
 function fillSelects() {
   for (const side of ['old', 'new']) {
@@ -225,33 +245,47 @@ function fillSelects() {
       option.textContent = setLabel(set);
       groups.get(set.group).append(option);
     }
-    // A set without a user is a local run; those come last.
-    const local = state.sets.find(s => !s.user);
-    if (local) select.append(groups.get(local.group));
   }
 }
 
-// The baseline offers the GraalVM levels of the new data set. A level
-// that it lacks falls back to -O3, which every full data set has.
+// Each side offers the GraalVM levels of the data set it would show:
+// that of the other side, or the one last selected when the other side
+// is a level too. A level that the data set lacks falls back to -O3,
+// which every full data set has.
 function fillLevels() {
-  const offered = levelsOf(state.new);
-  if (isLevel(state.old) && !offered.includes(state.old) &&
-      offered.includes('graal-O3')) {
-    state.old = 'graal-O3';
+  const both = isLevel(state.old) && isLevel(state.new);
+  if (!both) state.set = subject();
+  else if (!state.sets.some(s => s.id === state.set)) {
+    state.set = state.sets[0].id;
+  }
+  const offered = levelsOf(subject());
+  for (const side of ['old', 'new']) {
+    if (isLevel(state[side]) && !offered.includes(state[side]) &&
+        offered.includes('graal-O3')) {
+      state[side] = 'graal-O3';
+    }
   }
   // The levels are listed when the checkbox asks for them, and always
-  // when one of them is the baseline.
-  if (isLevel(state.old)) state.graal = true;
+  // when one of them is selected.
+  if (isLevel(state.old) || isLevel(state.new)) state.graal = true;
   $('#graal').checked = state.graal;
-  if (state.graal) $('#old').prepend(levelGroup);
-  else levelGroup.remove();
-  const group = levelGroup;
-  group.textContent = '';
-  for (const id of offered) {
-    const option = document.createElement('option');
-    option.value = id;
-    option.textContent = levels[id];
-    group.append(option);
+  for (const [side, other] of [['old', 'new'], ['new', 'old']]) {
+    const group = levelGroups[side];
+    const kept = isLevel(state[other]);
+    const from = state.sets.find(
+      s => s.id === (kept ? state.set : state[other]));
+    group.label = kept
+      ? `GraalVM, of ${setName(from)}`
+      : `GraalVM, same data set as ${sideNames[other]}`;
+    group.textContent = '';
+    for (const id of levelsOf(from.id)) {
+      const option = document.createElement('option');
+      option.value = id;
+      option.textContent = levels[id];
+      group.append(option);
+    }
+    if (state.graal) $(`#${side}`).prepend(group);
+    else group.remove();
   }
 }
 
@@ -283,8 +317,7 @@ function syncControls() {
   $('#new').value = state.new;
   $('#thr').value = state.threshold;
   $('#thr-out').textContent = `${state.threshold}%`;
-  $('#swap').disabled = isLevel(state.old);
-  const set = state.sets.find(s => s.id === state.new);
+  const set = state.sets.find(s => s.id === subject());
   const text = set
     ? `${set.cpu}, ${set.cores} cores (${set.machine})` : "";
   const where = $("#machine");
@@ -327,20 +360,21 @@ function toggleTheme() {
 
 // --- Rendering --------------------------------------------------------
 
-// Against a GraalVM level both sides are the new data set, and the
-// engine reads the old side from that level's binary.
 function dataFile(id) {
   const set = state.sets.find(s => s.id === id);
   return dataURL(set && set.file
     ? encodeURIComponent(set.file) : `${encodeURIComponent(id)}.yaml`);
 }
 
+// With a GraalVM level on a side, both sides are one data set and the
+// engine reads each side from the binary selected for it.
 async function loadSides() {
-  const level = isLevel(state.old);
-  call('set-base', level ? state.old : 'glj');
+  const level = isLevel(state.old) || isLevel(state.new);
+  call('set-base', isLevel(state.old) ? state.old : 'glj');
+  call('set-top', isLevel(state.new) ? state.new : 'glj');
   call('set-norm', state.norm);
   for (const side of ['old', 'new']) {
-    const id = level ? state.new : state[side];
+    const id = level ? subject() : state[side];
     if (loaded[side] === id) continue;
     if (!texts.has(id)) {
       texts.set(id, await fetchText(dataFile(id)));
@@ -369,11 +403,11 @@ async function render() {
     showError(error);
     return;
   }
-  const name = id => isLevel(id)
-    ? levels[id] : setName(state.sets.find(s => s.id === id));
-  // Against GraalVM the Glojure commit is the subject, so it comes first.
-  const names = isLevel(state.old)
-    ? [name(state.new), name(state.old)]
+  const name = id => setName(state.sets.find(s => s.id === id));
+  const binary = id => isLevel(id) ? levels[id] : 'Glojure';
+  // Two binaries of one data set are named after the data set.
+  const names = isLevel(state.old) || isLevel(state.new)
+    ? [`${name(subject())} ${binary(state.new)}`, binary(state.old)]
     : [name(state.old), name(state.new)];
   const what = state.view === 'overview' ? '' : `${state.view.slice(2)}: `;
   document.title = `${what}${names[0]} vs ${names[1]} - Glojure benchmarks`;
@@ -535,11 +569,16 @@ function wire() {
   }
   $('#graal').addEventListener('change', event => {
     state.graal = event.target.checked;
-    if (!state.graal && isLevel(state.old)) {
-      // The baseline becomes the newest other data set, if there is one.
-      const other = state.sets.find(s => s.id !== state.new);
-      if (other) state.old = other.id;
-      state.norm = 'auto';
+    if (!state.graal && (isLevel(state.old) || isLevel(state.new))) {
+      // The data set that was shown becomes the new side, and the newest
+      // other one the baseline, if there is one.
+      const keep = subject();
+      const other = state.sets.find(s => s.id !== keep);
+      if (other) {
+        state.new = keep;
+        state.old = other.id;
+        state.norm = 'auto';
+      }
     }
     syncControls();
     save();
@@ -547,7 +586,6 @@ function wire() {
     render();
   });
   $('#swap').addEventListener('click', () => {
-    if (isLevel(state.old)) return;
     [state.old, state.new] = [state.new, state.old];
     state.norm = 'auto';
     syncControls();

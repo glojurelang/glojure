@@ -39,9 +39,6 @@ type DataSet struct {
 	data []byte
 }
 
-// localGroup names the data sets that are not on a data branch.
-const localGroup = "Local, not stored"
-
 // A data branch is benchmarks/<user>/<machine>, here or on a remote.
 var dataBranch = regexp.MustCompile(
 	`^(?:refs/(?:heads|remotes/[^/]+)/)?benchmarks/([^/]+)/([^/]+)$`)
@@ -98,22 +95,20 @@ var githubRepo = regexp.MustCompile(
 
 // dataSets finds every data set of this machine. They are ordered by the
 // date of their commit, newest first, then by when they were measured.
-// There are three places to look:
+// There are two places to look:
 //   - the store, which is the worktree of the data branch of this user and
 //     machine, including files that are not committed yet
 //   - the data branches of other users for this machine, local or fetched
 //     from a remote
-//   - the cache, for uncommitted code and quick or filtered runs
+//
+// Runs that are not stored (uncommitted code, quick or filtered runs)
+// stay in the cache and are not listed.
 func dataSets(cfg *Config) []DataSet {
 	var sets []DataSet
 	add := func(user, machine string, own bool, files map[string][]byte) {
-		id, group := "local", localGroup
-		url := ""
-		if user != "" {
-			// A ref name cannot hold a tilde, so the id is unambiguous.
-			id, group = user+"~"+machine, user
-			url = branchURL(cfg, user, machine)
-		}
+		// A ref name cannot hold a tilde, so the id is unambiguous.
+		id, group := user+"~"+machine, user
+		url := branchURL(cfg, user, machine)
 		for name, data := range files {
 			res, err := parseResults(name, data)
 			if err != nil || res.Binaries == nil {
@@ -177,7 +172,6 @@ func dataSets(cfg *Config) []DataSet {
 		seen[m[1]+"/"+m[2]] = true
 		add(m[1], m[2], false, branchFiles(cfg.Glojure, ref))
 	}
-	add("", "", true, yamlFiles(filepath.Join(cfg.Cache, "compare")))
 
 	sort.SliceStable(sets, func(i, j int) bool {
 		if sets[i].Committed != sets[j].Committed {

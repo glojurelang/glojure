@@ -342,17 +342,23 @@ A data set is not stored when one of its binaries fails to build.
 ## Comparing data sets
 
 `make bench-serve` serves a page on `http://127.0.0.1:8642/`.
-Pick a data set as the new side and a baseline to compare it with:
+Each of the two selectors, Baseline and New, takes a data set or, with
+"Show GraalVM" checked, a GraalVM level:
 
-- A GraalVM level: the Glojure binary of the new data set against that
-  GraalVM binary.
+- A GraalVM level on one side: that GraalVM binary against the Glojure
+  binary of the data set selected on the other side.
+  With levels on both sides, those two GraalVM binaries of the data set
+  that was selected last are compared.
   `-O3` is from the same run, measured in interleaved rounds.
   `-O1` and `-O2` are from the run too where it measured them, and else
   from `make bench-graalvm`, scaled by the `-O3` times (a chip says so).
   Differences are shown as factors (`3.24x`), and the bars use a log scale
   centered on `1x`.
-- Another data set: commit against commit, as percent changes of the
+- Two data sets: commit against commit, as percent changes of the
   Glojure binary.
+
+Only stored data sets are listed; a run that is not stored (see above)
+prints its table and stays in the cache.
 
 With a single data set the page opens on GraalVM `-O3`.
 The data sets are listed by commit date, newest first, and the machine

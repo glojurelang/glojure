@@ -16,6 +16,7 @@ EXPORT =::
   load-manifest: [str, str]
   load-graalvm: [str, str, str]
   set-base: [str, str]
+  set-top: [str, str]
   set-norm: [str, str]
   view-header: [float, str]
   view-overview: [float, str]
@@ -26,6 +27,7 @@ variants =:: [glj, graal-O1, graal-O2, graal-O3]
 levels =:: [graal-O1, graal-O2, graal-O3]
 
 level-names =::
+  glj: Glojure
   graal-O1: GraalVM -O1
   graal-O2: GraalVM -O2
   graal-O3: GraalVM -O3
@@ -91,8 +93,8 @@ watched =::
 - [Run count, runs]
 - [CPU pinning, cpus]
 
-# The two data sets ('old' and 'new'), the manifest and the baseline
-# variant ('base'), by name.
+# The two data sets ('old' and 'new'), the manifest and the variant that
+# each side is measured by ('base' for old, 'top' for new), by name.
 state =: atom({})
 
 
@@ -159,11 +161,16 @@ defn load-manifest(text):
   swap!: state assoc 'manifest' index
   =>: 'ok'
 
-# Choose what the old side is measured by: 'glj' compares two data sets,
-# a GraalVM variant compares the Glojure binary of the new data set with
-# that GraalVM binary of the same data set.
+# Choose what the old side is measured by: 'glj' on both sides compares
+# two data sets. With a GraalVM variant on either side, or on both, the
+# two binaries of one data set are compared.
 defn set-base(variant):
   swap!: state assoc 'base' variant
+  =>: 'ok'
+
+# Choose what the new side is measured by.
+defn set-top(variant):
+  swap!: state assoc 'top' variant
   =>: 'ok'
 
 # Choose whether the old Glojure times are corrected for the speed of the
@@ -225,8 +232,9 @@ defn view-overview(threshold):
     mode: +
       "Glojure median wall time, new against old$norm-note().
       Bars to the right are slower."
-      "Glojure median wall time over that of $base-name() in the same
-      run, on a log scale. Bars to the right mean Glojure is slower."
+      "$top-name() median wall time over that of $base-name() in the
+      same run, on a log scale. Bars to the right mean $top-name() is
+      slower."
   counts =: mode('a change only counts' 'a difference only counts')
   mean =: mode('change' 'ratio')
   per-run =:
@@ -337,24 +345,32 @@ defn scale-all(xs f):
   when xs:
     vec: xs.map(\(_ * f))
 
-# Says where the times of the baseline are from, when not from the run.
+# Says where the times of a side are from, when not from the run.
 defn lent-chip(new):
-  day =: get(new.binaries base()).lent
+  vs =: distinct([base() lead()])
+  =>: vs.map(\(lent-one(new _))).join('')
+
+defn lent-one(new variant):
+  day name =: get(new.binaries variant).lent get(level-names variant)
   when day:
     "<span class='chip' data-tip='This data set did not measure
-    $base-name(). Its times are from the GraalVM times of this
+    $name. Its times are from the GraalVM times of this
     machine ($esc(day)), scaled per workload by the -O3 times of
-    both.'>$base-name() from the GraalVM times</span>"
+    both.'>$name from the GraalVM times</span>"
 
 # The variant that the old side is measured by.
 defn base():
   get(deref(state) 'base') ||: 'glj'
 
-# True when Glojure is compared with a GraalVM binary of the same run.
-defn engine?():
-  base() !=: 'glj'
+# The variant that the new side is measured by.
+defn lead():
+  get(deref(state) 'top') ||: 'glj'
 
-# One of two texts: for two data sets, or for Glojure against GraalVM.
+# True when two binaries of the same run are compared.
+defn engine?():
+  =>: (base() != 'glj') || (lead() != 'glj')
+
+# One of two texts: for two data sets, or for two binaries of one.
 defn mode(commits engines):
   if engine?():
     then: engines
@@ -363,32 +379,40 @@ defn mode(commits engines):
 defn base-name():
   get: level-names base()
 
+defn top-name():
+  get: level-names lead()
+
 # The variants that a side of the comparison has a binary of. Data sets
 # hold Glojure and GraalVM -O3, and the other levels only on request.
 defn shown():
   old new =: side('old') side('new')
   =>: variants.filter(\(get(old.binaries _) || get(new.binaries _)))
 
-# The GraalVM levels shown next to the one that Glojure is compared with.
+# The binaries shown next to the two that are compared.
 defn others(level):
-  =>: shown().remove(\((_ == 'glj') || (_ == level)))
+  =>: shown().remove(\((_ == lead()) || (_ == level)))
 
-# Glojure over one of those levels, f giving the ratio: -O1 1.50x
+# The new side over one of those, f giving the ratio: -O1 1.50x
 defn other-text(f level):
-  short x =: level.replace('graal-' '-') f(level)
+  short x =: short-name(level) f(level)
   =>: "$short $times(x)"
 
-# A tile for the other levels of the run, when it has any.
+defn short-name(variant):
+  if variant == 'glj':
+    then: 'Glojure'
+    else: variant.replace('graal-' '-')
+
+# A tile for the other binaries of the run, when it has any.
 defn others-tile(f):
   rest =: others(base())
   text =: rest.map(\(other-text(f _))).join(' &middot; ')
   when rest.#.?:
-    tile('Other GraalVM levels' text 'Glojure over each' '')
+    tile('Other binaries' text "$top-name() over each" '')
 
 defn other-head(level):
-  short =: level.replace('graal-' '-')
+  short =: short-name(level)
   =>: "<th data-sort='num'
-    data-tip='Glojure over $get(level-names level)'>/ $short</th>"
+    data-tip='$top-name() over $get(level-names level)'>/ $short</th>"
 
 defn other-cell(r level):
   x =: ratio(r.nm stat(r.n level 'median'))
@@ -398,7 +422,7 @@ defn old-title():
   mode 'Old': base-name()
 
 defn new-title():
-  mode 'New': 'Glojure'
+  mode 'New': top-name()
 
 # What precedes the value of the old side in a tile.
 defn was():
@@ -429,8 +453,9 @@ defn rows(threshold):
 defn pair(name o n limit bv whole):
   f =: scale(o n whole)
   rom =: stat(o bv 'median')
-  om nm =: scaled(rom f) stat(n 'glj' 'median')
-  omin nmin =: scaled(stat(o bv 'min') f) stat(n 'glj' 'min')
+  tv =: lead()
+  om nm =: scaled(rom f) stat(n tv 'median')
+  omin nmin =: scaled(stat(o bv 'min') f) stat(n tv 'min')
   w =: n || o
   M+:
     :name name
@@ -444,7 +469,7 @@ defn pair(name o n limit bv whole):
     :omin omin
     :nmin nmin
     :change ratio(nm om)
-    :kind kind-of(status(o bv) status(n 'glj') om nm omin nmin limit)
+    :kind kind-of(status(o bv) status(n tv) om nm omin nmin limit)
 
 # The measurements of one variant, nil unless it ran.
 defn ran(w variant):
@@ -741,31 +766,32 @@ defn size-text(b):
     then: fx('%.1f MB' (size / 1048576.0))
     else: '-'
 
-# Glojure against one GraalVM level of the same run.
+# One binary against another of the same run.
 defn engine-tiles(all):
   new =: side('new')
   bv name =: base() base-name()
+  tv tname =: lead() top-name()
   timed =: all.filter(\(_.change))
   work =: timed.remove(\(_.category == 'startup'))
   g =: geomean(work.map(\(_.change)))
   n =: work.#
   f =: \(against-new(work _))
   hello =: all.filter(\(_.name == 'hello')):first
-  mem =: geomean(timed.keep(\(ratio(rss(_.n 'glj') rss(_.o bv)))))
+  mem =: geomean(timed.keep(\(ratio(rss(_.n tv) rss(_.o bv)))))
   tiles =:
     str:
-      tile("Glojure / $name" times(g) "geometric mean, $n workloads"
+      tile("$tname / $name" times(g) "geometric mean, $n workloads"
         tone(g))
       tile('Slower' count-kind(all 'slower')
-        'than GraalVM, beyond the threshold' '')
+        "than $name, beyond the threshold" '')
       tile('Faster' count-kind(all 'faster')
-        'than GraalVM, beyond the threshold' '')
+        "than $name, beyond the threshold" '')
       others-tile(f)
       tile('Startup' "$ms(hello.nm) ms" "$name $ms(hello.om) ms"
         verdict-tone(hello))
       tile('Peak memory' times(mem) 'geometric mean of the ratio'
         tone(mem))
-      tile('Glojure binary' size-text(new.binaries.glj)
+      tile("$tname binary" size-text(get(new.binaries tv))
         "$name $size-text(get(new.binaries bv))" '')
   =>: "<section class='tiles'>$tiles</section>"
 
@@ -809,7 +835,7 @@ defn rss(w variant):
   when v: v.rss_kb_median
 
 # Diverging bars of every timed row, slowest first: the percent change
-# between two data sets, or log2 of Glojure over GraalVM.
+# between two data sets, or log2 of one binary over the other.
 defn dbars(timed threshold):
   ranked =: timed.sort-by(\(_.change)):reverse
   top =: ranked.map(\(mag(dpos(_.change))))
@@ -823,7 +849,7 @@ defn dbars(timed threshold):
     mode: +
       "<em>&minus;$s%</em><em>0</em><em>+$s%</em>"
       "<em>1/$x&times;</em><em>1&times;</em><em>$x&times;</em>"
-  who =: mode('' 'Glojure ')
+  who =: mode('' "$top-name() ")
   if ranked.#.?:
     then: "<div class='legend'><span><i class='sw k-faster'></i>${who}faster
       beyond the threshold</span><span><i class='sw k-same'></i>within
@@ -855,7 +881,7 @@ defn drow(r span):
   tip =:
     mode: +
       "$ms(r.om) ms &rarr; $ms(r.nm) ms"
-      "$base-name() $ms(r.om) ms|Glojure $ms(r.nm) ms"
+      "$base-name() $ms(r.om) ms|$top-name() $ms(r.nm) ms"
   =>: "<a class='drow k-$(r.kind)$clip' href='#'
     data-view='w:$(r.name)' data-tip='$(r.name)|$tip|$chg(r.change)'>
     <span class='dname'>$(r.name)</span>
@@ -903,7 +929,7 @@ defn table(all):
     else: commit-table(all)
 
 defn engine-table(all):
-  bv name =: base() base-name()
+  bv name tname =: base() base-name() top-name()
   rest =: others(bv)
   heads =: rest.map(other-head).join('')
   body =: all.map(\(engine-row(_ bv rest))).join('')
@@ -913,23 +939,23 @@ defn engine-table(all):
     <span class='count'></span></div>
     <div class='scroll'><table class='data sortable'><thead><tr>
     <th data-sort='text'>Workload</th><th data-sort='text'>Category</th>
-    <th data-sort='num'>$name ms</th><th data-sort='num'>Glojure ms</th>
+    <th data-sort='num'>$name ms</th><th data-sort='num'>$tname ms</th>
     <th data-sort='num'>Ratio</th><th>Range, min to p95</th>
     <th data-sort='num'>$name min</th>
-    <th data-sort='num'>Glojure min</th>
+    <th data-sort='num'>$tname min</th>
     <th data-sort='num' data-tip='Standard deviation over the median,
-    Glojure'>Noise</th>
+    $tname'>Noise</th>
     $heads
     <th data-sort='num'>$name RSS MB</th>
-    <th data-sort='num'>Glojure RSS MB</th>
+    <th data-sort='num'>$tname RSS MB</th>
     <th data-sort='text'>Verdict</th>
     </tr></thead><tbody>$body</tbody></table></div>"
 
 defn engine-row(r bv rest):
   cells =: rest.map(\(other-cell(r _))).join('')
-  noise =: ratio(stat(r.n 'glj' 'stddev') r.nm)
+  noise =: ratio(stat(r.n lead() 'stddev') r.nm)
   noise-text =: noise.if(fx('%.1f%%' (noise * 100.0)) '-')
-  bmem gmem =: rss(r.o bv) rss(r.n 'glj')
+  bmem gmem =: rss(r.o bv) rss(r.n lead())
   =>: "<tr data-view='w:$(r.name)' data-kind='$(r.kind)'>
     <td data-v='$(r.name)'><a href='#'
     data-view='w:$(r.name)'>$(r.name)</a></td>
@@ -987,7 +1013,7 @@ defn num(x text):
 
 # The min to p95 range of both sides on one scale that starts at zero.
 defn rng(r):
-  o n =: stat-map(r.o base()) stat-map(r.n 'glj')
+  o n =: stat-map(r.o base()) stat-map(r.n lead())
   top =: max((o.p95 || 0) (n.p95 || 0)) * 1.0
   if top > 0:
     then: "<span class='rng'>$seg('o' o top)$seg('n' n top)</span>"
@@ -1013,7 +1039,7 @@ defn status-list(all):
       sides.</p>"
 
 defn status-item(r):
-  o n =: mode('old' base-name()) mode('new' 'Glojure')
+  o n =: mode('old' base-name()) mode('new' top-name())
   =>: "<li><a href='#' data-view='w:$(r.name)'>$(r.name)</a>
     $chip(r.kind)<span class='was'>$o&ensp;$fail-old(r)$status-old(r)</span>
     <span class='now'>$n&ensp;$fail-new(r)$status-new(r)</span></li>"
@@ -1029,13 +1055,13 @@ defn fail-old(r):
   fail-chip: get(r.o.variants base())
 
 defn fail-new(r):
-  fail-chip: get(r.n.variants 'glj')
+  fail-chip: get(r.n.variants lead())
 
 defn status-old(r):
   esc: long-status(r.o base())
 
 defn status-new(r):
-  esc: long-status(r.n 'glj')
+  esc: long-status(r.n lead())
 
 
 #------------------------------------------------------------------------
@@ -1074,7 +1100,8 @@ defn workload-page(r all threshold):
     <pre class='src' data-src='$name'></pre></section>"
 
 defn sides-legend():
-  o n =: mode('old' 'GraalVM') mode('new' 'Glojure')
+  rest =: (lead() == 'glj').if('GraalVM' 'the other binaries')
+  o n =: mode('old' rest) mode('new' top-name())
   =>: "<div class='legend'><span><i class='sw o'></i>$o</span>
     <span><i class='sw n'></i>$n</span></div>"
 
@@ -1109,7 +1136,7 @@ defn workload-tiles(r):
 
 defn engine-wtiles(r):
   bv name =: base() base-name()
-  o n =: ran(r.o bv) ran(r.n 'glj')
+  o n =: ran(r.o bv) ran(r.n lead())
   f =: \(ratio(r.nm stat(r.n _ 'median')))
   fastest =: ratio(r.nmin r.omin)
   mem =: ratio(n.rss_kb_median o.rss_kb_median)
@@ -1155,10 +1182,10 @@ defn strip(variant r):
     then: strip-one(variant r)
     else: strip-two(variant r)
 
-# The class of an engine's marks when there is one data set: Glojure has
-# the color of the new side, GraalVM that of the old side.
+# The class of an engine's marks when there is one data set: the binary
+# of the new side has its color, the others that of the old side.
 defn side-class(variant):
-  (variant == 'glj'): .if('n' 'o')
+  (variant == lead()): .if('n' 'o')
 
 defn strip-one(variant r):
   v =: ran(r.n variant)
@@ -1230,10 +1257,10 @@ defn erow-one(variant r top):
   m =: stat(r.n variant 'median')
   note =:
     cond:
-      variant == 'glj': "$times(r.change) of $base-name()"
-      variant == base(): "baseline, Glojure takes $times(ratio(r.nm m)) of
-        this"
-      else: "Glojure takes $times(ratio(r.nm m)) of this"
+      variant == lead(): "$times(r.change) of $base-name()"
+      variant == base(): "baseline, $top-name() takes
+        $times(ratio(r.nm m)) of this"
+      else: "$top-name() takes $times(ratio(r.nm m)) of this"
   =>: "<div class='erow'><span class='ename'>$variant</span>
     <div class='epair'>$ebar(side-class(variant) m top)</div>
     <span class='enote'>$note</span></div>"
