@@ -46,6 +46,10 @@ func Apply(fn interface{}, args []interface{}) interface{} {
 		panic(fmt.Errorf("cannot call unbound var: %s", uv.String()))
 	}
 
+	if res, ok := applyKnownFunc(fn, args); ok {
+		return res
+	}
+
 	goVal := reflect.ValueOf(fn)
 
 	gvKind := goVal.Kind()
@@ -516,4 +520,39 @@ func HostStringArg(x any) string {
 		panic(fmt.Errorf("argument: %s", err))
 	}
 	return v.String()
+}
+
+// applyKnownFunc calls the Go functions behind ex-info and ex-data without
+// reflection when the arguments already have the parameter types. Anything
+// else reports false and takes the reflective path, which also produces the
+// argument errors.
+func applyKnownFunc(fn any, args []any) (any, bool) {
+	switch f := fn.(type) {
+	case func(error) IPersistentMap:
+		if len(args) != 1 {
+			return nil, false
+		}
+		err, ok := args[0].(error)
+		if !ok {
+			return nil, false
+		}
+		if data := f(err); data != nil {
+			return data, true
+		}
+		return nil, true
+	case func(string, IPersistentMap) *ExceptionInfo:
+		if len(args) != 2 {
+			return nil, false
+		}
+		msg, ok := args[0].(string)
+		if !ok {
+			return nil, false
+		}
+		data, ok := args[1].(IPersistentMap)
+		if !ok {
+			return nil, false
+		}
+		return f(msg, data), true
+	}
+	return nil, false
 }

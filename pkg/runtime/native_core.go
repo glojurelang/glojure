@@ -952,6 +952,16 @@ func nativeUpdateInSeq(
 }
 
 func applyUpdateInFunction(applyFn, fn, current interface{}, args []interface{}) interface{} {
+	// While apply is still the native core apply, calling the function
+	// directly gives the same result without building an argument list.
+	if _, ok := applyFn.(nativeCoreApply); ok {
+		switch len(args) {
+		case 0:
+			return lang.Apply1(fn, current)
+		case 1:
+			return lang.Apply2(fn, current, args[0])
+		}
+	}
 	var argSeq lang.ISeq
 	if len(args) != 0 {
 		argSeq = lang.NewList(args...)
@@ -1057,6 +1067,11 @@ func installNativeCoreFunctions(core *lang.Namespace) {
 					}
 					return lang.Apply2(fallback, n, coll)
 				}))
+		}
+	}
+	if fnil := core.FindInternedVar(lang.NewSymbol("fnil")); fnil != nil {
+		if fallback, ok := fnil.Get().(lang.IFn); ok {
+			fnil.BindRoot(nativeCoreFnil{fallback: fallback})
 		}
 	}
 	if mod := core.FindInternedVar(lang.NewSymbol("mod")); mod != nil {
