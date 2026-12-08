@@ -11,7 +11,12 @@ import (
 )
 
 func TestCompactRuntimeNamespaceLoaders(t *testing.T) {
-	for _, resource := range []string{"clojure/core", "glojure/go/io"} {
+	for _, resource := range []string{
+		"clojure/core",
+		// clojure.core links it: reduce falls back to its protocols.
+		"clojure/core/protocols",
+		"glojure/go/io",
+	} {
 		if runtime.GetNSLoader(resource) == nil {
 			t.Errorf("required namespace loader %q is not linked", resource)
 		}
@@ -19,7 +24,6 @@ func TestCompactRuntimeNamespaceLoaders(t *testing.T) {
 
 	for _, resource := range []string{
 		"clojure/core/async",
-		"clojure/core/protocols",
 		"clojure/set",
 		"clojure/math",
 		"clojure/string",
