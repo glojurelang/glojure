@@ -1,15 +1,15 @@
 [
   {
-    "id": "ingy~linux-amd64-13th-gen-intel-core-i7-1365u~20261207T0749-d2f12e2",
+    "id": "ingy~linux-amd64-13th-gen-intel-core-i7-1365u~20261208T1205-v0.7.26",
     "group": "ingy",
     "user": "ingy",
     "own": true,
-    "commit": "d2f12e2",
-    "version": "",
+    "commit": "91d62c2",
+    "version": "v0.7.26",
     "dirty": false,
-    "subject": "Speed up arrays, strings and protocol calls",
-    "committed": "2026-12-07T07:49:33",
-    "date": "2026-12-07T18:11:09Z",
+    "subject": "Builds for v0.7.26",
+    "committed": "2026-12-08T12:05:30",
+    "date": "2026-12-08T17:59:02Z",
     "machine": "linux-amd64-13th-gen-intel-core-i7-1365u",
     "cpu": "13th Gen Intel(R) Core(TM) i7-1365U",
     "cores": 12,
@@ -20,30 +20,7 @@
       "graal-O3"
     ],
     "workloads": 38,
-    "file": "20261207T0749-d2f12e2.yaml"
-  },
-  {
-    "id": "ingy~linux-amd64-13th-gen-intel-core-i7-1365u~20261205T1442-8b43658",
-    "group": "ingy",
-    "user": "ingy",
-    "own": true,
-    "commit": "8b43658",
-    "version": "",
-    "dirty": false,
-    "subject": "Record failing benchmark workloads, skip none",
-    "committed": "2026-12-05T14:42:28",
-    "date": "2026-12-06T18:28:43Z",
-    "machine": "linux-amd64-13th-gen-intel-core-i7-1365u",
-    "cpu": "13th Gen Intel(R) Core(TM) i7-1365U",
-    "cores": 12,
-    "runs": 10,
-    "quick": false,
-    "partial": false,
-    "levels": [
-      "graal-O3"
-    ],
-    "workloads": 38,
-    "file": "20261205T1442-8b43658.yaml"
+    "file": "20261208T1205-v0.7.26.yaml"
   },
   {
     "id": "ingy~linux-amd64-13th-gen-intel-core-i7-1365u~20261120T1129-v0.7.25",
