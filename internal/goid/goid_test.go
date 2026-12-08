@@ -45,3 +45,18 @@ func TestGetDistinctForConcurrentGoroutines(t *testing.T) {
 		seen[id] = struct{}{}
 	}
 }
+
+func TestGetMatchesRuntimeStack(t *testing.T) {
+	buf := make([]byte, 64)
+	buf = buf[:runtime.Stack(buf, false)]
+	var want int64
+	for _, c := range buf[len("goroutine "):] {
+		if c < '0' || c > '9' {
+			break
+		}
+		want = want*10 + int64(c-'0')
+	}
+	if got := Get(); got != want {
+		t.Fatalf("Get() = %d, runtime.Stack reports goroutine %d", got, want)
+	}
+}
