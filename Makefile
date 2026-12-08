@@ -327,7 +327,7 @@ BENCH-CMD := go run ./$(BENCH-DIR)
 # Measuring commands pause the LocalSearch file indexer of GNOME while
 # they run, where it is installed. The builds give it a lot to index.
 BENCH-QUIET := \
-  $(if $(shell command -v localsearch),localsearch inhibit)
+  $(if $(shell command -v localsearch),localsearch inhibit --)
 PUBLISH-REMOTE ?= origin
 BENCH-SITE-DIR := doc/benchmark
 BENCH-SITE-REPO ?= glojurelang/glojure
