@@ -382,7 +382,11 @@ func (rt *RTMethods) Load(scriptBase string) {
 			panic(fmt.Errorf("source transformer returned %T, want string", transformed))
 		}
 	}
+	parents := globalParents()
 	ReadEval(code, WithFilename(filename))
+	if ns, ok := VarCurrentNS.Deref().(*lang.Namespace); ok {
+		recordDerives(ns, parents)
+	}
 
 	// if compileFiles is set, compile the namespace to a .go file
 	compileFiles := VarCompileFiles.Get().(bool)

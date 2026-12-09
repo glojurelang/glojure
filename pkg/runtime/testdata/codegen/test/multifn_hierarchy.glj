@@ -1,0 +1,18 @@
+(ns codegen.test.multifn-hierarchy)
+
+(derive ::poodle ::dog)
+(derive ::dog ::animal)
+(derive ::cat ::animal)
+
+;; A core function as the dispatch function, and a hierarchy
+(defmulti legs identity)
+(defmethod legs ::animal [_] 4)
+(defmethod legs ::bird [_] 2)
+
+(defmulti kind class)
+(defmethod kind go/int64 [_] "int")
+(defmethod kind :default [_] "other")
+
+(defn ^{:expected-output "4 4 2 int other"} -main []
+  (str (legs ::poodle) " " (legs ::cat) " " (legs ::bird) " "
+       (kind 1) " " (kind "x")))

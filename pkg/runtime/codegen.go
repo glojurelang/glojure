@@ -19,6 +19,7 @@ import (
 	"sort"
 	"strings"
 	"time"
+	"unsafe"
 
 	juuid "github.com/gloathub/gojava/uuid"
 	"github.com/glojurelang/glojure/pkg/ast"
@@ -170,6 +171,7 @@ type Generator struct {
 	metaFnRaw              map[string]string
 	aotExternalCallTargets map[aotExternalCallKey]*aotExternalCallTarget
 	aotNamespace           *lang.Namespace
+	funcVars               map[unsafe.Pointer]*lang.Var
 	directLink             bool
 
 	// Fields for handling closures
@@ -387,6 +389,7 @@ func (g *Generator) Generate(ns *lang.Namespace) error {
 			return fmt.Errorf("failed to generate code for var %s: %w", nv.name, err)
 		}
 	}
+	g.generateDerives(ns)
 
 	////////////////////////////////////////////////////////////////////////////////
 	coreNativeLinks := g.generateCoreNativeLinks()
@@ -925,6 +928,9 @@ func (g *Generator) generateValue(value any) string {
 			if fn := goruntime.FuncForPC(rv.Pointer()); fn != nil {
 				if name, ok := g.generateGoFuncName(fn.Name()); ok {
 					return name
+				}
+				if vr := g.varForFuncValue(v); vr != nil {
+					return g.generateVarValue(vr)
 				}
 				panic(fmt.Sprintf("unsupported function value %T (%s)", v, fn.Name()))
 			}
@@ -1472,6 +1478,9 @@ func (g *Generator) generateMultiFn(mf *lang.MultiFn) string {
 }
 
 func (g *Generator) generateFnFunc(fn lang.FnFunc) string {
+	if vr := g.varForFuncValue(fn); vr != nil {
+		return g.generateVarValue(vr)
+	}
 	name := "unknown"
 	if runtimeFn := goruntime.FuncForPC(reflect.ValueOf(fn).Pointer()); runtimeFn != nil {
 		name = runtimeFn.Name()
@@ -4241,4 +4250,104 @@ func constantCollectionValue(node *ast.Node) (any, bool) {
 		}
 	}
 	return nil, false
+}
+
+// funcIdentity returns what tells one Go function value from another:
+// the address of its closure object. The code address that reflect
+// gives is shared by every closure made from one function literal.
+func funcIdentity(v any) unsafe.Pointer {
+	rv := reflect.ValueOf(v)
+	if !rv.IsValid() || rv.Kind() != reflect.Func || rv.IsNil() {
+		return nil
+	}
+	// A function value is a single pointer, so an interface holds it
+	// directly in its data word.
+	return (*[2]unsafe.Pointer)(unsafe.Pointer(&v))[1]
+}
+
+// varForFuncValue finds a var of another namespace whose root is the Go
+// function v, such as clojure.core/identity given to defmulti. The
+// function has no name to write, but the var has.
+func (g *Generator) varForFuncValue(v any) *lang.Var {
+	id := funcIdentity(v)
+	if id == nil {
+		return nil
+	}
+	if g.funcVars == nil {
+		g.funcVars = map[unsafe.Pointer]*lang.Var{}
+		for nss := lang.AllNamespaces(); nss != nil; nss = nss.Next() {
+			ns := nss.First().(*lang.Namespace)
+			if ns == g.aotNamespace {
+				// Its vars are what is being generated.
+				continue
+			}
+			for seq := ns.Mappings().Seq(); seq != nil; seq = seq.Next() {
+				second, _ := lang.Nth(seq.First(), 1)
+				vr, ok := second.(*lang.Var)
+				if !ok || vr.Namespace() != ns || vr.IsMacro() || !vr.HasRoot() {
+					continue
+				}
+				key := funcIdentity(vr.Get())
+				if key == nil {
+					continue
+				}
+				if old := g.funcVars[key]; old == nil || varBefore(vr, old) {
+					g.funcVars[key] = vr
+				}
+			}
+		}
+	}
+	return g.funcVars[id]
+}
+
+// varBefore orders the vars that hold one function: clojure.core first,
+// then by name, so the choice does not depend on map order.
+func varBefore(a, b *lang.Var) bool {
+	const core = "clojure.core"
+	an, bn := a.Namespace().Name().String(), b.Namespace().Name().String()
+	if (an == core) != (bn == core) {
+		return an == core
+	}
+	return a.String() < b.String()
+}
+
+// generateVarValue writes a read of the root of vr and returns the
+// variable holding it. The variable has the type of the value when that
+// is a type of lang, as the value written out in full would have.
+func (g *Generator) generateVarValue(vr *lang.Var) string {
+	const langPath = "github.com/glojurelang/glojure/pkg/lang"
+	assert := ""
+	if t := reflect.TypeOf(vr.Get()); t != nil && t.PkgPath() == langPath {
+		assert = ".(lang." + t.Name() + ")"
+	}
+	varId := g.allocVarVar(vr.Namespace().Name().String(),
+		vr.Symbol().String())
+	if g.currentValueInit != nil && varId != g.currentValueInit.name {
+		g.currentValueInit.deps[varId] = struct{}{}
+	}
+	resultId := g.allocateTempVar()
+	g.writef("%s := checkDerefVar(%s)%s\n", resultId, varId, assert)
+	return resultId
+}
+
+// generateDerives replays what the namespace added to the global
+// hierarchy while it loaded. A relationship that already holds, from
+// another namespace, is left alone, since derive refuses it.
+func (g *Generator) generateDerives(ns *lang.Namespace) {
+	pairs := derivesOf(ns)
+	if len(pairs) == 0 {
+		return
+	}
+	isa := g.allocVarVar("clojure.core", "isa?")
+	derive := g.allocVarVar("clojure.core", "derive")
+	g.writef("// derive\n{\n")
+	g.writef("isa := checkDerefVar(%s)\n", isa)
+	g.writef("derive := checkDerefVar(%s)\n", derive)
+	for _, p := range pairs {
+		tag := g.generateValue(p.tag)
+		parent := g.generateValue(p.parent)
+		g.writef("if !lang.IsTruthy(lang.Apply2(isa, %s, %s)) {\n", tag, parent)
+		g.writef("lang.Apply2(derive, %s, %s)\n}\n", tag, parent)
+	}
+	g.writef("}\n")
 }
