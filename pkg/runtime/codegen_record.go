@@ -287,3 +287,31 @@ func (g *Generator) aotRecordInvokeTarget(
 		fromMap: constructor.FromMap(),
 	}
 }
+
+// generateRecordValue writes a record that is a constant, such as one
+// in the value of a def. Without it the record would be written as the
+// map it also is, and lose its type.
+func (g *Generator) generateRecordValue(value lang.RecordValue) string {
+	record := g.allocAOTRecordType(value.RecordType())
+	fields := make([]string, len(record.fieldNames))
+	for i := range fields {
+		fields[i] = g.generateValue(value.RecordField(i))
+	}
+	result := g.allocateTempVar()
+	if len(fields) > 20 {
+		g.writef("var %s lang.RecordValue = lang.NewRecord(%s, %s)\n",
+			result, record.descriptorGo, strings.Join(fields, ", "))
+	} else {
+		g.writef("var %s lang.RecordValue = %s(%s)\n",
+			result, record.constructor, strings.Join(fields, ", "))
+	}
+	if ext := value.RecordExtMap(); ext != nil && ext.Count() > 0 {
+		g.writef("%s = %s.RecordWithExtMap(%s)\n",
+			result, result, g.generateValue(ext))
+	}
+	if meta := value.RecordMeta(); meta != nil && meta.Count() > 0 {
+		g.writef("%s = %s.RecordWithMeta(%s)\n",
+			result, result, g.generateValue(meta))
+	}
+	return result
+}

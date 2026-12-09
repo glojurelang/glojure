@@ -499,13 +499,17 @@ These surfaced while writing the workloads (Glojure v0.7.21, Gloat v0.1.94).
 The first two are recorded as failing workloads, the next two fail only in
 some binaries, and the others were worked around in the workload source.
 
-- `protocol-dispatch`: a protocol with implementations does not AOT compile,
+- `protocol-dispatch`: a protocol with implementations did not AOT compile,
   whether through `defrecord` methods, `extend-type` or `extend-protocol`.
-  `deftype` does not exist.
-- `multimethod-hierarchy`: `(defmulti f identity)` and `(defmulti f class)` do
-  not AOT compile ("unsupported function value").
-  With `(fn [x] x)` as the dispatch function it compiles, but `derive`
-  relationships made at the top level are missing in the binary.
+  Fixed after v0.7.26: `defrecord` turns its protocol methods into an
+  `extend` of the record type.
+  What remains: a `recur` to the head of such a method must pass the
+  record too, and `deftype` does not exist.
+- `multimethod-hierarchy`: `(defmulti f identity)` and `(defmulti f class)`
+  did not AOT compile ("unsupported function value").
+  With `(fn [x] x)` as the dispatch function it compiled, but `derive`
+  relationships made at the top level were missing in the binary.
+  Both fixed after v0.7.26.
 - `reduce-kv`: panics in Gloat binaries with
   `unbound var clojure.core.protocols/kv-reduce`.
   It works in the `glj` interpreter.

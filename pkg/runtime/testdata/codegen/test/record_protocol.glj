@@ -1,0 +1,24 @@
+(ns codegen.test.record-protocol)
+
+(defprotocol Shape
+  (area [s])
+  (scale [s k] [s k j]))
+
+;; Fields are in scope in a method; a parameter of the same name wins
+(defrecord Rect [w h k]
+  Shape
+  (area [_] (* w h))
+  (scale [_ k] (->Rect (* w k) (* h k) k))
+  (scale [this a b] [(:w this) a b]))
+
+(extend-protocol Shape
+  nil
+  (area [_] 0))
+
+;; A record in the value of a def keeps its type
+(def unit (->Rect 1 1 0))
+
+(defn ^{:expected-output "6 20 [2 7 8] 0 1 true"} -main []
+  (let [r (->Rect 2 3 9)]
+    (str (area r) " " (:w (scale r 10)) " " (scale r 7 8) " " (area nil)
+         " " (area unit) " " (record? unit))))

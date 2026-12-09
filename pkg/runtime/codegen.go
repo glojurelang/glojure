@@ -793,6 +793,8 @@ func (g *Generator) generateValue(value any) string {
 		return g.allocAOTRecordType(v).descriptorGo
 	case *lang.RecordConstructor:
 		return g.generateRecordConstructorValue(v)
+	case lang.RecordValue:
+		return g.generateRecordValue(v)
 	case *lang.Class:
 		return g.generateClassValue(v)
 	case *juuid.UUID:
