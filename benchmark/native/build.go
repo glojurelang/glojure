@@ -6,6 +6,7 @@ import (
 	"crypto/sha256"
 	"debug/buildinfo"
 	"encoding/hex"
+	"errors"
 	"fmt"
 	"io"
 	"os"
@@ -13,6 +14,7 @@ import (
 	"path/filepath"
 	"reflect"
 	"runtime"
+	"sort"
 	"strings"
 	"sync"
 	"time"
@@ -612,16 +614,23 @@ func cmdBuild(cfg *Config) error {
 	if err != nil {
 		return err
 	}
-	failed := 0
-	for _, b := range bins {
+	return failedBuilds(bins)
+}
+
+// failedBuilds is an error that names every binary that was not built.
+// Timing the others first would take minutes and store nothing.
+func failedBuilds(bins map[string]Binary) error {
+	var bad []string
+	for name, b := range bins {
 		if b.Err != "" {
-			failed++
+			bad = append(bad, fmt.Sprintf("%s binary: %s", name, b.Err))
 		}
 	}
-	if failed > 0 {
-		return fmt.Errorf("%d build(s) failed", failed)
+	if len(bad) == 0 {
+		return nil
 	}
-	return nil
+	sort.Strings(bad)
+	return errors.New(strings.Join(bad, "; "))
 }
 
 // goVersionOf reads the Go version a Glojure binary was built with.

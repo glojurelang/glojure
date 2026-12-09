@@ -113,11 +113,12 @@ func cmdCompare(cfg *Config) error {
 	if err != nil {
 		return err
 	}
-	for name, b := range map[string]Binary{"old glj": oldBins["glj"],
-		"glj": bins["glj"]} {
-		if b.Err != "" {
-			return fmt.Errorf("%s binary: %s", name, b.Err)
-		}
+	old1 := map[string]Binary{"old glj": oldBins["glj"]}
+	if err := failedBuilds(old1); err != nil {
+		return err
+	}
+	if err := failedBuilds(bins); err != nil {
+		return err
 	}
 
 	rs := []runner{{oldKey, oldBins["glj"]}}

@@ -625,6 +625,9 @@ func runSuite(cfg *Config) (*Results, int, error) {
 	if err != nil {
 		return nil, 0, err
 	}
+	if err := failedBuilds(bins); err != nil {
+		return nil, 0, err
+	}
 	res := s.newResults(cfg, tc, bins)
 	var failures int
 	res.Workloads, failures, err = s.time(cfg, runners(s.vs, bins))

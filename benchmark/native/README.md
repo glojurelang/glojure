@@ -160,6 +160,12 @@ require:
 Remove a rule to not enforce it; an unknown key is an error.
 For a `max_*` rule that is not met the harness waits up to `wait` seconds.
 A rule that is still broken then ends the run, and nothing is stored.
+
+Where the LocalSearch file indexer of GNOME is installed, `make bench-data`,
+`bench-compare` and `bench-graalvm` run under `localsearch inhibit --`,
+which pauses it until the command ends.
+The builds write thousands of files, and an indexer that wakes up for
+them competes with the timed runs.
 `BENCH-NOISY=1` measures anyway: the broken rules are listed in the data
 set, which gets `noisy: true` and a chip on the page.
 `BENCH-QUICK` runs never refuse.
