@@ -15,6 +15,7 @@ import (
 
 var aotDirectFn0 lang.ArityFn
 var aotDirectFn1 lang.ArityFn
+var aotDirectFn2 lang.ArityFn
 
 var aotKeywordSite0 lang.KeywordSite
 var aotKeywordMapShape0 = lang.NewKeywordMapShape("make-reader", "make-writer", "make-input-stream", "make-output-stream")
@@ -236,6 +237,7 @@ func LoadNS() {
 	sym_throw := lang.NewSymbolUnchecked("throw")
 	sym_type := lang.NewSymbolUnchecked("type")
 	sym_vector := lang.NewSymbolUnchecked("vector")
+	sym_writer := lang.NewSymbolUnchecked("writer")
 	sym_x := lang.NewSymbolUnchecked("x")
 	kw_added := lang.NewKeyword("added")
 	kw_append := lang.NewKeyword("append")
@@ -297,6 +299,8 @@ func LoadNS() {
 	var_glojure_DOT_go_DOT_io_make_DASH_writer := lang.InternVarName(sym_glojure_DOT_go_DOT_io, sym_make_DASH_writer)
 	// var glojure.go.io/reader
 	var_glojure_DOT_go_DOT_io_reader := lang.InternVarName(sym_glojure_DOT_go_DOT_io, sym_reader)
+	// var glojure.go.io/writer
+	var_glojure_DOT_go_DOT_io_writer := lang.InternVarName(sym_glojure_DOT_go_DOT_io, sym_writer)
 	aotExternalFn0 := aotLinkFn1(var_clojure_DOT_core_class)
 	aotExternalFn10 := aotLinkFn3(var_clojure_DOT_core_str)
 	aotExternalFn11 := aotLinkFn1(var_clojure_DOT_core_pr_DASH_str)
@@ -499,7 +503,7 @@ func LoadNS() {
 		tmp1.AddMethod(lang.NewVector(tmp3, tmp4), tmp5)
 		var_glojure_DOT_go_DOT_io_do_DASH_copy = ns.InternWithValue(tmp0, tmp1, true)
 		var_glojure_DOT_go_DOT_io_do_DASH_copy.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "glojure/go/io.glj", kw_line, int(301), kw_column, int(3), kw_end_DASH_line, int(304), kw_end_DASH_column, int(9), kw_doc, "Internal helper for copy", kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_input, sym_output, sym_opts)), kw_ns, lang.FindOrCreateNamespace(sym_glojure_DOT_go_DOT_io), kw_name, sym_do_DASH_copy)
+			return lang.NewMapUniqueKeys(kw_file, "glojure/go/io.glj", kw_line, int(303), kw_column, int(3), kw_end_DASH_line, int(306), kw_end_DASH_column, int(9), kw_doc, "Internal helper for copy", kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_input, sym_output, sym_opts)), kw_ns, lang.FindOrCreateNamespace(sym_glojure_DOT_go_DOT_io), kw_name, sym_do_DASH_copy)
 		}, false)
 	}
 	// make-input-stream
@@ -2048,7 +2052,7 @@ func LoadNS() {
 		})
 		var_glojure_DOT_go_DOT_io_default_DASH_streams_DASH_impl = ns.InternWithValue(tmp0, aotKeywordMapNew0(tmp1, tmp2, tmp3, tmp4), true)
 		var_glojure_DOT_go_DOT_io_default_DASH_streams_DASH_impl.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "glojure/go/io.glj", kw_line, int(166), kw_column, int(6), kw_end_DASH_line, int(166), kw_end_DASH_column, int(25), kw_ns, lang.FindOrCreateNamespace(sym_glojure_DOT_go_DOT_io), kw_name, sym_default_DASH_streams_DASH_impl)
+			return lang.NewMap(kw_file, "glojure/go/io.glj", kw_line, int(168), kw_column, int(6), kw_end_DASH_line, int(168), kw_end_DASH_column, int(25), kw_ns, lang.FindOrCreateNamespace(sym_glojure_DOT_go_DOT_io), kw_name, sym_default_DASH_streams_DASH_impl)
 		}, false)
 	}
 	// copy
@@ -2084,7 +2088,7 @@ func LoadNS() {
 		aotDirectFn0 = tmp1
 		var_glojure_DOT_go_DOT_io_copy = ns.InternWithValue(tmp0, tmp1, true)
 		var_glojure_DOT_go_DOT_io_copy.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "glojure/go/io.glj", kw_line, int(391), kw_column, int(7), kw_end_DASH_line, int(391), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_input, sym_output, sym__AMP_, sym_opts)), kw_doc, "Copies input to output.  Returns nil or throws IOException.\n  Input may be an InputStream, Reader, File, byte[], char[], or String.\n  Output may be an OutputStream, Writer, or File.\n\n  Options are key/value pairs and may be one of\n\n    :buffer-size  buffer size to use, default is 1024.\n    :encoding     encoding to use if converting between\n                  byte and char streams.   \n\n  Does not close any streams except those it opens itself \n  (on a File).", kw_added, "1.2", kw_ns, lang.FindOrCreateNamespace(sym_glojure_DOT_go_DOT_io), kw_name, sym_copy)
+			return lang.NewMapUniqueKeys(kw_file, "glojure/go/io.glj", kw_line, int(393), kw_column, int(7), kw_end_DASH_line, int(393), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_input, sym_output, sym__AMP_, sym_opts)), kw_doc, "Copies input to output.  Returns nil or throws IOException.\n  Input may be an InputStream, Reader, File, byte[], char[], or String.\n  Output may be an OutputStream, Writer, or File.\n\n  Options are key/value pairs and may be one of\n\n    :buffer-size  buffer size to use, default is 1024.\n    :encoding     encoding to use if converting between\n                  byte and char streams.   \n\n  Does not close any streams except those it opens itself \n  (on a File).", kw_added, "1.2", kw_ns, lang.FindOrCreateNamespace(sym_glojure_DOT_go_DOT_io), kw_name, sym_copy)
 		}, false)
 	}
 	// go-try!
@@ -2272,6 +2276,41 @@ func LoadNS() {
 		var_glojure_DOT_go_DOT_io_reader.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp2 := reflect.TypeOf((*io4.Reader)(nil)).Elem()
 			return lang.NewMapUniqueKeys(kw_file, "glojure/go/io.glj", kw_line, int(89), kw_column, int(7), kw_end_DASH_line, int(89), kw_end_DASH_column, int(23), kw_tag, tmp2, kw_arglists, lang.NewList(lang.NewVector(sym_x, sym__AMP_, sym_opts)), kw_doc, "Attempts to coerce its argument into an open io.Reader.\n\n   Default implementations are provided for Reader, BufferedReader,\n   InputStream, File, URI, URL, Socket, byte slices, rune slices,\n   and string.\n\n   If argument is a string, it tries to resolve it first as a URI, then\n   as a local file name.  URIs with a 'file' protocol are converted to\n   local file names.\n\n   Should be used inside with-open to ensure the io.Reader is properly\n   closed.", kw_added, "1.2", kw_ns, lang.FindOrCreateNamespace(sym_glojure_DOT_go_DOT_io), kw_name, sym_reader)
+		}, false)
+	}
+	// writer
+	{
+		tmp0 := sym_writer
+		var tmp1 lang.ArityFn
+		tmp1 = lang.NewArityFn(
+			nil,
+			nil,
+			nil,
+			nil,
+			nil,
+			lang.NewVariadicFn(1, func(args []any, rest lang.ISeq) any {
+				v2 := args[0]
+				_ = v2
+				var v3 any = rest
+				_ = v3
+				tmp4 := checkDerefVar(var_glojure_DOT_go_DOT_io_make_DASH_writer)
+				var tmp5 any
+				if lang.IsTruthy(v3) {
+					tmp6 := checkDerefVar(var_clojure_DOT_core_hash_DASH_map)
+					tmp7 := aotExternalFn12(tmp6, v3)
+					tmp5 = tmp7
+				} else {
+				}
+				tmp8 := lang.Apply2(tmp4, v2, tmp5)
+				return tmp8
+			}),
+			1,
+		)
+		aotDirectFn2 = tmp1
+		var_glojure_DOT_go_DOT_io_writer = ns.InternWithValue(tmp0, tmp1, true)
+		var_glojure_DOT_go_DOT_io_writer.SetMetaLazyMacro(func() lang.IPersistentMap {
+			tmp2 := reflect.TypeOf((*io4.Writer)(nil)).Elem()
+			return lang.NewMapUniqueKeys(kw_file, "glojure/go/io.glj", kw_line, int(106), kw_column, int(7), kw_end_DASH_line, int(106), kw_end_DASH_column, int(23), kw_tag, tmp2, kw_arglists, lang.NewList(lang.NewVector(sym_x, sym__AMP_, sym_opts)), kw_doc, "Attempts to coerce its argument into an open io.Writer.\n\n   Default implementations are provided for Writer, File, URL\n   and string.\n\n   If the argument is a string, it tries to resolve it first as a URI,\n   then as a local file name.  URIs with a 'file' protocol are\n   converted to local file names.\n\n   Options are key/value pairs; :append true opens the file for\n   appending.\n\n   Should be used inside with-open to ensure the io.Writer is properly\n   closed.", kw_added, "1.2", kw_ns, lang.FindOrCreateNamespace(sym_glojure_DOT_go_DOT_io), kw_name, sym_writer)
 		}, false)
 	}
 }

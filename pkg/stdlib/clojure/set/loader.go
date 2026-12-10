@@ -468,7 +468,7 @@ func LoadNS() {
 			_ = v2
 			v3 := p1
 			_ = v3
-		recur_loop_3392:
+		recur_loop_3394:
 			var tmp4 any
 			tmp5 := lang.Count(v3)
 			tmp6 := lang.Count(v2)
@@ -478,7 +478,7 @@ func LoadNS() {
 				var tmp9 any = v2
 				v2 = tmp8
 				v3 = tmp9
-				goto recur_loop_3392
+				goto recur_loop_3394
 			} else {
 				var tmp10 lang.FnFunc2
 				tmp10 = lang.FnFunc2(func(p0, p1 any) any {

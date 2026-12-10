@@ -50,6 +50,19 @@
         (is (= "first second" (binding [*in* in] (read-line)))))
       (finally (os.Remove path)))))
 
+(deftest spit-and-slurp
+  (let [[file err] (os.CreateTemp "" "glojure-spit-*")
+        path (.Name file)]
+    (.Close file)
+    (try
+      (spit path "first")
+      (is (= "first" (slurp path)))
+      (spit path " second" :append true)
+      (is (= "first second" (slurp path)))
+      (spit path "third")
+      (is (= "third" (slurp path)))
+      (finally (os.Remove path)))))
+
 (deftest portable-type-references
   (is (= {} (array-map)))
   (is (future? (future 42)))

@@ -805,7 +805,7 @@ func LoadNS() {
 			_ = v8
 			v9 := p2
 			_ = v9
-		recur_loop_2865:
+		recur_loop_2866:
 			var tmp10 any
 			{ // let
 				// let binding "temp__0__auto__"
@@ -846,7 +846,7 @@ func LoadNS() {
 									v7 = tmp26
 									v8 = tmp28
 									v9 = tmp29
-									goto recur_loop_2865
+									goto recur_loop_2866
 								}
 								tmp18 = tmp23
 							} // end let
@@ -1423,7 +1423,7 @@ func LoadNS() {
 			_ = v7
 			v8 := p2
 			_ = v8
-		recur_loop_2865:
+		recur_loop_2866:
 			var tmp9 any
 			{ // let
 				// let binding "temp__0__auto__"
@@ -1464,7 +1464,7 @@ func LoadNS() {
 									v6 = tmp25
 									v7 = tmp27
 									v8 = tmp28
-									goto recur_loop_2865
+									goto recur_loop_2866
 								}
 								tmp17 = tmp22
 							} // end let

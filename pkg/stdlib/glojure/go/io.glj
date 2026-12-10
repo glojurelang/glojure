@@ -103,22 +103,24 @@
   [x & opts]
   (make-reader x (when opts (apply hash-map opts))))
 
-;; (defn ^Writer writer
-;;   "Attempts to coerce its argument into an open java.io.Writer.
-;;    Default implementations always return a java.io.BufferedWriter.
+(defn ^io.Writer writer
+  "Attempts to coerce its argument into an open io.Writer.
 
-;;    Default implementations are provided for Writer, BufferedWriter,
-;;    OutputStream, File, URI, URL, Socket, and String.
+   Default implementations are provided for Writer, File, URL
+   and string.
 
-;;    If the argument is a String, it tries to resolve it first as a URI, then
-;;    as a local file name.  URIs with a 'file' protocol are converted to
-;;    local file names.
+   If the argument is a string, it tries to resolve it first as a URI,
+   then as a local file name.  URIs with a 'file' protocol are
+   converted to local file names.
 
-;;    Should be used inside with-open to ensure the Writer is properly
-;;    closed."
-;;   {:added "1.2"}
-;;   [x & opts]
-;;   (make-writer x (when opts (apply hash-map opts))))
+   Options are key/value pairs; :append true opens the file for
+   appending.
+
+   Should be used inside with-open to ensure the io.Writer is properly
+   closed."
+  {:added "1.2"}
+  [x & opts]
+  (make-writer x (when opts (apply hash-map opts))))
 
 ;; (defn ^InputStream input-stream
 ;;   "Attempts to coerce its argument into an open java.io.InputStream.
