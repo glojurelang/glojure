@@ -1,6 +1,8 @@
 package genpkg
 
 import (
+	"bytes"
+	"encoding/json"
 	"fmt"
 	"go/build"
 	"go/constant"
@@ -49,8 +51,6 @@ func WithWriter(w io.Writer) Option {
 }
 
 func GenPkgs(packages []string, options ...Option) {
-	configureGoRoot()
-
 	opts := &Options{
 		writer: os.Stdout,
 	}
@@ -65,14 +65,26 @@ func GenPkgs(packages []string, options ...Option) {
 func collectExportedObjects(packages []string) ([]string, map[string][]export) {
 	var packageNames []string
 	packageExports := map[string][]export{}
+	if len(packages) == 0 {
+		return packageNames, packageExports
+	}
 
-	fileSet := token.NewFileSet()
-	sourceImporter := importer.ForCompiler(fileSet, "source", nil)
+	compiled := exportImporter(packages)
+	var source types.Importer
 
 	for _, packageName := range packages {
-		packageData, err := sourceImporter.Import(packageName)
-		if err != nil {
-			panic(err)
+		packageData := importExportData(compiled, packageName)
+		if packageData == nil {
+			compiled = nil
+			if source == nil {
+				configureGoRoot()
+				source = importer.ForCompiler(token.NewFileSet(), "source", nil)
+			}
+			var err error
+			packageData, err = source.Import(packageName)
+			if err != nil {
+				panic(err)
+			}
 		}
 
 		var exportedObjects []export
@@ -95,6 +107,52 @@ func collectExportedObjects(packages []string) ([]string, map[string][]export) {
 	sort.Strings(packageNames)
 
 	return packageNames, packageExports
+}
+
+// Ask Go for the export archives in one invocation so Go can reuse its build
+// cache and resolve imports with the caller's module and build settings.
+func exportImporter(packages []string) types.Importer {
+	args := append([]string{"list", "-deps", "-export", "-json=ImportPath,Export", "--"}, packages...)
+	data, err := exec.Command("go", args...).Output()
+	if err != nil {
+		return nil
+	}
+	archives := make(map[string]string)
+	dec := json.NewDecoder(bytes.NewReader(data))
+	for {
+		var pkg struct{ ImportPath, Export string }
+		err := dec.Decode(&pkg)
+		if err == io.EOF {
+			break
+		}
+		if err != nil {
+			return nil
+		}
+		if pkg.Export != "" {
+			archives[pkg.ImportPath] = pkg.Export
+		}
+	}
+	return importer.ForCompiler(token.NewFileSet(), "gc", func(path string) (io.ReadCloser, error) {
+		return os.Open(archives[path])
+	})
+}
+
+func importExportData(imp types.Importer, path string) (pkg *types.Package) {
+	if imp == nil {
+		return nil
+	}
+	// The Go tool on PATH can emit a newer archive format than this
+	// executable can read. The standard library importer can panic on it.
+	defer func() {
+		if recover() != nil {
+			pkg = nil
+		}
+	}()
+	pkg, err := imp.Import(path)
+	if err != nil {
+		return nil
+	}
+	return pkg
 }
 
 func isEligibleForExport(object types.Object, packageName string) bool {
