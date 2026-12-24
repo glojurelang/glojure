@@ -1,5 +1,97 @@
 [
   {
+    "id": "ingy~linux-amd64-13th-gen-intel-core-i7-1365u~20261220T1153-v0.7.30",
+    "group": "ingy",
+    "user": "ingy",
+    "own": true,
+    "commit": "f2e0ffe",
+    "version": "v0.7.30",
+    "dirty": false,
+    "subject": "Use standard library initialization in future panic tests",
+    "committed": "2026-12-20T11:53:56",
+    "date": "2026-12-24T21:48:09Z",
+    "machine": "linux-amd64-13th-gen-intel-core-i7-1365u",
+    "cpu": "13th Gen Intel(R) Core(TM) i7-1365U",
+    "cores": 12,
+    "runs": 10,
+    "quick": false,
+    "partial": false,
+    "levels": [
+      "graal-O3"
+    ],
+    "workloads": 38,
+    "file": "20261220T1153-v0.7.30.yaml"
+  },
+  {
+    "id": "ingy~linux-amd64-13th-gen-intel-core-i7-1365u~20261214T1317-v0.7.29",
+    "group": "ingy",
+    "user": "ingy",
+    "own": true,
+    "commit": "c36c709",
+    "version": "v0.7.29",
+    "dirty": false,
+    "subject": "Reuse Go export data for interop bindings",
+    "committed": "2026-12-14T13:17:13",
+    "date": "2026-12-24T21:39:50Z",
+    "machine": "linux-amd64-13th-gen-intel-core-i7-1365u",
+    "cpu": "13th Gen Intel(R) Core(TM) i7-1365U",
+    "cores": 12,
+    "runs": 10,
+    "quick": false,
+    "partial": false,
+    "levels": [
+      "graal-O3"
+    ],
+    "workloads": 38,
+    "file": "20261214T1317-v0.7.29.yaml"
+  },
+  {
+    "id": "ingy~linux-amd64-13th-gen-intel-core-i7-1365u~20261210T1519-v0.7.28",
+    "group": "ingy",
+    "user": "ingy",
+    "own": true,
+    "commit": "8a8d79c",
+    "version": "v0.7.28",
+    "dirty": false,
+    "subject": "Add writer to glojure.go.io so spit works",
+    "committed": "2026-12-10T15:19:09",
+    "date": "2026-12-24T22:13:27Z",
+    "machine": "linux-amd64-13th-gen-intel-core-i7-1365u",
+    "cpu": "13th Gen Intel(R) Core(TM) i7-1365U",
+    "cores": 12,
+    "runs": 10,
+    "quick": false,
+    "partial": false,
+    "levels": [
+      "graal-O3"
+    ],
+    "workloads": 38,
+    "file": "20261210T1519-v0.7.28.yaml"
+  },
+  {
+    "id": "ingy~linux-amd64-13th-gen-intel-core-i7-1365u~20261209T0929-v0.7.27",
+    "group": "ingy",
+    "user": "ingy",
+    "own": true,
+    "commit": "d026a09",
+    "version": "v0.7.27",
+    "dirty": false,
+    "subject": "Support protocol methods in defrecord",
+    "committed": "2026-12-09T09:29:46",
+    "date": "2026-12-24T21:54:32Z",
+    "machine": "linux-amd64-13th-gen-intel-core-i7-1365u",
+    "cpu": "13th Gen Intel(R) Core(TM) i7-1365U",
+    "cores": 12,
+    "runs": 10,
+    "quick": false,
+    "partial": false,
+    "levels": [
+      "graal-O3"
+    ],
+    "workloads": 38,
+    "file": "20261209T0929-v0.7.27.yaml"
+  },
+  {
     "id": "ingy~linux-amd64-13th-gen-intel-core-i7-1365u~20261208T1205-v0.7.26",
     "group": "ingy",
     "user": "ingy",
