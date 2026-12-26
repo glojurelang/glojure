@@ -1,0 +1,76 @@
+15:38:37.163 start    session=20261226T153837Z args="data -gloat /Users/ingy/src/glojure/.cache/local/cache/gloat-0.1.99/bin/gloat -jobs 1 -port 8642 -store benchmarks -commit v0.7.21" runs=10 cpus= wait=300 rules={Power:ac Governor: EnergyPreference: PlatformProfile: MaxLoad:2 MaxBusy:6 MaxTemp:0 MaxSpread:5 MinSpeed:0}
+15:38:37.169 settings power=ac governor= energy_preference= platform_profile= turbo= load= temp=- mhz=
+15:38:37.171 check    rule=max_load value=2.1 limit=2.0 read=true load= temp=- mhz=
+15:38:39.181 wait     rule=max_load value=2.2 limit=2.0 load= temp=- mhz=
+15:38:41.192 wait     rule=max_load value=2.2 limit=2.0 load= temp=- mhz=
+15:38:43.202 wait     rule=max_load value=2.2 limit=2.0 load= temp=- mhz=
+15:38:45.213 wait     rule=max_load value=2.1 limit=2.0 load= temp=- mhz=
+15:38:47.223 wait     rule=max_load value=2.1 limit=2.0 load= temp=- mhz=
+15:38:49.232 wait     rule=max_load value=2.0 limit=2.0 load= temp=- mhz=
+15:38:49.232 ok       rule=max_load value=2.0 limit=2.0 waited=12.1 load= temp=- mhz=
+15:40:21.854 check    rule=max_load value=7.5 limit=2.0 read=true load= temp=- mhz=
+15:40:23.864 wait     rule=max_load value=6.9 limit=2.0 load= temp=- mhz=
+15:40:25.875 wait     rule=max_load value=6.9 limit=2.0 load= temp=- mhz=
+15:40:27.886 wait     rule=max_load value=6.9 limit=2.0 load= temp=- mhz=
+15:40:29.897 wait     rule=max_load value=6.5 limit=2.0 load= temp=- mhz=
+15:40:31.907 wait     rule=max_load value=6.5 limit=2.0 load= temp=- mhz=
+15:40:33.918 wait     rule=max_load value=6.0 limit=2.0 load= temp=- mhz=
+15:40:35.930 wait     rule=max_load value=6.0 limit=2.0 load= temp=- mhz=
+15:40:37.942 wait     rule=max_load value=6.0 limit=2.0 load= temp=- mhz=
+15:40:39.953 wait     rule=max_load value=5.8 limit=2.0 load= temp=- mhz=
+15:40:41.966 wait     rule=max_load value=5.8 limit=2.0 load= temp=- mhz=
+15:40:43.978 wait     rule=max_load value=5.6 limit=2.0 load= temp=- mhz=
+15:40:45.988 wait     rule=max_load value=5.6 limit=2.0 load= temp=- mhz=
+15:40:48.000 wait     rule=max_load value=5.6 limit=2.0 load= temp=- mhz=
+15:40:50.011 wait     rule=max_load value=5.2 limit=2.0 load= temp=- mhz=
+15:40:52.022 wait     rule=max_load value=5.2 limit=2.0 load= temp=- mhz=
+15:40:54.033 wait     rule=max_load value=5.0 limit=2.0 load= temp=- mhz=
+15:40:56.043 wait     rule=max_load value=5.0 limit=2.0 load= temp=- mhz=
+15:40:58.055 wait     rule=max_load value=5.0 limit=2.0 load= temp=- mhz=
+15:41:00.066 wait     rule=max_load value=4.7 limit=2.0 load= temp=- mhz=
+15:41:02.077 wait     rule=max_load value=4.7 limit=2.0 load= temp=- mhz=
+15:41:04.089 wait     rule=max_load value=4.6 limit=2.0 load= temp=- mhz=
+15:41:06.100 wait     rule=max_load value=4.6 limit=2.0 load= temp=- mhz=
+15:41:08.110 wait     rule=max_load value=4.6 limit=2.0 load= temp=- mhz=
+15:41:10.121 wait     rule=max_load value=4.3 limit=2.0 load= temp=- mhz=
+15:41:12.132 wait     rule=max_load value=4.3 limit=2.0 load= temp=- mhz=
+15:41:14.142 wait     rule=max_load value=4.0 limit=2.0 load= temp=- mhz=
+15:41:16.153 wait     rule=max_load value=4.0 limit=2.0 load= temp=- mhz=
+15:41:18.164 wait     rule=max_load value=4.0 limit=2.0 load= temp=- mhz=
+15:41:20.175 wait     rule=max_load value=3.8 limit=2.0 load= temp=- mhz=
+15:41:22.185 wait     rule=max_load value=3.8 limit=2.0 load= temp=- mhz=
+15:41:24.196 wait     rule=max_load value=3.6 limit=2.0 load= temp=- mhz=
+15:41:26.205 wait     rule=max_load value=3.6 limit=2.0 load= temp=- mhz=
+15:41:28.216 wait     rule=max_load value=3.6 limit=2.0 load= temp=- mhz=
+15:41:30.226 wait     rule=max_load value=3.4 limit=2.0 load= temp=- mhz=
+15:41:32.237 wait     rule=max_load value=3.4 limit=2.0 load= temp=- mhz=
+15:41:34.247 wait     rule=max_load value=3.1 limit=2.0 load= temp=- mhz=
+15:41:36.258 wait     rule=max_load value=3.1 limit=2.0 load= temp=- mhz=
+15:41:38.268 wait     rule=max_load value=3.1 limit=2.0 load= temp=- mhz=
+15:41:40.277 wait     rule=max_load value=3.0 limit=2.0 load= temp=- mhz=
+15:41:42.287 wait     rule=max_load value=3.0 limit=2.0 load= temp=- mhz=
+15:41:44.297 wait     rule=max_load value=2.8 limit=2.0 load= temp=- mhz=
+15:41:46.308 wait     rule=max_load value=2.8 limit=2.0 load= temp=- mhz=
+15:41:48.319 wait     rule=max_load value=2.8 limit=2.0 load= temp=- mhz=
+15:41:50.329 wait     rule=max_load value=2.8 limit=2.0 load= temp=- mhz=
+15:41:52.340 wait     rule=max_load value=2.8 limit=2.0 load= temp=- mhz=
+15:41:54.351 wait     rule=max_load value=2.8 limit=2.0 load= temp=- mhz=
+15:41:56.361 wait     rule=max_load value=2.8 limit=2.0 load= temp=- mhz=
+15:41:58.372 wait     rule=max_load value=2.8 limit=2.0 load= temp=- mhz=
+15:42:00.384 wait     rule=max_load value=2.5 limit=2.0 load= temp=- mhz=
+15:42:02.394 wait     rule=max_load value=2.5 limit=2.0 load= temp=- mhz=
+15:42:04.405 wait     rule=max_load value=2.4 limit=2.0 load= temp=- mhz=
+15:42:06.415 wait     rule=max_load value=2.4 limit=2.0 load= temp=- mhz=
+15:42:08.425 wait     rule=max_load value=2.4 limit=2.0 load= temp=- mhz=
+15:42:10.436 wait     rule=max_load value=2.4 limit=2.0 load= temp=- mhz=
+15:42:12.446 wait     rule=max_load value=2.4 limit=2.0 load= temp=- mhz=
+15:42:14.457 wait     rule=max_load value=2.4 limit=2.0 load= temp=- mhz=
+15:42:16.468 wait     rule=max_load value=2.4 limit=2.0 load= temp=- mhz=
+15:42:18.475 wait     rule=max_load value=2.4 limit=2.0 load= temp=- mhz=
+15:42:20.486 wait     rule=max_load value=2.6 limit=2.0 load= temp=- mhz=
+15:42:22.497 wait     rule=max_load value=2.6 limit=2.0 load= temp=- mhz=
+15:42:24.508 wait     rule=max_load value=2.7 limit=2.0 load= temp=- mhz=
+15:42:26.518 wait     rule=max_load value=2.7 limit=2.0 load= temp=- mhz=
+15:42:28.529 wait     rule=max_load value=2.7 limit=2.0 load= temp=- mhz=
+15:42:30.539 wait     rule=max_load value=2.5 limit=2.0 load= temp=- mhz=
+15:42:31.994 killed   exit=130 signal="interrupt" load= temp=- mhz=

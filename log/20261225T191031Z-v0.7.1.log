@@ -1,0 +1,4 @@
+19:10:32.054 start    session=20261225T191031Z args="data -gloat /Users/ingy/src/glojure/.cache/local/cache/gloat-0.2.1/bin/gloat -jobs 1 -port 8642 -store benchmarks -commit v0.7.1" runs=10 cpus= wait=300 rules={Power:ac Governor: EnergyPreference: PlatformProfile: MaxLoad:2 MaxBusy:6 MaxTemp:0 MaxSpread:5 MinSpeed:0}
+19:10:32.064 settings power=ac governor= energy_preference= platform_profile= turbo= load= temp=- mhz=
+19:10:32.066 check    rule=max_load value=0.9 limit=2.0 read=true load= temp=- mhz=
+19:10:44.325 error    exit=1 load= temp=- mhz= "glj binary: build failed (exit status 1) %!s(<nil>):%!d(<nil>):%!d(<nil>):\t((clojure.core/fn loading__0__auto__ [] (github.com:glojurelang:glojure:pkg:lang.PushThreadBindings {}) (try (clojure.core/refer (quote clojure.core)) (clojure.core/require (quote [clojure.set :as set])) (finally (github.com:glojurelang:glojure:pkg:lang.PopThreadBin..., see .cache/bench-native/combined/glj.log"

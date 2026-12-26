@@ -1,0 +1,8 @@
+cpus: all
+runs: 10
+wait: 300
+require:
+  power: ac
+  max_load: 2.0
+  max_busy: 9
+  max_spread: 5

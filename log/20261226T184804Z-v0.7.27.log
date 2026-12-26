@@ -1,0 +1,1049 @@
+18:48:04.951 start    session=20261226T184804Z args="data -gloat /Users/ingy/src/glojure/.cache/local/cache/gloat-0.2.1/bin/gloat -jobs 1 -port 8642 -store benchmarks -commit v0.7.27" runs=10 cpus= wait=300 rules={Power:ac Governor: EnergyPreference: PlatformProfile: MaxLoad:2 MaxBusy:9 MaxTemp:0 MaxSpread:5 MinSpeed:0}
+18:48:04.960 settings power=ac governor= energy_preference= platform_profile= turbo= load= temp=- mhz=
+18:48:04.962 check    rule=max_load value=1.7 limit=2.0 read=true load= temp=- mhz=
+18:48:22.646 check    rule=max_load value=2.2 limit=2.0 read=true load= temp=- mhz=
+18:48:24.656 wait     rule=max_load value=2.1 limit=2.0 load= temp=- mhz=
+18:48:26.667 wait     rule=max_load value=2.1 limit=2.0 load= temp=- mhz=
+18:48:28.678 wait     rule=max_load value=2.1 limit=2.0 load= temp=- mhz=
+18:48:30.688 wait     rule=max_load value=2.1 limit=2.0 load= temp=- mhz=
+18:48:32.699 wait     rule=max_load value=2.1 limit=2.0 load= temp=- mhz=
+18:48:34.709 wait     rule=max_load value=2.1 limit=2.0 load= temp=- mhz=
+18:48:36.720 wait     rule=max_load value=2.1 limit=2.0 load= temp=- mhz=
+18:48:38.730 wait     rule=max_load value=2.1 limit=2.0 load= temp=- mhz=
+18:48:40.740 wait     rule=max_load value=2.1 limit=2.0 load= temp=- mhz=
+18:48:42.751 wait     rule=max_load value=2.1 limit=2.0 load= temp=- mhz=
+18:48:44.761 wait     rule=max_load value=1.9 limit=2.0 load= temp=- mhz=
+18:48:44.761 ok       rule=max_load value=1.9 limit=2.0 waited=22.1 load= temp=- mhz=
+18:48:44.761 timing   pinned= load= temp=- mhz=
+18:48:45.986 check    rule=max_busy value=7.8 limit=9.0 read=true load= temp=- mhz=
+18:48:45.986 check    rule=max_temp value=0.0 limit=0.0 read=false load= temp=- mhz=
+18:48:45.986 workload workload=hello load= temp=- mhz=
+18:48:46.295 warm     workload=hello bin=glj status="ok"
+18:48:46.315 warm     workload=hello bin=graal-O3 status="ok"
+18:48:46.326 run      workload=hello round=1 bin=glj wall=10.5 user=6.6 sys=2.7 rss=14576 load= temp=- mhz=
+18:48:46.333 run      workload=hello round=1 bin=graal-O3 wall=7.1 user=2.3 sys=2.7 rss=8880 load= temp=- mhz=
+18:48:46.340 run      workload=hello round=2 bin=graal-O3 wall=6.2 user=2.2 sys=2.4 rss=8944 load= temp=- mhz=
+18:48:46.347 run      workload=hello round=2 bin=glj wall=7.7 user=4.7 sys=2.2 rss=14896 load= temp=- mhz=
+18:48:46.355 run      workload=hello round=3 bin=glj wall=7.0 user=4.3 sys=1.9 rss=14400 load= temp=- mhz=
+18:48:46.360 run      workload=hello round=3 bin=graal-O3 wall=5.4 user=1.7 sys=2.0 rss=8960 load= temp=- mhz=
+18:48:46.364 run      workload=hello round=4 bin=graal-O3 wall=4.4 user=1.5 sys=1.7 rss=8944 load= temp=- mhz=
+18:48:46.371 run      workload=hello round=4 bin=glj wall=6.3 user=3.8 sys=1.7 rss=14800 load= temp=- mhz=
+18:48:46.377 run      workload=hello round=5 bin=glj wall=6.0 user=3.6 sys=1.7 rss=14432 load= temp=- mhz=
+18:48:46.382 run      workload=hello round=5 bin=graal-O3 wall=5.1 user=1.5 sys=1.9 rss=9072 load= temp=- mhz=
+18:48:46.387 run      workload=hello round=6 bin=graal-O3 wall=4.4 user=1.4 sys=1.7 rss=8816 load= temp=- mhz=
+18:48:46.393 run      workload=hello round=6 bin=glj wall=6.0 user=3.6 sys=1.6 rss=14288 load= temp=- mhz=
+18:48:46.399 run      workload=hello round=7 bin=glj wall=5.9 user=3.6 sys=1.6 rss=14480 load= temp=- mhz=
+18:48:46.404 run      workload=hello round=7 bin=graal-O3 wall=5.0 user=1.5 sys=1.9 rss=8816 load= temp=- mhz=
+18:48:46.408 run      workload=hello round=8 bin=graal-O3 wall=4.5 user=1.4 sys=1.7 rss=8816 load= temp=- mhz=
+18:48:46.415 run      workload=hello round=8 bin=glj wall=6.4 user=3.7 sys=1.7 rss=14688 load= temp=- mhz=
+18:48:46.421 run      workload=hello round=9 bin=glj wall=6.1 user=3.6 sys=1.7 rss=14272 load= temp=- mhz=
+18:48:46.426 run      workload=hello round=9 bin=graal-O3 wall=4.9 user=1.5 sys=1.8 rss=8928 load= temp=- mhz=
+18:48:46.430 run      workload=hello round=10 bin=graal-O3 wall=4.4 user=1.4 sys=1.7 rss=8896 load= temp=- mhz=
+18:48:46.437 run      workload=hello round=10 bin=glj wall=6.1 user=3.6 sys=1.7 rss=14288 load= temp=- mhz=
+18:48:46.437 spread   workload=hello spread=0.0 limit=5.0
+18:48:46.437 result   [1/38] hello                  glj=6ms graal-O3=5ms
+18:48:47.621 check    rule=max_busy value=8.2 limit=9.0 read=true load= temp=- mhz=
+18:48:47.621 check    rule=max_temp value=0.0 limit=0.0 read=false load= temp=- mhz=
+18:48:47.621 workload workload=fib load= temp=- mhz=
+18:48:47.814 warm     workload=fib bin=glj status="ok"
+18:48:51.137 warm     workload=fib bin=graal-O3 status="ok"
+18:48:51.315 run      workload=fib round=1 bin=glj wall=178.8 user=175.7 sys=1.9 rss=14448 load= temp=- mhz=
+18:48:54.638 run      workload=fib round=1 bin=graal-O3 wall=3322.0 user=3309.1 sys=3.8 rss=16976 load= temp=- mhz=
+18:48:57.959 run      workload=fib round=2 bin=graal-O3 wall=3321.4 user=3310.3 sys=3.5 rss=16976 load= temp=- mhz=
+18:48:58.138 run      workload=fib round=2 bin=glj wall=179.0 user=175.9 sys=2.0 rss=14768 load= temp=- mhz=
+18:48:58.317 run      workload=fib round=3 bin=glj wall=179.1 user=175.9 sys=2.0 rss=14720 load= temp=- mhz=
+18:49:01.638 run      workload=fib round=3 bin=graal-O3 wall=3321.2 user=3309.1 sys=3.7 rss=17088 load= temp=- mhz=
+18:49:04.960 run      workload=fib round=4 bin=graal-O3 wall=3321.3 user=3308.9 sys=3.6 rss=16976 load= temp=- mhz=
+18:49:05.139 run      workload=fib round=4 bin=glj wall=178.9 user=175.7 sys=2.0 rss=14544 load= temp=- mhz=
+18:49:05.318 run      workload=fib round=5 bin=glj wall=179.3 user=175.9 sys=2.1 rss=14704 load= temp=- mhz=
+18:49:08.640 run      workload=fib round=5 bin=graal-O3 wall=3321.5 user=3309.1 sys=3.9 rss=17088 load= temp=- mhz=
+18:49:11.961 run      workload=fib round=6 bin=graal-O3 wall=3321.4 user=3309.0 sys=3.8 rss=16976 load= temp=- mhz=
+18:49:12.141 run      workload=fib round=6 bin=glj wall=179.3 user=175.9 sys=2.1 rss=14704 load= temp=- mhz=
+18:49:12.320 run      workload=fib round=7 bin=glj wall=179.1 user=175.8 sys=2.0 rss=14544 load= temp=- mhz=
+18:49:15.641 run      workload=fib round=7 bin=graal-O3 wall=3321.7 user=3309.1 sys=3.8 rss=17088 load= temp=- mhz=
+18:49:18.963 run      workload=fib round=8 bin=graal-O3 wall=3321.2 user=3309.0 sys=3.6 rss=16976 load= temp=- mhz=
+18:49:19.142 run      workload=fib round=8 bin=glj wall=179.2 user=175.9 sys=2.1 rss=14816 load= temp=- mhz=
+18:49:19.321 run      workload=fib round=9 bin=glj wall=179.2 user=175.9 sys=2.0 rss=14896 load= temp=- mhz=
+18:49:22.643 run      workload=fib round=9 bin=graal-O3 wall=3322.1 user=3309.1 sys=3.9 rss=17088 load= temp=- mhz=
+18:49:25.966 run      workload=fib round=10 bin=graal-O3 wall=3322.1 user=3309.2 sys=4.1 rss=16976 load= temp=- mhz=
+18:49:26.145 run      workload=fib round=10 bin=glj wall=179.2 user=175.9 sys=2.1 rss=14784 load= temp=- mhz=
+18:49:26.145 spread   workload=fib spread=0.1 limit=5.0
+18:49:26.145 result   [2/38] fib                    glj=179ms graal-O3=3321ms
+18:49:27.330 check    rule=max_busy value=7.2 limit=9.0 read=true load= temp=- mhz=
+18:49:27.330 check    rule=max_temp value=0.0 limit=0.0 read=false load= temp=- mhz=
+18:49:27.330 workload workload=closures load= temp=- mhz=
+18:49:27.659 warm     workload=closures bin=glj status="ok"
+18:49:27.896 warm     workload=closures bin=graal-O3 status="ok"
+18:49:28.211 run      workload=closures round=1 bin=glj wall=315.2 user=324.0 sys=6.4 rss=42560 load= temp=- mhz=
+18:49:28.445 run      workload=closures round=1 bin=graal-O3 wall=233.2 user=224.4 sys=5.9 rss=58384 load= temp=- mhz=
+18:49:28.678 run      workload=closures round=2 bin=graal-O3 wall=232.8 user=223.9 sys=6.0 rss=58384 load= temp=- mhz=
+18:49:28.993 run      workload=closures round=2 bin=glj wall=315.0 user=323.9 sys=6.5 rss=43552 load= temp=- mhz=
+18:49:29.308 run      workload=closures round=3 bin=glj wall=314.7 user=324.1 sys=6.2 rss=43056 load= temp=- mhz=
+18:49:29.541 run      workload=closures round=3 bin=graal-O3 wall=233.4 user=224.5 sys=6.0 rss=58608 load= temp=- mhz=
+18:49:29.774 run      workload=closures round=4 bin=graal-O3 wall=233.0 user=224.2 sys=5.8 rss=58608 load= temp=- mhz=
+18:49:30.090 run      workload=closures round=4 bin=glj wall=315.7 user=323.8 sys=6.1 rss=43136 load= temp=- mhz=
+18:49:30.405 run      workload=closures round=5 bin=glj wall=314.9 user=323.9 sys=6.3 rss=43056 load= temp=- mhz=
+18:49:30.638 run      workload=closures round=5 bin=graal-O3 wall=233.1 user=224.4 sys=5.9 rss=58384 load= temp=- mhz=
+18:49:30.871 run      workload=closures round=6 bin=graal-O3 wall=233.0 user=224.3 sys=5.9 rss=58384 load= temp=- mhz=
+18:49:31.186 run      workload=closures round=6 bin=glj wall=314.8 user=323.9 sys=6.2 rss=42352 load= temp=- mhz=
+18:49:31.501 run      workload=closures round=7 bin=glj wall=314.9 user=324.1 sys=6.4 rss=42864 load= temp=- mhz=
+18:49:31.734 run      workload=closures round=7 bin=graal-O3 wall=232.9 user=224.1 sys=5.9 rss=58384 load= temp=- mhz=
+18:49:31.968 run      workload=closures round=8 bin=graal-O3 wall=233.2 user=224.4 sys=5.9 rss=58384 load= temp=- mhz=
+18:49:32.283 run      workload=closures round=8 bin=glj wall=315.0 user=323.6 sys=6.3 rss=42992 load= temp=- mhz=
+18:49:32.598 run      workload=closures round=9 bin=glj wall=314.9 user=323.6 sys=6.5 rss=43008 load= temp=- mhz=
+18:49:32.831 run      workload=closures round=9 bin=graal-O3 wall=233.5 user=224.4 sys=6.1 rss=58640 load= temp=- mhz=
+18:49:33.065 run      workload=closures round=10 bin=graal-O3 wall=233.1 user=224.4 sys=5.8 rss=58384 load= temp=- mhz=
+18:49:33.380 run      workload=closures round=10 bin=glj wall=314.8 user=323.5 sys=6.9 rss=43072 load= temp=- mhz=
+18:49:33.380 spread   workload=closures spread=0.1 limit=5.0
+18:49:33.380 result   [3/38] closures               glj=315ms graal-O3=233ms
+18:49:34.564 check    rule=max_busy value=8.0 limit=9.0 read=true load= temp=- mhz=
+18:49:34.564 check    rule=max_temp value=0.0 limit=0.0 read=false load= temp=- mhz=
+18:49:34.564 workload workload=varargs load= temp=- mhz=
+18:49:35.024 warm     workload=varargs bin=glj status="ok"
+18:49:35.159 warm     workload=varargs bin=graal-O3 status="ok"
+18:49:35.605 run      workload=varargs round=1 bin=glj wall=445.4 user=518.4 sys=12.3 rss=45760 load= temp=- mhz=
+18:49:35.739 run      workload=varargs round=1 bin=graal-O3 wall=134.1 user=125.5 sys=6.0 rss=59984 load= temp=- mhz=
+18:49:35.873 run      workload=varargs round=2 bin=graal-O3 wall=134.0 user=125.6 sys=5.8 rss=59792 load= temp=- mhz=
+18:49:36.319 run      workload=varargs round=2 bin=glj wall=445.1 user=515.6 sys=12.3 rss=46560 load= temp=- mhz=
+18:49:36.765 run      workload=varargs round=3 bin=glj wall=446.4 user=518.9 sys=13.1 rss=46112 load= temp=- mhz=
+18:49:36.899 run      workload=varargs round=3 bin=graal-O3 wall=133.9 user=125.7 sys=5.7 rss=59728 load= temp=- mhz=
+18:49:37.033 run      workload=varargs round=4 bin=graal-O3 wall=133.8 user=125.6 sys=5.8 rss=59792 load= temp=- mhz=
+18:49:37.480 run      workload=varargs round=4 bin=glj wall=446.5 user=516.7 sys=13.1 rss=46512 load= temp=- mhz=
+18:49:37.925 run      workload=varargs round=5 bin=glj wall=445.1 user=515.2 sys=12.7 rss=46880 load= temp=- mhz=
+18:49:38.059 run      workload=varargs round=5 bin=graal-O3 wall=134.1 user=125.5 sys=5.9 rss=59728 load= temp=- mhz=
+18:49:38.193 run      workload=varargs round=6 bin=graal-O3 wall=134.2 user=125.5 sys=5.9 rss=59728 load= temp=- mhz=
+18:49:38.638 run      workload=varargs round=6 bin=glj wall=444.5 user=515.3 sys=13.1 rss=46848 load= temp=- mhz=
+18:49:39.084 run      workload=varargs round=7 bin=glj wall=445.9 user=515.5 sys=13.2 rss=47056 load= temp=- mhz=
+18:49:39.218 run      workload=varargs round=7 bin=graal-O3 wall=134.1 user=125.6 sys=5.9 rss=59728 load= temp=- mhz=
+18:49:39.352 run      workload=varargs round=8 bin=graal-O3 wall=133.9 user=125.5 sys=5.8 rss=59728 load= temp=- mhz=
+18:49:39.798 run      workload=varargs round=8 bin=glj wall=445.8 user=516.2 sys=12.8 rss=46608 load= temp=- mhz=
+18:49:40.242 run      workload=varargs round=9 bin=glj wall=444.0 user=514.5 sys=12.6 rss=46384 load= temp=- mhz=
+18:49:40.376 run      workload=varargs round=9 bin=graal-O3 wall=134.0 user=125.6 sys=5.8 rss=59728 load= temp=- mhz=
+18:49:40.510 run      workload=varargs round=10 bin=graal-O3 wall=133.9 user=125.5 sys=5.9 rss=59728 load= temp=- mhz=
+18:49:40.956 run      workload=varargs round=10 bin=glj wall=445.7 user=514.8 sys=12.6 rss=46688 load= temp=- mhz=
+18:49:40.956 spread   workload=varargs spread=0.2 limit=5.0
+18:49:40.956 result   [4/38] varargs                glj=446ms graal-O3=134ms
+18:49:42.140 check    rule=max_busy value=8.2 limit=9.0 read=true load= temp=- mhz=
+18:49:42.140 check    rule=max_temp value=0.0 limit=0.0 read=false load= temp=- mhz=
+18:49:42.140 workload workload=int-loop load= temp=- mhz=
+18:49:42.180 warm     workload=int-loop bin=glj status="ok"
+18:49:42.384 warm     workload=int-loop bin=graal-O3 status="ok"
+18:49:42.412 run      workload=int-loop round=1 bin=glj wall=27.9 user=25.0 sys=1.9 rss=14608 load= temp=- mhz=
+18:49:42.616 run      workload=int-loop round=1 bin=graal-O3 wall=203.8 user=195.3 sys=5.8 rss=57920 load= temp=- mhz=
+18:49:42.820 run      workload=int-loop round=2 bin=graal-O3 wall=204.0 user=195.4 sys=5.8 rss=57920 load= temp=- mhz=
+18:49:42.848 run      workload=int-loop round=2 bin=glj wall=27.9 user=25.0 sys=1.9 rss=14624 load= temp=- mhz=
+18:49:42.876 run      workload=int-loop round=3 bin=glj wall=27.5 user=24.8 sys=1.8 rss=14608 load= temp=- mhz=
+18:49:43.080 run      workload=int-loop round=3 bin=graal-O3 wall=203.7 user=195.3 sys=5.7 rss=58112 load= temp=- mhz=
+18:49:43.284 run      workload=int-loop round=4 bin=graal-O3 wall=204.0 user=195.4 sys=5.8 rss=57920 load= temp=- mhz=
+18:49:43.312 run      workload=int-loop round=4 bin=glj wall=27.8 user=25.0 sys=1.9 rss=14608 load= temp=- mhz=
+18:49:43.339 run      workload=int-loop round=5 bin=glj wall=27.5 user=24.9 sys=1.9 rss=14784 load= temp=- mhz=
+18:49:43.543 run      workload=int-loop round=5 bin=graal-O3 wall=203.6 user=195.2 sys=5.7 rss=57920 load= temp=- mhz=
+18:49:43.747 run      workload=int-loop round=6 bin=graal-O3 wall=203.9 user=195.3 sys=5.8 rss=57920 load= temp=- mhz=
+18:49:43.775 run      workload=int-loop round=6 bin=glj wall=27.9 user=25.0 sys=1.8 rss=14352 load= temp=- mhz=
+18:49:43.803 run      workload=int-loop round=7 bin=glj wall=27.6 user=24.9 sys=1.9 rss=14784 load= temp=- mhz=
+18:49:44.006 run      workload=int-loop round=7 bin=graal-O3 wall=203.6 user=195.2 sys=5.6 rss=58112 load= temp=- mhz=
+18:49:44.210 run      workload=int-loop round=8 bin=graal-O3 wall=203.9 user=195.2 sys=5.8 rss=57920 load= temp=- mhz=
+18:49:44.238 run      workload=int-loop round=8 bin=glj wall=27.9 user=25.0 sys=2.0 rss=14944 load= temp=- mhz=
+18:49:44.266 run      workload=int-loop round=9 bin=glj wall=27.5 user=24.8 sys=1.8 rss=14496 load= temp=- mhz=
+18:49:44.469 run      workload=int-loop round=9 bin=graal-O3 wall=203.4 user=195.2 sys=5.6 rss=57920 load= temp=- mhz=
+18:49:44.673 run      workload=int-loop round=10 bin=graal-O3 wall=203.8 user=195.3 sys=5.8 rss=57920 load= temp=- mhz=
+18:49:44.701 run      workload=int-loop round=10 bin=glj wall=28.0 user=25.1 sys=2.0 rss=14592 load= temp=- mhz=
+18:49:44.701 spread   workload=int-loop spread=0.1 limit=5.0
+18:49:44.701 result   [5/38] int-loop               glj=28ms graal-O3=204ms
+18:49:45.883 check    rule=max_busy value=8.0 limit=9.0 read=true load= temp=- mhz=
+18:49:45.884 check    rule=max_temp value=0.0 limit=0.0 read=false load= temp=- mhz=
+18:49:45.884 workload workload=sieve load= temp=- mhz=
+18:49:46.124 warm     workload=sieve bin=glj status="ok"
+18:49:46.256 warm     workload=sieve bin=graal-O3 status="ok"
+18:49:46.484 run      workload=sieve round=1 bin=glj wall=227.7 user=223.3 sys=3.0 rss=25024 load= temp=- mhz=
+18:49:46.615 run      workload=sieve round=1 bin=graal-O3 wall=131.1 user=122.8 sys=5.5 rss=60000 load= temp=- mhz=
+18:49:46.746 run      workload=sieve round=2 bin=graal-O3 wall=131.0 user=122.9 sys=5.5 rss=59808 load= temp=- mhz=
+18:49:46.974 run      workload=sieve round=2 bin=glj wall=227.6 user=223.2 sys=2.9 rss=25072 load= temp=- mhz=
+18:49:47.202 run      workload=sieve round=3 bin=glj wall=227.5 user=223.3 sys=2.9 rss=24880 load= temp=- mhz=
+18:49:47.333 run      workload=sieve round=3 bin=graal-O3 wall=131.1 user=123.0 sys=5.5 rss=59936 load= temp=- mhz=
+18:49:47.464 run      workload=sieve round=4 bin=graal-O3 wall=131.0 user=123.0 sys=5.4 rss=59696 load= temp=- mhz=
+18:49:47.692 run      workload=sieve round=4 bin=glj wall=228.1 user=223.7 sys=3.0 rss=25024 load= temp=- mhz=
+18:49:47.919 run      workload=sieve round=5 bin=glj wall=227.3 user=223.1 sys=2.9 rss=25024 load= temp=- mhz=
+18:49:48.051 run      workload=sieve round=5 bin=graal-O3 wall=131.1 user=123.0 sys=5.6 rss=60000 load= temp=- mhz=
+18:49:48.182 run      workload=sieve round=6 bin=graal-O3 wall=130.9 user=122.9 sys=5.5 rss=59696 load= temp=- mhz=
+18:49:48.409 run      workload=sieve round=6 bin=glj wall=227.4 user=223.2 sys=2.8 rss=24784 load= temp=- mhz=
+18:49:48.637 run      workload=sieve round=7 bin=glj wall=227.6 user=223.3 sys=3.0 rss=25072 load= temp=- mhz=
+18:49:48.768 run      workload=sieve round=7 bin=graal-O3 wall=130.9 user=122.9 sys=5.5 rss=59696 load= temp=- mhz=
+18:49:48.899 run      workload=sieve round=8 bin=graal-O3 wall=130.9 user=122.7 sys=5.5 rss=59808 load= temp=- mhz=
+18:49:49.126 run      workload=sieve round=8 bin=glj wall=227.5 user=223.1 sys=3.0 rss=25024 load= temp=- mhz=
+18:49:49.354 run      workload=sieve round=9 bin=glj wall=227.4 user=223.2 sys=3.0 rss=25072 load= temp=- mhz=
+18:49:49.485 run      workload=sieve round=9 bin=graal-O3 wall=130.9 user=122.9 sys=5.5 rss=59808 load= temp=- mhz=
+18:49:49.616 run      workload=sieve round=10 bin=graal-O3 wall=130.7 user=122.8 sys=5.4 rss=59696 load= temp=- mhz=
+18:49:49.843 run      workload=sieve round=10 bin=glj wall=227.5 user=223.2 sys=2.9 rss=24880 load= temp=- mhz=
+18:49:49.844 spread   workload=sieve spread=0.1 limit=5.0
+18:49:49.844 result   [6/38] sieve                  glj=228ms graal-O3=131ms
+18:49:51.026 check    rule=max_busy value=8.2 limit=9.0 read=true load= temp=- mhz=
+18:49:51.026 check    rule=max_temp value=0.0 limit=0.0 read=false load= temp=- mhz=
+18:49:51.026 workload workload=mandelbrot load= temp=- mhz=
+18:49:51.052 warm     workload=mandelbrot bin=glj status="ok"
+18:49:51.072 warm     workload=mandelbrot bin=graal-O3 status="ok"
+18:49:51.088 run      workload=mandelbrot round=1 bin=glj wall=15.4 user=12.7 sys=1.8 rss=14704 load= temp=- mhz=
+18:49:51.105 run      workload=mandelbrot round=1 bin=graal-O3 wall=17.4 user=13.7 sys=2.1 rss=13136 load= temp=- mhz=
+18:49:51.123 run      workload=mandelbrot round=2 bin=graal-O3 wall=17.4 user=13.7 sys=2.1 rss=13136 load= temp=- mhz=
+18:49:51.138 run      workload=mandelbrot round=2 bin=glj wall=15.5 user=12.7 sys=2.0 rss=14704 load= temp=- mhz=
+18:49:51.153 run      workload=mandelbrot round=3 bin=glj wall=14.9 user=12.5 sys=1.7 rss=14432 load= temp=- mhz=
+18:49:51.171 run      workload=mandelbrot round=3 bin=graal-O3 wall=17.5 user=13.7 sys=2.1 rss=13136 load= temp=- mhz=
+18:49:51.189 run      workload=mandelbrot round=4 bin=graal-O3 wall=17.5 user=13.7 sys=2.2 rss=13136 load= temp=- mhz=
+18:49:51.204 run      workload=mandelbrot round=4 bin=glj wall=15.3 user=12.6 sys=1.8 rss=14688 load= temp=- mhz=
+18:49:51.219 run      workload=mandelbrot round=5 bin=glj wall=14.9 user=12.5 sys=1.6 rss=14672 load= temp=- mhz=
+18:49:51.236 run      workload=mandelbrot round=5 bin=graal-O3 wall=17.4 user=13.7 sys=2.1 rss=13136 load= temp=- mhz=
+18:49:51.254 run      workload=mandelbrot round=6 bin=graal-O3 wall=17.4 user=13.7 sys=2.1 rss=13152 load= temp=- mhz=
+18:49:51.269 run      workload=mandelbrot round=6 bin=glj wall=15.2 user=12.6 sys=1.8 rss=14544 load= temp=- mhz=
+18:49:51.284 run      workload=mandelbrot round=7 bin=glj wall=15.0 user=12.5 sys=1.8 rss=14768 load= temp=- mhz=
+18:49:51.302 run      workload=mandelbrot round=7 bin=graal-O3 wall=17.4 user=13.7 sys=2.2 rss=13248 load= temp=- mhz=
+18:49:51.319 run      workload=mandelbrot round=8 bin=graal-O3 wall=17.4 user=13.7 sys=2.2 rss=13216 load= temp=- mhz=
+18:49:51.335 run      workload=mandelbrot round=8 bin=glj wall=15.3 user=12.7 sys=1.8 rss=14544 load= temp=- mhz=
+18:49:51.350 run      workload=mandelbrot round=9 bin=glj wall=14.9 user=12.5 sys=1.7 rss=14544 load= temp=- mhz=
+18:49:51.367 run      workload=mandelbrot round=9 bin=graal-O3 wall=17.5 user=13.7 sys=2.2 rss=13136 load= temp=- mhz=
+18:49:51.385 run      workload=mandelbrot round=10 bin=graal-O3 wall=17.5 user=13.7 sys=2.2 rss=13440 load= temp=- mhz=
+18:49:51.400 run      workload=mandelbrot round=10 bin=glj wall=15.3 user=12.7 sys=1.8 rss=14720 load= temp=- mhz=
+18:49:51.400 spread   workload=mandelbrot spread=0.0 limit=5.0
+18:49:51.400 result   [7/38] mandelbrot             glj=15ms graal-O3=17ms
+18:49:52.582 check    rule=max_busy value=8.0 limit=9.0 read=true load= temp=- mhz=
+18:49:52.582 check    rule=max_temp value=0.0 limit=0.0 read=false load= temp=- mhz=
+18:49:52.582 workload workload=nbody load= temp=- mhz=
+18:49:53.068 warm     workload=nbody bin=glj status="ok"
+18:49:53.216 warm     workload=nbody bin=graal-O3 status="ok"
+18:49:53.689 run      workload=nbody round=1 bin=glj wall=473.5 user=521.2 sys=9.9 rss=33024 load= temp=- mhz=
+18:49:53.837 run      workload=nbody round=1 bin=graal-O3 wall=147.3 user=138.8 sys=5.9 rss=58608 load= temp=- mhz=
+18:49:53.984 run      workload=nbody round=2 bin=graal-O3 wall=147.4 user=138.8 sys=6.0 rss=58608 load= temp=- mhz=
+18:49:54.459 run      workload=nbody round=2 bin=glj wall=474.2 user=518.0 sys=10.3 rss=33680 load= temp=- mhz=
+18:49:54.933 run      workload=nbody round=3 bin=glj wall=474.2 user=521.2 sys=10.2 rss=33360 load= temp=- mhz=
+18:49:55.080 run      workload=nbody round=3 bin=graal-O3 wall=147.4 user=138.8 sys=6.0 rss=58352 load= temp=- mhz=
+18:49:55.228 run      workload=nbody round=4 bin=graal-O3 wall=147.6 user=138.7 sys=5.9 rss=58352 load= temp=- mhz=
+18:49:55.703 run      workload=nbody round=4 bin=glj wall=474.5 user=520.4 sys=10.1 rss=33600 load= temp=- mhz=
+18:49:56.177 run      workload=nbody round=5 bin=glj wall=474.4 user=519.4 sys=10.0 rss=33744 load= temp=- mhz=
+18:49:56.325 run      workload=nbody round=5 bin=graal-O3 wall=147.3 user=138.8 sys=5.7 rss=58608 load= temp=- mhz=
+18:49:56.472 run      workload=nbody round=6 bin=graal-O3 wall=147.3 user=138.9 sys=5.8 rss=58352 load= temp=- mhz=
+18:49:56.946 run      workload=nbody round=6 bin=glj wall=474.4 user=519.0 sys=11.1 rss=34832 load= temp=- mhz=
+18:49:57.422 run      workload=nbody round=7 bin=glj wall=475.6 user=522.2 sys=10.4 rss=34384 load= temp=- mhz=
+18:49:57.570 run      workload=nbody round=7 bin=graal-O3 wall=147.3 user=138.9 sys=5.9 rss=58608 load= temp=- mhz=
+18:49:57.717 run      workload=nbody round=8 bin=graal-O3 wall=147.3 user=138.8 sys=5.8 rss=58608 load= temp=- mhz=
+18:49:58.192 run      workload=nbody round=8 bin=glj wall=474.4 user=518.4 sys=10.6 rss=34784 load= temp=- mhz=
+18:49:58.666 run      workload=nbody round=9 bin=glj wall=474.3 user=520.8 sys=10.3 rss=33472 load= temp=- mhz=
+18:49:58.814 run      workload=nbody round=9 bin=graal-O3 wall=147.6 user=139.0 sys=6.0 rss=58416 load= temp=- mhz=
+18:49:58.961 run      workload=nbody round=10 bin=graal-O3 wall=147.4 user=138.8 sys=5.9 rss=58352 load= temp=- mhz=
+18:49:59.435 run      workload=nbody round=10 bin=glj wall=473.6 user=519.5 sys=10.3 rss=33120 load= temp=- mhz=
+18:49:59.435 spread   workload=nbody spread=0.1 limit=5.0
+18:49:59.435 result   [8/38] nbody                  glj=474ms graal-O3=147ms
+18:50:00.621 check    rule=max_busy value=8.0 limit=9.0 read=true load= temp=- mhz=
+18:50:00.621 check    rule=max_temp value=0.0 limit=0.0 read=false load= temp=- mhz=
+18:50:00.621 workload workload=math-interop load= temp=- mhz=
+18:50:00.947 warm     workload=math-interop bin=glj status="ok"
+18:50:01.037 warm     workload=math-interop bin=graal-O3 status="ok"
+18:50:01.350 run      workload=math-interop round=1 bin=glj wall=313.1 user=321.6 sys=6.0 rss=42560 load= temp=- mhz=
+18:50:01.436 run      workload=math-interop round=1 bin=graal-O3 wall=86.3 user=77.8 sys=5.8 rss=59872 load= temp=- mhz=
+18:50:01.522 run      workload=math-interop round=2 bin=graal-O3 wall=85.7 user=77.7 sys=5.4 rss=59680 load= temp=- mhz=
+18:50:01.834 run      workload=math-interop round=2 bin=glj wall=312.0 user=321.2 sys=5.8 rss=42144 load= temp=- mhz=
+18:50:02.147 run      workload=math-interop round=3 bin=glj wall=312.6 user=322.0 sys=6.3 rss=42432 load= temp=- mhz=
+18:50:02.233 run      workload=math-interop round=3 bin=graal-O3 wall=86.3 user=77.9 sys=5.8 rss=59680 load= temp=- mhz=
+18:50:02.319 run      workload=math-interop round=4 bin=graal-O3 wall=86.0 user=77.9 sys=5.5 rss=59936 load= temp=- mhz=
+18:50:02.632 run      workload=math-interop round=4 bin=glj wall=312.5 user=322.4 sys=6.1 rss=42848 load= temp=- mhz=
+18:50:02.948 run      workload=math-interop round=5 bin=glj wall=315.6 user=324.9 sys=6.1 rss=42240 load= temp=- mhz=
+18:50:03.034 run      workload=math-interop round=5 bin=graal-O3 wall=86.0 user=77.8 sys=5.7 rss=59680 load= temp=- mhz=
+18:50:03.120 run      workload=math-interop round=6 bin=graal-O3 wall=85.8 user=77.7 sys=5.5 rss=59680 load= temp=- mhz=
+18:50:03.433 run      workload=math-interop round=6 bin=glj wall=313.2 user=323.5 sys=5.8 rss=41856 load= temp=- mhz=
+18:50:03.746 run      workload=math-interop round=7 bin=glj wall=313.3 user=323.1 sys=6.2 rss=42432 load= temp=- mhz=
+18:50:03.833 run      workload=math-interop round=7 bin=graal-O3 wall=86.4 user=77.9 sys=5.6 rss=59680 load= temp=- mhz=
+18:50:03.919 run      workload=math-interop round=8 bin=graal-O3 wall=85.9 user=77.8 sys=5.6 rss=59680 load= temp=- mhz=
+18:50:04.232 run      workload=math-interop round=8 bin=glj wall=313.0 user=322.1 sys=6.0 rss=43024 load= temp=- mhz=
+18:50:04.544 run      workload=math-interop round=9 bin=glj wall=312.0 user=322.1 sys=6.7 rss=42144 load= temp=- mhz=
+18:50:04.631 run      workload=math-interop round=9 bin=graal-O3 wall=86.2 user=77.8 sys=5.7 rss=59680 load= temp=- mhz=
+18:50:04.717 run      workload=math-interop round=10 bin=graal-O3 wall=85.8 user=77.7 sys=5.6 rss=59680 load= temp=- mhz=
+18:50:05.029 run      workload=math-interop round=10 bin=glj wall=312.4 user=322.1 sys=5.9 rss=42192 load= temp=- mhz=
+18:50:05.029 spread   workload=math-interop spread=0.3 limit=5.0
+18:50:05.029 result   [9/38] math-interop           glj=313ms graal-O3=86ms
+18:50:06.214 check    rule=max_busy value=8.2 limit=9.0 read=true load= temp=- mhz=
+18:50:06.214 check    rule=max_temp value=0.0 limit=0.0 read=false load= temp=- mhz=
+18:50:06.214 workload workload=vec-ops load= temp=- mhz=
+18:50:06.604 warm     workload=vec-ops bin=glj status="ok"
+18:50:06.827 warm     workload=vec-ops bin=graal-O3 status="ok"
+18:50:07.206 run      workload=vec-ops round=1 bin=glj wall=379.0 user=621.9 sys=29.7 rss=313744 load= temp=- mhz=
+18:50:07.429 run      workload=vec-ops round=1 bin=graal-O3 wall=222.4 user=207.2 sys=11.6 rss=127392 load= temp=- mhz=
+18:50:07.652 run      workload=vec-ops round=2 bin=graal-O3 wall=223.5 user=209.1 sys=11.1 rss=120000 load= temp=- mhz=
+18:50:08.028 run      workload=vec-ops round=2 bin=glj wall=376.0 user=616.3 sys=27.7 rss=285984 load= temp=- mhz=
+18:50:08.405 run      workload=vec-ops round=3 bin=glj wall=376.2 user=621.3 sys=27.4 rss=284256 load= temp=- mhz=
+18:50:08.628 run      workload=vec-ops round=3 bin=graal-O3 wall=223.2 user=208.9 sys=11.0 rss=119936 load= temp=- mhz=
+18:50:08.851 run      workload=vec-ops round=4 bin=graal-O3 wall=223.5 user=209.0 sys=11.1 rss=120000 load= temp=- mhz=
+18:50:09.229 run      workload=vec-ops round=4 bin=glj wall=377.1 user=616.7 sys=26.4 rss=272944 load= temp=- mhz=
+18:50:09.606 run      workload=vec-ops round=5 bin=glj wall=377.1 user=616.1 sys=27.3 rss=282976 load= temp=- mhz=
+18:50:09.828 run      workload=vec-ops round=5 bin=graal-O3 wall=221.8 user=206.7 sys=11.6 rss=127136 load= temp=- mhz=
+18:50:10.051 run      workload=vec-ops round=6 bin=graal-O3 wall=223.4 user=209.1 sys=11.0 rss=120000 load= temp=- mhz=
+18:50:10.428 run      workload=vec-ops round=6 bin=glj wall=376.4 user=611.5 sys=29.3 rss=297568 load= temp=- mhz=
+18:50:10.803 run      workload=vec-ops round=7 bin=glj wall=375.1 user=634.8 sys=30.0 rss=310528 load= temp=- mhz=
+18:50:11.026 run      workload=vec-ops round=7 bin=graal-O3 wall=223.1 user=208.8 sys=11.0 rss=119936 load= temp=- mhz=
+18:50:11.249 run      workload=vec-ops round=8 bin=graal-O3 wall=223.0 user=208.6 sys=11.0 rss=119936 load= temp=- mhz=
+18:50:11.626 run      workload=vec-ops round=8 bin=glj wall=376.8 user=639.1 sys=30.1 rss=312048 load= temp=- mhz=
+18:50:12.003 run      workload=vec-ops round=9 bin=glj wall=377.0 user=614.3 sys=27.7 rss=297472 load= temp=- mhz=
+18:50:12.226 run      workload=vec-ops round=9 bin=graal-O3 wall=223.0 user=208.7 sys=11.0 rss=119936 load= temp=- mhz=
+18:50:12.450 run      workload=vec-ops round=10 bin=graal-O3 wall=223.2 user=208.8 sys=11.1 rss=119936 load= temp=- mhz=
+18:50:12.826 run      workload=vec-ops round=10 bin=glj wall=376.3 user=608.8 sys=28.0 rss=292032 load= temp=- mhz=
+18:50:12.826 spread   workload=vec-ops spread=0.3 limit=5.0
+18:50:12.826 result   [10/38] vec-ops                glj=377ms graal-O3=223ms
+18:50:14.013 check    rule=max_busy value=8.0 limit=9.0 read=true load= temp=- mhz=
+18:50:14.013 check    rule=max_temp value=0.0 limit=0.0 read=false load= temp=- mhz=
+18:50:14.013 workload workload=permutations load= temp=- mhz=
+18:50:15.370 warm     workload=permutations bin=glj status="ok"
+18:50:15.817 warm     workload=permutations bin=graal-O3 status="ok"
+18:50:17.160 run      workload=permutations round=1 bin=glj wall=1342.7 user=1664.2 sys=36.6 rss=47152 load= temp=- mhz=
+18:50:17.607 run      workload=permutations round=1 bin=graal-O3 wall=446.5 user=434.7 sys=9.0 rss=60016 load= temp=- mhz=
+18:50:18.053 run      workload=permutations round=2 bin=graal-O3 wall=446.2 user=434.5 sys=8.9 rss=60080 load= temp=- mhz=
+18:50:19.398 run      workload=permutations round=2 bin=glj wall=1344.8 user=1662.8 sys=41.2 rss=47536 load= temp=- mhz=
+18:50:20.741 run      workload=permutations round=3 bin=glj wall=1343.5 user=1661.2 sys=38.8 rss=47248 load= temp=- mhz=
+18:50:21.187 run      workload=permutations round=3 bin=graal-O3 wall=446.1 user=434.5 sys=8.8 rss=60272 load= temp=- mhz=
+18:50:21.635 run      workload=permutations round=4 bin=graal-O3 wall=447.1 user=435.1 sys=9.0 rss=60240 load= temp=- mhz=
+18:50:22.977 run      workload=permutations round=4 bin=glj wall=1342.6 user=1663.6 sys=35.6 rss=46816 load= temp=- mhz=
+18:50:24.322 run      workload=permutations round=5 bin=glj wall=1344.5 user=1663.3 sys=37.5 rss=46752 load= temp=- mhz=
+18:50:24.768 run      workload=permutations round=5 bin=graal-O3 wall=446.0 user=434.5 sys=8.9 rss=60016 load= temp=- mhz=
+18:50:25.215 run      workload=permutations round=6 bin=graal-O3 wall=446.5 user=434.8 sys=9.0 rss=60016 load= temp=- mhz=
+18:50:26.559 run      workload=permutations round=6 bin=glj wall=1344.1 user=1660.3 sys=39.6 rss=47008 load= temp=- mhz=
+18:50:27.907 run      workload=permutations round=7 bin=glj wall=1347.8 user=1668.7 sys=37.7 rss=47280 load= temp=- mhz=
+18:50:28.353 run      workload=permutations round=7 bin=graal-O3 wall=446.4 user=434.3 sys=9.1 rss=60016 load= temp=- mhz=
+18:50:28.799 run      workload=permutations round=8 bin=graal-O3 wall=445.9 user=434.3 sys=8.8 rss=60016 load= temp=- mhz=
+18:50:30.144 run      workload=permutations round=8 bin=glj wall=1344.5 user=1665.9 sys=38.9 rss=47760 load= temp=- mhz=
+18:50:31.491 run      workload=permutations round=9 bin=glj wall=1346.9 user=1665.3 sys=39.1 rss=46784 load= temp=- mhz=
+18:50:31.937 run      workload=permutations round=9 bin=graal-O3 wall=445.8 user=434.3 sys=8.8 rss=60016 load= temp=- mhz=
+18:50:32.383 run      workload=permutations round=10 bin=graal-O3 wall=446.3 user=434.4 sys=9.0 rss=60016 load= temp=- mhz=
+18:50:33.727 run      workload=permutations round=10 bin=glj wall=1344.1 user=1661.2 sys=39.5 rss=47312 load= temp=- mhz=
+18:50:33.727 spread   workload=permutations spread=0.1 limit=5.0
+18:50:33.727 result   [11/38] permutations           glj=1344ms graal-O3=446ms
+18:50:34.910 check    rule=max_busy value=7.2 limit=9.0 read=true load= temp=- mhz=
+18:50:34.910 check    rule=max_temp value=0.0 limit=0.0 read=false load= temp=- mhz=
+18:50:34.910 workload workload=array-ops load= temp=- mhz=
+18:50:34.979 warm     workload=array-ops bin=glj status="ok"
+18:50:34.989 warm     workload=array-ops bin=graal-O3 status="ok"
+18:50:35.045 run      workload=array-ops round=1 bin=glj wall=55.3 user=54.5 sys=4.4 rss=40656 load= temp=- mhz=
+18:50:35.055 run      workload=array-ops round=1 bin=graal-O3 wall=9.9 user=5.6 sys=2.4 rss=17344 load= temp=- mhz=
+18:50:35.065 run      workload=array-ops round=2 bin=graal-O3 wall=9.7 user=5.6 sys=2.4 rss=17120 load= temp=- mhz=
+18:50:35.120 run      workload=array-ops round=2 bin=glj wall=55.4 user=55.2 sys=4.5 rss=40656 load= temp=- mhz=
+18:50:35.176 run      workload=array-ops round=3 bin=glj wall=55.6 user=55.2 sys=4.3 rss=40544 load= temp=- mhz=
+18:50:35.186 run      workload=array-ops round=3 bin=graal-O3 wall=10.0 user=5.6 sys=2.6 rss=17376 load= temp=- mhz=
+18:50:35.196 run      workload=array-ops round=4 bin=graal-O3 wall=9.6 user=5.5 sys=2.4 rss=17120 load= temp=- mhz=
+18:50:35.252 run      workload=array-ops round=4 bin=glj wall=55.8 user=55.2 sys=4.6 rss=41216 load= temp=- mhz=
+18:50:35.307 run      workload=array-ops round=5 bin=glj wall=55.5 user=55.2 sys=4.4 rss=40832 load= temp=- mhz=
+18:50:35.317 run      workload=array-ops round=5 bin=graal-O3 wall=9.8 user=5.6 sys=2.5 rss=17344 load= temp=- mhz=
+18:50:35.327 run      workload=array-ops round=6 bin=graal-O3 wall=9.8 user=5.6 sys=2.4 rss=17232 load= temp=- mhz=
+18:50:35.382 run      workload=array-ops round=6 bin=glj wall=55.3 user=54.9 sys=4.4 rss=40000 load= temp=- mhz=
+18:50:35.437 run      workload=array-ops round=7 bin=glj wall=55.0 user=54.4 sys=4.3 rss=39888 load= temp=- mhz=
+18:50:35.447 run      workload=array-ops round=7 bin=graal-O3 wall=9.8 user=5.6 sys=2.4 rss=17120 load= temp=- mhz=
+18:50:35.457 run      workload=array-ops round=8 bin=graal-O3 wall=9.7 user=5.6 sys=2.4 rss=17232 load= temp=- mhz=
+18:50:35.513 run      workload=array-ops round=8 bin=glj wall=55.4 user=55.3 sys=4.4 rss=39888 load= temp=- mhz=
+18:50:35.569 run      workload=array-ops round=9 bin=glj wall=55.6 user=55.4 sys=4.4 rss=40784 load= temp=- mhz=
+18:50:35.578 run      workload=array-ops round=9 bin=graal-O3 wall=9.8 user=5.6 sys=2.5 rss=17120 load= temp=- mhz=
+18:50:35.588 run      workload=array-ops round=10 bin=graal-O3 wall=9.6 user=5.5 sys=2.4 rss=17120 load= temp=- mhz=
+18:50:35.644 run      workload=array-ops round=10 bin=glj wall=55.5 user=54.6 sys=4.5 rss=41040 load= temp=- mhz=
+18:50:35.644 spread   workload=array-ops spread=0.4 limit=5.0
+18:50:35.644 result   [12/38] array-ops              glj=55ms graal-O3=10ms
+18:50:36.829 check    rule=max_busy value=7.5 limit=9.0 read=true load= temp=- mhz=
+18:50:36.829 check    rule=max_temp value=0.0 limit=0.0 read=false load= temp=- mhz=
+18:50:36.829 workload workload=map-ops load= temp=- mhz=
+18:50:37.248 warm     workload=map-ops bin=glj status="ok"
+18:50:37.528 warm     workload=map-ops bin=graal-O3 status="ok"
+18:50:37.933 run      workload=map-ops round=1 bin=glj wall=404.6 user=678.7 sys=16.1 rss=157072 load= temp=- mhz=
+18:50:38.214 run      workload=map-ops round=1 bin=graal-O3 wall=280.6 user=268.3 sys=8.9 rss=112576 load= temp=- mhz=
+18:50:38.494 run      workload=map-ops round=2 bin=graal-O3 wall=279.9 user=267.3 sys=8.9 rss=112576 load= temp=- mhz=
+18:50:38.899 run      workload=map-ops round=2 bin=glj wall=405.0 user=709.6 sys=17.2 rss=161568 load= temp=- mhz=
+18:50:39.304 run      workload=map-ops round=3 bin=glj wall=405.1 user=713.8 sys=17.4 rss=161568 load= temp=- mhz=
+18:50:39.584 run      workload=map-ops round=3 bin=graal-O3 wall=279.7 user=267.3 sys=8.8 rss=112800 load= temp=- mhz=
+18:50:39.863 run      workload=map-ops round=4 bin=graal-O3 wall=279.3 user=267.0 sys=8.8 rss=112576 load= temp=- mhz=
+18:50:40.266 run      workload=map-ops round=4 bin=glj wall=402.6 user=709.6 sys=17.8 rss=162400 load= temp=- mhz=
+18:50:40.671 run      workload=map-ops round=5 bin=glj wall=404.7 user=702.9 sys=17.3 rss=159824 load= temp=- mhz=
+18:50:40.951 run      workload=map-ops round=5 bin=graal-O3 wall=280.0 user=267.5 sys=8.9 rss=112832 load= temp=- mhz=
+18:50:41.231 run      workload=map-ops round=6 bin=graal-O3 wall=280.0 user=267.7 sys=8.8 rss=112576 load= temp=- mhz=
+18:50:41.628 run      workload=map-ops round=6 bin=glj wall=397.2 user=654.4 sys=16.6 rss=165664 load= temp=- mhz=
+18:50:42.034 run      workload=map-ops round=7 bin=glj wall=405.3 user=710.9 sys=16.9 rss=155648 load= temp=- mhz=
+18:50:42.314 run      workload=map-ops round=7 bin=graal-O3 wall=280.5 user=268.0 sys=8.9 rss=112576 load= temp=- mhz=
+18:50:42.595 run      workload=map-ops round=8 bin=graal-O3 wall=280.4 user=268.1 sys=8.9 rss=112688 load= temp=- mhz=
+18:50:42.992 run      workload=map-ops round=8 bin=glj wall=397.3 user=664.3 sys=16.5 rss=160416 load= temp=- mhz=
+18:50:43.390 run      workload=map-ops round=9 bin=glj wall=397.6 user=653.4 sys=16.4 rss=160272 load= temp=- mhz=
+18:50:43.670 run      workload=map-ops round=9 bin=graal-O3 wall=280.3 user=268.1 sys=8.9 rss=112800 load= temp=- mhz=
+18:50:43.951 run      workload=map-ops round=10 bin=graal-O3 wall=280.1 user=267.9 sys=8.9 rss=112576 load= temp=- mhz=
+18:50:44.348 run      workload=map-ops round=10 bin=glj wall=397.4 user=653.4 sys=16.5 rss=162848 load= temp=- mhz=
+18:50:44.348 spread   workload=map-ops spread=0.9 limit=5.0
+18:50:44.348 result   [13/38] map-ops                glj=404ms graal-O3=280ms
+18:50:45.529 check    rule=max_busy value=8.9 limit=9.0 read=true load= temp=- mhz=
+18:50:45.529 check    rule=max_temp value=0.0 limit=0.0 read=false load= temp=- mhz=
+18:50:45.529 workload workload=nested-maps load= temp=- mhz=
+18:50:45.827 warm     workload=nested-maps bin=glj status="ok"
+18:50:45.958 warm     workload=nested-maps bin=graal-O3 status="ok"
+18:50:46.243 run      workload=nested-maps round=1 bin=glj wall=285.5 user=353.4 sys=13.2 rss=46384 load= temp=- mhz=
+18:50:46.373 run      workload=nested-maps round=1 bin=graal-O3 wall=130.0 user=121.3 sys=5.9 rss=58784 load= temp=- mhz=
+18:50:46.503 run      workload=nested-maps round=2 bin=graal-O3 wall=129.7 user=121.1 sys=6.0 rss=58528 load= temp=- mhz=
+18:50:46.787 run      workload=nested-maps round=2 bin=glj wall=283.3 user=351.5 sys=12.6 rss=45536 load= temp=- mhz=
+18:50:47.071 run      workload=nested-maps round=3 bin=glj wall=283.9 user=352.2 sys=13.8 rss=46048 load= temp=- mhz=
+18:50:47.201 run      workload=nested-maps round=3 bin=graal-O3 wall=129.9 user=121.2 sys=6.1 rss=58784 load= temp=- mhz=
+18:50:47.331 run      workload=nested-maps round=4 bin=graal-O3 wall=129.7 user=121.0 sys=6.0 rss=58784 load= temp=- mhz=
+18:50:47.617 run      workload=nested-maps round=4 bin=glj wall=285.2 user=353.9 sys=13.7 rss=46112 load= temp=- mhz=
+18:50:47.902 run      workload=nested-maps round=5 bin=glj wall=284.5 user=352.0 sys=13.3 rss=46752 load= temp=- mhz=
+18:50:48.032 run      workload=nested-maps round=5 bin=graal-O3 wall=129.9 user=121.3 sys=6.0 rss=58528 load= temp=- mhz=
+18:50:48.162 run      workload=nested-maps round=6 bin=graal-O3 wall=129.9 user=121.5 sys=5.9 rss=58528 load= temp=- mhz=
+18:50:48.447 run      workload=nested-maps round=6 bin=glj wall=284.7 user=352.8 sys=13.3 rss=45840 load= temp=- mhz=
+18:50:48.732 run      workload=nested-maps round=7 bin=glj wall=284.2 user=348.8 sys=12.2 rss=46608 load= temp=- mhz=
+18:50:48.862 run      workload=nested-maps round=7 bin=graal-O3 wall=130.0 user=121.3 sys=6.1 rss=58528 load= temp=- mhz=
+18:50:48.993 run      workload=nested-maps round=8 bin=graal-O3 wall=130.1 user=121.4 sys=6.1 rss=58592 load= temp=- mhz=
+18:50:49.277 run      workload=nested-maps round=8 bin=glj wall=283.8 user=353.1 sys=14.4 rss=45952 load= temp=- mhz=
+18:50:49.561 run      workload=nested-maps round=9 bin=glj wall=283.7 user=350.7 sys=13.0 rss=46448 load= temp=- mhz=
+18:50:49.691 run      workload=nested-maps round=9 bin=graal-O3 wall=129.7 user=121.0 sys=6.1 rss=58784 load= temp=- mhz=
+18:50:49.821 run      workload=nested-maps round=10 bin=graal-O3 wall=129.6 user=121.1 sys=6.1 rss=58528 load= temp=- mhz=
+18:50:50.105 run      workload=nested-maps round=10 bin=glj wall=283.5 user=352.9 sys=13.1 rss=45120 load= temp=- mhz=
+18:50:50.105 spread   workload=nested-maps spread=0.3 limit=5.0
+18:50:50.105 result   [14/38] nested-maps            glj=284ms graal-O3=130ms
+18:50:51.288 check    rule=max_busy value=7.6 limit=9.0 read=true load= temp=- mhz=
+18:50:51.288 check    rule=max_temp value=0.0 limit=0.0 read=false load= temp=- mhz=
+18:50:51.288 workload workload=set-ops load= temp=- mhz=
+18:50:51.773 warm     workload=set-ops bin=glj status="ok"
+18:50:51.968 warm     workload=set-ops bin=graal-O3 status="ok"
+18:50:52.445 run      workload=set-ops round=1 bin=glj wall=476.6 user=936.4 sys=23.0 rss=198464 load= temp=- mhz=
+18:50:52.640 run      workload=set-ops round=1 bin=graal-O3 wall=194.8 user=184.3 sys=7.5 rss=89504 load= temp=- mhz=
+18:50:52.836 run      workload=set-ops round=2 bin=graal-O3 wall=194.9 user=184.3 sys=7.6 rss=89280 load= temp=- mhz=
+18:50:53.315 run      workload=set-ops round=2 bin=glj wall=478.5 user=923.2 sys=19.8 rss=163184 load= temp=- mhz=
+18:50:53.797 run      workload=set-ops round=3 bin=glj wall=481.4 user=962.4 sys=21.3 rss=194944 load= temp=- mhz=
+18:50:53.992 run      workload=set-ops round=3 bin=graal-O3 wall=195.1 user=184.3 sys=7.7 rss=89392 load= temp=- mhz=
+18:50:54.187 run      workload=set-ops round=4 bin=graal-O3 wall=194.9 user=184.5 sys=7.5 rss=89280 load= temp=- mhz=
+18:50:54.664 run      workload=set-ops round=4 bin=glj wall=476.7 user=936.3 sys=23.2 rss=198896 load= temp=- mhz=
+18:50:55.141 run      workload=set-ops round=5 bin=glj wall=476.2 user=933.0 sys=21.9 rss=198464 load= temp=- mhz=
+18:50:55.336 run      workload=set-ops round=5 bin=graal-O3 wall=194.8 user=183.8 sys=7.6 rss=89280 load= temp=- mhz=
+18:50:55.532 run      workload=set-ops round=6 bin=graal-O3 wall=195.1 user=184.6 sys=7.5 rss=89280 load= temp=- mhz=
+18:50:56.000 run      workload=set-ops round=6 bin=glj wall=468.2 user=860.1 sys=20.5 rss=192448 load= temp=- mhz=
+18:50:56.475 run      workload=set-ops round=7 bin=glj wall=474.9 user=918.7 sys=18.6 rss=161968 load= temp=- mhz=
+18:50:56.672 run      workload=set-ops round=7 bin=graal-O3 wall=196.4 user=186.3 sys=7.4 rss=89280 load= temp=- mhz=
+18:50:56.867 run      workload=set-ops round=8 bin=graal-O3 wall=194.8 user=184.1 sys=7.5 rss=89280 load= temp=- mhz=
+18:50:57.338 run      workload=set-ops round=8 bin=glj wall=470.6 user=916.6 sys=21.4 rss=194800 load= temp=- mhz=
+18:50:57.816 run      workload=set-ops round=9 bin=glj wall=476.9 user=928.6 sys=20.7 rss=192256 load= temp=- mhz=
+18:50:58.011 run      workload=set-ops round=9 bin=graal-O3 wall=194.7 user=184.1 sys=7.6 rss=89280 load= temp=- mhz=
+18:50:58.205 run      workload=set-ops round=10 bin=graal-O3 wall=194.6 user=184.1 sys=7.6 rss=89280 load= temp=- mhz=
+18:50:58.687 run      workload=set-ops round=10 bin=glj wall=481.4 user=901.2 sys=20.4 rss=170432 load= temp=- mhz=
+18:50:58.687 spread   workload=set-ops spread=0.9 limit=5.0
+18:50:58.687 result   [15/38] set-ops                glj=477ms graal-O3=195ms
+18:50:59.874 check    rule=max_busy value=8.6 limit=9.0 read=true load= temp=- mhz=
+18:50:59.874 check    rule=max_temp value=0.0 limit=0.0 read=false load= temp=- mhz=
+18:50:59.874 workload workload=transient-build load= temp=- mhz=
+18:51:00.292 warm     workload=transient-build bin=glj status="ok"
+18:51:00.353 warm     workload=transient-build bin=graal-O3 status="ok"
+18:51:00.756 run      workload=transient-build round=1 bin=glj wall=402.3 user=585.1 sys=16.5 rss=169200 load= temp=- mhz=
+18:51:00.817 run      workload=transient-build round=1 bin=graal-O3 wall=60.5 user=53.1 sys=5.1 rss=55568 load= temp=- mhz=
+18:51:00.878 run      workload=transient-build round=2 bin=graal-O3 wall=60.7 user=53.3 sys=5.1 rss=55456 load= temp=- mhz=
+18:51:01.283 run      workload=transient-build round=2 bin=glj wall=405.2 user=587.9 sys=16.8 rss=167504 load= temp=- mhz=
+18:51:01.687 run      workload=transient-build round=3 bin=glj wall=403.5 user=594.5 sys=16.9 rss=170416 load= temp=- mhz=
+18:51:01.748 run      workload=transient-build round=3 bin=graal-O3 wall=60.6 user=53.2 sys=5.1 rss=55680 load= temp=- mhz=
+18:51:01.808 run      workload=transient-build round=4 bin=graal-O3 wall=60.4 user=53.1 sys=4.9 rss=55456 load= temp=- mhz=
+18:51:02.208 run      workload=transient-build round=4 bin=glj wall=399.6 user=588.8 sys=17.2 rss=170592 load= temp=- mhz=
+18:51:02.612 run      workload=transient-build round=5 bin=glj wall=404.2 user=592.5 sys=16.9 rss=169872 load= temp=- mhz=
+18:51:02.673 run      workload=transient-build round=5 bin=graal-O3 wall=60.3 user=53.0 sys=5.0 rss=55456 load= temp=- mhz=
+18:51:02.733 run      workload=transient-build round=6 bin=graal-O3 wall=60.3 user=53.0 sys=5.1 rss=55536 load= temp=- mhz=
+18:51:03.136 run      workload=transient-build round=6 bin=glj wall=402.2 user=597.4 sys=16.7 rss=171168 load= temp=- mhz=
+18:51:03.539 run      workload=transient-build round=7 bin=glj wall=403.4 user=599.8 sys=16.6 rss=168160 load= temp=- mhz=
+18:51:03.600 run      workload=transient-build round=7 bin=graal-O3 wall=60.5 user=53.1 sys=5.1 rss=55680 load= temp=- mhz=
+18:51:03.661 run      workload=transient-build round=8 bin=graal-O3 wall=60.6 user=53.4 sys=5.0 rss=55456 load= temp=- mhz=
+18:51:04.060 run      workload=transient-build round=8 bin=glj wall=399.0 user=596.8 sys=16.8 rss=170784 load= temp=- mhz=
+18:51:04.462 run      workload=transient-build round=9 bin=glj wall=401.8 user=595.4 sys=16.5 rss=169472 load= temp=- mhz=
+18:51:04.523 run      workload=transient-build round=9 bin=graal-O3 wall=60.3 user=53.0 sys=5.0 rss=55472 load= temp=- mhz=
+18:51:04.583 run      workload=transient-build round=10 bin=graal-O3 wall=60.7 user=53.4 sys=5.1 rss=55472 load= temp=- mhz=
+18:51:04.984 run      workload=transient-build round=10 bin=glj wall=400.6 user=603.8 sys=16.9 rss=170656 load= temp=- mhz=
+18:51:04.984 spread   workload=transient-build spread=0.5 limit=5.0
+18:51:04.984 result   [16/38] transient-build        glj=402ms graal-O3=61ms
+18:51:06.169 check    rule=max_busy value=7.1 limit=9.0 read=true load= temp=- mhz=
+18:51:06.169 check    rule=max_temp value=0.0 limit=0.0 read=false load= temp=- mhz=
+18:51:06.169 workload workload=lazy-pipeline load= temp=- mhz=
+18:51:06.321 warm     workload=lazy-pipeline bin=glj status="ok"
+18:51:06.434 warm     workload=lazy-pipeline bin=graal-O3 status="ok"
+18:51:06.574 run      workload=lazy-pipeline round=1 bin=glj wall=139.5 user=157.2 sys=9.4 rss=64944 load= temp=- mhz=
+18:51:06.688 run      workload=lazy-pipeline round=1 bin=graal-O3 wall=113.4 user=101.0 sys=9.4 rss=95824 load= temp=- mhz=
+18:51:06.801 run      workload=lazy-pipeline round=2 bin=graal-O3 wall=112.8 user=100.6 sys=9.4 rss=95824 load= temp=- mhz=
+18:51:06.940 run      workload=lazy-pipeline round=2 bin=glj wall=139.6 user=158.2 sys=8.8 rss=66688 load= temp=- mhz=
+18:51:07.080 run      workload=lazy-pipeline round=3 bin=glj wall=139.3 user=157.6 sys=8.6 rss=66848 load= temp=- mhz=
+18:51:07.194 run      workload=lazy-pipeline round=3 bin=graal-O3 wall=113.5 user=101.2 sys=9.4 rss=95824 load= temp=- mhz=
+18:51:07.306 run      workload=lazy-pipeline round=4 bin=graal-O3 wall=112.8 user=100.6 sys=9.4 rss=95824 load= temp=- mhz=
+18:51:07.446 run      workload=lazy-pipeline round=4 bin=glj wall=139.2 user=158.0 sys=8.5 rss=65872 load= temp=- mhz=
+18:51:07.585 run      workload=lazy-pipeline round=5 bin=glj wall=139.0 user=157.2 sys=8.4 rss=64912 load= temp=- mhz=
+18:51:07.699 run      workload=lazy-pipeline round=5 bin=graal-O3 wall=113.5 user=101.2 sys=9.3 rss=95824 load= temp=- mhz=
+18:51:07.811 run      workload=lazy-pipeline round=6 bin=graal-O3 wall=112.3 user=100.1 sys=9.3 rss=95312 load= temp=- mhz=
+18:51:07.951 run      workload=lazy-pipeline round=6 bin=glj wall=139.6 user=157.1 sys=9.3 rss=66176 load= temp=- mhz=
+18:51:08.091 run      workload=lazy-pipeline round=7 bin=glj wall=139.5 user=157.3 sys=8.6 rss=65552 load= temp=- mhz=
+18:51:08.204 run      workload=lazy-pipeline round=7 bin=graal-O3 wall=113.1 user=100.7 sys=9.4 rss=95312 load= temp=- mhz=
+18:51:08.317 run      workload=lazy-pipeline round=8 bin=graal-O3 wall=113.1 user=100.7 sys=9.4 rss=96080 load= temp=- mhz=
+18:51:08.457 run      workload=lazy-pipeline round=8 bin=glj wall=139.5 user=158.7 sys=8.9 rss=65168 load= temp=- mhz=
+18:51:08.596 run      workload=lazy-pipeline round=9 bin=glj wall=139.1 user=158.1 sys=8.7 rss=66928 load= temp=- mhz=
+18:51:08.709 run      workload=lazy-pipeline round=9 bin=graal-O3 wall=112.8 user=100.7 sys=9.2 rss=95568 load= temp=- mhz=
+18:51:08.823 run      workload=lazy-pipeline round=10 bin=graal-O3 wall=113.5 user=101.1 sys=9.5 rss=95888 load= temp=- mhz=
+18:51:08.962 run      workload=lazy-pipeline round=10 bin=glj wall=138.9 user=157.0 sys=8.6 rss=65552 load= temp=- mhz=
+18:51:08.962 spread   workload=lazy-pipeline spread=0.3 limit=5.0
+18:51:08.962 result   [17/38] lazy-pipeline          glj=139ms graal-O3=113ms
+18:51:10.144 check    rule=max_busy value=8.4 limit=9.0 read=true load= temp=- mhz=
+18:51:10.144 check    rule=max_temp value=0.0 limit=0.0 read=false load= temp=- mhz=
+18:51:10.144 workload workload=reduce-range load= temp=- mhz=
+18:51:10.602 warm     workload=reduce-range bin=glj status="ok"
+18:51:11.172 warm     workload=reduce-range bin=graal-O3 status="ok"
+18:51:11.617 run      workload=reduce-range round=1 bin=glj wall=445.2 user=488.1 sys=10.8 rss=47392 load= temp=- mhz=
+18:51:12.187 run      workload=reduce-range round=1 bin=graal-O3 wall=569.5 user=551.7 sys=14.1 rss=102528 load= temp=- mhz=
+18:51:12.757 run      workload=reduce-range round=2 bin=graal-O3 wall=569.5 user=551.7 sys=14.0 rss=102528 load= temp=- mhz=
+18:51:13.201 run      workload=reduce-range round=2 bin=glj wall=444.2 user=487.7 sys=11.4 rss=47280 load= temp=- mhz=
+18:51:13.647 run      workload=reduce-range round=3 bin=glj wall=445.9 user=490.2 sys=10.8 rss=46496 load= temp=- mhz=
+18:51:14.217 run      workload=reduce-range round=3 bin=graal-O3 wall=569.4 user=551.6 sys=14.0 rss=102528 load= temp=- mhz=
+18:51:14.786 run      workload=reduce-range round=4 bin=graal-O3 wall=569.2 user=551.6 sys=13.8 rss=102528 load= temp=- mhz=
+18:51:15.231 run      workload=reduce-range round=4 bin=glj wall=444.3 user=487.9 sys=10.5 rss=47072 load= temp=- mhz=
+18:51:15.678 run      workload=reduce-range round=5 bin=glj wall=446.7 user=490.2 sys=10.9 rss=47360 load= temp=- mhz=
+18:51:16.247 run      workload=reduce-range round=5 bin=graal-O3 wall=569.4 user=551.7 sys=13.9 rss=102528 load= temp=- mhz=
+18:51:16.816 run      workload=reduce-range round=6 bin=graal-O3 wall=569.0 user=551.6 sys=13.8 rss=102592 load= temp=- mhz=
+18:51:17.262 run      workload=reduce-range round=6 bin=glj wall=445.3 user=489.5 sys=10.8 rss=47184 load= temp=- mhz=
+18:51:17.707 run      workload=reduce-range round=7 bin=glj wall=444.6 user=489.0 sys=10.5 rss=45984 load= temp=- mhz=
+18:51:18.277 run      workload=reduce-range round=7 bin=graal-O3 wall=569.7 user=551.8 sys=14.0 rss=102752 load= temp=- mhz=
+18:51:18.846 run      workload=reduce-range round=8 bin=graal-O3 wall=569.2 user=551.6 sys=13.9 rss=102592 load= temp=- mhz=
+18:51:19.291 run      workload=reduce-range round=8 bin=glj wall=444.6 user=488.1 sys=10.1 rss=46256 load= temp=- mhz=
+18:51:19.735 run      workload=reduce-range round=9 bin=glj wall=444.2 user=489.1 sys=11.5 rss=47360 load= temp=- mhz=
+18:51:20.305 run      workload=reduce-range round=9 bin=graal-O3 wall=569.5 user=551.6 sys=14.1 rss=102528 load= temp=- mhz=
+18:51:20.874 run      workload=reduce-range round=10 bin=graal-O3 wall=569.3 user=551.6 sys=14.0 rss=102528 load= temp=- mhz=
+18:51:21.318 run      workload=reduce-range round=10 bin=glj wall=443.8 user=487.0 sys=10.6 rss=46080 load= temp=- mhz=
+18:51:21.318 spread   workload=reduce-range spread=0.2 limit=5.0
+18:51:21.318 result   [18/38] reduce-range           glj=445ms graal-O3=569ms
+18:51:22.503 check    rule=max_busy value=8.0 limit=9.0 read=true load= temp=- mhz=
+18:51:22.503 check    rule=max_temp value=0.0 limit=0.0 read=false load= temp=- mhz=
+18:51:22.503 workload workload=transduce load= temp=- mhz=
+18:51:22.992 warm     workload=transduce bin=glj status="ok"
+18:51:23.084 warm     workload=transduce bin=graal-O3 status="ok"
+18:51:23.563 run      workload=transduce round=1 bin=glj wall=479.4 user=487.9 sys=6.4 rss=41520 load= temp=- mhz=
+18:51:23.655 run      workload=transduce round=1 bin=graal-O3 wall=91.7 user=83.1 sys=5.7 rss=59952 load= temp=- mhz=
+18:51:23.746 run      workload=transduce round=2 bin=graal-O3 wall=91.1 user=82.9 sys=5.5 rss=59952 load= temp=- mhz=
+18:51:24.226 run      workload=transduce round=2 bin=glj wall=479.7 user=488.6 sys=6.0 rss=41648 load= temp=- mhz=
+18:51:24.703 run      workload=transduce round=3 bin=glj wall=476.5 user=485.2 sys=6.1 rss=41536 load= temp=- mhz=
+18:51:24.795 run      workload=transduce round=3 bin=graal-O3 wall=91.6 user=83.0 sys=5.8 rss=60080 load= temp=- mhz=
+18:51:24.886 run      workload=transduce round=4 bin=graal-O3 wall=91.3 user=83.0 sys=5.6 rss=60272 load= temp=- mhz=
+18:51:25.362 run      workload=transduce round=4 bin=glj wall=475.1 user=484.8 sys=6.2 rss=41936 load= temp=- mhz=
+18:51:25.839 run      workload=transduce round=5 bin=glj wall=477.6 user=486.6 sys=6.2 rss=41040 load= temp=- mhz=
+18:51:25.931 run      workload=transduce round=5 bin=graal-O3 wall=91.8 user=83.2 sys=5.8 rss=59952 load= temp=- mhz=
+18:51:26.023 run      workload=transduce round=6 bin=graal-O3 wall=91.5 user=83.1 sys=5.5 rss=59952 load= temp=- mhz=
+18:51:26.502 run      workload=transduce round=6 bin=glj wall=479.2 user=489.0 sys=6.2 rss=41792 load= temp=- mhz=
+18:51:26.982 run      workload=transduce round=7 bin=glj wall=479.6 user=489.5 sys=6.2 rss=41152 load= temp=- mhz=
+18:51:27.074 run      workload=transduce round=7 bin=graal-O3 wall=91.8 user=83.2 sys=5.9 rss=60208 load= temp=- mhz=
+18:51:27.165 run      workload=transduce round=8 bin=graal-O3 wall=91.3 user=83.0 sys=5.6 rss=59968 load= temp=- mhz=
+18:51:27.643 run      workload=transduce round=8 bin=glj wall=478.0 user=486.1 sys=5.9 rss=41616 load= temp=- mhz=
+18:51:28.119 run      workload=transduce round=9 bin=glj wall=475.6 user=486.1 sys=6.3 rss=40960 load= temp=- mhz=
+18:51:28.211 run      workload=transduce round=9 bin=graal-O3 wall=91.5 user=83.1 sys=5.8 rss=60272 load= temp=- mhz=
+18:51:28.302 run      workload=transduce round=10 bin=graal-O3 wall=91.5 user=83.2 sys=5.6 rss=60208 load= temp=- mhz=
+18:51:28.781 run      workload=transduce round=10 bin=glj wall=478.5 user=487.7 sys=6.2 rss=41616 load= temp=- mhz=
+18:51:28.781 spread   workload=transduce spread=0.4 limit=5.0
+18:51:28.781 result   [19/38] transduce              glj=478ms graal-O3=92ms
+18:51:29.965 check    rule=max_busy value=8.6 limit=9.0 read=true load= temp=- mhz=
+18:51:29.965 check    rule=max_temp value=0.0 limit=0.0 read=false load= temp=- mhz=
+18:51:29.965 workload workload=sort-by-cmp load= temp=- mhz=
+18:51:30.369 warm     workload=sort-by-cmp bin=glj status="ok"
+18:51:30.538 warm     workload=sort-by-cmp bin=graal-O3 status="ok"
+18:51:30.931 run      workload=sort-by-cmp round=1 bin=glj wall=392.6 user=438.7 sys=10.2 rss=82848 load= temp=- mhz=
+18:51:31.099 run      workload=sort-by-cmp round=1 bin=graal-O3 wall=167.9 user=158.4 sys=6.5 rss=74496 load= temp=- mhz=
+18:51:31.267 run      workload=sort-by-cmp round=2 bin=graal-O3 wall=167.6 user=158.4 sys=6.5 rss=74496 load= temp=- mhz=
+18:51:31.660 run      workload=sort-by-cmp round=2 bin=glj wall=393.5 user=425.0 sys=9.0 rss=84784 load= temp=- mhz=
+18:51:32.053 run      workload=sort-by-cmp round=3 bin=glj wall=392.5 user=440.8 sys=10.0 rss=83632 load= temp=- mhz=
+18:51:32.221 run      workload=sort-by-cmp round=3 bin=graal-O3 wall=167.9 user=158.7 sys=6.5 rss=74720 load= temp=- mhz=
+18:51:32.389 run      workload=sort-by-cmp round=4 bin=graal-O3 wall=168.0 user=158.8 sys=6.4 rss=74496 load= temp=- mhz=
+18:51:32.782 run      workload=sort-by-cmp round=4 bin=glj wall=393.1 user=427.5 sys=10.6 rss=85504 load= temp=- mhz=
+18:51:33.175 run      workload=sort-by-cmp round=5 bin=glj wall=392.8 user=435.2 sys=9.6 rss=81216 load= temp=- mhz=
+18:51:33.343 run      workload=sort-by-cmp round=5 bin=graal-O3 wall=167.7 user=158.7 sys=6.4 rss=74496 load= temp=- mhz=
+18:51:33.511 run      workload=sort-by-cmp round=6 bin=graal-O3 wall=167.8 user=158.6 sys=6.4 rss=74752 load= temp=- mhz=
+18:51:33.901 run      workload=sort-by-cmp round=6 bin=glj wall=389.5 user=437.2 sys=9.1 rss=77120 load= temp=- mhz=
+18:51:34.295 run      workload=sort-by-cmp round=7 bin=glj wall=394.0 user=424.9 sys=9.1 rss=83728 load= temp=- mhz=
+18:51:34.463 run      workload=sort-by-cmp round=7 bin=graal-O3 wall=168.3 user=158.9 sys=6.6 rss=74496 load= temp=- mhz=
+18:51:34.631 run      workload=sort-by-cmp round=8 bin=graal-O3 wall=167.7 user=158.5 sys=6.5 rss=74496 load= temp=- mhz=
+18:51:35.025 run      workload=sort-by-cmp round=8 bin=glj wall=394.4 user=425.9 sys=9.9 rss=87376 load= temp=- mhz=
+18:51:35.419 run      workload=sort-by-cmp round=9 bin=glj wall=393.0 user=431.3 sys=10.3 rss=84352 load= temp=- mhz=
+18:51:35.587 run      workload=sort-by-cmp round=9 bin=graal-O3 wall=168.3 user=159.0 sys=6.5 rss=74496 load= temp=- mhz=
+18:51:35.755 run      workload=sort-by-cmp round=10 bin=graal-O3 wall=168.0 user=158.8 sys=6.4 rss=74496 load= temp=- mhz=
+18:51:36.146 run      workload=sort-by-cmp round=10 bin=glj wall=391.1 user=449.6 sys=10.5 rss=82592 load= temp=- mhz=
+18:51:36.146 spread   workload=sort-by-cmp spread=0.4 limit=5.0
+18:51:36.146 result   [20/38] sort-by-cmp            glj=393ms graal-O3=168ms
+18:51:37.331 check    rule=max_busy value=7.9 limit=9.0 read=true load= temp=- mhz=
+18:51:37.331 check    rule=max_temp value=0.0 limit=0.0 read=false load= temp=- mhz=
+18:51:37.331 workload workload=str-build load= temp=- mhz=
+18:51:37.780 warm     workload=str-build bin=glj status="ok"
+18:51:38.291 warm     workload=str-build bin=graal-O3 status="ok"
+18:51:38.725 run      workload=str-build round=1 bin=glj wall=433.9 user=514.8 sys=24.5 rss=290224 load= temp=- mhz=
+18:51:39.237 run      workload=str-build round=1 bin=graal-O3 wall=511.6 user=488.9 sys=18.6 rss=206240 load= temp=- mhz=
+18:51:39.748 run      workload=str-build round=2 bin=graal-O3 wall=510.9 user=488.0 sys=18.8 rss=206304 load= temp=- mhz=
+18:51:40.183 run      workload=str-build round=2 bin=glj wall=435.0 user=522.9 sys=26.3 rss=319664 load= temp=- mhz=
+18:51:40.618 run      workload=str-build round=3 bin=glj wall=434.4 user=521.3 sys=25.8 rss=319536 load= temp=- mhz=
+18:51:41.128 run      workload=str-build round=3 bin=graal-O3 wall=510.2 user=487.3 sys=18.5 rss=206240 load= temp=- mhz=
+18:51:41.639 run      workload=str-build round=4 bin=graal-O3 wall=511.4 user=488.4 sys=18.4 rss=206240 load= temp=- mhz=
+18:51:42.073 run      workload=str-build round=4 bin=glj wall=433.7 user=509.0 sys=24.4 rss=290448 load= temp=- mhz=
+18:51:42.510 run      workload=str-build round=5 bin=glj wall=436.4 user=516.6 sys=25.9 rss=319232 load= temp=- mhz=
+18:51:43.021 run      workload=str-build round=5 bin=graal-O3 wall=510.8 user=488.0 sys=18.4 rss=206240 load= temp=- mhz=
+18:51:43.531 run      workload=str-build round=6 bin=graal-O3 wall=510.4 user=487.4 sys=18.7 rss=206496 load= temp=- mhz=
+18:51:43.968 run      workload=str-build round=6 bin=glj wall=437.0 user=519.7 sys=26.5 rss=318896 load= temp=- mhz=
+18:51:44.405 run      workload=str-build round=7 bin=glj wall=436.4 user=524.1 sys=26.1 rss=319312 load= temp=- mhz=
+18:51:44.917 run      workload=str-build round=7 bin=graal-O3 wall=511.7 user=488.7 sys=18.8 rss=206304 load= temp=- mhz=
+18:51:45.427 run      workload=str-build round=8 bin=graal-O3 wall=510.0 user=487.3 sys=18.7 rss=206240 load= temp=- mhz=
+18:51:45.860 run      workload=str-build round=8 bin=glj wall=432.8 user=510.8 sys=24.6 rss=290688 load= temp=- mhz=
+18:51:46.297 run      workload=str-build round=9 bin=glj wall=437.3 user=520.0 sys=26.3 rss=319312 load= temp=- mhz=
+18:51:46.808 run      workload=str-build round=9 bin=graal-O3 wall=510.8 user=488.2 sys=18.6 rss=206240 load= temp=- mhz=
+18:51:47.320 run      workload=str-build round=10 bin=graal-O3 wall=511.5 user=488.5 sys=18.8 rss=206464 load= temp=- mhz=
+18:51:47.756 run      workload=str-build round=10 bin=glj wall=436.7 user=513.7 sys=25.7 rss=319040 load= temp=- mhz=
+18:51:47.756 spread   workload=str-build spread=0.4 limit=5.0
+18:51:47.756 result   [21/38] str-build              glj=436ms graal-O3=511ms
+18:51:48.941 check    rule=max_busy value=8.1 limit=9.0 read=true load= temp=- mhz=
+18:51:48.941 check    rule=max_temp value=0.0 limit=0.0 read=false load= temp=- mhz=
+18:51:48.941 workload workload=frequencies-text load= temp=- mhz=
+18:51:49.446 warm     workload=frequencies-text bin=glj status="ok"
+18:51:49.469 warm     workload=frequencies-text bin=graal-O3 status="ok"
+18:51:49.960 run      workload=frequencies-text round=1 bin=glj wall=491.4 user=499.2 sys=5.9 rss=44320 load= temp=- mhz=
+18:51:49.983 run      workload=frequencies-text round=1 bin=graal-O3 wall=22.4 user=16.4 sys=3.9 rss=33840 load= temp=- mhz=
+18:51:50.005 run      workload=frequencies-text round=2 bin=graal-O3 wall=22.1 user=16.4 sys=3.8 rss=33840 load= temp=- mhz=
+18:51:50.496 run      workload=frequencies-text round=2 bin=glj wall=491.5 user=499.8 sys=5.9 rss=44320 load= temp=- mhz=
+18:51:50.989 run      workload=frequencies-text round=3 bin=glj wall=492.5 user=500.4 sys=6.3 rss=44640 load= temp=- mhz=
+18:51:51.012 run      workload=frequencies-text round=3 bin=graal-O3 wall=22.3 user=16.4 sys=3.8 rss=33840 load= temp=- mhz=
+18:51:51.034 run      workload=frequencies-text round=4 bin=graal-O3 wall=22.3 user=16.4 sys=3.8 rss=33968 load= temp=- mhz=
+18:51:51.526 run      workload=frequencies-text round=4 bin=glj wall=491.5 user=499.0 sys=5.7 rss=44400 load= temp=- mhz=
+18:51:52.017 run      workload=frequencies-text round=5 bin=glj wall=491.2 user=499.6 sys=6.0 rss=43488 load= temp=- mhz=
+18:51:52.039 run      workload=frequencies-text round=5 bin=graal-O3 wall=22.4 user=16.4 sys=3.9 rss=33840 load= temp=- mhz=
+18:51:52.061 run      workload=frequencies-text round=6 bin=graal-O3 wall=21.9 user=16.3 sys=3.6 rss=33840 load= temp=- mhz=
+18:51:52.552 run      workload=frequencies-text round=6 bin=glj wall=490.4 user=498.8 sys=6.2 rss=44288 load= temp=- mhz=
+18:51:53.043 run      workload=frequencies-text round=7 bin=glj wall=491.3 user=500.6 sys=6.6 rss=44848 load= temp=- mhz=
+18:51:53.066 run      workload=frequencies-text round=7 bin=graal-O3 wall=22.5 user=16.4 sys=3.9 rss=33952 load= temp=- mhz=
+18:51:53.088 run      workload=frequencies-text round=8 bin=graal-O3 wall=21.9 user=16.3 sys=3.6 rss=33840 load= temp=- mhz=
+18:51:53.579 run      workload=frequencies-text round=8 bin=glj wall=490.7 user=499.0 sys=5.8 rss=43776 load= temp=- mhz=
+18:51:54.070 run      workload=frequencies-text round=9 bin=glj wall=490.8 user=498.1 sys=6.3 rss=44496 load= temp=- mhz=
+18:51:54.092 run      workload=frequencies-text round=9 bin=graal-O3 wall=22.4 user=16.4 sys=3.9 rss=33952 load= temp=- mhz=
+18:51:54.115 run      workload=frequencies-text round=10 bin=graal-O3 wall=22.2 user=16.4 sys=3.7 rss=34096 load= temp=- mhz=
+18:51:54.606 run      workload=frequencies-text round=10 bin=glj wall=491.2 user=499.2 sys=5.6 rss=44272 load= temp=- mhz=
+18:51:54.606 spread   workload=frequencies-text spread=0.1 limit=5.0
+18:51:54.606 result   [22/38] frequencies-text       glj=491ms graal-O3=22ms
+18:51:55.787 check    rule=max_busy value=8.2 limit=9.0 read=true load= temp=- mhz=
+18:51:55.788 check    rule=max_temp value=0.0 limit=0.0 read=false load= temp=- mhz=
+18:51:55.788 workload workload=str-scan load= temp=- mhz=
+18:51:56.083 warm     workload=str-scan bin=glj status="ok"
+18:51:56.252 warm     workload=str-scan bin=graal-O3 status="ok"
+18:51:56.534 run      workload=str-scan round=1 bin=glj wall=281.8 user=297.7 sys=6.7 rss=42944 load= temp=- mhz=
+18:51:56.702 run      workload=str-scan round=1 bin=graal-O3 wall=168.0 user=159.3 sys=5.8 rss=60784 load= temp=- mhz=
+18:51:56.870 run      workload=str-scan round=2 bin=graal-O3 wall=168.0 user=159.3 sys=5.8 rss=60640 load= temp=- mhz=
+18:51:57.152 run      workload=str-scan round=2 bin=glj wall=281.9 user=297.0 sys=6.5 rss=42896 load= temp=- mhz=
+18:51:57.434 run      workload=str-scan round=3 bin=glj wall=282.2 user=299.2 sys=6.5 rss=42800 load= temp=- mhz=
+18:51:57.603 run      workload=str-scan round=3 bin=graal-O3 wall=168.8 user=160.4 sys=5.7 rss=60528 load= temp=- mhz=
+18:51:57.772 run      workload=str-scan round=4 bin=graal-O3 wall=168.0 user=159.3 sys=5.8 rss=60784 load= temp=- mhz=
+18:51:58.053 run      workload=str-scan round=4 bin=glj wall=281.2 user=298.0 sys=6.4 rss=42912 load= temp=- mhz=
+18:51:58.335 run      workload=str-scan round=5 bin=glj wall=282.5 user=300.1 sys=6.4 rss=42896 load= temp=- mhz=
+18:51:58.503 run      workload=str-scan round=5 bin=graal-O3 wall=167.8 user=159.3 sys=5.7 rss=60528 load= temp=- mhz=
+18:51:58.671 run      workload=str-scan round=6 bin=graal-O3 wall=167.7 user=159.3 sys=5.8 rss=60528 load= temp=- mhz=
+18:51:58.955 run      workload=str-scan round=6 bin=glj wall=283.6 user=299.9 sys=6.6 rss=42096 load= temp=- mhz=
+18:51:59.238 run      workload=str-scan round=7 bin=glj wall=283.2 user=300.3 sys=6.6 rss=42448 load= temp=- mhz=
+18:51:59.406 run      workload=str-scan round=7 bin=graal-O3 wall=168.1 user=159.5 sys=5.7 rss=60784 load= temp=- mhz=
+18:51:59.575 run      workload=str-scan round=8 bin=graal-O3 wall=168.2 user=159.3 sys=5.9 rss=60544 load= temp=- mhz=
+18:51:59.857 run      workload=str-scan round=8 bin=glj wall=282.4 user=298.7 sys=6.8 rss=43024 load= temp=- mhz=
+18:52:00.140 run      workload=str-scan round=9 bin=glj wall=282.1 user=299.4 sys=7.1 rss=42496 load= temp=- mhz=
+18:52:00.308 run      workload=str-scan round=9 bin=graal-O3 wall=168.0 user=159.3 sys=5.8 rss=60528 load= temp=- mhz=
+18:52:00.476 run      workload=str-scan round=10 bin=graal-O3 wall=168.1 user=159.5 sys=5.8 rss=60528 load= temp=- mhz=
+18:52:00.758 run      workload=str-scan round=10 bin=glj wall=281.6 user=298.3 sys=7.0 rss=42992 load= temp=- mhz=
+18:52:00.758 spread   workload=str-scan spread=0.3 limit=5.0
+18:52:00.758 result   [23/38] str-scan               glj=282ms graal-O3=168ms
+18:52:01.941 check    rule=max_busy value=7.7 limit=9.0 read=true load= temp=- mhz=
+18:52:01.941 check    rule=max_temp value=0.0 limit=0.0 read=false load= temp=- mhz=
+18:52:01.942 workload workload=str-chars load= temp=- mhz=
+18:52:02.223 warm     workload=str-chars bin=glj status="ok"
+18:52:02.305 warm     workload=str-chars bin=graal-O3 status="ok"
+18:52:02.575 run      workload=str-chars round=1 bin=glj wall=270.5 user=285.1 sys=6.9 rss=42512 load= temp=- mhz=
+18:52:02.656 run      workload=str-chars round=1 bin=graal-O3 wall=80.2 user=71.9 sys=5.8 rss=60448 load= temp=- mhz=
+18:52:02.736 run      workload=str-chars round=2 bin=graal-O3 wall=79.9 user=71.8 sys=5.6 rss=60448 load= temp=- mhz=
+18:52:03.006 run      workload=str-chars round=2 bin=glj wall=270.1 user=284.8 sys=6.5 rss=42528 load= temp=- mhz=
+18:52:03.275 run      workload=str-chars round=3 bin=glj wall=269.3 user=284.9 sys=6.4 rss=42272 load= temp=- mhz=
+18:52:03.355 run      workload=str-chars round=3 bin=graal-O3 wall=80.1 user=71.9 sys=5.6 rss=60448 load= temp=- mhz=
+18:52:03.436 run      workload=str-chars round=4 bin=graal-O3 wall=80.1 user=71.8 sys=5.8 rss=60448 load= temp=- mhz=
+18:52:03.706 run      workload=str-chars round=4 bin=glj wall=270.2 user=284.1 sys=6.6 rss=42368 load= temp=- mhz=
+18:52:03.977 run      workload=str-chars round=5 bin=glj wall=270.5 user=284.3 sys=6.5 rss=42448 load= temp=- mhz=
+18:52:04.057 run      workload=str-chars round=5 bin=graal-O3 wall=80.2 user=71.9 sys=5.8 rss=60448 load= temp=- mhz=
+18:52:04.137 run      workload=str-chars round=6 bin=graal-O3 wall=79.9 user=71.8 sys=5.7 rss=60448 load= temp=- mhz=
+18:52:04.407 run      workload=str-chars round=6 bin=glj wall=270.2 user=284.4 sys=7.0 rss=43152 load= temp=- mhz=
+18:52:04.678 run      workload=str-chars round=7 bin=glj wall=270.6 user=285.2 sys=7.2 rss=43280 load= temp=- mhz=
+18:52:04.758 run      workload=str-chars round=7 bin=graal-O3 wall=80.3 user=71.9 sys=5.7 rss=60448 load= temp=- mhz=
+18:52:04.839 run      workload=str-chars round=8 bin=graal-O3 wall=80.1 user=71.8 sys=5.8 rss=60448 load= temp=- mhz=
+18:52:05.109 run      workload=str-chars round=8 bin=glj wall=269.9 user=284.4 sys=6.7 rss=42512 load= temp=- mhz=
+18:52:05.379 run      workload=str-chars round=9 bin=glj wall=270.1 user=285.0 sys=7.0 rss=42752 load= temp=- mhz=
+18:52:05.459 run      workload=str-chars round=9 bin=graal-O3 wall=80.1 user=71.8 sys=5.8 rss=60448 load= temp=- mhz=
+18:52:05.539 run      workload=str-chars round=10 bin=graal-O3 wall=80.1 user=71.8 sys=5.7 rss=60448 load= temp=- mhz=
+18:52:05.809 run      workload=str-chars round=10 bin=glj wall=269.9 user=284.6 sys=6.5 rss=42384 load= temp=- mhz=
+18:52:05.809 spread   workload=str-chars spread=0.2 limit=5.0
+18:52:05.809 result   [24/38] str-chars              glj=270ms graal-O3=80ms
+18:52:06.993 check    rule=max_busy value=7.3 limit=9.0 read=true load= temp=- mhz=
+18:52:06.993 check    rule=max_temp value=0.0 limit=0.0 read=false load= temp=- mhz=
+18:52:06.994 workload workload=regex-scan load= temp=- mhz=
+18:52:07.360 warm     workload=regex-scan bin=glj status="ok"
+18:52:07.544 warm     workload=regex-scan bin=graal-O3 status="ok"
+18:52:07.897 run      workload=regex-scan round=1 bin=glj wall=353.3 user=361.1 sys=16.6 rss=142704 load= temp=- mhz=
+18:52:08.081 run      workload=regex-scan round=1 bin=graal-O3 wall=183.7 user=168.4 sys=12.2 rss=103440 load= temp=- mhz=
+18:52:08.265 run      workload=regex-scan round=2 bin=graal-O3 wall=183.7 user=168.6 sys=12.1 rss=103440 load= temp=- mhz=
+18:52:08.618 run      workload=regex-scan round=2 bin=glj wall=352.5 user=368.1 sys=15.7 rss=116480 load= temp=- mhz=
+18:52:08.970 run      workload=regex-scan round=3 bin=glj wall=352.1 user=365.2 sys=15.1 rss=117568 load= temp=- mhz=
+18:52:09.154 run      workload=regex-scan round=3 bin=graal-O3 wall=184.2 user=169.0 sys=12.2 rss=103696 load= temp=- mhz=
+18:52:09.338 run      workload=regex-scan round=4 bin=graal-O3 wall=183.4 user=168.3 sys=12.0 rss=103440 load= temp=- mhz=
+18:52:09.690 run      workload=regex-scan round=4 bin=glj wall=352.4 user=366.0 sys=14.7 rss=116096 load= temp=- mhz=
+18:52:10.043 run      workload=regex-scan round=5 bin=glj wall=353.0 user=360.5 sys=16.6 rss=142832 load= temp=- mhz=
+18:52:10.227 run      workload=regex-scan round=5 bin=graal-O3 wall=183.5 user=168.4 sys=12.1 rss=103440 load= temp=- mhz=
+18:52:10.410 run      workload=regex-scan round=6 bin=graal-O3 wall=183.0 user=168.1 sys=12.1 rss=103440 load= temp=- mhz=
+18:52:10.763 run      workload=regex-scan round=6 bin=glj wall=353.0 user=367.1 sys=15.8 rss=116320 load= temp=- mhz=
+18:52:11.116 run      workload=regex-scan round=7 bin=glj wall=352.9 user=360.9 sys=16.2 rss=142672 load= temp=- mhz=
+18:52:11.300 run      workload=regex-scan round=7 bin=graal-O3 wall=183.5 user=168.3 sys=12.1 rss=103696 load= temp=- mhz=
+18:52:11.486 run      workload=regex-scan round=8 bin=graal-O3 wall=186.5 user=171.5 sys=12.2 rss=103440 load= temp=- mhz=
+18:52:11.848 run      workload=regex-scan round=8 bin=glj wall=361.7 user=380.6 sys=17.5 rss=115344 load= temp=- mhz=
+18:52:12.201 run      workload=regex-scan round=9 bin=glj wall=352.3 user=367.5 sys=15.0 rss=115648 load= temp=- mhz=
+18:52:12.384 run      workload=regex-scan round=9 bin=graal-O3 wall=183.7 user=168.5 sys=12.3 rss=103440 load= temp=- mhz=
+18:52:12.568 run      workload=regex-scan round=10 bin=graal-O3 wall=183.2 user=168.2 sys=12.2 rss=103504 load= temp=- mhz=
+18:52:12.921 run      workload=regex-scan round=10 bin=glj wall=353.2 user=367.0 sys=14.9 rss=116640 load= temp=- mhz=
+18:52:12.921 spread   workload=regex-scan spread=0.8 limit=5.0
+18:52:12.921 result   [25/38] regex-scan             glj=353ms graal-O3=184ms
+18:52:14.106 check    rule=max_busy value=8.8 limit=9.0 read=true load= temp=- mhz=
+18:52:14.106 check    rule=max_temp value=0.0 limit=0.0 read=false load= temp=- mhz=
+18:52:14.106 workload workload=multimethod-dispatch load= temp=- mhz=
+18:52:14.531 warm     workload=multimethod-dispatch bin=glj status="ok"
+18:52:14.764 warm     workload=multimethod-dispatch bin=graal-O3 status="ok"
+18:52:15.179 run      workload=multimethod-dispatch round=1 bin=glj wall=414.9 user=437.4 sys=7.8 rss=43360 load= temp=- mhz=
+18:52:15.412 run      workload=multimethod-dispatch round=1 bin=graal-O3 wall=232.8 user=224.1 sys=5.7 rss=58944 load= temp=- mhz=
+18:52:15.644 run      workload=multimethod-dispatch round=2 bin=graal-O3 wall=232.3 user=223.6 sys=5.8 rss=59056 load= temp=- mhz=
+18:52:16.057 run      workload=multimethod-dispatch round=2 bin=glj wall=412.9 user=436.3 sys=7.8 rss=42672 load= temp=- mhz=
+18:52:16.470 run      workload=multimethod-dispatch round=3 bin=glj wall=412.0 user=434.8 sys=7.6 rss=42480 load= temp=- mhz=
+18:52:16.702 run      workload=multimethod-dispatch round=3 bin=graal-O3 wall=232.7 user=223.9 sys=5.7 rss=58944 load= temp=- mhz=
+18:52:16.935 run      workload=multimethod-dispatch round=4 bin=graal-O3 wall=232.4 user=223.6 sys=5.7 rss=58960 load= temp=- mhz=
+18:52:17.348 run      workload=multimethod-dispatch round=4 bin=glj wall=413.0 user=436.2 sys=7.9 rss=42512 load= temp=- mhz=
+18:52:17.762 run      workload=multimethod-dispatch round=5 bin=glj wall=413.6 user=436.3 sys=7.6 rss=42608 load= temp=- mhz=
+18:52:17.995 run      workload=multimethod-dispatch round=5 bin=graal-O3 wall=233.1 user=224.3 sys=5.8 rss=58944 load= temp=- mhz=
+18:52:18.227 run      workload=multimethod-dispatch round=6 bin=graal-O3 wall=231.6 user=222.9 sys=5.7 rss=58944 load= temp=- mhz=
+18:52:18.639 run      workload=multimethod-dispatch round=6 bin=glj wall=411.9 user=433.8 sys=7.6 rss=42400 load= temp=- mhz=
+18:52:19.050 run      workload=multimethod-dispatch round=7 bin=glj wall=411.6 user=435.3 sys=7.6 rss=42720 load= temp=- mhz=
+18:52:19.283 run      workload=multimethod-dispatch round=7 bin=graal-O3 wall=232.7 user=223.8 sys=5.9 rss=58944 load= temp=- mhz=
+18:52:19.516 run      workload=multimethod-dispatch round=8 bin=graal-O3 wall=232.6 user=223.7 sys=5.6 rss=59136 load= temp=- mhz=
+18:52:19.929 run      workload=multimethod-dispatch round=8 bin=glj wall=412.6 user=435.5 sys=8.2 rss=42864 load= temp=- mhz=
+18:52:20.341 run      workload=multimethod-dispatch round=9 bin=glj wall=412.1 user=435.9 sys=7.8 rss=42752 load= temp=- mhz=
+18:52:20.574 run      workload=multimethod-dispatch round=9 bin=graal-O3 wall=232.6 user=224.0 sys=5.7 rss=58944 load= temp=- mhz=
+18:52:20.807 run      workload=multimethod-dispatch round=10 bin=graal-O3 wall=233.4 user=224.6 sys=5.7 rss=58944 load= temp=- mhz=
+18:52:21.220 run      workload=multimethod-dispatch round=10 bin=glj wall=413.2 user=435.7 sys=7.5 rss=42752 load= temp=- mhz=
+18:52:21.220 spread   workload=multimethod-dispatch spread=0.2 limit=5.0
+18:52:21.220 result   [26/38] multimethod-dispatch   glj=413ms graal-O3=233ms
+18:52:22.406 check    rule=max_busy value=8.2 limit=9.0 read=true load= temp=- mhz=
+18:52:22.406 check    rule=max_temp value=0.0 limit=0.0 read=false load= temp=- mhz=
+18:52:22.406 workload workload=records load= temp=- mhz=
+18:52:22.804 warm     workload=records bin=glj status="ok"
+18:52:23.015 warm     workload=records bin=graal-O3 status="ok"
+18:52:23.400 run      workload=records round=1 bin=glj wall=384.5 user=460.2 sys=14.7 rss=39248 load= temp=- mhz=
+18:52:23.611 run      workload=records round=1 bin=graal-O3 wall=211.2 user=202.4 sys=5.9 rss=58608 load= temp=- mhz=
+18:52:23.823 run      workload=records round=2 bin=graal-O3 wall=211.6 user=202.4 sys=6.1 rss=58800 load= temp=- mhz=
+18:52:24.207 run      workload=records round=2 bin=glj wall=384.4 user=455.3 sys=14.2 rss=40464 load= temp=- mhz=
+18:52:24.593 run      workload=records round=3 bin=glj wall=385.0 user=459.5 sys=14.7 rss=39232 load= temp=- mhz=
+18:52:24.804 run      workload=records round=3 bin=graal-O3 wall=211.0 user=202.2 sys=6.1 rss=58608 load= temp=- mhz=
+18:52:25.015 run      workload=records round=4 bin=graal-O3 wall=211.5 user=202.5 sys=6.0 rss=58608 load= temp=- mhz=
+18:52:25.400 run      workload=records round=4 bin=glj wall=384.5 user=460.7 sys=14.8 rss=39120 load= temp=- mhz=
+18:52:25.784 run      workload=records round=5 bin=glj wall=384.0 user=458.5 sys=15.2 rss=39424 load= temp=- mhz=
+18:52:25.995 run      workload=records round=5 bin=graal-O3 wall=211.3 user=202.3 sys=6.0 rss=58608 load= temp=- mhz=
+18:52:26.207 run      workload=records round=6 bin=graal-O3 wall=211.1 user=202.3 sys=6.0 rss=58608 load= temp=- mhz=
+18:52:26.591 run      workload=records round=6 bin=glj wall=384.6 user=457.7 sys=14.4 rss=39216 load= temp=- mhz=
+18:52:26.977 run      workload=records round=7 bin=glj wall=385.9 user=462.1 sys=14.3 rss=39120 load= temp=- mhz=
+18:52:27.189 run      workload=records round=7 bin=graal-O3 wall=211.5 user=202.5 sys=6.3 rss=58864 load= temp=- mhz=
+18:52:27.401 run      workload=records round=8 bin=graal-O3 wall=211.4 user=202.5 sys=6.2 rss=58608 load= temp=- mhz=
+18:52:27.797 run      workload=records round=8 bin=glj wall=396.1 user=466.9 sys=15.0 rss=40640 load= temp=- mhz=
+18:52:28.181 run      workload=records round=9 bin=glj wall=384.3 user=460.4 sys=14.4 rss=39120 load= temp=- mhz=
+18:52:28.393 run      workload=records round=9 bin=graal-O3 wall=211.8 user=202.5 sys=6.2 rss=58608 load= temp=- mhz=
+18:52:28.604 run      workload=records round=10 bin=graal-O3 wall=211.3 user=202.4 sys=6.1 rss=58608 load= temp=- mhz=
+18:52:28.991 run      workload=records round=10 bin=glj wall=386.3 user=459.2 sys=14.8 rss=39168 load= temp=- mhz=
+18:52:28.991 spread   workload=records spread=0.9 limit=5.0
+18:52:28.991 result   [27/38] records                glj=385ms graal-O3=211ms
+18:52:30.175 check    rule=max_busy value=8.0 limit=9.0 read=true load= temp=- mhz=
+18:52:30.175 check    rule=max_temp value=0.0 limit=0.0 read=false load= temp=- mhz=
+18:52:30.175 workload workload=binary-trees load= temp=- mhz=
+18:52:30.328 warm     workload=binary-trees bin=glj status="ok"
+18:52:30.415 warm     workload=binary-trees bin=graal-O3 status="ok"
+18:52:30.554 run      workload=binary-trees round=1 bin=glj wall=138.9 user=158.6 sys=7.3 rss=52976 load= temp=- mhz=
+18:52:30.641 run      workload=binary-trees round=1 bin=graal-O3 wall=87.1 user=79.1 sys=5.4 rss=59680 load= temp=- mhz=
+18:52:30.729 run      workload=binary-trees round=2 bin=graal-O3 wall=87.1 user=79.1 sys=5.4 rss=59680 load= temp=- mhz=
+18:52:30.868 run      workload=binary-trees round=2 bin=glj wall=139.5 user=157.2 sys=8.3 rss=53808 load= temp=- mhz=
+18:52:31.008 run      workload=binary-trees round=3 bin=glj wall=139.7 user=158.7 sys=8.3 rss=55344 load= temp=- mhz=
+18:52:31.095 run      workload=binary-trees round=3 bin=graal-O3 wall=87.1 user=79.1 sys=5.4 rss=59680 load= temp=- mhz=
+18:52:31.182 run      workload=binary-trees round=4 bin=graal-O3 wall=87.1 user=79.1 sys=5.4 rss=59680 load= temp=- mhz=
+18:52:31.322 run      workload=binary-trees round=4 bin=glj wall=139.4 user=157.3 sys=8.1 rss=53808 load= temp=- mhz=
+18:52:31.461 run      workload=binary-trees round=5 bin=glj wall=139.1 user=158.3 sys=8.0 rss=53456 load= temp=- mhz=
+18:52:31.548 run      workload=binary-trees round=5 bin=graal-O3 wall=87.2 user=79.1 sys=5.4 rss=59680 load= temp=- mhz=
+18:52:31.635 run      workload=binary-trees round=6 bin=graal-O3 wall=86.9 user=79.1 sys=5.3 rss=59792 load= temp=- mhz=
+18:52:31.775 run      workload=binary-trees round=6 bin=glj wall=139.0 user=158.9 sys=7.4 rss=53872 load= temp=- mhz=
+18:52:31.914 run      workload=binary-trees round=7 bin=glj wall=139.2 user=158.7 sys=7.3 rss=53280 load= temp=- mhz=
+18:52:32.001 run      workload=binary-trees round=7 bin=graal-O3 wall=87.3 user=79.2 sys=5.5 rss=59680 load= temp=- mhz=
+18:52:32.088 run      workload=binary-trees round=8 bin=graal-O3 wall=87.0 user=79.2 sys=5.4 rss=59792 load= temp=- mhz=
+18:52:32.228 run      workload=binary-trees round=8 bin=glj wall=139.5 user=157.9 sys=8.1 rss=53344 load= temp=- mhz=
+18:52:32.368 run      workload=binary-trees round=9 bin=glj wall=139.5 user=157.7 sys=7.6 rss=53584 load= temp=- mhz=
+18:52:32.455 run      workload=binary-trees round=9 bin=graal-O3 wall=87.1 user=79.1 sys=5.4 rss=59680 load= temp=- mhz=
+18:52:32.542 run      workload=binary-trees round=10 bin=graal-O3 wall=87.0 user=79.1 sys=5.4 rss=59680 load= temp=- mhz=
+18:52:32.681 run      workload=binary-trees round=10 bin=glj wall=139.4 user=158.0 sys=7.8 rss=54704 load= temp=- mhz=
+18:52:32.682 spread   workload=binary-trees spread=0.2 limit=5.0
+18:52:32.682 result   [28/38] binary-trees           glj=139ms graal-O3=87ms
+18:52:33.864 check    rule=max_busy value=7.8 limit=9.0 read=true load= temp=- mhz=
+18:52:33.864 check    rule=max_temp value=0.0 limit=0.0 read=false load= temp=- mhz=
+18:52:33.864 workload workload=atom-swap load= temp=- mhz=
+18:52:34.348 warm     workload=atom-swap bin=glj status="ok"
+18:52:34.609 warm     workload=atom-swap bin=graal-O3 status="ok"
+18:52:35.079 run      workload=atom-swap round=1 bin=glj wall=469.8 user=498.5 sys=8.6 rss=44032 load= temp=- mhz=
+18:52:35.340 run      workload=atom-swap round=1 bin=graal-O3 wall=260.8 user=251.9 sys=5.9 rss=58496 load= temp=- mhz=
+18:52:35.601 run      workload=atom-swap round=2 bin=graal-O3 wall=261.1 user=252.1 sys=5.9 rss=58240 load= temp=- mhz=
+18:52:36.072 run      workload=atom-swap round=2 bin=glj wall=470.7 user=500.3 sys=8.8 rss=43536 load= temp=- mhz=
+18:52:36.541 run      workload=atom-swap round=3 bin=glj wall=468.8 user=497.5 sys=8.1 rss=43744 load= temp=- mhz=
+18:52:36.802 run      workload=atom-swap round=3 bin=graal-O3 wall=260.7 user=251.9 sys=5.8 rss=58304 load= temp=- mhz=
+18:52:37.063 run      workload=atom-swap round=4 bin=graal-O3 wall=261.2 user=252.2 sys=6.0 rss=58496 load= temp=- mhz=
+18:52:37.533 run      workload=atom-swap round=4 bin=glj wall=470.4 user=500.4 sys=8.2 rss=43680 load= temp=- mhz=
+18:52:38.003 run      workload=atom-swap round=5 bin=glj wall=470.0 user=500.3 sys=8.3 rss=44016 load= temp=- mhz=
+18:52:38.264 run      workload=atom-swap round=5 bin=graal-O3 wall=260.8 user=252.1 sys=5.8 rss=58240 load= temp=- mhz=
+18:52:38.525 run      workload=atom-swap round=6 bin=graal-O3 wall=260.7 user=251.8 sys=6.0 rss=58240 load= temp=- mhz=
+18:52:38.995 run      workload=atom-swap round=6 bin=glj wall=469.6 user=499.6 sys=8.3 rss=43568 load= temp=- mhz=
+18:52:39.463 run      workload=atom-swap round=7 bin=glj wall=468.2 user=499.0 sys=8.4 rss=44224 load= temp=- mhz=
+18:52:39.724 run      workload=atom-swap round=7 bin=graal-O3 wall=260.9 user=251.8 sys=5.9 rss=58496 load= temp=- mhz=
+18:52:39.986 run      workload=atom-swap round=8 bin=graal-O3 wall=261.4 user=252.2 sys=6.1 rss=58240 load= temp=- mhz=
+18:52:40.455 run      workload=atom-swap round=8 bin=glj wall=469.2 user=497.8 sys=8.2 rss=43712 load= temp=- mhz=
+18:52:40.924 run      workload=atom-swap round=9 bin=glj wall=468.8 user=498.1 sys=8.0 rss=43072 load= temp=- mhz=
+18:52:41.185 run      workload=atom-swap round=9 bin=graal-O3 wall=260.8 user=252.0 sys=5.9 rss=58240 load= temp=- mhz=
+18:52:41.446 run      workload=atom-swap round=10 bin=graal-O3 wall=260.8 user=251.8 sys=6.1 rss=58240 load= temp=- mhz=
+18:52:41.917 run      workload=atom-swap round=10 bin=glj wall=470.8 user=500.7 sys=8.8 rss=43856 load= temp=- mhz=
+18:52:41.917 spread   workload=atom-swap spread=0.2 limit=5.0
+18:52:41.917 result   [29/38] atom-swap              glj=470ms graal-O3=261ms
+18:52:43.100 check    rule=max_busy value=7.8 limit=9.0 read=true load= temp=- mhz=
+18:52:43.100 check    rule=max_temp value=0.0 limit=0.0 read=false load= temp=- mhz=
+18:52:43.100 workload workload=dynamic-binding load= temp=- mhz=
+18:52:43.503 warm     workload=dynamic-binding bin=glj status="ok"
+18:52:43.655 warm     workload=dynamic-binding bin=graal-O3 status="ok"
+18:52:44.048 run      workload=dynamic-binding round=1 bin=glj wall=393.5 user=454.0 sys=11.8 rss=44048 load= temp=- mhz=
+18:52:44.199 run      workload=dynamic-binding round=1 bin=graal-O3 wall=151.1 user=142.5 sys=5.9 rss=58208 load= temp=- mhz=
+18:52:44.351 run      workload=dynamic-binding round=2 bin=graal-O3 wall=151.2 user=142.7 sys=5.9 rss=58464 load= temp=- mhz=
+18:52:44.742 run      workload=dynamic-binding round=2 bin=glj wall=390.8 user=449.3 sys=11.3 rss=44016 load= temp=- mhz=
+18:52:45.135 run      workload=dynamic-binding round=3 bin=glj wall=393.0 user=451.1 sys=11.3 rss=44544 load= temp=- mhz=
+18:52:45.286 run      workload=dynamic-binding round=3 bin=graal-O3 wall=150.8 user=142.4 sys=5.9 rss=58208 load= temp=- mhz=
+18:52:45.437 run      workload=dynamic-binding round=4 bin=graal-O3 wall=150.8 user=142.4 sys=5.8 rss=58208 load= temp=- mhz=
+18:52:45.829 run      workload=dynamic-binding round=4 bin=glj wall=392.3 user=451.4 sys=11.5 rss=45568 load= temp=- mhz=
+18:52:46.223 run      workload=dynamic-binding round=5 bin=glj wall=394.0 user=450.3 sys=11.1 rss=44336 load= temp=- mhz=
+18:52:46.374 run      workload=dynamic-binding round=5 bin=graal-O3 wall=150.7 user=142.4 sys=5.6 rss=58208 load= temp=- mhz=
+18:52:46.525 run      workload=dynamic-binding round=6 bin=graal-O3 wall=150.6 user=142.3 sys=5.7 rss=58272 load= temp=- mhz=
+18:52:46.916 run      workload=dynamic-binding round=6 bin=glj wall=391.3 user=447.2 sys=10.5 rss=44688 load= temp=- mhz=
+18:52:47.308 run      workload=dynamic-binding round=7 bin=glj wall=391.4 user=454.0 sys=11.1 rss=44624 load= temp=- mhz=
+18:52:47.459 run      workload=dynamic-binding round=7 bin=graal-O3 wall=151.0 user=142.6 sys=5.8 rss=58208 load= temp=- mhz=
+18:52:47.610 run      workload=dynamic-binding round=8 bin=graal-O3 wall=150.9 user=142.4 sys=5.9 rss=58208 load= temp=- mhz=
+18:52:48.001 run      workload=dynamic-binding round=8 bin=glj wall=390.5 user=450.8 sys=11.6 rss=44160 load= temp=- mhz=
+18:52:48.390 run      workload=dynamic-binding round=9 bin=glj wall=389.3 user=448.0 sys=10.9 rss=44320 load= temp=- mhz=
+18:52:48.541 run      workload=dynamic-binding round=9 bin=graal-O3 wall=150.9 user=142.4 sys=5.9 rss=58272 load= temp=- mhz=
+18:52:48.692 run      workload=dynamic-binding round=10 bin=graal-O3 wall=151.0 user=142.5 sys=5.9 rss=58208 load= temp=- mhz=
+18:52:49.083 run      workload=dynamic-binding round=10 bin=glj wall=390.9 user=450.2 sys=11.1 rss=43504 load= temp=- mhz=
+18:52:49.083 spread   workload=dynamic-binding spread=0.4 limit=5.0
+18:52:49.083 result   [30/38] dynamic-binding        glj=391ms graal-O3=151ms
+18:52:50.266 check    rule=max_busy value=7.7 limit=9.0 read=true load= temp=- mhz=
+18:52:50.266 check    rule=max_temp value=0.0 limit=0.0 read=false load= temp=- mhz=
+18:52:50.266 workload workload=try-catch load= temp=- mhz=
+18:52:50.410 warm     workload=try-catch bin=glj status="ok"
+18:52:50.749 warm     workload=try-catch bin=graal-O3 status="ok"
+18:52:50.882 run      workload=try-catch round=1 bin=glj wall=133.3 user=138.0 sys=5.0 rss=41040 load= temp=- mhz=
+18:52:51.219 run      workload=try-catch round=1 bin=graal-O3 wall=336.8 user=327.1 sys=6.3 rss=58976 load= temp=- mhz=
+18:52:51.558 run      workload=try-catch round=2 bin=graal-O3 wall=339.3 user=329.9 sys=6.4 rss=58976 load= temp=- mhz=
+18:52:51.692 run      workload=try-catch round=2 bin=glj wall=133.0 user=137.3 sys=5.2 rss=41792 load= temp=- mhz=
+18:52:51.824 run      workload=try-catch round=3 bin=glj wall=132.4 user=137.1 sys=5.4 rss=42048 load= temp=- mhz=
+18:52:52.163 run      workload=try-catch round=3 bin=graal-O3 wall=339.0 user=329.5 sys=6.3 rss=58976 load= temp=- mhz=
+18:52:52.500 run      workload=try-catch round=4 bin=graal-O3 wall=336.2 user=326.6 sys=6.3 rss=58976 load= temp=- mhz=
+18:52:52.633 run      workload=try-catch round=4 bin=glj wall=133.3 user=137.8 sys=5.3 rss=41280 load= temp=- mhz=
+18:52:52.766 run      workload=try-catch round=5 bin=glj wall=132.5 user=137.1 sys=5.3 rss=41520 load= temp=- mhz=
+18:52:53.102 run      workload=try-catch round=5 bin=graal-O3 wall=336.3 user=326.9 sys=6.2 rss=59232 load= temp=- mhz=
+18:52:53.439 run      workload=try-catch round=6 bin=graal-O3 wall=336.7 user=327.0 sys=6.5 rss=58976 load= temp=- mhz=
+18:52:53.572 run      workload=try-catch round=6 bin=glj wall=132.9 user=137.3 sys=5.5 rss=42352 load= temp=- mhz=
+18:52:53.705 run      workload=try-catch round=7 bin=glj wall=132.9 user=137.7 sys=5.5 rss=41216 load= temp=- mhz=
+18:52:54.041 run      workload=try-catch round=7 bin=graal-O3 wall=336.2 user=326.8 sys=6.2 rss=59232 load= temp=- mhz=
+18:52:54.378 run      workload=try-catch round=8 bin=graal-O3 wall=336.8 user=327.2 sys=6.3 rss=59200 load= temp=- mhz=
+18:52:54.511 run      workload=try-catch round=8 bin=glj wall=133.0 user=137.5 sys=5.1 rss=41648 load= temp=- mhz=
+18:52:54.644 run      workload=try-catch round=9 bin=glj wall=132.9 user=136.7 sys=5.0 rss=41616 load= temp=- mhz=
+18:52:54.984 run      workload=try-catch round=9 bin=graal-O3 wall=340.1 user=330.0 sys=6.2 rss=58976 load= temp=- mhz=
+18:52:55.321 run      workload=try-catch round=10 bin=graal-O3 wall=336.9 user=327.5 sys=6.3 rss=58976 load= temp=- mhz=
+18:52:55.454 run      workload=try-catch round=10 bin=glj wall=132.6 user=137.2 sys=5.1 rss=41760 load= temp=- mhz=
+18:52:55.454 spread   workload=try-catch spread=0.4 limit=5.0
+18:52:55.454 result   [31/38] try-catch              glj=133ms graal-O3=337ms
+18:52:56.640 check    rule=max_busy value=7.9 limit=9.0 read=true load= temp=- mhz=
+18:52:56.640 check    rule=max_temp value=0.0 limit=0.0 read=false load= temp=- mhz=
+18:52:56.640 workload workload=print-lines load= temp=- mhz=
+18:52:57.160 warm     workload=print-lines bin=glj status="ok"
+18:52:57.250 warm     workload=print-lines bin=graal-O3 status="ok"
+18:52:57.611 run      workload=print-lines round=1 bin=glj wall=361.1 user=277.9 sys=105.5 rss=46400 load= temp=- mhz=
+18:52:57.682 run      workload=print-lines round=1 bin=graal-O3 wall=70.9 user=50.3 sys=17.9 rss=59824 load= temp=- mhz=
+18:52:57.753 run      workload=print-lines round=2 bin=graal-O3 wall=70.8 user=50.5 sys=17.8 rss=59744 load= temp=- mhz=
+18:52:58.114 run      workload=print-lines round=2 bin=glj wall=360.8 user=279.4 sys=105.3 rss=46576 load= temp=- mhz=
+18:52:58.476 run      workload=print-lines round=3 bin=glj wall=362.0 user=280.5 sys=104.9 rss=48416 load= temp=- mhz=
+18:52:58.547 run      workload=print-lines round=3 bin=graal-O3 wall=70.5 user=50.2 sys=17.7 rss=59632 load= temp=- mhz=
+18:52:58.617 run      workload=print-lines round=4 bin=graal-O3 wall=70.5 user=50.3 sys=17.7 rss=59632 load= temp=- mhz=
+18:52:58.978 run      workload=print-lines round=4 bin=glj wall=360.3 user=277.0 sys=104.8 rss=47440 load= temp=- mhz=
+18:52:59.337 run      workload=print-lines round=5 bin=glj wall=359.5 user=276.2 sys=104.9 rss=47680 load= temp=- mhz=
+18:52:59.408 run      workload=print-lines round=5 bin=graal-O3 wall=70.9 user=50.6 sys=17.8 rss=59744 load= temp=- mhz=
+18:52:59.479 run      workload=print-lines round=6 bin=graal-O3 wall=70.6 user=50.4 sys=17.7 rss=59632 load= temp=- mhz=
+18:52:59.842 run      workload=print-lines round=6 bin=glj wall=362.8 user=278.1 sys=105.6 rss=47472 load= temp=- mhz=
+18:53:00.204 run      workload=print-lines round=7 bin=glj wall=362.1 user=281.6 sys=105.3 rss=46944 load= temp=- mhz=
+18:53:00.275 run      workload=print-lines round=7 bin=graal-O3 wall=70.6 user=50.3 sys=17.6 rss=59632 load= temp=- mhz=
+18:53:00.345 run      workload=print-lines round=8 bin=graal-O3 wall=70.5 user=50.3 sys=17.6 rss=59632 load= temp=- mhz=
+18:53:00.707 run      workload=print-lines round=8 bin=glj wall=361.5 user=282.8 sys=105.1 rss=46912 load= temp=- mhz=
+18:53:01.069 run      workload=print-lines round=9 bin=glj wall=362.2 user=280.5 sys=105.2 rss=48416 load= temp=- mhz=
+18:53:01.140 run      workload=print-lines round=9 bin=graal-O3 wall=70.8 user=50.5 sys=17.8 rss=59760 load= temp=- mhz=
+18:53:01.211 run      workload=print-lines round=10 bin=graal-O3 wall=70.6 user=50.4 sys=17.8 rss=59632 load= temp=- mhz=
+18:53:01.572 run      workload=print-lines round=10 bin=glj wall=360.2 user=279.3 sys=104.8 rss=47008 load= temp=- mhz=
+18:53:01.572 spread   workload=print-lines spread=0.3 limit=5.0
+18:53:01.572 result   [32/38] print-lines            glj=361ms graal-O3=71ms
+18:53:02.757 check    rule=max_busy value=9.1 limit=9.0 read=true load= temp=- mhz=
+18:53:05.992 wait     rule=max_busy value=8.3 limit=9.0 load= temp=- mhz=
+18:53:05.992 ok       rule=max_busy value=8.3 limit=9.0 waited=3.2 load= temp=- mhz=
+18:53:05.992 check    rule=max_temp value=0.0 limit=0.0 read=false load= temp=- mhz=
+18:53:05.992 workload workload=parallel load= temp=- mhz=
+18:53:06.053 warm     workload=parallel bin=glj status="ok"
+18:53:06.887 warm     workload=parallel bin=graal-O3 status="ok"
+18:53:06.946 run      workload=parallel round=1 bin=glj wall=58.7 user=346.6 sys=3.1 rss=16480 load= temp=- mhz=
+18:53:07.781 run      workload=parallel round=1 bin=graal-O3 wall=834.6 user=4406.2 sys=342.4 rss=59408 load= temp=- mhz=
+18:53:08.632 run      workload=parallel round=2 bin=graal-O3 wall=851.5 user=4371.6 sys=367.9 rss=59728 load= temp=- mhz=
+18:53:08.689 run      workload=parallel round=2 bin=glj wall=56.8 user=348.9 sys=3.0 rss=16304 load= temp=- mhz=
+18:53:08.747 run      workload=parallel round=3 bin=glj wall=58.0 user=347.4 sys=2.9 rss=16560 load= temp=- mhz=
+18:53:09.627 run      workload=parallel round=3 bin=graal-O3 wall=880.0 user=4398.4 sys=306.2 rss=59472 load= temp=- mhz=
+18:53:10.454 run      workload=parallel round=4 bin=graal-O3 wall=826.9 user=4366.4 sys=336.0 rss=59536 load= temp=- mhz=
+18:53:10.512 run      workload=parallel round=4 bin=glj wall=57.3 user=347.4 sys=3.4 rss=16528 load= temp=- mhz=
+18:53:10.566 run      workload=parallel round=5 bin=glj wall=53.5 user=350.6 sys=3.0 rss=16208 load= temp=- mhz=
+18:53:11.437 run      workload=parallel round=5 bin=graal-O3 wall=871.4 user=4367.0 sys=330.1 rss=59568 load= temp=- mhz=
+18:53:12.344 run      workload=parallel round=6 bin=graal-O3 wall=907.1 user=4399.7 sys=345.7 rss=59504 load= temp=- mhz=
+18:53:12.402 run      workload=parallel round=6 bin=glj wall=58.0 user=347.0 sys=3.4 rss=16384 load= temp=- mhz=
+18:53:12.456 run      workload=parallel round=7 bin=glj wall=53.4 user=351.0 sys=3.2 rss=16352 load= temp=- mhz=
+18:53:13.329 run      workload=parallel round=7 bin=graal-O3 wall=873.0 user=4387.8 sys=347.7 rss=59472 load= temp=- mhz=
+18:53:14.277 run      workload=parallel round=8 bin=graal-O3 wall=947.4 user=4405.4 sys=349.9 rss=59472 load= temp=- mhz=
+18:53:14.331 run      workload=parallel round=8 bin=glj wall=54.4 user=352.1 sys=3.3 rss=16480 load= temp=- mhz=
+18:53:14.385 run      workload=parallel round=9 bin=glj wall=53.7 user=351.1 sys=2.9 rss=16304 load= temp=- mhz=
+18:53:15.252 run      workload=parallel round=9 bin=graal-O3 wall=867.3 user=4342.7 sys=323.5 rss=59744 load= temp=- mhz=
+18:53:16.172 run      workload=parallel round=10 bin=graal-O3 wall=919.6 user=4386.7 sys=351.7 rss=59440 load= temp=- mhz=
+18:53:16.230 run      workload=parallel round=10 bin=glj wall=58.1 user=345.3 sys=3.4 rss=16608 load= temp=- mhz=
+18:53:16.230 spread   workload=parallel spread=4.3 limit=5.0
+18:53:16.230 result   [33/38] parallel               glj=57ms graal-O3=872ms
+18:53:17.406 check    rule=max_busy value=9.5 limit=9.0 read=true load= temp=- mhz=
+18:53:20.640 wait     rule=max_busy value=8.7 limit=9.0 load= temp=- mhz=
+18:53:20.640 ok       rule=max_busy value=8.7 limit=9.0 waited=3.2 load= temp=- mhz=
+18:53:20.640 check    rule=max_temp value=0.0 limit=0.0 read=false load= temp=- mhz=
+18:53:20.640 workload workload=event-analytics load= temp=- mhz=
+18:53:20.880 warm     workload=event-analytics bin=glj status="ok"
+18:53:20.976 warm     workload=event-analytics bin=graal-O3 status="ok"
+18:53:21.208 run      workload=event-analytics round=1 bin=glj wall=231.8 user=291.1 sys=14.3 rss=151424 load= temp=- mhz=
+18:53:21.304 run      workload=event-analytics round=1 bin=graal-O3 wall=95.8 user=86.8 sys=6.3 rss=72560 load= temp=- mhz=
+18:53:21.400 run      workload=event-analytics round=2 bin=graal-O3 wall=95.9 user=86.8 sys=6.5 rss=72400 load= temp=- mhz=
+18:53:21.627 run      workload=event-analytics round=2 bin=glj wall=227.7 user=292.8 sys=14.2 rss=152800 load= temp=- mhz=
+18:53:21.859 run      workload=event-analytics round=3 bin=glj wall=231.7 user=285.9 sys=14.7 rss=150800 load= temp=- mhz=
+18:53:21.956 run      workload=event-analytics round=3 bin=graal-O3 wall=96.5 user=87.4 sys=6.5 rss=72416 load= temp=- mhz=
+18:53:22.051 run      workload=event-analytics round=4 bin=graal-O3 wall=95.4 user=86.3 sys=6.5 rss=72304 load= temp=- mhz=
+18:53:22.280 run      workload=event-analytics round=4 bin=glj wall=229.0 user=284.7 sys=13.7 rss=149312 load= temp=- mhz=
+18:53:22.509 run      workload=event-analytics round=5 bin=glj wall=228.6 user=291.2 sys=14.2 rss=154080 load= temp=- mhz=
+18:53:22.606 run      workload=event-analytics round=5 bin=graal-O3 wall=96.5 user=87.4 sys=6.5 rss=72304 load= temp=- mhz=
+18:53:22.701 run      workload=event-analytics round=6 bin=graal-O3 wall=95.5 user=86.6 sys=6.3 rss=72304 load= temp=- mhz=
+18:53:22.929 run      workload=event-analytics round=6 bin=glj wall=227.6 user=282.8 sys=13.4 rss=148752 load= temp=- mhz=
+18:53:23.158 run      workload=event-analytics round=7 bin=glj wall=228.6 user=292.4 sys=13.8 rss=154976 load= temp=- mhz=
+18:53:23.254 run      workload=event-analytics round=7 bin=graal-O3 wall=95.9 user=86.7 sys=6.5 rss=72528 load= temp=- mhz=
+18:53:23.350 run      workload=event-analytics round=8 bin=graal-O3 wall=96.5 user=87.3 sys=6.5 rss=72416 load= temp=- mhz=
+18:53:23.581 run      workload=event-analytics round=8 bin=glj wall=230.5 user=286.9 sys=14.0 rss=152272 load= temp=- mhz=
+18:53:23.808 run      workload=event-analytics round=9 bin=glj wall=226.9 user=283.4 sys=15.0 rss=155248 load= temp=- mhz=
+18:53:23.905 run      workload=event-analytics round=9 bin=graal-O3 wall=96.5 user=87.4 sys=6.5 rss=72560 load= temp=- mhz=
+18:53:24.000 run      workload=event-analytics round=10 bin=graal-O3 wall=95.4 user=86.3 sys=6.4 rss=72304 load= temp=- mhz=
+18:53:24.229 run      workload=event-analytics round=10 bin=glj wall=228.3 user=286.9 sys=13.6 rss=150144 load= temp=- mhz=
+18:53:24.229 spread   workload=event-analytics spread=0.7 limit=5.0
+18:53:24.229 result   [34/38] event-analytics        glj=229ms graal-O3=96ms
+18:53:25.412 check    rule=max_busy value=7.8 limit=9.0 read=true load= temp=- mhz=
+18:53:25.412 check    rule=max_temp value=0.0 limit=0.0 read=false load= temp=- mhz=
+18:53:25.412 workload workload=protocol-dispatch load= temp=- mhz=
+18:53:26.056 warm     workload=protocol-dispatch bin=glj status="ok"
+18:53:26.239 warm     workload=protocol-dispatch bin=graal-O3 status="ok"
+18:53:26.870 run      workload=protocol-dispatch round=1 bin=glj wall=631.7 user=650.9 sys=7.6 rss=41136 load= temp=- mhz=
+18:53:27.054 run      workload=protocol-dispatch round=1 bin=graal-O3 wall=183.8 user=175.2 sys=5.8 rss=59568 load= temp=- mhz=
+18:53:27.237 run      workload=protocol-dispatch round=2 bin=graal-O3 wall=182.9 user=174.2 sys=5.7 rss=59488 load= temp=- mhz=
+18:53:27.863 run      workload=protocol-dispatch round=2 bin=glj wall=625.5 user=644.3 sys=7.3 rss=40912 load= temp=- mhz=
+18:53:28.491 run      workload=protocol-dispatch round=3 bin=glj wall=628.0 user=646.5 sys=6.9 rss=41360 load= temp=- mhz=
+18:53:28.674 run      workload=protocol-dispatch round=3 bin=graal-O3 wall=182.7 user=174.1 sys=5.8 rss=59600 load= temp=- mhz=
+18:53:28.857 run      workload=protocol-dispatch round=4 bin=graal-O3 wall=183.5 user=175.1 sys=5.7 rss=59488 load= temp=- mhz=
+18:53:29.486 run      workload=protocol-dispatch round=4 bin=glj wall=628.7 user=647.4 sys=7.0 rss=41168 load= temp=- mhz=
+18:53:30.115 run      workload=protocol-dispatch round=5 bin=glj wall=628.9 user=647.8 sys=7.3 rss=41712 load= temp=- mhz=
+18:53:30.298 run      workload=protocol-dispatch round=5 bin=graal-O3 wall=182.8 user=174.2 sys=5.7 rss=59504 load= temp=- mhz=
+18:53:30.482 run      workload=protocol-dispatch round=6 bin=graal-O3 wall=183.9 user=175.2 sys=5.7 rss=59488 load= temp=- mhz=
+18:53:31.109 run      workload=protocol-dispatch round=6 bin=glj wall=626.6 user=643.3 sys=7.2 rss=42160 load= temp=- mhz=
+18:53:31.738 run      workload=protocol-dispatch round=7 bin=glj wall=628.9 user=647.8 sys=7.2 rss=40704 load= temp=- mhz=
+18:53:31.922 run      workload=protocol-dispatch round=7 bin=graal-O3 wall=183.7 user=175.1 sys=5.8 rss=59504 load= temp=- mhz=
+18:53:32.104 run      workload=protocol-dispatch round=8 bin=graal-O3 wall=182.6 user=174.0 sys=5.7 rss=59488 load= temp=- mhz=
+18:53:32.733 run      workload=protocol-dispatch round=8 bin=glj wall=628.5 user=647.2 sys=7.2 rss=41120 load= temp=- mhz=
+18:53:33.361 run      workload=protocol-dispatch round=9 bin=glj wall=627.7 user=646.8 sys=7.5 rss=41616 load= temp=- mhz=
+18:53:33.544 run      workload=protocol-dispatch round=9 bin=graal-O3 wall=182.6 user=174.0 sys=5.8 rss=59712 load= temp=- mhz=
+18:53:33.727 run      workload=protocol-dispatch round=10 bin=graal-O3 wall=182.7 user=174.1 sys=5.8 rss=59744 load= temp=- mhz=
+18:53:34.355 run      workload=protocol-dispatch round=10 bin=glj wall=628.8 user=647.9 sys=7.3 rss=41152 load= temp=- mhz=
+18:53:34.355 spread   workload=protocol-dispatch spread=0.3 limit=5.0
+18:53:34.355 result   [35/38] protocol-dispatch      glj=629ms graal-O3=183ms
+18:53:35.540 check    rule=max_busy value=7.1 limit=9.0 read=true load= temp=- mhz=
+18:53:35.540 check    rule=max_temp value=0.0 limit=0.0 read=false load= temp=- mhz=
+18:53:35.540 workload workload=multimethod-hierarchy load= temp=- mhz=
+18:53:35.742 warm     workload=multimethod-hierarchy bin=glj status="ok"
+18:53:35.902 warm     workload=multimethod-hierarchy bin=graal-O3 status="ok"
+18:53:36.081 run      workload=multimethod-hierarchy round=1 bin=glj wall=179.8 user=181.6 sys=5.1 rss=40672 load= temp=- mhz=
+18:53:36.241 run      workload=multimethod-hierarchy round=1 bin=graal-O3 wall=158.9 user=150.3 sys=5.7 rss=59200 load= temp=- mhz=
+18:53:36.402 run      workload=multimethod-hierarchy round=2 bin=graal-O3 wall=161.1 user=152.6 sys=5.7 rss=59248 load= temp=- mhz=
+18:53:36.584 run      workload=multimethod-hierarchy round=2 bin=glj wall=181.6 user=183.1 sys=5.2 rss=40720 load= temp=- mhz=
+18:53:36.763 run      workload=multimethod-hierarchy round=3 bin=glj wall=179.6 user=181.5 sys=5.1 rss=40960 load= temp=- mhz=
+18:53:36.922 run      workload=multimethod-hierarchy round=3 bin=graal-O3 wall=158.8 user=150.3 sys=5.7 rss=58992 load= temp=- mhz=
+18:53:37.081 run      workload=multimethod-hierarchy round=4 bin=graal-O3 wall=159.1 user=150.5 sys=5.7 rss=58992 load= temp=- mhz=
+18:53:37.273 run      workload=multimethod-hierarchy round=4 bin=glj wall=191.4 user=192.6 sys=4.9 rss=41040 load= temp=- mhz=
+18:53:37.453 run      workload=multimethod-hierarchy round=5 bin=glj wall=180.2 user=182.4 sys=5.0 rss=40976 load= temp=- mhz=
+18:53:37.613 run      workload=multimethod-hierarchy round=5 bin=graal-O3 wall=159.6 user=151.0 sys=5.7 rss=59296 load= temp=- mhz=
+18:53:37.772 run      workload=multimethod-hierarchy round=6 bin=graal-O3 wall=158.7 user=150.2 sys=5.7 rss=58992 load= temp=- mhz=
+18:53:37.952 run      workload=multimethod-hierarchy round=6 bin=glj wall=179.8 user=181.8 sys=5.2 rss=40608 load= temp=- mhz=
+18:53:38.132 run      workload=multimethod-hierarchy round=7 bin=glj wall=180.2 user=182.0 sys=5.0 rss=40784 load= temp=- mhz=
+18:53:38.293 run      workload=multimethod-hierarchy round=7 bin=graal-O3 wall=160.5 user=152.1 sys=5.7 rss=58992 load= temp=- mhz=
+18:53:38.453 run      workload=multimethod-hierarchy round=8 bin=graal-O3 wall=160.4 user=152.0 sys=5.6 rss=59216 load= temp=- mhz=
+18:53:38.643 run      workload=multimethod-hierarchy round=8 bin=glj wall=189.6 user=191.6 sys=5.2 rss=41040 load= temp=- mhz=
+18:53:38.825 run      workload=multimethod-hierarchy round=9 bin=glj wall=182.1 user=184.1 sys=5.3 rss=41568 load= temp=- mhz=
+18:53:38.984 run      workload=multimethod-hierarchy round=9 bin=graal-O3 wall=158.9 user=150.5 sys=5.6 rss=58992 load= temp=- mhz=
+18:53:39.144 run      workload=multimethod-hierarchy round=10 bin=graal-O3 wall=159.3 user=150.9 sys=5.6 rss=58992 load= temp=- mhz=
+18:53:39.323 run      workload=multimethod-hierarchy round=10 bin=glj wall=179.7 user=181.2 sys=5.1 rss=40944 load= temp=- mhz=
+18:53:39.323 spread   workload=multimethod-hierarchy spread=2.4 limit=5.0
+18:53:39.323 result   [36/38] multimethod-hierarchy  glj=180ms graal-O3=159ms
+18:53:40.508 check    rule=max_busy value=7.8 limit=9.0 read=true load= temp=- mhz=
+18:53:40.508 check    rule=max_temp value=0.0 limit=0.0 read=false load= temp=- mhz=
+18:53:40.508 workload workload=reduce-kv load= temp=- mhz=
+18:53:40.727 warm     workload=reduce-kv bin=glj status="ok"
+18:53:40.796 warm     workload=reduce-kv bin=graal-O3 status="ok"
+18:53:41.002 run      workload=reduce-kv round=1 bin=glj wall=206.3 user=322.4 sys=11.0 rss=94016 load= temp=- mhz=
+18:53:41.070 run      workload=reduce-kv round=1 bin=graal-O3 wall=67.8 user=59.2 sys=6.0 rss=66912 load= temp=- mhz=
+18:53:41.138 run      workload=reduce-kv round=2 bin=graal-O3 wall=67.3 user=58.8 sys=6.0 rss=67120 load= temp=- mhz=
+18:53:41.344 run      workload=reduce-kv round=2 bin=glj wall=206.8 user=333.4 sys=10.1 rss=89056 load= temp=- mhz=
+18:53:41.552 run      workload=reduce-kv round=3 bin=glj wall=207.1 user=320.5 sys=10.7 rss=90848 load= temp=- mhz=
+18:53:41.619 run      workload=reduce-kv round=3 bin=graal-O3 wall=67.4 user=58.9 sys=6.0 rss=66800 load= temp=- mhz=
+18:53:41.687 run      workload=reduce-kv round=4 bin=graal-O3 wall=67.5 user=59.1 sys=5.9 rss=66880 load= temp=- mhz=
+18:53:41.893 run      workload=reduce-kv round=4 bin=glj wall=206.6 user=331.7 sys=11.0 rss=89136 load= temp=- mhz=
+18:53:42.100 run      workload=reduce-kv round=5 bin=glj wall=206.5 user=332.5 sys=11.4 rss=101248 load= temp=- mhz=
+18:53:42.168 run      workload=reduce-kv round=5 bin=graal-O3 wall=67.6 user=59.0 sys=5.9 rss=67008 load= temp=- mhz=
+18:53:42.235 run      workload=reduce-kv round=6 bin=graal-O3 wall=67.1 user=58.7 sys=5.9 rss=66800 load= temp=- mhz=
+18:53:42.443 run      workload=reduce-kv round=6 bin=glj wall=207.9 user=331.2 sys=9.9 rss=88432 load= temp=- mhz=
+18:53:42.651 run      workload=reduce-kv round=7 bin=glj wall=207.6 user=335.5 sys=10.8 rss=100320 load= temp=- mhz=
+18:53:42.719 run      workload=reduce-kv round=7 bin=graal-O3 wall=67.7 user=59.2 sys=5.9 rss=67024 load= temp=- mhz=
+18:53:42.786 run      workload=reduce-kv round=8 bin=graal-O3 wall=67.1 user=58.7 sys=5.9 rss=66800 load= temp=- mhz=
+18:53:42.993 run      workload=reduce-kv round=8 bin=glj wall=207.5 user=333.5 sys=10.6 rss=92096 load= temp=- mhz=
+18:53:43.201 run      workload=reduce-kv round=9 bin=glj wall=207.2 user=314.6 sys=10.9 rss=93968 load= temp=- mhz=
+18:53:43.268 run      workload=reduce-kv round=9 bin=graal-O3 wall=67.7 user=59.1 sys=5.9 rss=67008 load= temp=- mhz=
+18:53:43.336 run      workload=reduce-kv round=10 bin=graal-O3 wall=67.3 user=59.0 sys=5.9 rss=66800 load= temp=- mhz=
+18:53:43.544 run      workload=reduce-kv round=10 bin=glj wall=207.5 user=320.8 sys=11.3 rss=90272 load= temp=- mhz=
+18:53:43.544 spread   workload=reduce-kv spread=0.4 limit=5.0
+18:53:43.544 result   [37/38] reduce-kv              glj=207ms graal-O3=67ms
+18:53:44.726 check    rule=max_busy value=8.5 limit=9.0 read=true load= temp=- mhz=
+18:53:44.726 check    rule=max_temp value=0.0 limit=0.0 read=false load= temp=- mhz=
+18:53:44.726 workload workload=set-algebra load= temp=- mhz=
+18:53:45.205 warm     workload=set-algebra bin=glj status="ok"
+18:53:45.377 warm     workload=set-algebra bin=graal-O3 status="ok"
+18:53:45.847 run      workload=set-algebra round=1 bin=glj wall=469.4 user=981.1 sys=21.4 rss=186896 load= temp=- mhz=
+18:53:46.019 run      workload=set-algebra round=1 bin=graal-O3 wall=172.4 user=161.7 sys=7.7 rss=93136 load= temp=- mhz=
+18:53:46.191 run      workload=set-algebra round=2 bin=graal-O3 wall=172.1 user=161.2 sys=7.7 rss=93136 load= temp=- mhz=
+18:53:46.665 run      workload=set-algebra round=2 bin=glj wall=473.4 user=1003.0 sys=21.8 rss=179168 load= temp=- mhz=
+18:53:47.132 run      workload=set-algebra round=3 bin=glj wall=466.8 user=971.1 sys=21.0 rss=183712 load= temp=- mhz=
+18:53:47.304 run      workload=set-algebra round=3 bin=graal-O3 wall=172.3 user=161.5 sys=7.9 rss=93136 load= temp=- mhz=
+18:53:47.476 run      workload=set-algebra round=4 bin=graal-O3 wall=172.1 user=161.5 sys=7.8 rss=93136 load= temp=- mhz=
+18:53:47.942 run      workload=set-algebra round=4 bin=glj wall=465.3 user=959.3 sys=21.1 rss=183920 load= temp=- mhz=
+18:53:48.409 run      workload=set-algebra round=5 bin=glj wall=467.1 user=1002.1 sys=22.0 rss=194912 load= temp=- mhz=
+18:53:48.581 run      workload=set-algebra round=5 bin=graal-O3 wall=171.8 user=161.0 sys=7.8 rss=93136 load= temp=- mhz=
+18:53:48.753 run      workload=set-algebra round=6 bin=graal-O3 wall=172.1 user=161.3 sys=7.8 rss=93136 load= temp=- mhz=
+18:53:49.230 run      workload=set-algebra round=6 bin=glj wall=476.6 user=1010.5 sys=20.4 rss=169808 load= temp=- mhz=
+18:53:49.700 run      workload=set-algebra round=7 bin=glj wall=469.6 user=1002.0 sys=20.2 rss=186336 load= temp=- mhz=
+18:53:49.872 run      workload=set-algebra round=7 bin=graal-O3 wall=171.8 user=161.0 sys=7.9 rss=93136 load= temp=- mhz=
+18:53:50.044 run      workload=set-algebra round=8 bin=graal-O3 wall=172.0 user=161.2 sys=7.8 rss=93136 load= temp=- mhz=
+18:53:50.515 run      workload=set-algebra round=8 bin=glj wall=471.2 user=997.5 sys=21.3 rss=185344 load= temp=- mhz=
+18:53:50.980 run      workload=set-algebra round=9 bin=glj wall=465.1 user=998.1 sys=19.9 rss=176608 load= temp=- mhz=
+18:53:51.152 run      workload=set-algebra round=9 bin=graal-O3 wall=172.2 user=161.2 sys=7.9 rss=93136 load= temp=- mhz=
+18:53:51.325 run      workload=set-algebra round=10 bin=graal-O3 wall=172.0 user=161.0 sys=7.8 rss=93136 load= temp=- mhz=
+18:53:51.791 run      workload=set-algebra round=10 bin=glj wall=466.8 user=989.4 sys=20.9 rss=189952 load= temp=- mhz=
+18:53:51.791 spread   workload=set-algebra spread=0.8 limit=5.0
+18:53:51.791 result   [38/38] set-algebra            glj=468ms graal-O3=172ms
+18:53:51.792 stamp    commit=d026a09 noisy=false broken=[] spread_above=[] temp_max=0 busy_max=9.5 waited=28.5
+18:53:51.889 end      exit=0 load= temp=- mhz=

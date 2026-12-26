@@ -1,0 +1,23 @@
+14:58:11.737 start    session=20261226T145811Z args="data -gloat /Users/ingy/src/glojure/.cache/local/cache/gloat-0.2.1/bin/gloat -jobs 1 -port 8642 -store benchmarks -commit v0.7.28" runs=10 cpus= wait=300 rules={Power:ac Governor: EnergyPreference: PlatformProfile: MaxLoad:2 MaxBusy:6 MaxTemp:0 MaxSpread:5 MinSpeed:0}
+14:58:11.743 settings power=ac governor= energy_preference= platform_profile= turbo= load= temp=- mhz=
+14:58:11.745 check    rule=max_load value=1.7 limit=2.0 read=true load= temp=- mhz=
+14:58:12.193 check    rule=max_load value=1.7 limit=2.0 read=true load= temp=- mhz=
+14:58:12.193 timing   pinned= load= temp=- mhz=
+14:58:13.351 check    rule=max_busy value=6.8 limit=6.0 read=true load= temp=- mhz=
+14:58:16.563 wait     rule=max_busy value=6.4 limit=6.0 load= temp=- mhz=
+14:58:19.750 wait     rule=max_busy value=7.5 limit=6.0 load= temp=- mhz=
+14:58:22.961 wait     rule=max_busy value=7.2 limit=6.0 load= temp=- mhz=
+14:58:26.175 wait     rule=max_busy value=7.3 limit=6.0 load= temp=- mhz=
+14:58:29.376 wait     rule=max_busy value=7.2 limit=6.0 load= temp=- mhz=
+14:58:32.591 wait     rule=max_busy value=6.9 limit=6.0 load= temp=- mhz=
+14:58:35.804 wait     rule=max_busy value=6.9 limit=6.0 load= temp=- mhz=
+14:58:39.013 wait     rule=max_busy value=6.9 limit=6.0 load= temp=- mhz=
+14:58:42.225 wait     rule=max_busy value=7.4 limit=6.0 load= temp=- mhz=
+14:58:45.434 wait     rule=max_busy value=6.9 limit=6.0 load= temp=- mhz=
+14:58:48.647 wait     rule=max_busy value=7.1 limit=6.0 load= temp=- mhz=
+14:58:51.856 wait     rule=max_busy value=7.1 limit=6.0 load= temp=- mhz=
+14:58:55.068 wait     rule=max_busy value=7.7 limit=6.0 load= temp=- mhz=
+14:58:58.277 wait     rule=max_busy value=10.8 limit=6.0 load= temp=- mhz=
+14:59:01.484 wait     rule=max_busy value=8.9 limit=6.0 load= temp=- mhz=
+14:59:04.697 wait     rule=max_busy value=7.2 limit=6.0 load= temp=- mhz=
+14:59:07.739 killed   exit=130 signal="interrupt" load= temp=- mhz=
