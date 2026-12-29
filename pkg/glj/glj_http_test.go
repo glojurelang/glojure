@@ -14,14 +14,17 @@ func TestCoreSlurpHTTPURL(t *testing.T) {
 	http.DefaultClient = &http.Client{Transport: roundTripFunc(func(request *http.Request) (*http.Response, error) {
 		return &http.Response{
 			StatusCode: http.StatusOK,
-			Body:       io.NopCloser(strings.NewReader("network io")),
+			Body:       io.NopCloser(strings.NewReader("network io: " + request.URL.String())),
 			Request:    request,
 		}, nil
 	})}
 	defer func() { http.DefaultClient = originalClient }()
 
-	if got := Var("clojure.core", "slurp").Invoke("https://example.com/data"); got != "network io" {
-		t.Fatalf("slurp returned %v, want %q", got, "network io")
+	for _, rawURL := range []string{"https://example.com/data", "x://host:99/test", "x:///test?mode=read"} {
+		want := "network io: " + rawURL
+		if got := Var("clojure.core", "slurp").Invoke(rawURL); got != want {
+			t.Fatalf("slurp(%q) returned %v, want %q", rawURL, got, want)
+		}
 	}
 }
 
