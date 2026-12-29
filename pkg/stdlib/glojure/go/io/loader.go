@@ -11,6 +11,7 @@ import (
 	os5 "os"
 	filepath7 "path/filepath"
 	reflect "reflect"
+	strings8 "strings"
 	atomic "sync/atomic"
 )
 
@@ -228,6 +229,7 @@ func LoadNS() {
 	sym_make_DASH_reader := lang.NewSymbolUnchecked("make-reader")
 	sym_make_DASH_writer := lang.NewSymbolUnchecked("make-writer")
 	sym_not_DASH_empty := lang.NewSymbolUnchecked("not-empty")
+	sym_not_EQ_ := lang.NewSymbolUnchecked("not=")
 	sym_opts := lang.NewSymbolUnchecked("opts")
 	sym_output := lang.NewSymbolUnchecked("output")
 	sym_pr_DASH_str := lang.NewSymbolUnchecked("pr-str")
@@ -270,6 +272,8 @@ func LoadNS() {
 	var_clojure_DOT_core_list := lang.InternVarName(sym_clojure_DOT_core, sym_list)
 	// var clojure.core/not-empty
 	var_clojure_DOT_core_not_DASH_empty := lang.InternVarName(sym_clojure_DOT_core, sym_not_DASH_empty)
+	// var clojure.core/not=
+	var_clojure_DOT_core_not_EQ_ := lang.InternVarName(sym_clojure_DOT_core, sym_not_EQ_)
 	// var clojure.core/pr-str
 	var_clojure_DOT_core_pr_DASH_str := lang.InternVarName(sym_clojure_DOT_core, sym_pr_DASH_str)
 	// var clojure.core/str
@@ -303,14 +307,15 @@ func LoadNS() {
 	// var glojure.go.io/writer
 	var_glojure_DOT_go_DOT_io_writer := lang.InternVarName(sym_glojure_DOT_go_DOT_io, sym_writer)
 	aotExternalFn0 := aotLinkFn1(var_clojure_DOT_core_class)
-	aotExternalFn10 := aotLinkFn3(var_clojure_DOT_core_str)
-	aotExternalFn11 := aotLinkFn1(var_clojure_DOT_core_pr_DASH_str)
-	aotExternalFn12 := aotLinkFn2(var_clojure_DOT_core_apply)
-	aotExternalFn13 := aotLinkFn1(var_clojure_DOT_core_type)
-	aotExternalFn14 := aotLinkFn4(var_clojure_DOT_core_concat)
-	aotExternalFn15 := aotLinkFn1(var_clojure_DOT_core_concat)
-	aotExternalFn16 := aotLinkFn2(var_clojure_DOT_core_concat)
-	aotExternalFn17 := aotLinkFn3(var_clojure_DOT_core_concat)
+	aotExternalFn10 := aotLinkFn2(var_clojure_DOT_core_not_EQ_)
+	aotExternalFn11 := aotLinkFn3(var_clojure_DOT_core_str)
+	aotExternalFn12 := aotLinkFn1(var_clojure_DOT_core_pr_DASH_str)
+	aotExternalFn13 := aotLinkFn2(var_clojure_DOT_core_apply)
+	aotExternalFn14 := aotLinkFn1(var_clojure_DOT_core_type)
+	aotExternalFn15 := aotLinkFn4(var_clojure_DOT_core_concat)
+	aotExternalFn16 := aotLinkFn1(var_clojure_DOT_core_concat)
+	aotExternalFn17 := aotLinkFn2(var_clojure_DOT_core_concat)
+	aotExternalFn18 := aotLinkFn3(var_clojure_DOT_core_concat)
 	aotExternalFn4 := aotLinkFn1(var_clojure_DOT_core_last)
 	aotExternalFn9 := aotLinkFn1(var_clojure_DOT_core_not_DASH_empty)
 	// reference fmt to avoid unused import error
@@ -415,8 +420,8 @@ func LoadNS() {
 			_ = v4
 			v5 := p2
 			_ = v5
-			tmp6 := aotExternalFn13(v3)
-			tmp7 := aotExternalFn13(v4)
+			tmp6 := aotExternalFn14(v3)
+			tmp7 := aotExternalFn14(v4)
 			tmp8 := lang.NewVector(tmp6, tmp7)
 			return tmp8
 		})
@@ -504,7 +509,7 @@ func LoadNS() {
 		tmp1.AddMethod(lang.NewVector(tmp3, tmp4), tmp5)
 		var_glojure_DOT_go_DOT_io_do_DASH_copy = ns.InternWithValue(tmp0, tmp1, true)
 		var_glojure_DOT_go_DOT_io_do_DASH_copy.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "glojure/go/io.glj", kw_line, int(303), kw_column, int(3), kw_end_DASH_line, int(306), kw_end_DASH_column, int(9), kw_doc, "Internal helper for copy", kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_input, sym_output, sym_opts)), kw_ns, lang.FindOrCreateNamespace(sym_glojure_DOT_go_DOT_io), kw_name, sym_do_DASH_copy)
+			return lang.NewMapUniqueKeys(kw_file, "glojure/go/io.glj", kw_line, int(307), kw_column, int(3), kw_end_DASH_line, int(310), kw_end_DASH_column, int(9), kw_doc, "Internal helper for copy", kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_input, sym_output, sym_opts)), kw_ns, lang.FindOrCreateNamespace(sym_glojure_DOT_go_DOT_io), kw_name, sym_do_DASH_copy)
 		}, false)
 	}
 	// make-input-stream
@@ -734,7 +739,22 @@ func LoadNS() {
 							if lang.IsTruthy(v28) {
 								tmp29 = v28
 							} else {
-								tmp30 := lang.Apply1(filepath7.IsAbs, v11)
+								var tmp30 any
+								{ // let
+									// let binding "and__0__auto__"
+									tmp31 := lang.Apply1(filepath7.IsAbs, v11)
+									var v32 any = tmp31
+									_ = v32
+									var tmp33 any
+									if lang.IsTruthy(v32) {
+										tmp34 := lang.Apply2(strings8.Index, v11, "://")
+										tmp35 := aotExternalFn10(int64(1), tmp34)
+										tmp33 = tmp35
+									} else {
+										tmp33 = v32
+									}
+									tmp30 = tmp33
+								} // end let
 								tmp29 = tmp30
 							}
 							tmp24 = tmp29
@@ -883,8 +903,8 @@ func LoadNS() {
 			_ = v5
 			v6 := p1
 			_ = v6
-			tmp7 := aotExternalFn11(v5)
-			tmp8 := aotExternalFn10("Cannot open <", tmp7, "> as an OutputStream.")
+			tmp7 := aotExternalFn12(v5)
+			tmp8 := aotExternalFn11("Cannot open <", tmp7, "> as an OutputStream.")
 			tmp9 := lang.Apply1(lang.NewIllegalArgumentError, tmp8)
 			panic(tmp9)
 		})
@@ -935,7 +955,7 @@ func LoadNS() {
 				tmp18 := lang.Apply2(tmp15, tmp17, v10)
 				tmp11 = tmp18
 			} else {
-				tmp19 := aotExternalFn10("Can not write to non-file URL <", v9, ">")
+				tmp19 := aotExternalFn11("Can not write to non-file URL <", v9, ">")
 				tmp20 := lang.Apply1(lang.NewIllegalArgumentError, tmp19)
 				panic(tmp20)
 			}
@@ -994,7 +1014,22 @@ func LoadNS() {
 							if lang.IsTruthy(v28) {
 								tmp29 = v28
 							} else {
-								tmp30 := lang.Apply1(filepath7.IsAbs, v11)
+								var tmp30 any
+								{ // let
+									// let binding "and__0__auto__"
+									tmp31 := lang.Apply1(filepath7.IsAbs, v11)
+									var v32 any = tmp31
+									_ = v32
+									var tmp33 any
+									if lang.IsTruthy(v32) {
+										tmp34 := lang.Apply2(strings8.Index, v11, "://")
+										tmp35 := aotExternalFn10(int64(1), tmp34)
+										tmp33 = tmp35
+									} else {
+										tmp33 = v32
+									}
+									tmp30 = tmp33
+								} // end let
 								tmp29 = tmp30
 							}
 							tmp24 = tmp29
@@ -1706,7 +1741,22 @@ func LoadNS() {
 							if lang.IsTruthy(v49) {
 								tmp50 = v49
 							} else {
-								tmp51 := lang.Apply1(filepath7.IsAbs, v32)
+								var tmp51 any
+								{ // let
+									// let binding "and__0__auto__"
+									tmp52 := lang.Apply1(filepath7.IsAbs, v32)
+									var v53 any = tmp52
+									_ = v53
+									var tmp54 any
+									if lang.IsTruthy(v53) {
+										tmp55 := lang.Apply2(strings8.Index, v32, "://")
+										tmp56 := aotExternalFn10(int64(1), tmp55)
+										tmp54 = tmp56
+									} else {
+										tmp54 = v53
+									}
+									tmp51 = tmp54
+								} // end let
 								tmp50 = tmp51
 							}
 							tmp45 = tmp50
@@ -1847,8 +1897,8 @@ func LoadNS() {
 			_ = v36
 			v37 := p1
 			_ = v37
-			tmp38 := aotExternalFn11(v36)
-			tmp39 := aotExternalFn10("Cannot open <", tmp38, "> as an OutputStream.")
+			tmp38 := aotExternalFn12(v36)
+			tmp39 := aotExternalFn11("Cannot open <", tmp38, "> as an OutputStream.")
 			tmp40 := lang.Apply1(lang.NewIllegalArgumentError, tmp39)
 			panic(tmp40)
 		})
@@ -1899,7 +1949,7 @@ func LoadNS() {
 				tmp49 := lang.Apply2(tmp46, tmp48, v41)
 				tmp42 = tmp49
 			} else {
-				tmp50 := aotExternalFn10("Can not write to non-file URL <", v40, ">")
+				tmp50 := aotExternalFn11("Can not write to non-file URL <", v40, ">")
 				tmp51 := lang.Apply1(lang.NewIllegalArgumentError, tmp50)
 				panic(tmp51)
 			}
@@ -1958,7 +2008,22 @@ func LoadNS() {
 							if lang.IsTruthy(v59) {
 								tmp60 = v59
 							} else {
-								tmp61 := lang.Apply1(filepath7.IsAbs, v42)
+								var tmp61 any
+								{ // let
+									// let binding "and__0__auto__"
+									tmp62 := lang.Apply1(filepath7.IsAbs, v42)
+									var v63 any = tmp62
+									_ = v63
+									var tmp64 any
+									if lang.IsTruthy(v63) {
+										tmp65 := lang.Apply2(strings8.Index, v42, "://")
+										tmp66 := aotExternalFn10(int64(1), tmp65)
+										tmp64 = tmp66
+									} else {
+										tmp64 = v63
+									}
+									tmp61 = tmp64
+								} // end let
 								tmp60 = tmp61
 							}
 							tmp55 = tmp60
@@ -2091,8 +2156,8 @@ func LoadNS() {
 			_ = v4
 			v5 := p1
 			_ = v5
-			tmp6 := aotExternalFn11(v4)
-			tmp7 := aotExternalFn10("Cannot open <", tmp6, "> as an InputStream.")
+			tmp6 := aotExternalFn12(v4)
+			tmp7 := aotExternalFn11("Cannot open <", tmp6, "> as an InputStream.")
 			tmp8 := lang.Apply1(lang.NewIllegalArgumentError, tmp7)
 			panic(tmp8)
 		})
@@ -2102,8 +2167,8 @@ func LoadNS() {
 			_ = v5
 			v6 := p1
 			_ = v6
-			tmp7 := aotExternalFn11(v5)
-			tmp8 := aotExternalFn10("Cannot open <", tmp7, "> as an OutputStream.")
+			tmp7 := aotExternalFn12(v5)
+			tmp8 := aotExternalFn11("Cannot open <", tmp7, "> as an OutputStream.")
 			tmp9 := lang.Apply1(lang.NewIllegalArgumentError, tmp8)
 			panic(tmp9)
 		})
@@ -2133,7 +2198,7 @@ func LoadNS() {
 				var tmp6 any
 				if lang.IsTruthy(v4) {
 					tmp7 := checkDerefVar(var_clojure_DOT_core_hash_DASH_map)
-					tmp8 := aotExternalFn12(tmp7, v4)
+					tmp8 := aotExternalFn13(tmp7, v4)
 					tmp6 = tmp8
 				} else {
 				}
@@ -2145,7 +2210,7 @@ func LoadNS() {
 		aotDirectFn0 = tmp1
 		var_glojure_DOT_go_DOT_io_copy = ns.InternWithValue(tmp0, tmp1, true)
 		var_glojure_DOT_go_DOT_io_copy.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "glojure/go/io.glj", kw_line, int(393), kw_column, int(7), kw_end_DASH_line, int(393), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_input, sym_output, sym__AMP_, sym_opts)), kw_doc, "Copies input to output.  Returns nil or throws IOException.\n  Input may be an InputStream, Reader, File, byte[], char[], or String.\n  Output may be an OutputStream, Writer, or File.\n\n  Options are key/value pairs and may be one of\n\n    :buffer-size  buffer size to use, default is 1024.\n    :encoding     encoding to use if converting between\n                  byte and char streams.   \n\n  Does not close any streams except those it opens itself \n  (on a File).", kw_added, "1.2", kw_ns, lang.FindOrCreateNamespace(sym_glojure_DOT_go_DOT_io), kw_name, sym_copy)
+			return lang.NewMapUniqueKeys(kw_file, "glojure/go/io.glj", kw_line, int(397), kw_column, int(7), kw_end_DASH_line, int(397), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_input, sym_output, sym__AMP_, sym_opts)), kw_doc, "Copies input to output.  Returns nil or throws IOException.\n  Input may be an InputStream, Reader, File, byte[], char[], or String.\n  Output may be an OutputStream, Writer, or File.\n\n  Options are key/value pairs and may be one of\n\n    :buffer-size  buffer size to use, default is 1024.\n    :encoding     encoding to use if converting between\n                  byte and char streams.   \n\n  Does not close any streams except those it opens itself \n  (on a File).", kw_added, "1.2", kw_ns, lang.FindOrCreateNamespace(sym_glojure_DOT_go_DOT_io), kw_name, sym_copy)
 		}, false)
 	}
 	// go-try!
@@ -2173,7 +2238,7 @@ func LoadNS() {
 				tmp10 := checkDerefVar(var_clojure_DOT_core_list)
 				tmp11 := lang.Apply1(tmp10, sym_res__0__auto__)
 				tmp12 := checkDerefVar(var_clojure_DOT_core_list)
-				tmp13 := aotExternalFn15(v4)
+				tmp13 := aotExternalFn16(v4)
 				tmp14 := lang.Seq(tmp13)
 				tmp15 := lang.Apply1(tmp12, tmp14)
 				tmp16 := checkDerefVar(var_clojure_DOT_core_list)
@@ -2193,13 +2258,13 @@ func LoadNS() {
 				tmp30 := lang.Apply1(tmp29, sym_res__0__auto__)
 				tmp31 := lang.Apply5(tmp20, tmp22, tmp24, tmp26, tmp28, tmp30)
 				tmp32 := lang.Seq(tmp31)
-				tmp33 := aotExternalFn12(tmp19, tmp32)
+				tmp33 := aotExternalFn13(tmp19, tmp32)
 				tmp34 := lang.Apply1(tmp18, tmp33)
 				tmp35 := checkDerefVar(var_clojure_DOT_core_list)
 				tmp36 := lang.Apply1(tmp35, sym_err__3__auto__)
-				tmp37 := aotExternalFn16(tmp34, tmp36)
+				tmp37 := aotExternalFn17(tmp34, tmp36)
 				tmp38 := lang.Seq(tmp37)
-				tmp39 := aotExternalFn12(tmp17, tmp38)
+				tmp39 := aotExternalFn13(tmp17, tmp38)
 				tmp40 := lang.Apply1(tmp16, tmp39)
 				tmp41 := checkDerefVar(var_clojure_DOT_core_list)
 				tmp42 := checkDerefVar(var_clojure_DOT_core_list)
@@ -2209,7 +2274,7 @@ func LoadNS() {
 				tmp46 := lang.Apply1(tmp45, sym_clojure_DOT_core_SLASH_vector_QMARK_)
 				tmp47 := checkDerefVar(var_clojure_DOT_core_list)
 				tmp48 := lang.Apply1(tmp47, sym_res__0__auto__)
-				tmp49 := aotExternalFn16(tmp46, tmp48)
+				tmp49 := aotExternalFn17(tmp46, tmp48)
 				tmp50 := lang.Seq(tmp49)
 				tmp51 := lang.Apply1(tmp44, tmp50)
 				tmp52 := checkDerefVar(var_clojure_DOT_core_list)
@@ -2219,7 +2284,7 @@ func LoadNS() {
 				tmp56 := lang.Apply1(tmp55, sym_clojure_DOT_core_SLASH_pop)
 				tmp57 := checkDerefVar(var_clojure_DOT_core_list)
 				tmp58 := lang.Apply1(tmp57, sym_res__0__auto__)
-				tmp59 := aotExternalFn16(tmp56, tmp58)
+				tmp59 := aotExternalFn17(tmp56, tmp58)
 				tmp60 := lang.Seq(tmp59)
 				tmp61 := lang.Apply1(tmp54, tmp60)
 				tmp62 := checkDerefVar(var_clojure_DOT_core_list)
@@ -2227,12 +2292,12 @@ func LoadNS() {
 				tmp64 := lang.Apply1(tmp63, sym_clojure_DOT_core_SLASH_last)
 				tmp65 := checkDerefVar(var_clojure_DOT_core_list)
 				tmp66 := lang.Apply1(tmp65, sym_res__0__auto__)
-				tmp67 := aotExternalFn16(tmp64, tmp66)
+				tmp67 := aotExternalFn17(tmp64, tmp66)
 				tmp68 := lang.Seq(tmp67)
 				tmp69 := lang.Apply1(tmp62, tmp68)
-				tmp70 := aotExternalFn16(tmp61, tmp69)
+				tmp70 := aotExternalFn17(tmp61, tmp69)
 				tmp71 := lang.Seq(tmp70)
-				tmp72 := aotExternalFn12(tmp53, tmp71)
+				tmp72 := aotExternalFn13(tmp53, tmp71)
 				tmp73 := lang.Apply1(tmp52, tmp72)
 				tmp74 := checkDerefVar(var_clojure_DOT_core_list)
 				tmp75 := checkDerefVar(var_clojure_DOT_core_vector)
@@ -2240,11 +2305,11 @@ func LoadNS() {
 				tmp77 := lang.Apply1(tmp76, nil)
 				tmp78 := checkDerefVar(var_clojure_DOT_core_list)
 				tmp79 := lang.Apply1(tmp78, sym_res__0__auto__)
-				tmp80 := aotExternalFn16(tmp77, tmp79)
+				tmp80 := aotExternalFn17(tmp77, tmp79)
 				tmp81 := lang.Seq(tmp80)
-				tmp82 := aotExternalFn12(tmp75, tmp81)
+				tmp82 := aotExternalFn13(tmp75, tmp81)
 				tmp83 := lang.Apply1(tmp74, tmp82)
-				tmp84 := aotExternalFn14(tmp43, tmp51, tmp73, tmp83)
+				tmp84 := aotExternalFn15(tmp43, tmp51, tmp73, tmp83)
 				tmp85 := lang.Seq(tmp84)
 				tmp86 := lang.Apply1(tmp41, tmp85)
 				tmp87 := checkDerefVar(var_clojure_DOT_core_list)
@@ -2257,19 +2322,19 @@ func LoadNS() {
 				tmp94 := lang.Apply1(tmp93, sym_clojure_DOT_core_SLASH_not_DASH_empty)
 				tmp95 := checkDerefVar(var_clojure_DOT_core_list)
 				tmp96 := lang.Apply1(tmp95, sym_rst__2__auto__)
-				tmp97 := aotExternalFn16(tmp94, tmp96)
+				tmp97 := aotExternalFn17(tmp94, tmp96)
 				tmp98 := lang.Seq(tmp97)
 				tmp99 := lang.Apply1(tmp92, tmp98)
 				tmp100 := checkDerefVar(var_clojure_DOT_core_list)
 				tmp101 := lang.Apply1(tmp100, sym_res__0__auto__)
 				tmp102 := checkDerefVar(var_clojure_DOT_core_list)
 				tmp103 := lang.Apply1(tmp102, sym_fst__1__auto__)
-				tmp104 := aotExternalFn14(tmp91, tmp99, tmp101, tmp103)
+				tmp104 := aotExternalFn15(tmp91, tmp99, tmp101, tmp103)
 				tmp105 := lang.Seq(tmp104)
 				tmp106 := lang.Apply1(tmp89, tmp105)
 				tmp107 := lang.Apply6(tmp9, tmp11, tmp15, tmp40, tmp86, tmp88, tmp106)
 				tmp108 := lang.Seq(tmp107)
-				tmp109 := aotExternalFn12(tmp8, tmp108)
+				tmp109 := aotExternalFn13(tmp8, tmp108)
 				tmp110 := lang.Apply1(tmp7, tmp109)
 				tmp111 := checkDerefVar(var_clojure_DOT_core_list)
 				tmp112 := checkDerefVar(var_clojure_DOT_core_list)
@@ -2281,15 +2346,15 @@ func LoadNS() {
 				tmp118 := lang.Apply1(tmp117, sym_throw)
 				tmp119 := checkDerefVar(var_clojure_DOT_core_list)
 				tmp120 := lang.Apply1(tmp119, sym_err__3__auto__)
-				tmp121 := aotExternalFn16(tmp118, tmp120)
+				tmp121 := aotExternalFn17(tmp118, tmp120)
 				tmp122 := lang.Seq(tmp121)
 				tmp123 := lang.Apply1(tmp116, tmp122)
-				tmp124 := aotExternalFn17(tmp113, tmp115, tmp123)
+				tmp124 := aotExternalFn18(tmp113, tmp115, tmp123)
 				tmp125 := lang.Seq(tmp124)
 				tmp126 := lang.Apply1(tmp111, tmp125)
 				tmp127 := checkDerefVar(var_clojure_DOT_core_list)
 				tmp128 := lang.Apply1(tmp127, sym_res__0__auto__)
-				tmp129 := aotExternalFn14(tmp6, tmp110, tmp126, tmp128)
+				tmp129 := aotExternalFn15(tmp6, tmp110, tmp126, tmp128)
 				tmp130 := lang.Seq(tmp129)
 				return tmp130
 			}),
@@ -2319,7 +2384,7 @@ func LoadNS() {
 				var tmp5 any
 				if lang.IsTruthy(v3) {
 					tmp6 := checkDerefVar(var_clojure_DOT_core_hash_DASH_map)
-					tmp7 := aotExternalFn12(tmp6, v3)
+					tmp7 := aotExternalFn13(tmp6, v3)
 					tmp5 = tmp7
 				} else {
 				}
@@ -2332,7 +2397,7 @@ func LoadNS() {
 		var_glojure_DOT_go_DOT_io_reader = ns.InternWithValue(tmp0, tmp1, true)
 		var_glojure_DOT_go_DOT_io_reader.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp2 := reflect.TypeOf((*io4.Reader)(nil)).Elem()
-			return lang.NewMapUniqueKeys(kw_file, "glojure/go/io.glj", kw_line, int(89), kw_column, int(7), kw_end_DASH_line, int(89), kw_end_DASH_column, int(23), kw_tag, tmp2, kw_arglists, lang.NewList(lang.NewVector(sym_x, sym__AMP_, sym_opts)), kw_doc, "Attempts to coerce its argument into an open io.Reader.\n\n   Default implementations are provided for Reader, BufferedReader,\n   InputStream, File, URI, URL, Socket, byte slices, rune slices,\n   and string.\n\n   Absolute paths are local file names, including Windows drive paths.\n   Other strings are tried as URIs, then as local file names.\n   URIs with a 'file' protocol are converted to local file names.\n\n   Should be used inside with-open to ensure the io.Reader is properly\n   closed.", kw_added, "1.2", kw_ns, lang.FindOrCreateNamespace(sym_glojure_DOT_go_DOT_io), kw_name, sym_reader)
+			return lang.NewMapUniqueKeys(kw_file, "glojure/go/io.glj", kw_line, int(89), kw_column, int(7), kw_end_DASH_line, int(89), kw_end_DASH_column, int(23), kw_tag, tmp2, kw_arglists, lang.NewList(lang.NewVector(sym_x, sym__AMP_, sym_opts)), kw_doc, "Attempts to coerce its argument into an open io.Reader.\n\n   Default implementations are provided for Reader, BufferedReader,\n   InputStream, File, URI, URL, Socket, byte slices, rune slices,\n   and string.\n\n   Strings are tried as URIs, then as local file names. Absolute\n   Windows drive paths are local unless they use explicit :// syntax.\n   URIs with a 'file' protocol are converted to local file names.\n\n   Should be used inside with-open to ensure the io.Reader is properly\n   closed.", kw_added, "1.2", kw_ns, lang.FindOrCreateNamespace(sym_glojure_DOT_go_DOT_io), kw_name, sym_reader)
 		}, false)
 	}
 	// writer
@@ -2354,7 +2419,7 @@ func LoadNS() {
 				var tmp5 any
 				if lang.IsTruthy(v3) {
 					tmp6 := checkDerefVar(var_clojure_DOT_core_hash_DASH_map)
-					tmp7 := aotExternalFn12(tmp6, v3)
+					tmp7 := aotExternalFn13(tmp6, v3)
 					tmp5 = tmp7
 				} else {
 				}
@@ -2367,7 +2432,7 @@ func LoadNS() {
 		var_glojure_DOT_go_DOT_io_writer = ns.InternWithValue(tmp0, tmp1, true)
 		var_glojure_DOT_go_DOT_io_writer.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp2 := reflect.TypeOf((*io4.Writer)(nil)).Elem()
-			return lang.NewMapUniqueKeys(kw_file, "glojure/go/io.glj", kw_line, int(106), kw_column, int(7), kw_end_DASH_line, int(106), kw_end_DASH_column, int(23), kw_tag, tmp2, kw_arglists, lang.NewList(lang.NewVector(sym_x, sym__AMP_, sym_opts)), kw_doc, "Attempts to coerce its argument into an open io.Writer.\n\n   Default implementations are provided for Writer, File, URL\n   and string.\n\n   Absolute paths are local file names, including Windows drive paths.\n   Other strings are tried as URIs, then as local file names.\n   URIs with a 'file' protocol are converted to local file names.\n\n   Options are key/value pairs; :append true opens the file for\n   appending.\n\n   Should be used inside with-open to ensure the io.Writer is properly\n   closed.", kw_added, "1.2", kw_ns, lang.FindOrCreateNamespace(sym_glojure_DOT_go_DOT_io), kw_name, sym_writer)
+			return lang.NewMapUniqueKeys(kw_file, "glojure/go/io.glj", kw_line, int(106), kw_column, int(7), kw_end_DASH_line, int(106), kw_end_DASH_column, int(23), kw_tag, tmp2, kw_arglists, lang.NewList(lang.NewVector(sym_x, sym__AMP_, sym_opts)), kw_doc, "Attempts to coerce its argument into an open io.Writer.\n\n   Default implementations are provided for Writer, File, URL\n   and string.\n\n   Strings are tried as URIs, then as local file names. Absolute\n   Windows drive paths are local unless they use explicit :// syntax.\n   URIs with a 'file' protocol are converted to local file names.\n\n   Options are key/value pairs; :append true opens the file for\n   appending.\n\n   Should be used inside with-open to ensure the io.Writer is properly\n   closed.", kw_added, "1.2", kw_ns, lang.FindOrCreateNamespace(sym_glojure_DOT_go_DOT_io), kw_name, sym_writer)
 		}, false)
 	}
 }

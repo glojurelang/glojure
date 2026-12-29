@@ -1,8 +1,10 @@
 package glj
 
 import (
+	"fmt"
 	"os"
 	"path/filepath"
+	"strings"
 	"testing"
 
 	"github.com/glojurelang/glojure/pkg/lang"
@@ -62,6 +64,21 @@ func TestCoreSpitAndSlurpLocalPaths(t *testing.T) {
 		if got := slurp.Invoke(path); got != "first second" {
 			t.Fatalf("slurp(%q) = %v, want %q", path, got, "first second")
 		}
+	}
+}
+
+func TestCoreSpitRejectsSingleLetterURL(t *testing.T) {
+	for _, rawURL := range []string{"x://host:99/test", "x:///test?mode=write"} {
+		t.Run(rawURL, func(t *testing.T) {
+			defer func() {
+				got := recover()
+				if got == nil || !strings.Contains(fmt.Sprint(got), "Can not write to non-file URL") {
+					t.Fatalf("spit panic = %v, want non-file URL error", got)
+				}
+			}()
+
+			Var("clojure.core", "spit").Invoke(rawURL, "data")
+		})
 	}
 }
 
