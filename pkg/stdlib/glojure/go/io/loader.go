@@ -9,6 +9,7 @@ import (
 	io4 "io"
 	url6 "net/url"
 	os5 "os"
+	filepath7 "path/filepath"
 	reflect "reflect"
 	atomic "sync/atomic"
 )
@@ -712,19 +713,33 @@ func LoadNS() {
 					if lang.IsTruthy(v22) {
 						tmp23 = v22
 					} else {
-						tmp24, ok := lang.FieldOrMethod(v17, "Scheme")
-						if !ok {
-							panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v17, "Scheme")))
-						}
-						var tmp25 any
-						switch reflect.TypeOf(tmp24).Kind() {
-						case reflect.Func:
-							tmp25 = lang.Apply(tmp24, nil)
-						default:
-							tmp25 = tmp24
-						}
-						tmp26 := lang.Equals("", tmp25)
-						tmp23 = tmp26
+						var tmp24 any
+						{ // let
+							// let binding "or__0__auto__"
+							tmp25, ok := lang.FieldOrMethod(v17, "Scheme")
+							if !ok {
+								panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v17, "Scheme")))
+							}
+							var tmp26 any
+							switch reflect.TypeOf(tmp25).Kind() {
+							case reflect.Func:
+								tmp26 = lang.Apply(tmp25, nil)
+							default:
+								tmp26 = tmp25
+							}
+							tmp27 := lang.Equals("", tmp26)
+							var v28 any = tmp27
+							_ = v28
+							var tmp29 any
+							if lang.IsTruthy(v28) {
+								tmp29 = v28
+							} else {
+								tmp30 := lang.Apply1(filepath7.IsAbs, v11)
+								tmp29 = tmp30
+							}
+							tmp24 = tmp29
+						} // end let
+						tmp23 = tmp24
 					}
 					tmp21 = tmp23
 				} // end let
@@ -958,19 +973,33 @@ func LoadNS() {
 					if lang.IsTruthy(v22) {
 						tmp23 = v22
 					} else {
-						tmp24, ok := lang.FieldOrMethod(v17, "Scheme")
-						if !ok {
-							panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v17, "Scheme")))
-						}
-						var tmp25 any
-						switch reflect.TypeOf(tmp24).Kind() {
-						case reflect.Func:
-							tmp25 = lang.Apply(tmp24, nil)
-						default:
-							tmp25 = tmp24
-						}
-						tmp26 := lang.Equals("", tmp25)
-						tmp23 = tmp26
+						var tmp24 any
+						{ // let
+							// let binding "or__0__auto__"
+							tmp25, ok := lang.FieldOrMethod(v17, "Scheme")
+							if !ok {
+								panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v17, "Scheme")))
+							}
+							var tmp26 any
+							switch reflect.TypeOf(tmp25).Kind() {
+							case reflect.Func:
+								tmp26 = lang.Apply(tmp25, nil)
+							default:
+								tmp26 = tmp25
+							}
+							tmp27 := lang.Equals("", tmp26)
+							var v28 any = tmp27
+							_ = v28
+							var tmp29 any
+							if lang.IsTruthy(v28) {
+								tmp29 = v28
+							} else {
+								tmp30 := lang.Apply1(filepath7.IsAbs, v11)
+								tmp29 = tmp30
+							}
+							tmp24 = tmp29
+						} // end let
+						tmp23 = tmp24
 					}
 					tmp21 = tmp23
 				} // end let
@@ -1656,19 +1685,33 @@ func LoadNS() {
 					if lang.IsTruthy(v43) {
 						tmp44 = v43
 					} else {
-						tmp45, ok := lang.FieldOrMethod(v38, "Scheme")
-						if !ok {
-							panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v38, "Scheme")))
-						}
-						var tmp46 any
-						switch reflect.TypeOf(tmp45).Kind() {
-						case reflect.Func:
-							tmp46 = lang.Apply(tmp45, nil)
-						default:
-							tmp46 = tmp45
-						}
-						tmp47 := lang.Equals("", tmp46)
-						tmp44 = tmp47
+						var tmp45 any
+						{ // let
+							// let binding "or__0__auto__"
+							tmp46, ok := lang.FieldOrMethod(v38, "Scheme")
+							if !ok {
+								panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v38, "Scheme")))
+							}
+							var tmp47 any
+							switch reflect.TypeOf(tmp46).Kind() {
+							case reflect.Func:
+								tmp47 = lang.Apply(tmp46, nil)
+							default:
+								tmp47 = tmp46
+							}
+							tmp48 := lang.Equals("", tmp47)
+							var v49 any = tmp48
+							_ = v49
+							var tmp50 any
+							if lang.IsTruthy(v49) {
+								tmp50 = v49
+							} else {
+								tmp51 := lang.Apply1(filepath7.IsAbs, v32)
+								tmp50 = tmp51
+							}
+							tmp45 = tmp50
+						} // end let
+						tmp44 = tmp45
 					}
 					tmp42 = tmp44
 				} // end let
@@ -1894,19 +1937,33 @@ func LoadNS() {
 					if lang.IsTruthy(v53) {
 						tmp54 = v53
 					} else {
-						tmp55, ok := lang.FieldOrMethod(v48, "Scheme")
-						if !ok {
-							panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v48, "Scheme")))
-						}
-						var tmp56 any
-						switch reflect.TypeOf(tmp55).Kind() {
-						case reflect.Func:
-							tmp56 = lang.Apply(tmp55, nil)
-						default:
-							tmp56 = tmp55
-						}
-						tmp57 := lang.Equals("", tmp56)
-						tmp54 = tmp57
+						var tmp55 any
+						{ // let
+							// let binding "or__0__auto__"
+							tmp56, ok := lang.FieldOrMethod(v48, "Scheme")
+							if !ok {
+								panic(lang.NewIllegalArgumentError(fmt.Sprintf("no such field or method on %T: %s", v48, "Scheme")))
+							}
+							var tmp57 any
+							switch reflect.TypeOf(tmp56).Kind() {
+							case reflect.Func:
+								tmp57 = lang.Apply(tmp56, nil)
+							default:
+								tmp57 = tmp56
+							}
+							tmp58 := lang.Equals("", tmp57)
+							var v59 any = tmp58
+							_ = v59
+							var tmp60 any
+							if lang.IsTruthy(v59) {
+								tmp60 = v59
+							} else {
+								tmp61 := lang.Apply1(filepath7.IsAbs, v42)
+								tmp60 = tmp61
+							}
+							tmp55 = tmp60
+						} // end let
+						tmp54 = tmp55
 					}
 					tmp52 = tmp54
 				} // end let
@@ -2275,7 +2332,7 @@ func LoadNS() {
 		var_glojure_DOT_go_DOT_io_reader = ns.InternWithValue(tmp0, tmp1, true)
 		var_glojure_DOT_go_DOT_io_reader.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp2 := reflect.TypeOf((*io4.Reader)(nil)).Elem()
-			return lang.NewMapUniqueKeys(kw_file, "glojure/go/io.glj", kw_line, int(89), kw_column, int(7), kw_end_DASH_line, int(89), kw_end_DASH_column, int(23), kw_tag, tmp2, kw_arglists, lang.NewList(lang.NewVector(sym_x, sym__AMP_, sym_opts)), kw_doc, "Attempts to coerce its argument into an open io.Reader.\n\n   Default implementations are provided for Reader, BufferedReader,\n   InputStream, File, URI, URL, Socket, byte slices, rune slices,\n   and string.\n\n   If argument is a string, it tries to resolve it first as a URI, then\n   as a local file name.  URIs with a 'file' protocol are converted to\n   local file names.\n\n   Should be used inside with-open to ensure the io.Reader is properly\n   closed.", kw_added, "1.2", kw_ns, lang.FindOrCreateNamespace(sym_glojure_DOT_go_DOT_io), kw_name, sym_reader)
+			return lang.NewMapUniqueKeys(kw_file, "glojure/go/io.glj", kw_line, int(89), kw_column, int(7), kw_end_DASH_line, int(89), kw_end_DASH_column, int(23), kw_tag, tmp2, kw_arglists, lang.NewList(lang.NewVector(sym_x, sym__AMP_, sym_opts)), kw_doc, "Attempts to coerce its argument into an open io.Reader.\n\n   Default implementations are provided for Reader, BufferedReader,\n   InputStream, File, URI, URL, Socket, byte slices, rune slices,\n   and string.\n\n   Absolute paths are local file names, including Windows drive paths.\n   Other strings are tried as URIs, then as local file names.\n   URIs with a 'file' protocol are converted to local file names.\n\n   Should be used inside with-open to ensure the io.Reader is properly\n   closed.", kw_added, "1.2", kw_ns, lang.FindOrCreateNamespace(sym_glojure_DOT_go_DOT_io), kw_name, sym_reader)
 		}, false)
 	}
 	// writer
@@ -2310,7 +2367,7 @@ func LoadNS() {
 		var_glojure_DOT_go_DOT_io_writer = ns.InternWithValue(tmp0, tmp1, true)
 		var_glojure_DOT_go_DOT_io_writer.SetMetaLazyMacro(func() lang.IPersistentMap {
 			tmp2 := reflect.TypeOf((*io4.Writer)(nil)).Elem()
-			return lang.NewMapUniqueKeys(kw_file, "glojure/go/io.glj", kw_line, int(106), kw_column, int(7), kw_end_DASH_line, int(106), kw_end_DASH_column, int(23), kw_tag, tmp2, kw_arglists, lang.NewList(lang.NewVector(sym_x, sym__AMP_, sym_opts)), kw_doc, "Attempts to coerce its argument into an open io.Writer.\n\n   Default implementations are provided for Writer, File, URL\n   and string.\n\n   If the argument is a string, it tries to resolve it first as a URI,\n   then as a local file name.  URIs with a 'file' protocol are\n   converted to local file names.\n\n   Options are key/value pairs; :append true opens the file for\n   appending.\n\n   Should be used inside with-open to ensure the io.Writer is properly\n   closed.", kw_added, "1.2", kw_ns, lang.FindOrCreateNamespace(sym_glojure_DOT_go_DOT_io), kw_name, sym_writer)
+			return lang.NewMapUniqueKeys(kw_file, "glojure/go/io.glj", kw_line, int(106), kw_column, int(7), kw_end_DASH_line, int(106), kw_end_DASH_column, int(23), kw_tag, tmp2, kw_arglists, lang.NewList(lang.NewVector(sym_x, sym__AMP_, sym_opts)), kw_doc, "Attempts to coerce its argument into an open io.Writer.\n\n   Default implementations are provided for Writer, File, URL\n   and string.\n\n   Absolute paths are local file names, including Windows drive paths.\n   Other strings are tried as URIs, then as local file names.\n   URIs with a 'file' protocol are converted to local file names.\n\n   Options are key/value pairs; :append true opens the file for\n   appending.\n\n   Should be used inside with-open to ensure the io.Writer is properly\n   closed.", kw_added, "1.2", kw_ns, lang.FindOrCreateNamespace(sym_glojure_DOT_go_DOT_io), kw_name, sym_writer)
 		}, false)
 	}
 }

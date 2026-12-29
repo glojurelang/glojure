@@ -47,6 +47,24 @@ func TestCoreSlurpLazilyLoadsIONamespace(t *testing.T) {
 	}
 }
 
+func TestCoreSpitAndSlurpLocalPaths(t *testing.T) {
+	dir := t.TempDir()
+	t.Chdir(dir)
+	spit := Var("clojure.core", "spit")
+	slurp := Var("clojure.core", "slurp")
+	for _, path := range []string{
+		"relative.txt",
+		filepath.Join(dir, "native.txt"),
+		filepath.ToSlash(filepath.Join(dir, "slash.txt")),
+	} {
+		spit.Invoke(path, "first")
+		spit.Invoke(path, " second", lang.NewKeyword("append"), true)
+		if got := slurp.Invoke(path); got != "first second" {
+			t.Fatalf("slurp(%q) = %v, want %q", path, got, "first second")
+		}
+	}
+}
+
 // TestFnQmarkRecognizesFnFuncN verifies that clojure.core/fn? returns true
 // for all FnFuncN fixed-arity types introduced in Round 4 optimizations.
 // Previously fn? only checked for *runtime.Fn and FnFunc (variadic), causing
