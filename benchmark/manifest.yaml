@@ -1,0 +1,280 @@
+# Workloads of the native binary benchmark suite. See README.md.
+#
+# Each workload is workloads/<name>.clj; its header comment says what it
+# exercises.
+#
+# arg             input for measured runs
+# expected        exact stdout for arg (JVM Clojure is the reference);
+#                 sha256:<hex> of the whole output when it is large
+# quick_arg       small input for smoke tests (-quick)
+# quick_expected  exact stdout for quick_arg
+#
+# Every workload is built and run. One that does not compile, fails or
+# prints something else is recorded as failed for that engine.
+
+workloads:
+- name: hello
+  category: startup
+  arg: 1
+  expected: 1
+  quick_arg: 1
+  quick_expected: 1
+
+- name: fib
+  category: calls
+  arg: 38
+  expected: 39088169
+  quick_arg: 25
+  quick_expected: 75025
+
+- name: closures
+  category: calls
+  arg: 700000
+  expected: 47593140
+  quick_arg: 10000
+  quick_expected: 200680000
+
+- name: varargs
+  category: calls
+  arg: 400000
+  expected: 13796080
+  quick_arg: 10000
+  quick_expected: 350345000
+
+- name: int-loop
+  category: integer math
+  arg: 5000000
+  expected: 906932289
+  quick_arg: 100000
+  quick_expected: 185380421
+
+- name: sieve
+  category: integer math
+  arg: 300000
+  expected: '[25997 299993]'
+  quick_arg: 20000
+  quick_expected: '[2262 19997]'
+
+- name: mandelbrot
+  category: float math
+  arg: 400
+  expected: 2769341
+  quick_arg: 100
+  quick_expected: 173482
+
+- name: nbody
+  category: float math
+  arg: 40000
+  expected: 183511
+  quick_arg: 1000
+  quick_expected: 189101
+
+- name: math-interop
+  category: interop
+  arg: 400000
+  expected: '[26848317 2004000]'
+  quick_arg: 10000
+  quick_expected: '[17500 50100]'
+
+- name: vec-ops
+  category: vectors
+  arg: 1000000
+  expected: '[1000000 1999997029203 500000 1499997 570]'
+  quick_arg: 10000
+  quick_expected: '[10000 199971177 5000 14997 570]'
+
+- name: permutations
+  category: vectors
+  arg: 9
+  expected: '[30 1911505]'
+  quick_arg: 7
+  quick_expected: '[16 18508]'
+
+- name: array-ops
+  category: arrays
+  arg: 100
+  expected: 390996379
+  quick_arg: 2
+  quick_expected: 8140401
+
+- name: map-ops
+  category: maps and sets
+  arg: 300000
+  expected: '[300000 937350322 200000 5624850000 5625112500 false true]'
+  quick_arg: 10000
+  quick_expected: '[10000 283342669 6666 6245000 6253750 false true]'
+
+- name: nested-maps
+  category: maps and sets
+  arg: 300000
+  expected: '[25000 199992 299998 2399992]'
+  quick_arg: 10000
+  quick_expected: '[834 6664 9998 79974]'
+
+- name: set-ops
+  category: maps and sets
+  arg: 300000
+  expected: '[200000 50000 100000 200000 75000 4096 true true true]'
+  quick_arg: 10000
+  quick_expected: '[6667 1667 3333 6667 2500 4096 true true true]'
+
+- name: transient-build
+  category: transients
+  arg: 300000
+  expected: '[300000 599998 300000 299990 1000]'
+  quick_arg: 10000
+  quick_expected: '[10000 19998 10000 9990 1000]'
+
+- name: lazy-pipeline
+  category: lazy seqs
+  arg: 200000
+  expected: '[42857 427628197 65533 3750225000 50001]'
+  quick_arg: 10000
+  quick_expected: '[2143 128558582 65533 9386250 2501]'
+
+- name: reduce-range
+  category: lazy seqs
+  arg: 5000000
+  expected: '[12499997500000 952230420 999000 1000 10006]'
+  quick_arg: 10000
+  quick_expected: '[49995000 927689681 999000 1000 10006]'
+
+- name: transduce
+  category: transducers
+  arg: 600000
+  expected: '[748198747 1000 625000 10 999998697]'
+  quick_arg: 10000
+  quick_expected: '[716668838 1000 625000 10 49999950]'
+
+- name: sort-by-cmp
+  category: sorting
+  arg: 40000
+  expected: '[42 2147403034 705377000 2147403034 59015000 2144515999 n0]'
+  quick_arg: 5000
+  quick_expected: '[42 2147139625 705377000 2147139625 172738000 673853999 n0]'
+
+- name: str-build
+  category: strings
+  arg: 1000000
+  expected: '[10785796 1000000 9785797 1000 2000 10896907 true 335 w7-23 100]'
+  quick_arg: 5000
+  quick_expected: '[43374 5000 38375 1000 2000 44485 true 335 w7-23 100]'
+
+- name: frequencies-text
+  category: strings
+  arg: 100000
+  expected: '[100000 12857 8571 64 [[aaa 1429] [fff 1429] [bgb 952]] 270]'
+  quick_arg: 10000
+  quick_expected: '[10000 1285 857 64 [[aaa 143] [fff 143] [bgb 96]] 270]'
+
+- name: str-scan
+  category: strings
+  arg: 30000
+  expected: '[156000 120000 30000 216000 975255 692975193]'
+  quick_arg: 200
+  quick_expected: '[1040 800 200 1440 6488 337971531]'
+
+- name: str-chars
+  category: strings
+  arg: 20000
+  expected: '[246140824 125768096 246140824 248117016 1050000]'
+  quick_arg: 200
+  quick_expected: '[2461548 1256123 2461548 2481320 10500]'
+
+- name: regex-scan
+  category: regex
+  arg: 80000
+  expected: '[80000 54399320000 3741987 8000 80000 [user0@host0.example.com user0 host0]]'
+  quick_arg: 1000
+  quick_expected: '[1000 8491500 42964 100 1000 [user0@host0.example.com user0 host0]]'
+
+- name: multimethod-dispatch
+  category: dispatch
+  arg: 1000000
+  expected: 17000000
+  quick_arg: 10000
+  quick_expected: 170000
+
+- name: records
+  category: dispatch
+  arg: 100000
+  expected: '[7881 2672 100001 16 true 100001]'
+  quick_arg: 1000
+  quick_expected: '[15040 15824 1001 16 true 1001]'
+
+- name: binary-trees
+  category: allocation
+  arg: 14
+  expected: '[65535 [507904 520192 523264 524032 524224 524272] 32767]'
+  quick_arg: 8
+  quick_expected: '[1023 [7936 8128 8176] 511]'
+
+- name: atom-swap
+  category: state
+  arg: 3000000
+  expected: '[998468507 4 46875 135 5]'
+  quick_arg: 10000
+  quick_expected: '[49995000 4 157 984553 5]'
+
+- name: dynamic-binding
+  category: state
+  arg: 200000
+  expected: 599440
+  quick_arg: 10000
+  quick_expected: 200030000
+
+- name: try-catch
+  category: exceptions
+  arg: 500000
+  expected: '[41666416667 166667 500000]'
+  quick_arg: 10000
+  quick_expected: '[16655000 3334 10000]'
+
+- name: print-lines
+  category: io
+  arg: 30000
+  expected: sha256:57ffc9e9d180ac0b1289925b3f0125aea3d1eb39cae9e192e58fc740d8b78878
+  quick_arg: 50
+  quick_expected: sha256:8e9f6920d46c5b7edf49e7aaf16356a863790475295e29dd6d855ba41e96a841
+
+- name: parallel
+  category: concurrency
+  arg: 4000000
+  expected: '[339338230 573162807]'
+  quick_arg: 100000
+  quick_expected: '[267555058 3746242]'
+
+- name: event-analytics
+  category: mixed
+  arg: 100000
+  expected: '[500 u499=3872;u95=3696;u58=3473;u387=3434;u186=3329 100000 1831494820 65]'
+  quick_arg: 5000
+  quick_expected: '[500 u489=648;u164=616;u170=614;u383=567;u232=544 5000 73850668 6]'
+
+- name: protocol-dispatch
+  category: dispatch
+  arg: 1000000
+  expected: 78761864
+  quick_arg: 1000
+  quick_expected: 78672
+
+- name: multimethod-hierarchy
+  category: dispatch
+  arg: 1000000
+  expected: 5800000
+  quick_arg: 1000
+  quick_expected: 5800
+
+- name: reduce-kv
+  category: lazy seqs
+  arg: 100000
+  expected: '[19999800000 333328333350000 50000]'
+  quick_arg: 1000
+  quick_expected: '[1998000 332833500 500]'
+
+- name: set-algebra
+  category: maps and sets
+  arg: 300000
+  expected: '[200000 50000 100000 40000 true false]'
+  quick_arg: 1000
+  quick_expected: '[667 167 333 133 true false]'
